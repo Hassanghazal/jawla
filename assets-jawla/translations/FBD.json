@@ -1,0 +1,946 @@
+{
+  "area_code": "FBD",
+  "area_sha256": "f09a68ecc3651e0a53ebd7f6857272abba438eb1a6284bca540f4300f409224c",
+  "items": {
+    "FBD-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the product bowl from the inside and that it is free of scratches or corrosion",
+      "good_en": "The bowl is clean and its surface is sound without scratches"
+    },
+    "FBD-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the gasket between the bowl and the column for tearing or hardening",
+      "good_en": "The gasket is sound and flexible and achieves a tight seal"
+    },
+    "FBD-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the clamp bands around the bowl connections are tight",
+      "good_en": "All the clamps are tight and without gaps"
+    },
+    "FBD-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the cleanliness of the air distribution plate and that its holes are not blocked",
+      "good_en": "All the holes are open and evenly distributed"
+    },
+    "FBD-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the filter bags for tearing or patching or stretching",
+      "good_en": "All the bags are sound and not patched"
+    },
+    "FBD-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the filter bags are fitted tightly on their holders",
+      "good_en": "Every bag is fixed tightly on its holder"
+    },
+    "FBD-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the shaking mechanism of the filter bags for operation",
+      "good_en": "The mechanism works and shakes the bags completely"
+    },
+    "FBD-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the tightness of the discharge flap or valve at the bottom of the bowl",
+      "good_en": "The closure is tight and there is no powder leakage"
+    },
+    "FBD-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the discharge seal for wear or hardening",
+      "good_en": "The seal is sound and flexible"
+    },
+    "FBD-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the cleanliness of the expansion chamber from the inside, including the ceiling",
+      "good_en": "The ceiling and the walls are completely clean"
+    },
+    "FBD-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the retarding chamber, if it exists, for product remains",
+      "good_en": "The chamber is clean without remains"
+    },
+    "FBD-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the filter bag holders against bending or breakage",
+      "good_en": "The holders are straight and sound"
+    },
+    "FBD-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no caked powder on the upper edges of the bowl",
+      "good_en": "The edges are completely clean"
+    },
+    "FBD-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the product container or the trolley under the bowl for cleanliness",
+      "good_en": "The container is clean and dry"
+    },
+    "FBD-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the trolley wheels work and that there is no powder on them",
+      "good_en": "The wheels work and are clean"
+    },
+    "FBD-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the bowl lifting handle or the hydraulic lifting system",
+      "good_en": "The lifting is smooth and without oil leakage"
+    },
+    "FBD-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the connecting hose between the bowl and the column, if it exists",
+      "good_en": "The hose is sound and tight"
+    },
+    "FBD-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the equipment number label is present on the bowl and the column",
+      "good_en": "The label is present and matches the record"
+    },
+    "FBD-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the inlet air filter for the change date and the condition of the surface",
+      "good_en": "The filter is clean and its change date is within the schedule"
+    },
+    "FBD-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the HEPA filter is fitted tightly and that there is no leakage at the edges",
+      "good_en": "The filter is tight and the edges are sound"
+    },
+    "FBD-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the pre-filter for blockage or tearing",
+      "good_en": "The filter is sound and not blocked"
+    },
+    "FBD-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the HEPA filter integrity test report for the air inlet of the FBD is current",
+      "good_en": "The report is current and matches the equipment"
+    },
+    "FBD-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the manometer or the magnehelic for broken glass or deviation of the needle",
+      "good_en": "The gauge is sound and the needle is at zero when stopped"
+    },
+    "FBD-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the steam line or the hot water line for sound insulation",
+      "good_en": "The insulation is sound and its surface is not hot to the touch"
+    },
+    "FBD-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the cleanliness of the fan blades from dust accumulation",
+      "good_en": "The blades are clean and balanced"
+    },
+    "FBD-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the air damper works and adjusts the flow",
+      "good_en": "The damper moves smoothly"
+    },
+    "FBD-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the ductwork for leakage or detachment",
+      "good_en": "The connections are tight and there is no air leakage"
+    },
+    "FBD-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the cleanliness of the inlet air duct before the filter",
+      "good_en": "The duct is clean without dust"
+    },
+    "FBD-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the reading of the inlet air temperature and its match with the set point",
+      "good_en": "The reading is matching within the limits"
+    },
+    "FBD-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the reading of the outlet air temperature and its recording",
+      "good_en": "The reading is recorded and matching the batch record"
+    },
+    "FBD-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the product temperature probe is fixed in the correct place",
+      "good_en": "The probe is fixed and reads logically"
+    },
+    "FBD-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the cable of the product temperature probe for damage or exposed insulation",
+      "good_en": "The cable is sound and insulated"
+    },
+    "FBD-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the validity of the calibration of the inlet air temperature sensor",
+      "good_en": "The calibration label is current"
+    },
+    "FBD-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the validity of the calibration of the outlet air temperature sensor",
+      "good_en": "The calibration label is current"
+    },
+    "FBD-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the process air is dry and within the dew point specification",
+      "good_en": "The reading is within the approved limit"
+    },
+    "FBD-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the recipe loaded on the HMI matches the approved version",
+      "good_en": "The recipe matches with the correct version"
+    },
+    "FBD-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the alarm log for alarms of temperature excursion or blocked filter",
+      "good_en": "All the alarms are handled and documented"
+    },
+    "FBD-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the print report carries the product name and the batch number",
+      "good_en": "The report is complete in its data"
+    },
+    "FBD-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the validity of the calibration of the product temperature sensor",
+      "good_en": "The calibration label is current"
+    },
+    "FBD-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the balance used in weighing the LOD samples works",
+      "good_en": "The daily check is recorded and accepted"
+    },
+    "FBD-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the validity of the calibration of the LOD balance used in the room",
+      "good_en": "The calibration label is current"
+    },
+    "FBD-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the timer used for the drying time works accurately",
+      "good_en": "The time matches the recorded time"
+    },
+    "FBD-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the humidity sensor, if it exists, is calibrated",
+      "good_en": "The calibration label is current"
+    },
+    "FBD-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the batch numbers entered on the HMI are correct",
+      "good_en": "The number matches the batch record"
+    },
+    "FBD-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no manual data are entered without double verification",
+      "good_en": "The data are entered and reviewed"
+    },
+    "FBD-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the HMI rights are up to date after a change of duties",
+      "good_en": "The rights match the approved list"
+    },
+    "FBD-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the drying readings are written in the record during the run",
+      "good_en": "The record is written in real time"
+    },
+    "FBD-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the recording of the start time and the end time of drying",
+      "good_en": "The times are recorded accurately"
+    },
+    "FBD-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the recording of the LOD results at the defined intervals",
+      "good_en": "The results are recorded within the limits"
+    },
+    "FBD-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the LOD sample is taken from representative points in the bowl",
+      "good_en": "The samples are representative and the locations documented"
+    },
+    "FBD-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a clean sample thief dedicated to taking samples",
+      "good_en": "The tool is clean and dedicated"
+    },
+    "FBD-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the sample thief is cleaned between each sample and the next",
+      "good_en": "The cleaning is documented"
+    },
+    "FBD-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the recording of the inlet air temperature at every approved interval",
+      "good_en": "The record is complete without gaps"
+    },
+    "FBD-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the approved maximum drying time is not exceeded",
+      "good_en": "The time is within the limit"
+    },
+    "FBD-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the documentation of any temperature excursion and its reason",
+      "good_en": "The excursion is recorded and QA has been notified"
+    },
+    "FBD-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a filter bag change record with the name of the performer and the date",
+      "good_en": "The record is complete"
+    },
+    "FBD-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the recording of the weight of the resulting product and its comparison with the expected",
+      "good_en": "The weight is recorded and matching"
+    },
+    "FBD-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the documentation of any unjustified loss during drying",
+      "good_en": "The loss is justified and recorded"
+    },
+    "FBD-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the recording of the number of filter bags installed",
+      "good_en": "The number is recorded and matching"
+    },
+    "FBD-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the record carries the signature of the performer of each step",
+      "good_en": "Every step is signed"
+    },
+    "FBD-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a daily inspection record of the equipment before operation",
+      "good_en": "The checklist is signed before starting"
+    },
+    "FBD-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is an up-to-date breakdown and maintenance record for the equipment",
+      "good_en": "The record is up to date and signed"
+    },
+    "FBD-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the recording of the bowl loading time and the discharge time",
+      "good_en": "The times are recorded"
+    },
+    "FBD-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the walls for peeling paint or holes",
+      "good_en": "The walls are sound and cleanable"
+    },
+    "FBD-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the airlock doors are closed and not hung open",
+      "good_en": "The doors are closed and close automatically"
+    },
+    "FBD-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the recording of the temperature and the humidity in the room",
+      "good_en": "The record is complete and the readings within the limits"
+    },
+    "FBD-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no accumulation of water on the floor",
+      "good_en": "The floor is completely dry"
+    },
+    "FBD-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the cleanliness of the upper surfaces of the units and the cables",
+      "good_en": "The upper surfaces are clean"
+    },
+    "FBD-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the door frame and the metal edges",
+      "good_en": "The frame is sound and tight"
+    },
+    "FBD-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no powder accumulation in the corners of the room",
+      "good_en": "The corners are clean"
+    },
+    "FBD-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the service panel on the wall is closed and labelled",
+      "good_en": "The panel is closed and has a label"
+    },
+    "FBD-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the insulation of the pipes visible in the room",
+      "good_en": "The insulation is sound and not torn"
+    },
+    "FBD-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a To Be Cleaned label is present when the equipment is stopped without cleaning",
+      "good_en": "The label is clear and fixed"
+    },
+    "FBD-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the equipment ID on the bowl and the column matches the record",
+      "good_en": "The numbers are matching"
+    },
+    "FBD-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a label on the filter bags showing the product and the installation date",
+      "good_en": "The label is present and complete"
+    },
+    "FBD-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the line clearance is performed before starting the batch",
+      "good_en": "The checklist is signed before starting"
+    },
+    "FBD-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no old labels overlapping on the equipment",
+      "good_en": "Every label is current and only one"
+    },
+    "FBD-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the bowl cleaning label carries the name of the performer and the completion date",
+      "good_en": "The data are complete"
+    },
+    "FBD-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a label on the sample containers with the product name and the batch number",
+      "good_en": "Every sample is labelled"
+    },
+    "FBD-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a label on the container of the resulting granules",
+      "good_en": "The label is complete and matching"
+    },
+    "FBD-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the product name written on the equipment matches the current batch",
+      "good_en": "The name is matching"
+    },
+    "FBD-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a label showing that the bowl is empty after discharge",
+      "good_en": "The label is present"
+    },
+    "FBD-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the calibration label on the gauges is not torn",
+      "good_en": "The labels are sound"
+    },
+    "FBD-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a status card on the trolley or the empty container",
+      "good_en": "The card defines the status"
+    },
+    "FBD-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the area signs are clean and not torn",
+      "good_en": "The signs are sound"
+    },
+    "FBD-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a label on any sample returned from the LOD",
+      "good_en": "The sample is labelled with its date"
+    },
+    "FBD-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the rejects label is clear and separate",
+      "good_en": "The label is clear and there is no mixing"
+    },
+    "FBD-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a label on the container of the filtration powder or the dust",
+      "good_en": "The container is labelled and closed"
+    },
+    "FBD-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the label indicates the last calibration of the HMI, if it exists",
+      "good_en": "The label is current"
+    },
+    "FBD-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the numbers of the installed bags are written on the equipment",
+      "good_en": "The numbers are visible"
+    },
+    "FBD-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no labels written by hand without a signature",
+      "good_en": "Every label is signed"
+    },
+    "FBD-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the granule containers are closed tightly after discharge",
+      "good_en": "The containers are completely closed"
+    },
+    "FBD-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no containers without a label in the room",
+      "good_en": "There is no unidentified container"
+    },
+    "FBD-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the cleanliness of the container receiving the granules before use",
+      "good_en": "The container is clean and dry"
+    },
+    "FBD-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no granule remains from a previous batch in the receiving container",
+      "good_en": "The container is free of any remains"
+    },
+    "FBD-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the weighing of the quantity of granules discharged and its recording",
+      "good_en": "The weight is recorded and matching"
+    },
+    "FBD-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the rejects are placed in a labelled and separate container",
+      "good_en": "The separation is clear"
+    },
+    "FBD-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the waste bin is closed and has a sound bag",
+      "good_en": "The bin is closed and clean"
+    },
+    "FBD-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no powder spilled inside the room",
+      "good_en": "The floor is clean"
+    },
+    "FBD-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no used filter bags left in the room",
+      "good_en": "The used bags are in a designated container"
+    },
+    "FBD-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the replaced bags are placed in a closed labelled bag",
+      "good_en": "The bag is closed and labelled"
+    },
+    "FBD-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no product of another batch is mixed in the same room",
+      "good_en": "There is no mixing between the batches"
+    },
+    "FBD-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the samples are kept in a designated and clean place",
+      "good_en": "The samples are on a designated shelf"
+    },
+    "FBD-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no exposed samples remain on the equipment",
+      "good_en": "The samples are covered or kept"
+    },
+    "FBD-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the cleanliness of the scoop and the tools touching the product",
+      "good_en": "The tools are clean and dedicated"
+    },
+    "FBD-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no tools left on the bowl or the trolley",
+      "good_en": "The surfaces are free of tools"
+    },
+    "FBD-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the spare filter bags are kept in a dry and clean place",
+      "good_en": "The bags are kept and closed"
+    },
+    "FBD-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no patched or sewn filter bag is used",
+      "good_en": "All the bags are original and sound"
+    },
+    "FBD-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no empty containers obstructing the movement",
+      "good_en": "The corridor is free of obstacles"
+    },
+    "FBD-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the quantities of the materials in and out match in the record",
+      "good_en": "The quantities are matching"
+    },
+    "FBD-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the gowning matches the requirement of the fluid bed dryer area",
+      "good_en": "The gowning matches the requirement and is approved"
+    },
+    "FBD-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the internal surfaces of the bowl are not touched with the bare hand",
+      "good_en": "Handling with tools or gloves"
+    },
+    "FBD-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the earthing connection of the equipment and the containers",
+      "good_en": "The earth wire is connected and sound"
+    },
+    "FBD-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the earth cable for tearing or detachment",
+      "good_en": "The cable is sound and connected tightly"
+    },
+    "FBD-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that bags that are not anti-static are not used if that is required",
+      "good_en": "The bags match the specification"
+    },
+    "FBD-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the explosion vent or the explosion protection system",
+      "good_en": "The means is installed and sound"
+    },
+    "FBD-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a warning sign for hot surfaces",
+      "good_en": "The sign is present and clear"
+    },
+    "FBD-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the emergency stop on the control panel works",
+      "good_en": "The button works and stops the operation"
+    },
+    "FBD-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the safety interlock on the door of the bowl room works, if it exists",
+      "good_en": "The interlock works"
+    },
+    "FBD-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the workers do not stand under the bowl during lifting",
+      "good_en": "Standing in the safe place"
+    },
+    "FBD-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is current training on the FBD equipment",
+      "good_en": "The training record is current"
+    },
+    "FBD-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the worker knows the limits of the inlet air temperature",
+      "good_en": "The answer matches the record"
+    },
+    "FBD-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the cleanliness of the workers' aprons from product remains",
+      "good_en": "The apron is clean"
+    },
+    "FBD-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the lower part of the bowl under the air distribution plate",
+      "good_en": "The area is completely clean"
+    },
+    "FBD-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the ceiling of the expansion chamber with a strong light",
+      "good_en": "The ceiling is clean without remains"
+    },
+    "FBD-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the internal air duct from the inside",
+      "good_en": "The duct is clean"
+    },
+    "FBD-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the seams of the filter bags for weakness or fine tearing",
+      "good_en": "All the seams are sound"
+    },
+    "FBD-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the gasket groove around the bowl by finger for gaps",
+      "good_en": "The groove is clean and the gasket sits tightly"
+    },
+    "FBD-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the inner surface of the sight glass",
+      "good_en": "The inner surface is clean without patches"
+    },
+    "FBD-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the plenum behind the bags",
+      "good_en": "The area is clean"
+    },
+    "FBD-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the internal filter housing for powder accumulation",
+      "good_en": "The housing is clean"
+    },
+    "FBD-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the trolley wheels for adhering powder",
+      "good_en": "The wheels are clean and turn freely"
+    },
+    "FBD-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the back of the control panel of the FBD for dust",
+      "good_en": "The area is clean without dust"
+    },
+    "FBD-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the bag holders for hardened powder at the base",
+      "good_en": "The bases are clean"
+    },
+    "FBD-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the screws of the clamp bands for powder inside them",
+      "good_en": "The screws are clean and tight"
+    },
+    "FBD-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the sampling port and its cover for remains",
+      "good_en": "The port is clean and closed"
+    },
+    "FBD-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the rear air discharge duct",
+      "good_en": "The duct is clean"
+    },
+    "FBD-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the floor under the bowl",
+      "good_en": "The floor is clean and dry"
+    },
+    "FBD-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the area between the bowl and the wall",
+      "good_en": "The space is clean"
+    },
+    "FBD-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the upper part of the column",
+      "good_en": "The surface is clean"
+    },
+    "FBD-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the manometer gauges for powder inside them",
+      "good_en": "The gauges are clean and read clearly"
+    },
+    "FBD-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the corner of the room behind the airlock door",
+      "good_en": "The corner is clean"
+    },
+    "FBD-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inspection of the dust collection tank, if it exists",
+      "good_en": "The tank is clean and closed"
+    },
+    "FBD-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the LOD results are not recorded before they are carried out",
+      "good_en": "The recording is simultaneous with the execution"
+    },
+    "FBD-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the LOD balance gives a stable and zero reading before weighing",
+      "good_en": "The reading is stable and at zero"
+    },
+    "FBD-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the recording of the weight of the sample used in the LOD",
+      "good_en": "The weight is recorded"
+    },
+    "FBD-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the remaining samples after the LOD are kept correctly",
+      "good_en": "The samples are kept and labelled"
+    },
+    "FBD-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the drying curve or the table of readings is present in the record",
+      "good_en": "The data are complete and sequential"
+    },
+    "FBD-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the final moisture result is within the specification",
+      "good_en": "The result is within the approved limit"
+    },
+    "FBD-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the documentation of any re-drying and its reason",
+      "good_en": "The re-drying is recorded and approved"
+    },
+    "FBD-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the permitted number of re-dryings is not exceeded",
+      "good_en": "The number is within the limit"
+    },
+    "FBD-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the recording of the final product temperature",
+      "good_en": "The reading is recorded"
+    },
+    "FBD-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the documentation of any unplanned stoppage during drying",
+      "good_en": "The stoppage is recorded with the duration and the reason"
+    },
+    "FBD-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that QA is notified of any deviation before continuing the operation",
+      "good_en": "The notification is documented"
+    },
+    "FBD-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a current preventive maintenance record for the equipment",
+      "good_en": "The next visit is not overdue"
+    },
+    "FBD-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a current qualification report for the equipment after any modification",
+      "good_en": "The qualification is complete"
+    },
+    "FBD-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the documentation of the calibration of all the gauges in the central record",
+      "good_en": "The record is up to date"
+    },
+    "FBD-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no modification in the recipe without a new version",
+      "good_en": "The version is recorded"
+    },
+    "FBD-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the printed temperature curve matches the readings recorded manually",
+      "good_en": "The data are matching"
+    },
+    "FBD-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the reviewer's signature is present on the record after the shift",
+      "good_en": "The signature is present"
+    },
+    "FBD-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the batch record carries the correct batch number on every page",
+      "good_en": "The number is present on every page"
+    },
+    "FBD-201": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the number and the type of the filter bags installed in the Glatt match the machine instructions and the recipe",
+      "good_en": "The number and the type are matching and recorded in the record"
+    },
+    "FBD-202": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the length of the filter bags matches the length of the Glatt holders and that no shorter or longer bag is installed",
+      "good_en": "The lengths are matching and the holders are complete in number"
+    },
+    "FBD-203": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the period and the time of shaking of the filter bags in the Glatt are set matching the recipe",
+      "good_en": "The period and the time are matching and recorded"
+    },
+    "FBD-204": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the shaking air pressure on the regulator of the Glatt machine and its match with the approved value",
+      "good_en": "The pressure is matching and the movement reaches all the bags"
+    },
+    "FBD-205": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the filter bag holders in the Glatt sit on the shaking bar and that no bag is unclipped",
+      "good_en": "All the holders are clipped and the movement reaches all the bags"
+    },
+    "FBD-206": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the cleanliness of the retarding chamber in the Glatt and that there is no powder accumulated on the internal baffle",
+      "good_en": "The chamber is clean and the baffle is free of accumulation"
+    },
+    "FBD-207": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the gasket of the filter housing cover in the Glatt for hardening or tearing",
+      "good_en": "The gasket is sound and closes without air leakage"
+    },
+    "FBD-208": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the differential pressure across the pre-filter and the HEPA in the air unit of the Glatt and that it stays within the limit",
+      "good_en": "The readings are within the limit and there is no continuous rise"
+    },
+    "FBD-209": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the inlet air temperature on the Glatt has not been changed during drying without documentation and approval",
+      "good_en": "The value is constant and any change is documented and approved"
+    },
+    "FBD-210": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the product temperature probe in the Glatt is immersed in the product mass during drying",
+      "good_en": "The probe is inside the mass and its reading is stable"
+    },
+    "FBD-211": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the response of the product temperature probe in the Glatt when heating starts before loading the product",
+      "good_en": "The reading rises logically with the inlet air"
+    },
+    "FBD-212": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the air distribution plate in the Glatt is installed in its correct orientation and without tilt",
+      "good_en": "The plate is installed in its orientation and fixed without tilt"
+    },
+    "FBD-213": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the discharge flap in the Glatt stays closed during drying and does not open under differential pressure",
+      "good_en": "The flap is closed throughout drying and there is no leakage"
+    },
+    "FBD-214": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the earth connection of the filter bag holders in the Glatt",
+      "good_en": "The connection is present and the continuity test result is recorded"
+    },
+    "FBD-215": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the tightness of the cover of the sampling port in the bowl of the Glatt during drying",
+      "good_en": "The cover is tight and no unfiltered air enters"
+    },
+    "FBD-216": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the inlet air temperature sensor by comparing it with a reference instrument and recording the difference before the batch",
+      "good_en": "The difference is within the limit and recorded"
+    },
+    "FBD-217": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the response of the outlet air temperature sensor when the drying load changes and record the reading",
+      "good_en": "The response is logical and the reading is recorded"
+    },
+    "FBD-218": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the product temperature probe by comparing it with a reference instrument in a medium of known temperature and record the difference",
+      "good_en": "The difference is within the limit and recorded"
+    },
+    "FBD-219": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the air flow sensor by simulating a drop in flow and confirm the alarm and the prevention of continuing drying",
+      "good_en": "The alarm appears and drying is not continued"
+    },
+    "FBD-220": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the filter differential pressure sensor by simulating a blockage and confirm the alarm before the limit is exceeded",
+      "good_en": "The alarm appears before the limit"
+    },
+    "FBD-221": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the shaking air pressure sensor by cutting the air and confirm the alarm and the stopping of drying",
+      "good_en": "The alarm appears and drying stops"
+    },
+    "FBD-222": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the filter bag burst detector works if it is installed, and test it by simulating a burst and confirm the stopping of the operation",
+      "good_en": "The operation stops and the test is recorded"
+    },
+    "FBD-223": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the position sensor of the explosion vent and confirm that starting is prevented and that the explosion vent is not restrained",
+      "good_en": "Starting is prohibited and the vent is free"
+    },
+    "FBD-224": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the dew point or humidity sensor if it is installed, and that its calibration is current and its reading matches a reference instrument",
+      "good_en": "The calibration is current and the reading is matching"
+    },
+    "FBD-225": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no sensor in the machine is bypassed or muted or covered, and that the bypass function is locked with a password",
+      "good_en": "There is no bypassed sensor and the bypass function is locked"
+    },
+    "FBD-227": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the response of the machine on the failure of any sensor (stop or reject or alarm) is the qualified behaviour and is recorded in the qualification report",
+      "good_en": "The behaviour matches the qualified behaviour in the report"
+    },
+    "FBD-228": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the test of each sensor and its result in the BMR before starting the batch",
+      "good_en": "Every test is recorded and signed before starting"
+    }
+  }
+}

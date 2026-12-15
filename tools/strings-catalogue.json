@@ -1,0 +1,8216 @@
+{
+ "Analytics": [
+  {
+   "line": 135,
+   "text": "نسبة التكرار = عدد الـfindings اللي كان نفس البند ظهر فيها في جلسة مقفولة أقدم ",
+   "concat": false
+  },
+  {
+   "line": 136,
+   "text": "÷ كل الـfindings في الجلسات اللي بعد أول جلسة. أول جلسة مينفعش تتكرر فيها حاجة.",
+   "concat": true
+  },
+  {
+   "line": 145,
+   "text": "نسبة البنود اللي رجعت finding تاني بعد أول مرة اتسجلت فيها. ",
+   "concat": false
+  },
+  {
+   "line": 146,
+   "text": "المقياس ده بيقيس التكرار بس، مش متابعة إجراءات تصحيحية، ومش بيقول السبب.",
+   "concat": true
+  },
+  {
+   "line": 252,
+   "text": "الكل",
+   "concat": false
+  }
+ ],
+ "AnalyticsActivity": [
+  {
+   "line": 38,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 38,
+   "text": "التحليلات",
+   "concat": false
+  },
+  {
+   "line": 39,
+   "text": "من الجلسات المقفولة على الجهاز، أرقام من غير رسومات",
+   "concat": false
+  },
+  {
+   "line": 89,
+   "text": "لوحة الجودة",
+   "concat": false
+  },
+  {
+   "line": 91,
+   "text": "المشاكل وسجلات CAPA والجولات في مكان واحد",
+   "concat": false
+  },
+  {
+   "line": 162,
+   "text": "مفيش رسم: ",
+   "concat": true
+  },
+  {
+   "line": 168,
+   "text": "الفترة: ",
+   "concat": true
+  },
+  {
+   "line": 168,
+   "text": " · المقام: ",
+   "concat": true
+  },
+  {
+   "line": 193,
+   "text": "جلسة واحدة مقفولة",
+   "concat": true
+  },
+  {
+   "line": 193,
+   "text": " جلسات مقفولة",
+   "concat": true
+  },
+  {
+   "line": 196,
+   "text": "حرج",
+   "concat": false
+  },
+  {
+   "line": 196,
+   "text": "رئيسي",
+   "concat": false
+  },
+  {
+   "line": 196,
+   "text": "بند فيه ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 196,
+   "text": "منطقة اتفحصت",
+   "concat": false
+  },
+  {
+   "line": 223,
+   "text": " بند سليم · ",
+   "concat": true
+  },
+  {
+   "line": 223,
+   "text": " غير منطبق",
+   "concat": true
+  },
+  {
+   "line": 227,
+   "text": "الاتجاه محتاج ",
+   "concat": true
+  },
+  {
+   "line": 228,
+   "text": " جلسات على الأقل، ومش بنرسم خط من نقطة واحدة.",
+   "concat": true
+  },
+  {
+   "line": 234,
+   "text": "لسه فيه ",
+   "concat": true
+  },
+  {
+   "line": 234,
+   "text": " جلسة مقفولة من ",
+   "concat": true
+  },
+  {
+   "line": 236,
+   "text": "التحليلات بتقرا من الجلسات المقفولة. أقل من ",
+   "concat": false
+  },
+  {
+   "line": 237,
+   "text": " جلسات مفيش اتجاه يتحسب، ومش هنجيب أرقام من الهوا. ",
+   "concat": true
+  },
+  {
+   "line": 238,
+   "text": "اقفل ",
+   "concat": true
+  },
+  {
+   "line": 238,
+   "text": " جلسة كمان وتظهر هنا.",
+   "concat": true
+  },
+  {
+   "line": 247,
+   "text": "نسبة التكرار",
+   "concat": false
+  },
+  {
+   "line": 248,
+   "text": "٪",
+   "concat": true
+  },
+  {
+   "line": 253,
+   "text": " من ",
+   "concat": true
+  },
+  {
+   "line": 254,
+   "text": " finding اتكررت في بند ظهر قبل كده · ",
+   "concat": true
+  },
+  {
+   "line": 254,
+   "text": " جلسة مقفولة",
+   "concat": true
+  },
+  {
+   "line": 257,
+   "text": "مؤشر الفاعلية",
+   "concat": false
+  },
+  {
+   "line": 258,
+   "text": "٪",
+   "concat": true
+  },
+  {
+   "line": 259,
+   "text": " من ",
+   "concat": true
+  },
+  {
+   "line": 260,
+   "text": " بند رجع finding بعد أول مرة",
+   "concat": true
+  },
+  {
+   "line": 267,
+   "text": "الاتجاه بالدرجة",
+   "concat": false
+  },
+  {
+   "line": 278,
+   "text": "توزيع الدرجات على الجلسات",
+   "concat": false
+  },
+  {
+   "line": 290,
+   "text": "أعلى البنود تكرارا · تراكمي",
+   "concat": false
+  },
+  {
+   "line": 301,
+   "text": "المناطق × الجلسات · عدد الـfindings",
+   "concat": false
+  },
+  {
+   "line": 307,
+   "text": "الاتجاه بالدرجة · بالأرقام",
+   "concat": false
+  },
+  {
+   "line": 315,
+   "text": "حرج ",
+   "concat": true
+  },
+  {
+   "line": 315,
+   "text": " · رئيسي ",
+   "concat": true
+  },
+  {
+   "line": 316,
+   "text": " · بسيط ",
+   "concat": true
+  },
+  {
+   "line": 316,
+   "text": " · ملاحظة ",
+   "concat": true
+  },
+  {
+   "line": 322,
+   "text": "أكتر ١٠ بنود بتتكرر",
+   "concat": false
+  },
+  {
+   "line": 324,
+   "text": "مفيش بند اتكرر في أكتر من جلسة.",
+   "concat": false
+  },
+  {
+   "line": 335,
+   "text": "ظهر في ",
+   "concat": true
+  },
+  {
+   "line": 335,
+   "text": " جلسة · آخر ",
+   "concat": true
+  },
+  {
+   "line": 338,
+   "text": "ملاحظة مستمرة · ٣ جلسات ورا بعض",
+   "concat": false
+  },
+  {
+   "line": 349,
+   "text": "حرجة بتتكرر",
+   "concat": false
+  },
+  {
+   "line": 351,
+   "text": "مفيش finding حرج اتكرر في أكتر من جلسة.",
+   "concat": false
+  },
+  {
+   "line": 355,
+   "text": "حرج · ",
+   "concat": true
+  },
+  {
+   "line": 356,
+   "text": "ظهر في ",
+   "concat": true
+  },
+  {
+   "line": 356,
+   "text": " جلسة",
+   "concat": true
+  },
+  {
+   "line": 361,
+   "text": "مناطق بتسوأ",
+   "concat": false
+  },
+  {
+   "line": 363,
+   "text": "مفيش منطقة نزل التزامها في ٣ جلسات ورا بعض.",
+   "concat": false
+  },
+  {
+   "line": 371,
+   "text": "٪",
+   "concat": true
+  },
+  {
+   "line": 373,
+   "text": " · نزل ",
+   "concat": true
+  },
+  {
+   "line": 373,
+   "text": " نقطة",
+   "concat": true
+  },
+  {
+   "line": 378,
+   "text": "نسبة التكرار بالمنطقة",
+   "concat": false
+  },
+  {
+   "line": 380,
+   "text": "٪ (",
+   "concat": true
+  },
+  {
+   "line": 381,
+   "text": " من ",
+   "concat": true
+  },
+  {
+   "line": 385,
+   "text": "ملاحظات متشابهة في بنود مختلفة",
+   "concat": false
+  },
+  {
+   "line": 387,
+   "text": "مفيش أزواج متشابهة مقترحة دلوقتي.",
+   "concat": false
+  },
+  {
+   "line": 391,
+   "text": " · تشابه ",
+   "concat": true
+  },
+  {
+   "line": 391,
+   "text": "٪",
+   "concat": true
+  },
+  {
+   "line": 398,
+   "text": "متشابه",
+   "concat": false
+  },
+  {
+   "line": 408,
+   "text": "مش متشابه",
+   "concat": false
+  },
+  {
+   "line": 492,
+   "text": "جلسة ",
+   "concat": true
+  }
+ ],
+ "ArchiveActivity": [
+  {
+   "line": 49,
+   "text": "الجلسة دي مش موجودة",
+   "concat": false
+  },
+  {
+   "line": 62,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 96,
+   "text": "مقفول · للقراءة فقط · بدأت ",
+   "concat": true
+  },
+  {
+   "line": 97,
+   "text": " · قفلت ",
+   "concat": true
+  },
+  {
+   "line": 112,
+   "text": "تقرير PDF",
+   "concat": false
+  },
+  {
+   "line": 138,
+   "text": "تعديل الاسم",
+   "concat": false
+  },
+  {
+   "line": 159,
+   "text": "اتفحص",
+   "concat": false
+  },
+  {
+   "line": 161,
+   "text": "مناطق",
+   "concat": false
+  },
+  {
+   "line": 172,
+   "text": "حرج",
+   "concat": false
+  },
+  {
+   "line": 172,
+   "text": "رئيسي",
+   "concat": false
+  },
+  {
+   "line": 172,
+   "text": "بسيط",
+   "concat": false
+  },
+  {
+   "line": 172,
+   "text": "ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 194,
+   "text": "الجلسة دي اتقفلت من غير ما يتسجل فيها حاجة.",
+   "concat": false
+  },
+  {
+   "line": 198,
+   "text": "المناطق اللي اتغطت",
+   "concat": false
+  },
+  {
+   "line": 211,
+   "text": "اللي اتسجل في الجلسة",
+   "concat": false
+  },
+  {
+   "line": 250,
+   "text": "مقفولة",
+   "concat": false
+  },
+  {
+   "line": 256,
+   "text": " من ",
+   "concat": true
+  },
+  {
+   "line": 280,
+   "text": "سليم",
+   "concat": false
+  },
+  {
+   "line": 330,
+   "text": "الصورة مش على الجهاز ده",
+   "concat": false
+  },
+  {
+   "line": 368,
+   "text": "اسم الجلسة",
+   "concat": false
+  },
+  {
+   "line": 378,
+   "text": "اسم الجلسة",
+   "concat": false
+  },
+  {
+   "line": 379,
+   "text": "من غير اسم، الجلسة بتتسمى بتاريخ بدايتها.",
+   "concat": false
+  },
+  {
+   "line": 381,
+   "text": "حفظ",
+   "concat": false
+  },
+  {
+   "line": 387,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 388,
+   "text": "امسح الاسم",
+   "concat": false
+  },
+  {
+   "line": 405,
+   "text": " من ",
+   "concat": true
+  },
+  {
+   "line": 412,
+   "text": "جولة · تقرير جلسة مقفولة",
+   "concat": false
+  },
+  {
+   "line": 419,
+   "text": "الجلسة دي ملهاش findings تتصدّر",
+   "concat": false
+  },
+  {
+   "line": 438,
+   "text": "جولة · جلسة مقفولة · ",
+   "concat": true
+  },
+  {
+   "line": 446,
+   "text": "تصدير الجلسة",
+   "concat": false
+  },
+  {
+   "line": 448,
+   "text": "مفيش تطبيق يقدر يشارك الملف",
+   "concat": false
+  }
+ ],
+ "AreaActivity": [
+  {
+   "line": 88,
+   "text": "رجوع لكل المناطق",
+   "concat": false
+  },
+  {
+   "line": 97,
+   "text": "منطقة غير معروفة",
+   "concat": false
+  },
+  {
+   "line": 154,
+   "text": "الخلاصة",
+   "concat": false
+  },
+  {
+   "line": 155,
+   "text": "القائمة الكاملة",
+   "concat": false
+  },
+  {
+   "line": 187,
+   "text": "أساسي",
+   "concat": false
+  },
+  {
+   "line": 200,
+   "text": "حرج",
+   "concat": false
+  },
+  {
+   "line": 210,
+   "text": "فلتر ▾",
+   "concat": false
+  },
+  {
+   "line": 266,
+   "text": "الكل",
+   "concat": false
+  },
+  {
+   "line": 266,
+   "text": "٠",
+   "concat": false
+  },
+  {
+   "line": 267,
+   "text": "أساسي",
+   "concat": false
+  },
+  {
+   "line": 267,
+   "text": "٠",
+   "concat": false
+  },
+  {
+   "line": 268,
+   "text": "حرج/رئيسي",
+   "concat": false
+  },
+  {
+   "line": 268,
+   "text": "٠",
+   "concat": false
+  },
+  {
+   "line": 269,
+   "text": "متبقي",
+   "concat": false
+  },
+  {
+   "line": 269,
+   "text": "٠",
+   "concat": false
+  },
+  {
+   "line": 270,
+   "text": "ملاحظات",
+   "concat": false
+  },
+  {
+   "line": 270,
+   "text": "٠",
+   "concat": false
+  },
+  {
+   "line": 271,
+   "text": "متابعة",
+   "concat": false
+  },
+  {
+   "line": 271,
+   "text": "٠",
+   "concat": false
+  },
+  {
+   "line": 405,
+   "text": "✓ سليم",
+   "concat": false
+  },
+  {
+   "line": 405,
+   "text": "⚠ ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 437,
+   "text": "سليم",
+   "concat": false
+  },
+  {
+   "line": 437,
+   "text": "ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 466,
+   "text": "الكل",
+   "concat": false
+  },
+  {
+   "line": 466,
+   "text": "أساسي",
+   "concat": false
+  },
+  {
+   "line": 466,
+   "text": "حرج/رئيسي",
+   "concat": false
+  },
+  {
+   "line": 466,
+   "text": "متبقي",
+   "concat": false
+  },
+  {
+   "line": 466,
+   "text": "ملاحظات",
+   "concat": false
+  },
+  {
+   "line": 466,
+   "text": "متابعة",
+   "concat": false
+  },
+  {
+   "line": 470,
+   "text": "٠",
+   "concat": false
+  },
+  {
+   "line": 494,
+   "text": "دوّر في بنود المنطقة",
+   "concat": false
+  },
+  {
+   "line": 503,
+   "text": "افتراضي",
+   "concat": false
+  },
+  {
+   "line": 503,
+   "text": "الحرج الأول",
+   "concat": false
+  },
+  {
+   "line": 506,
+   "text": "الترتيب: ",
+   "concat": true
+  },
+  {
+   "line": 537,
+   "text": "شروط النهاردة · ",
+   "concat": true
+  },
+  {
+   "line": 537,
+   "text": " بند مستني",
+   "concat": true
+  },
+  {
+   "line": 558,
+   "text": "فلتر وبحث",
+   "concat": false
+  },
+  {
+   "line": 560,
+   "text": "تمام",
+   "concat": false
+  },
+  {
+   "line": 566,
+   "text": "مسح البحث",
+   "concat": false
+  },
+  {
+   "line": 611,
+   "text": "تم ",
+   "concat": true
+  },
+  {
+   "line": 611,
+   "text": " · تراجع",
+   "concat": true
+  },
+  {
+   "line": 658,
+   "text": "السبب، مثال: مش منطبق في الجولة دي",
+   "concat": false
+  },
+  {
+   "line": 663,
+   "text": "مش منطبق",
+   "concat": false
+  },
+  {
+   "line": 664,
+   "text": "البند ده هيتشال من الحسبة ومن «لسه». لازم سبب.",
+   "concat": false
+  },
+  {
+   "line": 666,
+   "text": "حفظ",
+   "concat": false
+  },
+  {
+   "line": 669,
+   "text": "لازم تكتب سبب",
+   "concat": false
+  },
+  {
+   "line": 675,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 714,
+   "text": "سريعة · ",
+   "concat": true
+  },
+  {
+   "line": 714,
+   "text": " أساسي",
+   "concat": true
+  },
+  {
+   "line": 715,
+   "text": "كاملة · ",
+   "concat": true
+  },
+  {
+   "line": 718,
+   "text": "افتراضي",
+   "concat": false
+  },
+  {
+   "line": 719,
+   "text": "الحرج الأول",
+   "concat": false
+  },
+  {
+   "line": 728,
+   "text": "مفيش بند في المنطقة دي متربط بشرط، فكل البنود بتظهر كل مرة.",
+   "concat": false
+  },
+  {
+   "line": 749,
+   "text": " بند مستني شرط مش شغال النهاردة · شغّل الشرط من فوق يظهر",
+   "concat": true
+  },
+  {
+   "line": 790,
+   "text": "مفيش مفتوح",
+   "concat": true
+  },
+  {
+   "line": 790,
+   "text": "بعده · ",
+   "concat": true
+  },
+  {
+   "line": 798,
+   "text": "مفيش حرج",
+   "concat": true
+  },
+  {
+   "line": 798,
+   "text": "حرج · ",
+   "concat": true
+  },
+  {
+   "line": 809,
+   "text": "آخر بند · ",
+   "concat": true
+  },
+  {
+   "line": 892,
+   "text": "أهم ",
+   "concat": true
+  },
+  {
+   "line": 892,
+   "text": " نقاط قبل ما تبدأ",
+   "concat": true
+  },
+  {
+   "line": 898,
+   "text": "مفيش خلاصة للمنطقة دي في summary.json.",
+   "concat": false
+  },
+  {
+   "line": 927,
+   "text": "افتح القائمة الكاملة · ",
+   "concat": true
+  },
+  {
+   "line": 927,
+   "text": " بند",
+   "concat": true
+  },
+  {
+   "line": 938,
+   "text": "العلامات والـfindings بتتسجل من القائمة الكاملة.",
+   "concat": false
+  },
+  {
+   "line": 979,
+   "text": " متبقي · ",
+   "concat": true
+  },
+  {
+   "line": 979,
+   "text": " حرج مفتوح",
+   "concat": true
+  },
+  {
+   "line": 980,
+   "text": " مسودة",
+   "concat": true
+  },
+  {
+   "line": 1026,
+   "text": "ملخص ",
+   "concat": true
+  },
+  {
+   "line": 1027,
+   "text": "الـfindings بالدرجة",
+   "concat": false
+  },
+  {
+   "line": 1040,
+   "text": "حرج",
+   "concat": false
+  },
+  {
+   "line": 1040,
+   "text": "رئيسي",
+   "concat": false
+  },
+  {
+   "line": 1040,
+   "text": "بسيط",
+   "concat": false
+  },
+  {
+   "line": 1040,
+   "text": "ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 1062,
+   "text": "حالة بنود المكان",
+   "concat": false
+  },
+  {
+   "line": 1072,
+   "text": "خلصت كل بنود المكان ده.",
+   "concat": false
+  },
+  {
+   "line": 1073,
+   "text": "فاضل ",
+   "concat": true
+  },
+  {
+   "line": 1073,
+   "text": " بند ما اتفحصوش",
+   "concat": true
+  },
+  {
+   "line": 1080,
+   "text": "＋ أضف بند للمنطقة",
+   "concat": false
+  },
+  {
+   "line": 1093,
+   "text": "خلصت المكان ده · ",
+   "concat": true
+  },
+  {
+   "line": 1093,
+   "text": "خلصت المكان ده",
+   "concat": true
+  },
+  {
+   "line": 1121,
+   "text": "سليم ",
+   "concat": true
+  },
+  {
+   "line": 1121,
+   "text": " · ملاحظة ",
+   "concat": true
+  },
+  {
+   "line": 1121,
+   "text": " · غير منطبق ",
+   "concat": true
+  },
+  {
+   "line": 1122,
+   "text": " · متبقي ",
+   "concat": true
+  },
+  {
+   "line": 1123,
+   "text": "\\nحرج ",
+   "concat": true
+  },
+  {
+   "line": 1123,
+   "text": " · رئيسي ",
+   "concat": true
+  },
+  {
+   "line": 1123,
+   "text": " · بسيط ",
+   "concat": true
+  },
+  {
+   "line": 1124,
+   "text": " · ملاحظة ",
+   "concat": true
+  },
+  {
+   "line": 1126,
+   "text": "تقفل ",
+   "concat": true
+  },
+  {
+   "line": 1126,
+   "text": "؟",
+   "concat": true
+  },
+  {
+   "line": 1127,
+   "text": "\\n\\nهتتقفل للجلسة دي، وتقدر تفتحها تاني في أي وقت.",
+   "concat": true
+  },
+  {
+   "line": 1128,
+   "text": "اقفل",
+   "concat": false
+  },
+  {
+   "line": 1134,
+   "text": "لسه",
+   "concat": false
+  },
+  {
+   "line": 1254,
+   "text": "بندك · اضغط مطوّل تشيله",
+   "concat": false
+  },
+  {
+   "line": 1263,
+   "text": "أساسي",
+   "concat": false
+  },
+  {
+   "line": 1285,
+   "text": "لو سليم: ",
+   "concat": true
+  },
+  {
+   "line": 1291,
+   "text": " · مقترح",
+   "concat": true
+  },
+  {
+   "line": 1332,
+   "text": "✓ سليم",
+   "concat": false
+  },
+  {
+   "line": 1332,
+   "text": "لسه",
+   "concat": false
+  },
+  {
+   "line": 1343,
+   "text": "مسودة",
+   "concat": false
+  },
+  {
+   "line": 1363,
+   "text": "غير منطبق · ",
+   "concat": true
+  },
+  {
+   "line": 1366,
+   "text": "⚠ ملاحظة · ",
+   "concat": true
+  },
+  {
+   "line": 1369,
+   "text": "✓ سليم",
+   "concat": false
+  },
+  {
+   "line": 1372,
+   "text": "لسه · اسحب يمين سليم، شمال ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 1446,
+   "text": "البند",
+   "concat": false
+  },
+  {
+   "line": 1448,
+   "text": "اكتب البند اللي عايز تضيفه",
+   "concat": false
+  },
+  {
+   "line": 1456,
+   "text": "لو سليم",
+   "concat": false
+  },
+  {
+   "line": 1458,
+   "text": "إيه اللي المفروض يكون موجود",
+   "concat": false
+  },
+  {
+   "line": 1466,
+   "text": "الدرجة",
+   "concat": false
+  },
+  {
+   "line": 1496,
+   "text": "بند من عندك · ",
+   "concat": true
+  },
+  {
+   "line": 1498,
+   "text": "ضيف",
+   "concat": false
+  },
+  {
+   "line": 1501,
+   "text": "البند والشرط السليم لازم يتكتبوا",
+   "concat": false
+  },
+  {
+   "line": 1507,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 1513,
+   "text": "تشيل البند ده؟",
+   "concat": false
+  },
+  {
+   "line": 1514,
+   "text": "\\n\\nالبند ده من عندك مش من المحتوى الأصلي، وهيتشال بعلاماته.",
+   "concat": true
+  },
+  {
+   "line": 1515,
+   "text": "شيله",
+   "concat": false
+  },
+  {
+   "line": 1521,
+   "text": "سيبه",
+   "concat": false
+  }
+ ],
+ "Backup": [
+  {
+   "line": 175,
+   "text": "نسخة كاملة من جولة · ",
+   "concat": true
+  },
+  {
+   "line": 175,
+   "text": " سجل · ",
+   "concat": true
+  },
+  {
+   "line": 175,
+   "text": " صورة",
+   "concat": true
+  },
+  {
+   "line": 176,
+   "text": "نسخة بيانات من جولة · ",
+   "concat": true
+  },
+  {
+   "line": 176,
+   "text": " سجل · من غير صور",
+   "concat": true
+  },
+  {
+   "line": 182,
+   "text": "آخر نسخة كاملة (zip) اتحفظت",
+   "concat": false
+  },
+  {
+   "line": 182,
+   "text": "آخر نسخة بيانات (JSON) اتحفظت",
+   "concat": false
+  },
+  {
+   "line": 183,
+   "text": "حفظ نسخة احتياطية",
+   "concat": false
+  },
+  {
+   "line": 247,
+   "text": "الملف مش مقروء",
+   "concat": false
+  },
+  {
+   "line": 252,
+   "text": "الملف ده مش نسخة جولة",
+   "concat": false
+  },
+  {
+   "line": 257,
+   "text": "الملف مش فيه علامات ولا جولات",
+   "concat": false
+  },
+  {
+   "line": 302,
+   "text": "الملف فاضي، مفيش حاجة ترجع",
+   "concat": false
+  },
+  {
+   "line": 315,
+   "text": "الملف فيه:\\n",
+   "concat": false
+  },
+  {
+   "line": 316,
+   "text": " علامة\\n",
+   "concat": false
+  },
+  {
+   "line": 318,
+   "text": " قرار «غير منطبق»\\n",
+   "concat": false
+  },
+  {
+   "line": 319,
+   "text": " جلسة مقفولة\\n",
+   "concat": false
+  },
+  {
+   "line": 320,
+   "text": " مسودة مفتوحة\\n",
+   "concat": false
+  },
+  {
+   "line": 321,
+   "text": " بند مضاف من عندك\\n",
+   "concat": false
+  },
+  {
+   "line": 322,
+   "text": " عنوان منطقة\\n",
+   "concat": false
+  },
+  {
+   "line": 324,
+   "text": " صورة: ",
+   "concat": false
+  },
+  {
+   "line": 325,
+   "text": " موجودة على الجهاز",
+   "concat": false
+  },
+  {
+   "line": 326,
+   "text": "، و",
+   "concat": true
+  },
+  {
+   "line": 326,
+   "text": " ناقصة",
+   "concat": true
+  },
+  {
+   "line": 329,
+   "text": "\\nالاستعادة بتستبدل كل اللي على الجهاز دلوقتي. نسخة من الوضع الحالي بتتحفظ لوحدها ",
+   "concat": false
+  },
+  {
+   "line": 330,
+   "text": "قبلها، وتلاقيها تحت في النسخ التلقائية لو حبيت ترجع.",
+   "concat": true
+  },
+  {
+   "line": 347,
+   "text": "الملف مش مقروء",
+   "concat": false
+  },
+  {
+   "line": 360,
+   "text": "الصور مش اتكتبت، والنسخة القديمة زي ما هي",
+   "concat": false
+  },
+  {
+   "line": 365,
+   "text": "آخر استعادة نجحت",
+   "concat": false
+  },
+  {
+   "line": 410,
+   "text": "الملف المضغوط مش فيه backup.json",
+   "concat": false
+  },
+  {
+   "line": 415,
+   "text": "الملف مش مقروء",
+   "concat": false
+  },
+  {
+   "line": 481,
+   "text": "ملف مش مقروء",
+   "concat": false
+  },
+  {
+   "line": 484,
+   "text": " سجل",
+   "concat": true
+  }
+ ],
+ "BackupActivity": [
+  {
+   "line": 39,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 39,
+   "text": "نسخة احتياطية",
+   "concat": false
+  },
+  {
+   "line": 40,
+   "text": "العلامات والـfindings والملاحظات والجولات المقفولة",
+   "concat": false
+  },
+  {
+   "line": 69,
+   "text": "آخر حاجة حصلت",
+   "concat": false
+  },
+  {
+   "line": 70,
+   "text": "مفيش نسخة ولا استعادة اتعملت من الشاشة دي لسه",
+   "concat": false
+  },
+  {
+   "line": 73,
+   "text": "آخر نسخة تلقائية على الجهاز: ",
+   "concat": true
+  },
+  {
+   "line": 74,
+   "text": "مفيش نسخة تلقائية على الجهاز لسه",
+   "concat": false
+  },
+  {
+   "line": 86,
+   "text": "الصور مش جوه نسخة البيانات",
+   "concat": false
+  },
+  {
+   "line": 87,
+   "text": "ملف الـJSON فيه العلامات والملاحظات والجولات المقفولة بس. ",
+   "concat": false
+  },
+  {
+   "line": 88,
+   "text": "الصور بتاعة الـfindings بتفضل على الجهاز، ومش بتنزل جوه الـJSON. ",
+   "concat": true
+  },
+  {
+   "line": 89,
+   "text": "لو عايز الصور معاك، خد النسخة الكاملة (zip) — جواها backup.json ومجلد photos/.",
+   "concat": true
+  },
+  {
+   "line": 97,
+   "text": "نسخة كاملة · بيانات + صور (zip)",
+   "concat": false
+  },
+  {
+   "line": 108,
+   "text": "بيانات بس · أسرع وأصغر (JSON)",
+   "concat": false
+  },
+  {
+   "line": 119,
+   "text": "الملفين تقدر تحطهم في Drive أو تبعته لنفسك. ",
+   "concat": false
+  },
+  {
+   "line": 120,
+   "text": "الاستعادة بتقبل الـJSON والـzip.",
+   "concat": true
+  },
+  {
+   "line": 125,
+   "text": "استعادة من ملف",
+   "concat": false
+  },
+  {
+   "line": 137,
+   "text": "مفيش تطبيق يفتح الملفات",
+   "concat": false
+  },
+  {
+   "line": 145,
+   "text": "نسخ تلقائية على الجهاز",
+   "concat": false
+  },
+  {
+   "line": 151,
+   "text": "بتتكتب لوحدها كل ما تسيب التطبيق، ومحتفظة بآخر ٧ أيام.",
+   "concat": false
+  },
+  {
+   "line": 177,
+   "text": "لسه مفيش نسخة تلقائية. هتتعمل أول ما تخرج من التطبيق.",
+   "concat": false
+  },
+  {
+   "line": 187,
+   "text": "آخر نسخة تلقائية",
+   "concat": false
+  },
+  {
+   "line": 189,
+   "text": "نسخة ما قبل الاستعادة · ",
+   "concat": true
+  },
+  {
+   "line": 190,
+   "text": "نسخة يوم ",
+   "concat": true
+  },
+  {
+   "line": 197,
+   "text": "استعادة",
+   "concat": false
+  },
+  {
+   "line": 205,
+   "text": "الملف مش مقروء",
+   "concat": false
+  },
+  {
+   "line": 225,
+   "text": "مش عارف أقرا الملف ده.",
+   "concat": false
+  },
+  {
+   "line": 227,
+   "text": "الملف مش مقروء",
+   "concat": false
+  },
+  {
+   "line": 228,
+   "text": "\\nواللي على الجهاز زي ما هو.",
+   "concat": true
+  },
+  {
+   "line": 229,
+   "text": "تمام",
+   "concat": false
+  },
+  {
+   "line": 236,
+   "text": "مش هستعيد ",
+   "concat": true
+  },
+  {
+   "line": 237,
+   "text": "الملف مرفوض: ",
+   "concat": true
+  },
+  {
+   "line": 237,
+   "text": "\\nواللي على الجهاز زي ما هو، مفيش حاجة اتغيرت.",
+   "concat": true
+  },
+  {
+   "line": 238,
+   "text": "تمام",
+   "concat": false
+  },
+  {
+   "line": 243,
+   "text": "استعادة ",
+   "concat": true
+  },
+  {
+   "line": 243,
+   "text": "؟",
+   "concat": true
+  },
+  {
+   "line": 245,
+   "text": "استعيد",
+   "concat": false
+  },
+  {
+   "line": 250,
+   "text": "اتعملت الاستعادة، والنسخة القديمة محفوظة تحت",
+   "concat": false
+  },
+  {
+   "line": 254,
+   "text": "مش اتغير حاجة",
+   "concat": false
+  },
+  {
+   "line": 256,
+   "text": "تمام",
+   "concat": false
+  },
+  {
+   "line": 261,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 271,
+   "text": "الملف المختار",
+   "concat": false
+  }
+ ],
+ "Capa": [
+  {
+   "line": 36,
+   "text": "مسودة",
+   "concat": false
+  },
+  {
+   "line": 36,
+   "text": "تحت التحقيق",
+   "concat": false
+  },
+  {
+   "line": 36,
+   "text": "إجراءات",
+   "concat": false
+  },
+  {
+   "line": 36,
+   "text": "تحت التحقق",
+   "concat": false
+  },
+  {
+   "line": 36,
+   "text": "مقفولة",
+   "concat": false
+  },
+  {
+   "line": 36,
+   "text": "اتفتحت تاني",
+   "concat": false
+  },
+  {
+   "line": 40,
+   "text": "فرد",
+   "concat": false
+  },
+  {
+   "line": 40,
+   "text": "معدة",
+   "concat": false
+  },
+  {
+   "line": 40,
+   "text": "مواد",
+   "concat": false
+  },
+  {
+   "line": 40,
+   "text": "طريقة",
+   "concat": false
+  },
+  {
+   "line": 40,
+   "text": "قياس",
+   "concat": false
+  },
+  {
+   "line": 40,
+   "text": "بيئة",
+   "concat": false
+  },
+  {
+   "line": 43,
+   "text": "١",
+   "concat": false
+  },
+  {
+   "line": 43,
+   "text": "٢",
+   "concat": false
+  },
+  {
+   "line": 43,
+   "text": "٣",
+   "concat": false
+  },
+  {
+   "line": 43,
+   "text": "٤",
+   "concat": false
+  },
+  {
+   "line": 43,
+   "text": "٥",
+   "concat": false
+  },
+  {
+   "line": 345,
+   "text": "مؤرشفة",
+   "concat": false
+  },
+  {
+   "line": 370,
+   "text": "حرج",
+   "concat": false
+  },
+  {
+   "line": 371,
+   "text": "عالي",
+   "concat": false
+  },
+  {
+   "line": 372,
+   "text": "متوسط",
+   "concat": false
+  },
+  {
+   "line": 373,
+   "text": "منخفض",
+   "concat": false
+  },
+  {
+   "line": 389,
+   "text": "لم يتحدد بعد",
+   "concat": false
+  },
+  {
+   "line": 390,
+   "text": "السبب الجذري (التحقيق مكتمل)",
+   "concat": false
+  },
+  {
+   "line": 390,
+   "text": "فرضية · التحقيق لسه مكتملش",
+   "concat": false
+  },
+  {
+   "line": 415,
+   "text": "السبب الجذري مش مثبت: التحقيق لازم يكتمل والسبب يتكتب",
+   "concat": false
+  },
+  {
+   "line": 416,
+   "text": "مفيش إجراء تصحيحي مسجل",
+   "concat": false
+  },
+  {
+   "line": 417,
+   "text": "مفيش دليل إغلاق",
+   "concat": false
+  },
+  {
+   "line": 418,
+   "text": "معيار الفاعلية مش مكتوب",
+   "concat": false
+  },
+  {
+   "line": 419,
+   "text": "نتيجة الفاعلية مش متسجلة",
+   "concat": false
+  },
+  {
+   "line": 420,
+   "text": "تاريخ فحص الفاعلية مش متسجل",
+   "concat": false
+  },
+  {
+   "line": 421,
+   "text": "مفيش مراجع",
+   "concat": false
+  },
+  {
+   "line": 439,
+   "text": "السجل مش موجود",
+   "concat": false
+  },
+  {
+   "line": 499,
+   "text": " · (السجل مش موجود)",
+   "concat": true
+  },
+  {
+   "line": 508,
+   "text": "بدون مصدر",
+   "concat": false
+  }
+ ],
+ "CapaActivity": [
+  {
+   "line": 40,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 40,
+   "text": "CAPA والتحقيقات",
+   "concat": false
+  },
+  {
+   "line": 67,
+   "text": "CAPA جديدة",
+   "concat": false
+  },
+  {
+   "line": 99,
+   "text": " مفتوحة · ",
+   "concat": true
+  },
+  {
+   "line": 99,
+   "text": " مقفولة",
+   "concat": true
+  },
+  {
+   "line": 100,
+   "text": " متأخرة",
+   "concat": true
+  },
+  {
+   "line": 101,
+   "text": " فشلت فحص الفاعلية",
+   "concat": true
+  },
+  {
+   "line": 111,
+   "text": "مفتوحة",
+   "concat": false
+  },
+  {
+   "line": 111,
+   "text": "مقفولة",
+   "concat": false
+  },
+  {
+   "line": 111,
+   "text": "الكل",
+   "concat": false
+  },
+  {
+   "line": 111,
+   "text": "مؤرشفة",
+   "concat": false
+  },
+  {
+   "line": 139,
+   "text": "مفيش CAPA مفتوحة",
+   "concat": false
+  },
+  {
+   "line": 140,
+   "text": "أي CAPA بتتفتح من مشكلة في سجل الجودة أو من ملاحظة، وبتفضل مربوطة بيها.",
+   "concat": false
+  },
+  {
+   "line": 142,
+   "text": "مفيش حاجة في الجزء ده.",
+   "concat": false
+  },
+  {
+   "line": 186,
+   "text": "خطر ",
+   "concat": true
+  },
+  {
+   "line": 191,
+   "text": "متأخرة",
+   "concat": false
+  },
+  {
+   "line": 201,
+   "text": "(بلا بيان مشكلة)",
+   "concat": false
+  },
+  {
+   "line": 207,
+   "text": "المصدر: ",
+   "concat": true
+  },
+  {
+   "line": 223,
+   "text": "فحص الفاعلية فشل · الـCAPA اتفتحت تاني",
+   "concat": false
+  },
+  {
+   "line": 229,
+   "text": " حركة في السجل",
+   "concat": true
+  },
+  {
+   "line": 230,
+   "text": " · الاستحقاق ",
+   "concat": true
+  }
+ ],
+ "CapaEditActivity": [
+  {
+   "line": 54,
+   "text": "الـCAPA دي مش موجودة في السجل.",
+   "concat": false
+  },
+  {
+   "line": 73,
+   "text": "CAPA جديدة",
+   "concat": false
+  },
+  {
+   "line": 97,
+   "text": "بتاخد رقم ثابت أول ما تحفظها",
+   "concat": false
+  },
+  {
+   "line": 98,
+   "text": " · المصدر: ",
+   "concat": true
+  },
+  {
+   "line": 131,
+   "text": "المصدر",
+   "concat": false
+  },
+  {
+   "line": 131,
+   "text": "الـCAPA بتفضل مربوطة بالمشكلة أو الملاحظة اللي جت منها، ولو العنوان اتغير بيتغير هنا لوحده.",
+   "concat": false
+  },
+  {
+   "line": 134,
+   "text": "بيان المشكلة",
+   "concat": false
+  },
+  {
+   "line": 134,
+   "text": "المشكلة نفسها بكلام واضح، من غير ما تفترض سببها.",
+   "concat": false
+  },
+  {
+   "line": 135,
+   "text": "بيان المشكلة",
+   "concat": false
+  },
+  {
+   "line": 137,
+   "text": "تقييم المخاطر",
+   "concat": false
+  },
+  {
+   "line": 137,
+   "text": "الخطورة × الاحتمال = درجة من ٢٥. الدرجة دي بتتحسب من اللي انت مختاره، مش بتتكتب.",
+   "concat": false
+  },
+  {
+   "line": 140,
+   "text": "الحجز الفوري والتصحيح",
+   "concat": false
+  },
+  {
+   "line": 140,
+   "text": "التلاتة دول مختلفين: الحجز الفوري بيمنع إن المشكلة تكبر دلوقتي، ",
+   "concat": false
+  },
+  {
+   "line": 141,
+   "text": "والتصحيح بيصلّح اللي حصل، والإجراء التصحيحي بيشيل السبب عشان ميتكررش.",
+   "concat": true
+  },
+  {
+   "line": 142,
+   "text": "الحجز الفوري (مش تصحيح)",
+   "concat": false
+  },
+  {
+   "line": 143,
+   "text": "التصحيح اللي اتعمل (مش إجراء تصحيحي)",
+   "concat": false
+  },
+  {
+   "line": 145,
+   "text": "التحقيق",
+   "concat": false
+  },
+  {
+   "line": 145,
+   "text": "خمس ليه، وعظمة السمكة بالفئات الستة. السبب الجذري فرضية لحد ما تحدد إن التحقيق خلص.",
+   "concat": false
+  },
+  {
+   "line": 146,
+   "text": "ملخص التحقيق",
+   "concat": false
+  },
+  {
+   "line": 151,
+   "text": "الإجراءات التصحيحية",
+   "concat": false
+  },
+  {
+   "line": 151,
+   "text": "إجراءات بتشيل السبب الجذري، ولكل واحد مسؤول وتاريخ.",
+   "concat": false
+  },
+  {
+   "line": 154,
+   "text": "الإجراءات الوقائية",
+   "concat": false
+  },
+  {
+   "line": 154,
+   "text": "إجراءات بتمنع التكرار في خطوط أو منتجات تانية. دي مش نفس الإجراء التصحيحي.",
+   "concat": false
+  },
+  {
+   "line": 157,
+   "text": "المسؤولية",
+   "concat": false
+  },
+  {
+   "line": 158,
+   "text": "الشخص المسؤول",
+   "concat": false
+  },
+  {
+   "line": 161,
+   "text": "الأدلة والتحقق",
+   "concat": false
+  },
+  {
+   "line": 161,
+   "text": "دليل الإغلاق حاجة تتشاف، مش كلمة \\\"اتعمل\\\".",
+   "concat": false
+  },
+  {
+   "line": 162,
+   "text": "دليل الإغلاق",
+   "concat": false
+  },
+  {
+   "line": 164,
+   "text": "التحقق",
+   "concat": false
+  },
+  {
+   "line": 166,
+   "text": "الفاعلية",
+   "concat": false
+  },
+  {
+   "line": 166,
+   "text": "معيار، ونتيجة، وتاريخ. لو الفحص فشل، الـCAPA بتتفتح تاني بدل ما تقفل.",
+   "concat": false
+  },
+  {
+   "line": 167,
+   "text": "معيار الفاعلية",
+   "concat": false
+  },
+  {
+   "line": 170,
+   "text": "المراجعة والإغلاق",
+   "concat": false
+  },
+  {
+   "line": 171,
+   "text": "راجعه",
+   "concat": false
+  },
+  {
+   "line": 172,
+   "text": "ملاحظات الإغلاق",
+   "concat": false
+  },
+  {
+   "line": 256,
+   "text": "السجل المرتبط مش موجود.",
+   "concat": false
+  },
+  {
+   "line": 264,
+   "text": "مفيش شاشة مربوطة بالمصدر ده.",
+   "concat": false
+  },
+  {
+   "line": 270,
+   "text": "الخطورة",
+   "concat": false
+  },
+  {
+   "line": 276,
+   "text": "الاحتمال",
+   "concat": false
+  },
+  {
+   "line": 290,
+   "text": " من ٢٥",
+   "concat": true
+  },
+  {
+   "line": 293,
+   "text": "ملاحظات تقييم المخاطر",
+   "concat": false
+  },
+  {
+   "line": 329,
+   "text": "خمس ليه",
+   "concat": false
+  },
+  {
+   "line": 337,
+   "text": " · ليه؟ ",
+   "concat": true
+  },
+  {
+   "line": 349,
+   "text": "إضافة سؤال",
+   "concat": false
+  },
+  {
+   "line": 367,
+   "text": "السبب المباشر",
+   "concat": false
+  },
+  {
+   "line": 375,
+   "text": "ليه؟ (السؤال ",
+   "concat": true
+  },
+  {
+   "line": 377,
+   "text": "حفظ",
+   "concat": false
+  },
+  {
+   "line": 383,
+   "text": "حذف",
+   "concat": false
+  },
+  {
+   "line": 390,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 397,
+   "text": "عظمة السمكة",
+   "concat": false
+  },
+  {
+   "line": 437,
+   "text": "سبب محتمل",
+   "concat": false
+  },
+  {
+   "line": 445,
+   "text": "سبب في ",
+   "concat": true
+  },
+  {
+   "line": 447,
+   "text": "إضافة",
+   "concat": false
+  },
+  {
+   "line": 455,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 472,
+   "text": "حفظ",
+   "concat": false
+  },
+  {
+   "line": 478,
+   "text": "حذف",
+   "concat": false
+  },
+  {
+   "line": 484,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 503,
+   "text": "التحقيق مكتمل",
+   "concat": false
+  },
+  {
+   "line": 503,
+   "text": "التحقيق لسه شغال",
+   "concat": false
+  },
+  {
+   "line": 520,
+   "text": "السبب الجذري",
+   "concat": false
+  },
+  {
+   "line": 533,
+   "text": "بدون تاريخ",
+   "concat": true
+  },
+  {
+   "line": 546,
+   "text": "إضافة إجراء",
+   "concat": false
+  },
+  {
+   "line": 567,
+   "text": "الإجراء",
+   "concat": false
+  },
+  {
+   "line": 574,
+   "text": "المسؤول",
+   "concat": false
+  },
+  {
+   "line": 581,
+   "text": "التاريخ (سنة-شهر-يوم)",
+   "concat": false
+  },
+  {
+   "line": 587,
+   "text": "إجراء تصحيحي",
+   "concat": false
+  },
+  {
+   "line": 587,
+   "text": "إجراء وقائي",
+   "concat": false
+  },
+  {
+   "line": 589,
+   "text": "حفظ",
+   "concat": false
+  },
+  {
+   "line": 601,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 601,
+   "text": "حذف",
+   "concat": false
+  },
+  {
+   "line": 609,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 616,
+   "text": "تاريخ الاستحقاق",
+   "concat": false
+  },
+  {
+   "line": 621,
+   "text": "مفيش تاريخ",
+   "concat": false
+  },
+  {
+   "line": 643,
+   "text": "مفيش صورة مرفقة",
+   "concat": true
+  },
+  {
+   "line": 643,
+   "text": "صورة مرفقة: ",
+   "concat": true
+  },
+  {
+   "line": 662,
+   "text": "مفيش كاميرا متاحة على الجهاز.",
+   "concat": false
+  },
+  {
+   "line": 689,
+   "text": "لسه متسجلش",
+   "concat": false
+  },
+  {
+   "line": 689,
+   "text": "اتحقق",
+   "concat": false
+  },
+  {
+   "line": 689,
+   "text": "فشل",
+   "concat": false
+  },
+  {
+   "line": 704,
+   "text": "تاريخ الفحص: ",
+   "concat": true
+  },
+  {
+   "line": 704,
+   "text": "تاريخ الفحص: مش متسجل",
+   "concat": true
+  },
+  {
+   "line": 745,
+   "text": "إعادة فتح الـCAPA",
+   "concat": false
+  },
+  {
+   "line": 758,
+   "text": "اتقفلت في ",
+   "concat": true
+  },
+  {
+   "line": 764,
+   "text": "إغلاق الـCAPA",
+   "concat": false
+  },
+  {
+   "line": 774,
+   "text": "قبل الإغلاق ناقص:",
+   "concat": false
+  },
+  {
+   "line": 783,
+   "text": "كل حاجة الإغلاق محتاجها موجودة.",
+   "concat": false
+  },
+  {
+   "line": 793,
+   "text": "احفظ الـCAPA الأول.",
+   "concat": false
+  },
+  {
+   "line": 801,
+   "text": "مش هينفع تقفل لسه",
+   "concat": false
+  },
+  {
+   "line": 802,
+   "text": "تمام",
+   "concat": false
+  },
+  {
+   "line": 807,
+   "text": "اتقفلت بدليلها",
+   "concat": false
+  },
+  {
+   "line": 811,
+   "text": "السجل",
+   "concat": false
+  },
+  {
+   "line": 811,
+   "text": "كل حركة بحالتها ووقتها. الإغلاق مش بيمسح اللي قبله.",
+   "concat": false
+  },
+  {
+   "line": 819,
+   "text": "اتفتحت · ",
+   "concat": true
+  },
+  {
+   "line": 831,
+   "text": "حفظ",
+   "concat": false
+  },
+  {
+   "line": 847,
+   "text": "اكتب بيان المشكلة الأول.",
+   "concat": false
+  },
+  {
+   "line": 853,
+   "text": "اتسجلت · ",
+   "concat": true
+  },
+  {
+   "line": 856,
+   "text": "اتحفظت",
+   "concat": false
+  },
+  {
+   "line": 863,
+   "text": "أرشفة",
+   "concat": false
+  },
+  {
+   "line": 867,
+   "text": "أرشفة ",
+   "concat": true
+  },
+  {
+   "line": 867,
+   "text": "؟",
+   "concat": true
+  },
+  {
+   "line": 868,
+   "text": "بتخرج من القوايم، وسجلها بيفضل في الملف. مفيش حاجة بتتمسح.",
+   "concat": false
+  },
+  {
+   "line": 869,
+   "text": "أرشفة",
+   "concat": false
+  },
+  {
+   "line": 875,
+   "text": "إلغاء",
+   "concat": false
+  }
+ ],
+ "CategoriesActivity": [
+  {
+   "line": 39,
+   "text": "‹ سجل الجودة",
+   "concat": false
+  },
+  {
+   "line": 39,
+   "text": "الفئات",
+   "concat": false
+  },
+  {
+   "line": 40,
+   "text": " فئة · الاثنا عشر دول بداية، وليك تضيف وتغيّر الاسم",
+   "concat": true
+  },
+  {
+   "line": 64,
+   "text": "إضافة فئة",
+   "concat": false
+  },
+  {
+   "line": 98,
+   "text": "تغيير الاسم",
+   "concat": false
+  },
+  {
+   "line": 110,
+   "text": "اسم الفئة",
+   "concat": false
+  },
+  {
+   "line": 119,
+   "text": "فئة جديدة",
+   "concat": false
+  },
+  {
+   "line": 121,
+   "text": "إضافة",
+   "concat": false
+  },
+  {
+   "line": 125,
+   "text": "اكتب اسم الفئة.",
+   "concat": false
+  },
+  {
+   "line": 132,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 147,
+   "text": "اسم الفئة",
+   "concat": false
+  },
+  {
+   "line": 149,
+   "text": "حفظ",
+   "concat": false
+  },
+  {
+   "line": 157,
+   "text": "إلغاء",
+   "concat": false
+  }
+ ],
+ "Chart": [
+  {
+   "line": 33,
+   "text": "جلسة ",
+   "concat": true
+  },
+  {
+   "line": 55,
+   "text": "أعلى قيمة ",
+   "concat": true
+  },
+  {
+   "line": 55,
+   "text": " جلسة",
+   "concat": true
+  },
+  {
+   "line": 148,
+   "text": "حرج",
+   "concat": false
+  },
+  {
+   "line": 148,
+   "text": "رئيسي",
+   "concat": false
+  },
+  {
+   "line": 148,
+   "text": "بسيط",
+   "concat": false
+  },
+  {
+   "line": 148,
+   "text": "ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 192,
+   "text": " جلسة · تراكمي ",
+   "concat": true
+  },
+  {
+   "line": 260,
+   "text": "الرقم جوه الخلية هو عدد الـfindings · الشرطة معناها المنطقة ما اتفحصتش في الجلسة دي",
+   "concat": false
+  }
+ ],
+ "Command": [
+  {
+   "line": 26,
+   "text": "حقيقة",
+   "concat": false
+  },
+  {
+   "line": 26,
+   "text": "استنتاج",
+   "concat": false
+  },
+  {
+   "line": 26,
+   "text": "اقتراح",
+   "concat": false
+  },
+  {
+   "line": 243,
+   "text": "أعلى درجة خطر · ",
+   "concat": true
+  },
+  {
+   "line": 254,
+   "text": " بند حرج و",
+   "concat": true
+  },
+  {
+   "line": 255,
+   "text": " بند أساسي لسه متعلموش",
+   "concat": true
+  },
+  {
+   "line": 268,
+   "text": " ملاحظة حرجة مفتوحة",
+   "concat": false
+  },
+  {
+   "line": 270,
+   "text": "، ",
+   "concat": false
+  },
+  {
+   "line": 271,
+   "text": " ملاحظة تانية مفتوحة",
+   "concat": false
+  },
+  {
+   "line": 274,
+   "text": "، ",
+   "concat": false
+  },
+  {
+   "line": 275,
+   "text": " ملاحظة اتكررت",
+   "concat": false
+  },
+  {
+   "line": 381,
+   "text": "الترتيب = ٣×ملاحظات حرجة مفتوحة + ٢×ملاحظات تانية مفتوحة + ٣×ملاحظات متكررة. البنود اللي لسه متعلمتش مش داخلة في الدرجة، لأنها شغل مش خطر.",
+   "concat": false
+  },
+  {
+   "line": 386,
+   "text": "أي ملاحظة جديدة بتتسجل «لسه»، ومن غير أي خطوة زيادة في الجولة. الحالة والمسؤول وتاريخ الاستحقاق بيتظبطوا بعدين من شاشة الملاحظات، وكل تغيير بيتسجل بوقته.",
+   "concat": false
+  },
+  {
+   "line": 465,
+   "text": "التفتيشات",
+   "concat": false
+  },
+  {
+   "line": 467,
+   "text": " مقفولة · ",
+   "concat": true
+  },
+  {
+   "line": 467,
+   "text": " جارية",
+   "concat": true
+  },
+  {
+   "line": 468,
+   "text": "عدد الجولات المسجلة على الجهاز، الجارية والمقفولة.",
+   "concat": false
+  },
+  {
+   "line": 469,
+   "text": "الجولات المقفولة + الجولة الجارية لو فيها أي تعليم.",
+   "concat": false
+  },
+  {
+   "line": 470,
+   "text": "الجلسات المحفوظة في التطبيق.",
+   "concat": false
+  },
+  {
+   "line": 471,
+   "text": "كل اللي متسجل لحد دلوقتي.",
+   "concat": false
+  },
+  {
+   "line": 476,
+   "text": "التغطية",
+   "concat": false
+  },
+  {
+   "line": 479,
+   "text": " من ",
+   "concat": true
+  },
+  {
+   "line": 479,
+   "text": " بند · ",
+   "concat": true
+  },
+  {
+   "line": 480,
+   "text": " أساسي لسه",
+   "concat": true
+  },
+  {
+   "line": 481,
+   "text": "نسبة البنود اللي اتفحصت من إجمالي المحتوى. البند اللي لسه متعلمش مش بند سليم، هو بند ماتفحصش.",
+   "concat": false
+  },
+  {
+   "line": 482,
+   "text": "المتعلم ÷ إجمالي البنود.",
+   "concat": false
+  },
+  {
+   "line": 483,
+   "text": "تعليمات البنود في الجلسة الجارية.",
+   "concat": false
+  },
+  {
+   "line": 484,
+   "text": "الجولة الجارية.",
+   "concat": false
+  },
+  {
+   "line": 489,
+   "text": "الالتزام",
+   "concat": false
+  },
+  {
+   "line": 493,
+   "text": " سليم من ",
+   "concat": true
+  },
+  {
+   "line": 493,
+   "text": " اتفحص",
+   "concat": true
+  },
+  {
+   "line": 494,
+   "text": "نسبة السليم من اللي اتفحص فعلاً، مش من كل المحتوى. البنود اللي مش منطبقة مش داخلة في المقام.",
+   "concat": false
+  },
+  {
+   "line": 495,
+   "text": "سليم ÷ (سليم + ملاحظات). الـN/A مش في المقام، واللي ماتفحصش مش ناجح.",
+   "concat": false
+  },
+  {
+   "line": 496,
+   "text": "تعليمات البنود في الجلسة الجارية.",
+   "concat": false
+  },
+  {
+   "line": 497,
+   "text": "الجولة الجارية.",
+   "concat": false
+  },
+  {
+   "line": 502,
+   "text": "ملاحظات مفتوحة",
+   "concat": false
+  },
+  {
+   "line": 504,
+   "text": " حرج · ",
+   "concat": true
+  },
+  {
+   "line": 504,
+   "text": " رئيسي · ",
+   "concat": true
+  },
+  {
+   "line": 505,
+   "text": " بسيط · ",
+   "concat": true
+  },
+  {
+   "line": 505,
+   "text": " ملاحظة · ",
+   "concat": true
+  },
+  {
+   "line": 506,
+   "text": " قيد المعالجة · ",
+   "concat": true
+  },
+  {
+   "line": 506,
+   "text": " مقفولة",
+   "concat": true
+  },
+  {
+   "line": 507,
+   "text": "الملاحظات اللي حالتها لسه أو قيد المعالجة، في كل الجولات.",
+   "concat": false
+  },
+  {
+   "line": 508,
+   "text": "أي ملاحظة مش مقفولة.",
+   "concat": false
+  },
+  {
+   "line": 509,
+   "text": "حالة كل ملاحظة، وبتتغير من شاشة الملاحظات بس.",
+   "concat": false
+  },
+  {
+   "line": 510,
+   "text": "كل الجولات المسجلة.",
+   "concat": false
+  },
+  {
+   "line": 515,
+   "text": "متأخر",
+   "concat": false
+  },
+  {
+   "line": 518,
+   "text": " خلال أسبوع",
+   "concat": true
+  },
+  {
+   "line": 519,
+   "text": "مفيش تواريخ استحقاق متسجلة، فمفيش حاجة تتقال إنها متأخرة.",
+   "concat": false
+  },
+  {
+   "line": 520,
+   "text": "ملاحظة مفتوحة تاريخ استحقاقها فات.",
+   "concat": false
+  },
+  {
+   "line": 521,
+   "text": "الاستحقاق قبل النهاردة، والحالة مش مقفولة.",
+   "concat": false
+  },
+  {
+   "line": 522,
+   "text": "تاريخ الاستحقاق اللي بيتحط من شاشة الملاحظات.",
+   "concat": false
+  },
+  {
+   "line": 523,
+   "text": "النهاردة.",
+   "concat": false
+  },
+  {
+   "line": 528,
+   "text": "ملاحظات متكررة",
+   "concat": false
+  },
+  {
+   "line": 531,
+   "text": "محتاج جولتين مقفولتين على الأقل عشان التكرار يبان.",
+   "concat": false
+  },
+  {
+   "line": 532,
+   "text": "أعلى بند اتكرر في ",
+   "concat": true
+  },
+  {
+   "line": 532,
+   "text": " جولات",
+   "concat": true
+  },
+  {
+   "line": 533,
+   "text": "بند اتسجلت عليه ملاحظة في أكتر من جولة مقفولة.",
+   "concat": false
+  },
+  {
+   "line": 534,
+   "text": "عدد الجولات اللي فيها ملاحظة على نفس البند، أكبر من ١.",
+   "concat": false
+  },
+  {
+   "line": 535,
+   "text": "ملاحظات الجولات المقفولة.",
+   "concat": false
+  },
+  {
+   "line": 536,
+   "text": "كل الجولات المقفولة.",
+   "concat": false
+  },
+  {
+   "line": 544,
+   "text": "CAPA مفتوحة",
+   "concat": false
+  },
+  {
+   "line": 547,
+   "text": "مفيش CAPA مسجلة لسه.",
+   "concat": false
+  },
+  {
+   "line": 548,
+   "text": " مقفولة · ",
+   "concat": true
+  },
+  {
+   "line": 548,
+   "text": " متأخرة · ",
+   "concat": true
+  },
+  {
+   "line": 549,
+   "text": " فشلت فحص الفاعلية",
+   "concat": true
+  },
+  {
+   "line": 550,
+   "text": "سجلات CAPA اللي حالتها لسه مفتوحة، من أي مصدر جت.",
+   "concat": false
+  },
+  {
+   "line": 551,
+   "text": "أي CAPA مش مقفولة: مسودة، أو تحت التحقيق، أو إجراءات، أو تحت التحقق، أو معاد فتحها.",
+   "concat": false
+  },
+  {
+   "line": 552,
+   "text": "سجل CAPA، وحالته بتتغير من شاشة CAPA بس.",
+   "concat": false
+  },
+  {
+   "line": 553,
+   "text": "كل الـCAPA المسجلة لحد دلوقتي.",
+   "concat": false
+  }
+ ],
+ "CommandActivity": [
+  {
+   "line": 77,
+   "text": "افتح المناطق · كله متعلم",
+   "concat": true
+  },
+  {
+   "line": 77,
+   "text": "ابدأ الجولة · ",
+   "concat": true
+  },
+  {
+   "line": 77,
+   "text": " بند مستني",
+   "concat": true
+  },
+  {
+   "line": 97,
+   "text": "شروط النهاردة",
+   "concat": false
+  },
+  {
+   "line": 99,
+   "text": "مفيش شرط شغال النهاردة · البنود المشروطة مخفية زي ما هي",
+   "concat": false
+  },
+  {
+   "line": 100,
+   "text": " شرط شغال · بيفتح ",
+   "concat": true
+  },
+  {
+   "line": 100,
+   "text": " بند",
+   "concat": true
+  },
+  {
+   "line": 104,
+   "text": "مشاكل الجولة دي",
+   "concat": false
+  },
+  {
+   "line": 106,
+   "text": "مفيش ملاحظات متسجلة في الجولة دي.",
+   "concat": false
+  },
+  {
+   "line": 108,
+   "text": " حرج · ",
+   "concat": true
+  },
+  {
+   "line": 108,
+   "text": " رئيسي · ",
+   "concat": true
+  },
+  {
+   "line": 109,
+   "text": " بسيط أو ملاحظة",
+   "concat": true
+  },
+  {
+   "line": 113,
+   "text": " ملاحظة لسه مفتوحة",
+   "concat": true
+  },
+  {
+   "line": 120,
+   "text": "اللي اتكرر",
+   "concat": false
+  },
+  {
+   "line": 122,
+   "text": "محتاج جولتين مقفولتين على الأقل عشان التكرار يبان · المقفول عندك ",
+   "concat": false
+  },
+  {
+   "line": 125,
+   "text": "مفيش بند اتكرر في الجولات المقفولة.",
+   "concat": false
+  },
+  {
+   "line": 131,
+   "text": "اتكرر في ",
+   "concat": true
+  },
+  {
+   "line": 131,
+   "text": " جولات · آخرها ",
+   "concat": true
+  },
+  {
+   "line": 135,
+   "text": "و",
+   "concat": true
+  },
+  {
+   "line": 135,
+   "text": " بند تاني متكرر",
+   "concat": true
+  },
+  {
+   "line": 141,
+   "text": "أداء المناطق",
+   "concat": false
+  },
+  {
+   "line": 145,
+   "text": "لسه مفيش منطقة اتفحصت في الجولة دي.",
+   "concat": false
+  },
+  {
+   "line": 157,
+   "text": "تغطية ",
+   "concat": true
+  },
+  {
+   "line": 157,
+   "text": " · التزام ",
+   "concat": true
+  },
+  {
+   "line": 158,
+   "text": " مفتوحة",
+   "concat": true
+  },
+  {
+   "line": 161,
+   "text": "التغطية = المتعلم من إجمالي المنطقة. الالتزام = السليم من اللي اتفحص، والـN/A مش داخل في المقام.",
+   "concat": false
+  },
+  {
+   "line": 166,
+   "text": "ترتيب الخطورة",
+   "concat": false
+  },
+  {
+   "line": 170,
+   "text": "كل المناطق على صفر في الترتيب ده.",
+   "concat": false
+  },
+  {
+   "line": 175,
+   "text": "درجة ",
+   "concat": true
+  },
+  {
+   "line": 183,
+   "text": "آخر الجولات",
+   "concat": false
+  },
+  {
+   "line": 185,
+   "text": "لسه مفيش جولة مقفولة. اقفل الجولة من شاشة الجلسة، وهنا يبان أثرها.",
+   "concat": false
+  },
+  {
+   "line": 188,
+   "text": " متعلم · التزام ",
+   "concat": true
+  },
+  {
+   "line": 189,
+   "text": " · تغطية ",
+   "concat": true
+  },
+  {
+   "line": 189,
+   "text": " ملاحظة",
+   "concat": true
+  },
+  {
+   "line": 191,
+   "text": "النسبة دي من اللي اتعلم في الجولة، مش من كل المنطقة. التغطية جنبها هي اللي تقول النسبة دي تستاهل قد إيه.",
+   "concat": false
+  },
+  {
+   "line": 196,
+   "text": "الأولوية النهاردة",
+   "concat": false
+  },
+  {
+   "line": 198,
+   "text": "مفيش حاجة واقفة قدامك في الترتيب ده.",
+   "concat": false
+  },
+  {
+   "line": 201,
+   "text": "افتح المنطقة",
+   "concat": false
+  },
+  {
+   "line": 217,
+   "text": "ده اقتراح من الأرقام اللي فوق، مش سبب. السبب بيتكتب بإيدك في الملاحظة.",
+   "concat": false
+  },
+  {
+   "line": 225,
+   "text": "الملاحظات",
+   "concat": false
+  },
+  {
+   "line": 226,
+   "text": "بحث",
+   "concat": false
+  },
+  {
+   "line": 227,
+   "text": "التحليلات",
+   "concat": false
+  },
+  {
+   "line": 228,
+   "text": "الجلسات",
+   "concat": false
+  },
+  {
+   "line": 273,
+   "text": "الحساب",
+   "concat": false
+  },
+  {
+   "line": 274,
+   "text": "المصدر",
+   "concat": false
+  },
+  {
+   "line": 275,
+   "text": "الفترة",
+   "concat": false
+  },
+  {
+   "line": 278,
+   "text": "كيف اتحسب ▾",
+   "concat": false
+  },
+  {
+   "line": 284,
+   "text": "إخفاء ▴",
+   "concat": false
+  },
+  {
+   "line": 284,
+   "text": "كيف اتحسب ▾",
+   "concat": false
+  }
+ ],
+ "ComparisonActivity": [
+  {
+   "line": 34,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 34,
+   "text": "المقارنة مع الجولة اللي فاتت",
+   "concat": false
+  },
+  {
+   "line": 35,
+   "text": " منطقة بقت أسوأ",
+   "concat": true
+  },
+  {
+   "line": 35,
+   "text": "مفيش منطقة بقت أسوأ",
+   "concat": true
+  },
+  {
+   "line": 57,
+   "text": "لسه مفيش جولة مقفولة. أول ما تقفل جولة، كل منطقة هنا هتتقارن بيها.",
+   "concat": false
+  },
+  {
+   "line": 109,
+   "text": "جولة أولى",
+   "concat": false
+  },
+  {
+   "line": 112,
+   "text": "% أسوأ",
+   "concat": true
+  },
+  {
+   "line": 115,
+   "text": "% أحسن",
+   "concat": true
+  },
+  {
+   "line": 118,
+   "text": "= زي ما هو",
+   "concat": false
+  },
+  {
+   "line": 125,
+   "text": "دلوقتي ",
+   "concat": true
+  },
+  {
+   "line": 125,
+   "text": "% · قبل ",
+   "concat": true
+  },
+  {
+   "line": 126,
+   "text": " من اللي اتفحص",
+   "concat": true
+  },
+  {
+   "line": 132,
+   "text": "تكررت في ",
+   "concat": true
+  },
+  {
+   "line": 132,
+   "text": " بند من جولات سابقة",
+   "concat": true
+  },
+  {
+   "line": 139,
+   "text": "آخر جولة غطتها: ",
+   "concat": true
+  }
+ ],
+ "Content": [
+  {
+   "line": 187,
+   "text": "الملف ",
+   "concat": true
+  },
+  {
+   "line": 187,
+   "text": " مش موجود أو فيه خطأ",
+   "concat": true
+  }
+ ],
+ "DailyActivity": [
+  {
+   "line": 52,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 65,
+   "text": "تعديل الاسم",
+   "concat": false
+  },
+  {
+   "line": 146,
+   "text": " اتفحص سليم · ",
+   "concat": true
+  },
+  {
+   "line": 147,
+   "text": " مش منطبق",
+   "concat": true
+  },
+  {
+   "line": 151,
+   "text": "مفيش حاجة اتسجلت في اليوم ده.",
+   "concat": false
+  },
+  {
+   "line": 179,
+   "text": "مش منطبق",
+   "concat": false
+  },
+  {
+   "line": 179,
+   "text": "سليم",
+   "concat": false
+  },
+  {
+   "line": 230,
+   "text": "اسم اليوم",
+   "concat": false
+  },
+  {
+   "line": 240,
+   "text": "اسم الصفحة",
+   "concat": false
+  },
+  {
+   "line": 242,
+   "text": "حفظ",
+   "concat": false
+  },
+  {
+   "line": 248,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 249,
+   "text": "امسح الاسم",
+   "concat": false
+  }
+ ],
+ "DraftsActivity": [
+  {
+   "line": 39,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 39,
+   "text": "المسودات",
+   "concat": false
+  },
+  {
+   "line": 40,
+   "text": "النص اللي كتبته ولسه ما اتحفظش كـfinding",
+   "concat": false
+  },
+  {
+   "line": 90,
+   "text": "مفيش مسودات مفتوحة. أي نص تكتبه بيتحفظ لوحده، ولو خرجت من غير ما تحفظه تلاقيه هنا.",
+   "concat": false
+  },
+  {
+   "line": 91,
+   "text": " مسودة مفتوحة، الأحدث الأول. افتح واحدة تكمّلها أو امسحها.",
+   "concat": true
+  },
+  {
+   "line": 126,
+   "text": "آخر تعديل ",
+   "concat": true
+  },
+  {
+   "line": 134,
+   "text": "افتح المسودة",
+   "concat": false
+  },
+  {
+   "line": 146,
+   "text": "امسحها",
+   "concat": false
+  },
+  {
+   "line": 153,
+   "text": "تمسح المسودة؟",
+   "concat": false
+  },
+  {
+   "line": 154,
+   "text": "\\n\\nالنص ده هيتشال، ومش هيتحفظ كـfinding.",
+   "concat": true
+  },
+  {
+   "line": 155,
+   "text": "امسح",
+   "concat": false
+  },
+  {
+   "line": 161,
+   "text": "سيبه",
+   "concat": false
+  }
+ ],
+ "EditorActivity": [
+  {
+   "line": 54,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 54,
+   "text": "محرر المحتوى",
+   "concat": false
+  },
+  {
+   "line": 54,
+   "text": "بنود المنطقة",
+   "concat": false
+  },
+  {
+   "line": 56,
+   "text": "تعديلات الموقع فوق المحتوى الأصلي، وملف الموقع",
+   "concat": false
+  },
+  {
+   "line": 57,
+   "text": "كل بند تعدله بيتسجل باسمك ووقته، والأصل ما بيتغيرش",
+   "concat": false
+  },
+  {
+   "line": 111,
+   "text": "ملف الموقع",
+   "concat": false
+  },
+  {
+   "line": 111,
+   "text": "اللي بيطبع على غلاف التقرير، وبيتسجل مع كل تعديل",
+   "concat": false
+  },
+  {
+   "line": 113,
+   "text": "اسم الموقع",
+   "concat": false
+  },
+  {
+   "line": 114,
+   "text": "رقم الـSOP",
+   "concat": false
+  },
+  {
+   "line": 115,
+   "text": "رقم المراجعة",
+   "concat": false
+  },
+  {
+   "line": 116,
+   "text": "آخر مراجعة",
+   "concat": false
+  },
+  {
+   "line": 117,
+   "text": "اللي اعتمدها",
+   "concat": false
+  },
+  {
+   "line": 120,
+   "text": "لو رقم الـSOP مكتوب، رقم المراجعة لازم يتكتب معاه. ",
+   "concat": false
+  },
+  {
+   "line": 121,
+   "text": "التاريخ زي ما تحبه: 2026-12-13 أو 13/12/2026.",
+   "concat": true
+  },
+  {
+   "line": 126,
+   "text": "ملف الموقع",
+   "concat": false
+  },
+  {
+   "line": 126,
+   "text": "ينفع تنقله لجهاز تاني أو تحفظه بره التطبيق",
+   "concat": false
+  },
+  {
+   "line": 128,
+   "text": "تصدير ملف الموقع (JSON)",
+   "concat": false
+  },
+  {
+   "line": 136,
+   "text": "استيراد ملف موقع",
+   "concat": false
+  },
+  {
+   "line": 145,
+   "text": "مفيش تطبيق يفتح الملفات",
+   "concat": false
+  },
+  {
+   "line": 160,
+   "text": "تعديلات على المحتوى",
+   "concat": false
+  },
+  {
+   "line": 161,
+   "text": "مفيش تعديل لحد دلوقتي، والمحتوى زي ما نزل",
+   "concat": false
+  },
+  {
+   "line": 162,
+   "text": " بند متعدل في الموقع ده",
+   "concat": true
+  },
+  {
+   "line": 180,
+   "text": "تعديلات مالهاش بند",
+   "concat": false
+  },
+  {
+   "line": 180,
+   "text": "البند اللي كانت عليه مشي من المحتوى، والتعديل محفوظ زي ما هو",
+   "concat": false
+  },
+  {
+   "line": 186,
+   "text": "مش بنمسحهم لوحدنا. لو عايزهم يتمسحوا، ده قرارك انت.",
+   "concat": false
+  },
+  {
+   "line": 209,
+   "text": " بند",
+   "concat": true
+  },
+  {
+   "line": 209,
+   "text": " متعدل",
+   "concat": true
+  },
+  {
+   "line": 228,
+   "text": "المنطقة ",
+   "concat": true
+  },
+  {
+   "line": 228,
+   "text": " مش موجودة في المحتوى.",
+   "concat": true
+  },
+  {
+   "line": 236,
+   "text": " بند · ",
+   "concat": true
+  },
+  {
+   "line": 237,
+   "text": "مفيش تعديل",
+   "concat": true
+  },
+  {
+   "line": 237,
+   "text": " متعدل",
+   "concat": true
+  },
+  {
+   "line": 258,
+   "text": "متعدل",
+   "concat": false
+  },
+  {
+   "line": 264,
+   "text": "أساسي",
+   "concat": false
+  },
+  {
+   "line": 274,
+   "text": "لو سليم: ",
+   "concat": true
+  },
+  {
+   "line": 285,
+   "text": "تعديل البند وسجله ›",
+   "concat": false
+  },
+  {
+   "line": 318,
+   "text": "ملف موقع جولة · ",
+   "concat": true
+  },
+  {
+   "line": 318,
+   "text": " سجل",
+   "concat": true
+  },
+  {
+   "line": 324,
+   "text": "حفظ ملف الموقع",
+   "concat": false
+  },
+  {
+   "line": 326,
+   "text": "مقدرتش أكتب الملف",
+   "concat": false
+  },
+  {
+   "line": 340,
+   "text": "الملف مش مقروء",
+   "concat": false
+  },
+  {
+   "line": 342,
+   "text": "تمام",
+   "concat": false
+  },
+  {
+   "line": 346,
+   "text": "جديد: ",
+   "concat": true
+  },
+  {
+   "line": 347,
+   "text": "هيتحدث: ",
+   "concat": true
+  },
+  {
+   "line": 348,
+   "text": "زي ما هو: ",
+   "concat": true
+  },
+  {
+   "line": 349,
+   "text": "بنود مش في المحتوى (هتتحفظ زي ما هي): ",
+   "concat": true
+  },
+  {
+   "line": 351,
+   "text": "\\n\\nهيتجاهل ",
+   "concat": true
+  },
+  {
+   "line": 351,
+   "text": " سجل مش سليم:",
+   "concat": true
+  },
+  {
+   "line": 355,
+   "text": "قبل ما أستورد",
+   "concat": false
+  },
+  {
+   "line": 357,
+   "text": "استورد",
+   "concat": false
+  },
+  {
+   "line": 360,
+   "text": "اتسجل ",
+   "concat": true
+  },
+  {
+   "line": 360,
+   "text": " سجل",
+   "concat": true
+  },
+  {
+   "line": 364,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 371,
+   "text": "محرر الموقع",
+   "concat": false
+  },
+  {
+   "line": 412,
+   "text": "مش متسجل",
+   "concat": false
+  },
+  {
+   "line": 432,
+   "text": "حفظ",
+   "concat": false
+  },
+  {
+   "line": 447,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 452,
+   "text": "اسم الموقع",
+   "concat": false
+  },
+  {
+   "line": 453,
+   "text": "رقم الـSOP",
+   "concat": false
+  },
+  {
+   "line": 454,
+   "text": "رقم المراجعة",
+   "concat": false
+  },
+  {
+   "line": 455,
+   "text": "تاريخ آخر مراجعة",
+   "concat": false
+  },
+  {
+   "line": 456,
+   "text": "اللي اعتمدها",
+   "concat": false
+  }
+ ],
+ "EditorItemActivity": [
+  {
+   "line": 60,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 61,
+   "text": "البند مش في المحتوى",
+   "concat": true
+  },
+  {
+   "line": 100,
+   "text": "البند ده مش في المحتوى الحالي. التعديلات عليه محفوظة وبتظهر في قايمة «تعديلات مالهاش بند».",
+   "concat": false
+  },
+  {
+   "line": 106,
+   "text": "نص البند",
+   "concat": false
+  },
+  {
+   "line": 107,
+   "text": "لو سليم",
+   "concat": false
+  },
+  {
+   "line": 108,
+   "text": "المرجع",
+   "concat": false
+  },
+  {
+   "line": 110,
+   "text": "الدرجة",
+   "concat": false
+  },
+  {
+   "line": 128,
+   "text": "أساسي في السريعة",
+   "concat": false
+  },
+  {
+   "line": 129,
+   "text": "أساسي",
+   "concat": false
+  },
+  {
+   "line": 129,
+   "text": "مش أساسي",
+   "concat": false
+  },
+  {
+   "line": 134,
+   "text": "أساسي",
+   "concat": false
+  },
+  {
+   "line": 134,
+   "text": "مش أساسي",
+   "concat": false
+  },
+  {
+   "line": 139,
+   "text": "شروط ظهوره",
+   "concat": false
+  },
+  {
+   "line": 157,
+   "text": "من غير شرط، البند بيظهر في كل جولة. لو عليه شرط، بيظهر بس لما الشرط يكون شغال.",
+   "concat": false
+  },
+  {
+   "line": 163,
+   "text": "حفظ التعديل",
+   "concat": false
+  },
+  {
+   "line": 171,
+   "text": "رجّع البند للموقع",
+   "concat": false
+  },
+  {
+   "line": 171,
+   "text": "احذف البند من الموقع",
+   "concat": false
+  },
+  {
+   "line": 179,
+   "text": "الحذف هنا بيخفي البند من الموقع ده بس. المحتوى الأصلي ما بيتغيرش، وتقدر ترجعه في أي وقت.",
+   "concat": false
+  },
+  {
+   "line": 186,
+   "text": "شيل «مش منطبق»",
+   "concat": false
+  },
+  {
+   "line": 186,
+   "text": "مش منطبق على الموقع",
+   "concat": false
+  },
+  {
+   "line": 195,
+   "text": "مش منطبق: ",
+   "concat": true
+  },
+  {
+   "line": 230,
+   "text": "اتحفظ",
+   "concat": false
+  },
+  {
+   "line": 241,
+   "text": "ترجّع البند؟",
+   "concat": false
+  },
+  {
+   "line": 241,
+   "text": "تحذف البند من الموقع؟",
+   "concat": false
+  },
+  {
+   "line": 243,
+   "text": "البند هيرجع يظهر في الجولات والتقرير زي الأول.",
+   "concat": false
+  },
+  {
+   "line": 244,
+   "text": "البند هيختفي من الجولات والتقرير للموقع ده. المحتوى الأصلي مش بيتغير، وتقدر ترجعه.",
+   "concat": false
+  },
+  {
+   "line": 245,
+   "text": "رجّعه",
+   "concat": false
+  },
+  {
+   "line": 245,
+   "text": "احذفه",
+   "concat": false
+  },
+  {
+   "line": 254,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 261,
+   "text": "يرجع البند للموقع؟",
+   "concat": false
+  },
+  {
+   "line": 262,
+   "text": "البند هيرجع يظهر في الجولات زي باقي البنود.",
+   "concat": false
+  },
+  {
+   "line": 263,
+   "text": "رجّعه",
+   "concat": false
+  },
+  {
+   "line": 270,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 276,
+   "text": "السبب، مثال: مفيش المعمل ده في الموقع",
+   "concat": false
+  },
+  {
+   "line": 282,
+   "text": "البند مش منطبق على الموقع",
+   "concat": false
+  },
+  {
+   "line": 283,
+   "text": "هيختفي من جولات الموقع ده، والسبب بيتسجل معاه. المحتوى الأصلي ما بيتغيرش.",
+   "concat": false
+  },
+  {
+   "line": 285,
+   "text": "سجّله",
+   "concat": false
+  },
+  {
+   "line": 292,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 302,
+   "text": "البند بقى مش ظاهر في الموقع",
+   "concat": false
+  },
+  {
+   "line": 315,
+   "text": "سجل التعديلات",
+   "concat": false
+  },
+  {
+   "line": 315,
+   "text": "الأحدث فوق، وكل تعديل باسم صاحبه ووقته",
+   "concat": false
+  },
+  {
+   "line": 319,
+   "text": "مفيش تعديلات على البند ده. اللي انت شايفه هو المحتوى زي ما نزل.",
+   "concat": false
+  },
+  {
+   "line": 330,
+   "text": "بدون اسم",
+   "concat": true
+  },
+  {
+   "line": 336,
+   "text": "رجّع القيم دي",
+   "concat": false
+  },
+  {
+   "line": 358,
+   "text": "مستخدم في الجولات",
+   "concat": false
+  },
+  {
+   "line": 358,
+   "text": "الجولات المقفولة على الجهاز اللي اتسجل فيها البند ده",
+   "concat": false
+  },
+  {
+   "line": 374,
+   "text": "سليم",
+   "concat": false
+  },
+  {
+   "line": 375,
+   "text": "مش منطبق",
+   "concat": true
+  },
+  {
+   "line": 375,
+   "text": "ملاحظة · ",
+   "concat": true
+  },
+  {
+   "line": 378,
+   "text": "النص وقتها: ",
+   "concat": true
+  },
+  {
+   "line": 380,
+   "text": "النص وقتها مش محفوظ للجولة دي",
+   "concat": false
+  },
+  {
+   "line": 385,
+   "text": "البند ده ما اتسجلش في أي جولة مقفولة.",
+   "concat": false
+  },
+  {
+   "line": 387,
+   "text": "الجولات دي اتقفلت قبل ما التطبيق يحفظ نص البند. مش بنكتب النص الحالي مكانه، ",
+   "concat": false
+  },
+  {
+   "line": 388,
+   "text": "لأن ده هيبقى تاريخ مش حقيقي. اللي هيتم حفظه من دلوقتي ورايح هتلاقي نصه هنا.",
+   "concat": true
+  },
+  {
+   "line": 397,
+   "text": "تعديل",
+   "concat": false
+  },
+  {
+   "line": 399,
+   "text": "النص ",
+   "concat": false
+  },
+  {
+   "line": 400,
+   "text": "شرط السليم ",
+   "concat": false
+  },
+  {
+   "line": 401,
+   "text": "الدرجة ",
+   "concat": false
+  },
+  {
+   "line": 402,
+   "text": "المرجع ",
+   "concat": false
+  },
+  {
+   "line": 403,
+   "text": "أساسي ",
+   "concat": false
+  },
+  {
+   "line": 404,
+   "text": "الشروط ",
+   "concat": false
+  },
+  {
+   "line": 405,
+   "text": "حذف من الموقع ",
+   "concat": false
+  },
+  {
+   "line": 405,
+   "text": "رجوع للموقع ",
+   "concat": false
+  },
+  {
+   "line": 407,
+   "text": "ملف الموقع ",
+   "concat": false
+  },
+  {
+   "line": 408,
+   "text": "تعديل",
+   "concat": false
+  },
+  {
+   "line": 409,
+   "text": "اتغير: ",
+   "concat": true
+  },
+  {
+   "line": 416,
+   "text": "محرر الموقع",
+   "concat": false
+  }
+ ],
+ "FindingActivity": [
+  {
+   "line": 86,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 96,
+   "text": "حفظ",
+   "concat": false
+  },
+  {
+   "line": 142,
+   "text": "لو سليم",
+   "concat": false
+  },
+  {
+   "line": 149,
+   "text": " · مقترح",
+   "concat": false
+  },
+  {
+   "line": 164,
+   "text": "اتسجل قبل كده على نفس البند",
+   "concat": false
+  },
+  {
+   "line": 223,
+   "text": "درجة الخطورة",
+   "concat": false
+  },
+  {
+   "line": 254,
+   "text": "ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 263,
+   "text": "اكتب اللي شوفته…",
+   "concat": false
+  },
+  {
+   "line": 278,
+   "text": "مسودة محفوظة · ",
+   "concat": true
+  },
+  {
+   "line": 292,
+   "text": "جارٍ الحفظ…",
+   "concat": false
+  },
+  {
+   "line": 299,
+   "text": "صورة (اختياري)",
+   "concat": false
+  },
+  {
+   "line": 312,
+   "text": "امسح الـfinding",
+   "concat": false
+  },
+  {
+   "line": 340,
+   "text": "مش منطبق · ",
+   "concat": true
+  },
+  {
+   "line": 340,
+   "text": "\\nدوس تشيلها",
+   "concat": true
+  },
+  {
+   "line": 344,
+   "text": "مش منطبق؟ · اكتب السبب",
+   "concat": false
+  },
+  {
+   "line": 356,
+   "text": "السبب، باختصار",
+   "concat": false
+  },
+  {
+   "line": 384,
+   "text": "مش منطبق",
+   "concat": false
+  },
+  {
+   "line": 385,
+   "text": "البند ده هيتشال من الحسبة ومن «لسه». لازم سبب.",
+   "concat": false
+  },
+  {
+   "line": 387,
+   "text": "حفظ",
+   "concat": false
+  },
+  {
+   "line": 393,
+   "text": "لازم تكتب سبب",
+   "concat": false
+  },
+  {
+   "line": 399,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 423,
+   "text": "تكررت في ",
+   "concat": true
+  },
+  {
+   "line": 423,
+   "text": " جولات",
+   "concat": true
+  },
+  {
+   "line": 433,
+   "text": "تم الحفظ · ",
+   "concat": true
+  },
+  {
+   "line": 455,
+   "text": "★ في المتابعة · دوس تشيلها",
+   "concat": false
+  },
+  {
+   "line": 455,
+   "text": "☆ ضيفه للمتابعة",
+   "concat": false
+  },
+  {
+   "line": 489,
+   "text": "غيّر الصورة",
+   "concat": false
+  },
+  {
+   "line": 500,
+   "text": "شيل",
+   "concat": false
+  },
+  {
+   "line": 517,
+   "text": "ضيف صورة",
+   "concat": false
+  },
+  {
+   "line": 545,
+   "text": "مفيش كاميرا متاحة على الجهاز",
+   "concat": false
+  }
+ ],
+ "FindingsActivity": [
+  {
+   "line": 42,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 42,
+   "text": "الملاحظات",
+   "concat": false
+  },
+  {
+   "line": 74,
+   "text": "مشاركة CSV",
+   "concat": false
+  },
+  {
+   "line": 85,
+   "text": "مشاركة نص",
+   "concat": false
+  },
+  {
+   "line": 123,
+   "text": "لسه مفيش حاجة متسجلة",
+   "concat": false
+  },
+  {
+   "line": 124,
+   "text": "علّم البنود من المنطقة، وكل حاجة تسجلها هتلاقيها هنا بترتيبها.",
+   "concat": false
+  },
+  {
+   "line": 132,
+   "text": "مفيش حاجة بالفلتر ده.",
+   "concat": false
+  },
+  {
+   "line": 140,
+   "text": "متسجل",
+   "concat": false
+  },
+  {
+   "line": 140,
+   "text": "سليم",
+   "concat": false
+  },
+  {
+   "line": 140,
+   "text": "ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 141,
+   "text": " في ",
+   "concat": true
+  },
+  {
+   "line": 141,
+   "text": " منطقة",
+   "concat": true
+  },
+  {
+   "line": 169,
+   "text": "مش منطبق",
+   "concat": false
+  },
+  {
+   "line": 169,
+   "text": "سليم",
+   "concat": false
+  },
+  {
+   "line": 216,
+   "text": "مسؤول: ",
+   "concat": true
+  },
+  {
+   "line": 216,
+   "text": " · استحقاق: ",
+   "concat": true
+  },
+  {
+   "line": 252,
+   "text": "قيد المعالجة",
+   "concat": false
+  },
+  {
+   "line": 253,
+   "text": "مقفول",
+   "concat": false
+  },
+  {
+   "line": 254,
+   "text": "لسه",
+   "concat": false
+  },
+  {
+   "line": 266,
+   "text": "لسه",
+   "concat": false
+  },
+  {
+   "line": 266,
+   "text": "قيد المعالجة",
+   "concat": false
+  },
+  {
+   "line": 266,
+   "text": "مقفول",
+   "concat": false
+  },
+  {
+   "line": 269,
+   "text": "حالة الملاحظة",
+   "concat": false
+  },
+  {
+   "line": 277,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 290,
+   "text": "المسؤول، مثال: م. أحمد",
+   "concat": false
+  },
+  {
+   "line": 297,
+   "text": "الاستحقاق: ",
+   "concat": true
+  },
+  {
+   "line": 297,
+   "text": "اختار تاريخ استحقاق",
+   "concat": true
+  },
+  {
+   "line": 312,
+   "text": "الاستحقاق: ",
+   "concat": true
+  },
+  {
+   "line": 320,
+   "text": "امسح الاستحقاق",
+   "concat": false
+  },
+  {
+   "line": 326,
+   "text": "اختار تاريخ استحقاق",
+   "concat": false
+  },
+  {
+   "line": 332,
+   "text": "المسؤول والاستحقاق",
+   "concat": false
+  },
+  {
+   "line": 334,
+   "text": "حفظ",
+   "concat": false
+  },
+  {
+   "line": 341,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 372,
+   "text": "ملاحظات",
+   "concat": false
+  },
+  {
+   "line": 372,
+   "text": "حرج",
+   "concat": false
+  },
+  {
+   "line": 372,
+   "text": "رئيسي",
+   "concat": false
+  },
+  {
+   "line": 372,
+   "text": "بسيط",
+   "concat": false
+  },
+  {
+   "line": 372,
+   "text": "ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 372,
+   "text": "سليم",
+   "concat": false
+  },
+  {
+   "line": 372,
+   "text": "كل المتسجل",
+   "concat": false
+  },
+  {
+   "line": 410,
+   "text": "كل المتسجل",
+   "concat": false
+  },
+  {
+   "line": 410,
+   "text": "البنود السليمة",
+   "concat": false
+  },
+  {
+   "line": 410,
+   "text": "الملاحظات",
+   "concat": false
+  },
+  {
+   "line": 411,
+   "text": "جولة تفتيش · ",
+   "concat": false
+  },
+  {
+   "line": 413,
+   "text": "العدد: ",
+   "concat": false
+  },
+  {
+   "line": 420,
+   "text": "مش منطبق",
+   "concat": false
+  },
+  {
+   "line": 420,
+   "text": "سليم",
+   "concat": false
+  },
+  {
+   "line": 422,
+   "text": "   ملاحظة: ",
+   "concat": false
+  },
+  {
+   "line": 428,
+   "text": "جولة تفتيش · الملاحظات",
+   "concat": false
+  },
+  {
+   "line": 430,
+   "text": "مشاركة الملاحظات",
+   "concat": false
+  }
+ ],
+ "Guard": [
+  {
+   "line": 49,
+   "text": " · غير منطبق ",
+   "concat": true
+  },
+  {
+   "line": 49,
+   "text": "٪ (",
+   "concat": true
+  },
+  {
+   "line": 50,
+   "text": " من ",
+   "concat": true
+  }
+ ],
+ "Intel": [
+  {
+   "line": 42,
+   "text": "من ",
+   "concat": true
+  },
+  {
+   "line": 42,
+   "text": "البداية",
+   "concat": true
+  },
+  {
+   "line": 43,
+   "text": " إلى ",
+   "concat": true
+  },
+  {
+   "line": 43,
+   "text": "النهاردة",
+   "concat": true
+  },
+  {
+   "line": 44,
+   "text": "منطقة ",
+   "concat": true
+  },
+  {
+   "line": 45,
+   "text": "خط ",
+   "concat": true
+  },
+  {
+   "line": 46,
+   "text": "معدة ",
+   "concat": true
+  },
+  {
+   "line": 47,
+   "text": "فئة ",
+   "concat": true
+  },
+  {
+   "line": 48,
+   "text": "خطورة ",
+   "concat": true
+  },
+  {
+   "line": 49,
+   "text": "حالة ",
+   "concat": true
+  },
+  {
+   "line": 50,
+   "text": "من غير فلتر: كل المسجل.",
+   "concat": false
+  },
+  {
+   "line": 167,
+   "text": "كل رقم هنا من السجلات اللي على الجهاز. مفيش رقم بيتحسب من غير مقام مكتوب، ",
+   "concat": false
+  },
+  {
+   "line": 168,
+   "text": "واللي مش متسجل مش بيتحسب نتيجة سليمة. مفيش استنتاج سبب من ارتباط.",
+   "concat": true
+  },
+  {
+   "line": 175,
+   "text": "المشاكل بالخطورة",
+   "concat": false
+  },
+  {
+   "line": 185,
+   "text": " حرج · ",
+   "concat": true
+  },
+  {
+   "line": 185,
+   "text": " رئيسي · ",
+   "concat": true
+  },
+  {
+   "line": 185,
+   "text": " بسيط · ",
+   "concat": true
+  },
+  {
+   "line": 186,
+   "text": " ملاحظة",
+   "concat": true
+  },
+  {
+   "line": 187,
+   "text": "إجمالي المشاكل بعد الفلتر",
+   "concat": false
+  },
+  {
+   "line": 191,
+   "text": "مفيش مشاكل مسجلة في الفترة دي.",
+   "concat": false
+  },
+  {
+   "line": 192,
+   "text": "عدد المشاكل ",
+   "concat": true
+  },
+  {
+   "line": 192,
+   "text": " أقل من ",
+   "concat": true
+  },
+  {
+   "line": 192,
+   "text": "، فالرسم هيبقى شكل مش نمط.",
+   "concat": true
+  },
+  {
+   "line": 194,
+   "text": "حرج",
+   "concat": false
+  },
+  {
+   "line": 195,
+   "text": "رئيسي",
+   "concat": false
+  },
+  {
+   "line": 196,
+   "text": "بسيط",
+   "concat": false
+  },
+  {
+   "line": 197,
+   "text": "ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 205,
+   "text": "المشاكل بالمنطقة",
+   "concat": false
+  },
+  {
+   "line": 208,
+   "text": "بدون منطقة",
+   "concat": false
+  },
+  {
+   "line": 213,
+   "text": " منطقة",
+   "concat": true
+  },
+  {
+   "line": 214,
+   "text": "مفيش مشاكل مسجلة.",
+   "concat": false
+  },
+  {
+   "line": 215,
+   "text": "إجمالي المشاكل بعد الفلتر",
+   "concat": false
+  },
+  {
+   "line": 220,
+   "text": "المشاكل ",
+   "concat": true
+  },
+  {
+   "line": 220,
+   "text": " مش كفاية عشان توزيع المناطق يبان.",
+   "concat": true
+  },
+  {
+   "line": 221,
+   "text": "كل المشاكل في منطقة واحدة، فمفيش توزيع يتعرض.",
+   "concat": false
+  },
+  {
+   "line": 229,
+   "text": "المشاكل بالخط",
+   "concat": false
+  },
+  {
+   "line": 241,
+   "text": " خط",
+   "concat": true
+  },
+  {
+   "line": 243,
+   "text": " مشكلة من غير خط مسجل، ودي مش بتتحسب على أي خط.",
+   "concat": true
+  },
+  {
+   "line": 244,
+   "text": "مفيش مشاكل مسجلة.",
+   "concat": false
+  },
+  {
+   "line": 245,
+   "text": "المشاكل اللي ليها خط مسجل: ",
+   "concat": true
+  },
+  {
+   "line": 250,
+   "text": "المشاكل اللي ليها خط مسجل ",
+   "concat": true
+  },
+  {
+   "line": 250,
+   "text": "، أقل من ",
+   "concat": true
+  },
+  {
+   "line": 251,
+   "text": "كل المشاكل على خط واحد، فمفيش مقارنة.",
+   "concat": false
+  },
+  {
+   "line": 259,
+   "text": "المشاكل بالفئة",
+   "concat": false
+  },
+  {
+   "line": 272,
+   "text": " فئة",
+   "concat": true
+  },
+  {
+   "line": 274,
+   "text": " مشكلة من غير فئة، ودي مش تابعة لأي فئة.",
+   "concat": true
+  },
+  {
+   "line": 275,
+   "text": "مفيش مشاكل مسجلة.",
+   "concat": false
+  },
+  {
+   "line": 276,
+   "text": "المشاكل اللي ليها فئة: ",
+   "concat": true
+  },
+  {
+   "line": 281,
+   "text": "المشاكل اللي ليها فئة ",
+   "concat": true
+  },
+  {
+   "line": 281,
+   "text": "، أقل من ",
+   "concat": true
+  },
+  {
+   "line": 282,
+   "text": "كل المشاكل في فئة واحدة، فمفيش مقارنة.",
+   "concat": false
+  },
+  {
+   "line": 290,
+   "text": "باريتو: أعلى الفئات",
+   "concat": false
+  },
+  {
+   "line": 293,
+   "text": "بدون فئة",
+   "concat": false
+  },
+  {
+   "line": 300,
+   "text": "إجمالي المشاكل بعد الفلتر",
+   "concat": false
+  },
+  {
+   "line": 304,
+   "text": "مفيش مشاكل مسجلة، فمفيش ترتيب.",
+   "concat": false
+  },
+  {
+   "line": 306,
+   "text": "مفيش بيانات.",
+   "concat": false
+  },
+  {
+   "line": 317,
+   "text": "أعلى ",
+   "concat": true
+  },
+  {
+   "line": 317,
+   "text": " فئات بتغطي ",
+   "concat": true
+  },
+  {
+   "line": 318,
+   "text": " من المشاكل (",
+   "concat": true
+  },
+  {
+   "line": 318,
+   "text": " مشكلة).",
+   "concat": true
+  },
+  {
+   "line": 320,
+   "text": "العدد ",
+   "concat": true
+  },
+  {
+   "line": 320,
+   "text": " أقل من ",
+   "concat": true
+  },
+  {
+   "line": 321,
+   "text": "، فالنسب دي مش ثابتة.",
+   "concat": true
+  },
+  {
+   "line": 327,
+   "text": " · تراكمي ",
+   "concat": true
+  },
+  {
+   "line": 336,
+   "text": "المشاكل بالشهر",
+   "concat": false
+  },
+  {
+   "line": 344,
+   "text": " شهر",
+   "concat": true
+  },
+  {
+   "line": 345,
+   "text": "إجمالي المشاكل بعد الفلتر",
+   "concat": false
+  },
+  {
+   "line": 350,
+   "text": "مفيش مشاكل مسجلة.",
+   "concat": false
+  },
+  {
+   "line": 351,
+   "text": "مفيش بيانات.",
+   "concat": false
+  },
+  {
+   "line": 353,
+   "text": "المشاكل اتسجلت في ",
+   "concat": true
+  },
+  {
+   "line": 353,
+   "text": " شهر.",
+   "concat": true
+  },
+  {
+   "line": 354,
+   "text": "الاتجاه محتاج ",
+   "concat": true
+  },
+  {
+   "line": 354,
+   "text": " شهور على الأقل و",
+   "concat": true
+  },
+  {
+   "line": 355,
+   "text": " مشكلة، والموجود أقل. الرقم فوق عدد، مش اتجاه.",
+   "concat": true
+  },
+  {
+   "line": 366,
+   "text": "مفتوح مقابل مقفول",
+   "concat": false
+  },
+  {
+   "line": 380,
+   "text": "مشاكل: ",
+   "concat": true
+  },
+  {
+   "line": 380,
+   "text": " مفتوحة و",
+   "concat": true
+  },
+  {
+   "line": 380,
+   "text": " مقفولة · CAPA: ",
+   "concat": true
+  },
+  {
+   "line": 381,
+   "text": " مفتوحة و",
+   "concat": true
+  },
+  {
+   "line": 381,
+   "text": " مقفولة. المؤرشف مش داخل في العدّ.",
+   "concat": true
+  },
+  {
+   "line": 382,
+   "text": "المشاكل + سجلات CAPA بعد الفلتر: ",
+   "concat": true
+  },
+  {
+   "line": 386,
+   "text": "مفيش سجلات.",
+   "concat": false
+  },
+  {
+   "line": 388,
+   "text": "مشاكل مفتوحة",
+   "concat": false
+  },
+  {
+   "line": 389,
+   "text": "مشاكل مقفولة",
+   "concat": false
+  },
+  {
+   "line": 390,
+   "text": "CAPA مفتوحة",
+   "concat": false
+  },
+  {
+   "line": 391,
+   "text": "CAPA مقفولة",
+   "concat": false
+  },
+  {
+   "line": 399,
+   "text": "متأخر",
+   "concat": false
+  },
+  {
+   "line": 413,
+   "text": "مفيش تواريخ استحقاق متسجلة، فمفيش حاجة تتقال إنها متأخرة.",
+   "concat": false
+  },
+  {
+   "line": 414,
+   "text": " مشكلة و",
+   "concat": true
+  },
+  {
+   "line": 414,
+   "text": " CAPA فات تاريخها.",
+   "concat": true
+  },
+  {
+   "line": 415,
+   "text": "السجلات اللي ليها تاريخ استحقاق: ",
+   "concat": true
+  },
+  {
+   "line": 416,
+   "text": "النهاردة ",
+   "concat": true
+  },
+  {
+   "line": 419,
+   "text": "مفيش تواريخ استحقاق.",
+   "concat": false
+  },
+  {
+   "line": 426,
+   "text": "متوسط زمن الإغلاق",
+   "concat": false
+  },
+  {
+   "line": 460,
+   "text": " يوم",
+   "concat": true
+  },
+  {
+   "line": 462,
+   "text": "مفيش سجل مقفول عنده وقت إغلاق، فمفيش متوسط. المتوسط بيتحسب على المقفول بس.",
+   "concat": false
+  },
+  {
+   "line": 463,
+   "text": "مشاكل: ",
+   "concat": true
+  },
+  {
+   "line": 463,
+   "text": " يوم",
+   "concat": true
+  },
+  {
+   "line": 464,
+   "text": " يوم",
+   "concat": true
+  },
+  {
+   "line": 465,
+   "text": "السجلات المقفولة اللي ليها وقت إغلاق: ",
+   "concat": true
+  },
+  {
+   "line": 466,
+   "text": "من وقت التسجيل لحد وقت الإغلاق",
+   "concat": false
+  },
+  {
+   "line": 469,
+   "text": "مفيش سجل مقفول بوقت إغلاق.",
+   "concat": false
+  },
+  {
+   "line": 476,
+   "text": "فاعلية CAPA",
+   "concat": false
+  },
+  {
+   "line": 487,
+   "text": " CAPA من غير فحص فاعلية متسجل، فمفيش نسبة.",
+   "concat": true
+  },
+  {
+   "line": 488,
+   "text": " نجحت و",
+   "concat": true
+  },
+  {
+   "line": 488,
+   "text": " فشلت · ",
+   "concat": true
+  },
+  {
+   "line": 489,
+   "text": " لسه من غير فحص، ودي مش داخلة في النسبة.",
+   "concat": true
+  },
+  {
+   "line": 490,
+   "text": "الـCAPA اللي اتعملها فحص فاعلية: ",
+   "concat": true
+  },
+  {
+   "line": 494,
+   "text": "مفيش فحص فاعلية متسجل، واللي مش متفحص مش نجاح.",
+   "concat": false
+  },
+  {
+   "line": 496,
+   "text": "نجحت",
+   "concat": false
+  },
+  {
+   "line": 497,
+   "text": "فشلت",
+   "concat": false
+  },
+  {
+   "line": 505,
+   "text": "ملاحظات متكررة",
+   "concat": false
+  },
+  {
+   "line": 533,
+   "text": "محتاج جولتين مقفولتين على الأقل عشان التكرار يبان.",
+   "concat": false
+  },
+  {
+   "line": 534,
+   "text": "بند اتسجلت عليه ملاحظة في أكتر من جولة، من ",
+   "concat": true
+  },
+  {
+   "line": 534,
+   "text": " بند اتسجل عليه.",
+   "concat": true
+  },
+  {
+   "line": 535,
+   "text": "الجولات المقفولة: ",
+   "concat": true
+  },
+  {
+   "line": 536,
+   "text": "كل الجولات المقفولة",
+   "concat": false
+  },
+  {
+   "line": 540,
+   "text": "التكرار محتاج ",
+   "concat": true
+  },
+  {
+   "line": 540,
+   "text": " جولات مقفولة على الأقل، والموجود ",
+   "concat": true
+  },
+  {
+   "line": 541,
+   "text": "مفيش بند اتكرر.",
+   "concat": false
+  },
+  {
+   "line": 561,
+   "text": "تغطية التفتيش",
+   "concat": false
+  },
+  {
+   "line": 579,
+   "text": "بند اتلمس مرة على الأقل في أي جولة مقفولة. البند اللي ماتعلمش مش بند سليم، هو بند ماتفحصش.",
+   "concat": false
+  },
+  {
+   "line": 580,
+   "text": "إجمالي بنود المحتوى: ",
+   "concat": true
+  },
+  {
+   "line": 581,
+   "text": "كل الجولات المقفولة",
+   "concat": false
+  },
+  {
+   "line": 584,
+   "text": "مفيش بند اتعلم في جولة مقفولة.",
+   "concat": false
+  },
+  {
+   "line": 591,
+   "text": "الالتزام جولة بجولة",
+   "concat": false
+  },
+  {
+   "line": 616,
+   "text": "الالتزام = سليم ÷ (سليم + ملاحظات)، والـN/A واللي ماتفحصش مش داخلين في المقام",
+   "concat": false
+  },
+  {
+   "line": 617,
+   "text": "كل جولة مقفولة، على تاريخ إغلاقها",
+   "concat": false
+  },
+  {
+   "line": 620,
+   "text": "مفيش جولة مقفولة فيها بند اتفحص، فمفيش نسبة.",
+   "concat": false
+  },
+  {
+   "line": 622,
+   "text": "مفيش نقاط.",
+   "concat": false
+  },
+  {
+   "line": 628,
+   "text": "آخر جولة (",
+   "concat": true
+  },
+  {
+   "line": 628,
+   "text": ") · النقطة دي محسوبة على ",
+   "concat": true
+  },
+  {
+   "line": 629,
+   "text": " بند اتفحص، والباقي مش داخل في المقام.",
+   "concat": true
+  },
+  {
+   "line": 631,
+   "text": "نقطة واحدة أو اتنين مش اتجاه. محتاج ",
+   "concat": true
+  },
+  {
+   "line": 632,
+   "text": " جولات على الأقل، والموجود ",
+   "concat": true
+  },
+  {
+   "line": 672,
+   "text": "الأعلى: ",
+   "concat": true
+  },
+  {
+   "line": 672,
+   "text": " بـ",
+   "concat": true
+  },
+  {
+   "line": 676,
+   "text": "مفيش فترة: مفيش سجلات",
+   "concat": false
+  },
+  {
+   "line": 686,
+   "text": "مفيش فترة: مفيش سجلات",
+   "concat": false
+  }
+ ],
+ "IssueActivity": [
+  {
+   "line": 48,
+   "text": "المشكلة دي مش موجودة في السجل.",
+   "concat": false
+  },
+  {
+   "line": 59,
+   "text": "مشكلة جديدة",
+   "concat": false
+  },
+  {
+   "line": 60,
+   "text": "‹ سجل الجودة",
+   "concat": false
+  },
+  {
+   "line": 88,
+   "text": "بتاخد رقم ثابت أول ما تحفظها، وتفضل في السجل",
+   "concat": false
+  },
+  {
+   "line": 89,
+   "text": "اتسجلت ",
+   "concat": true
+  },
+  {
+   "line": 112,
+   "text": "تغيير الحالة",
+   "concat": false
+  },
+  {
+   "line": 120,
+   "text": "تغيير الحالة مش معناه إن المشكلة اتحلت. كل حركة بتتسجل بوقتها ومن فين لفين.",
+   "concat": false
+  },
+  {
+   "line": 126,
+   "text": "السجل",
+   "concat": false
+  },
+  {
+   "line": 138,
+   "text": "اتفتحت · ",
+   "concat": true
+  },
+  {
+   "line": 155,
+   "text": "  (الحالية)",
+   "concat": false
+  },
+  {
+   "line": 158,
+   "text": "الحالة الجديدة",
+   "concat": false
+  },
+  {
+   "line": 165,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 172,
+   "text": "التفاصيل",
+   "concat": false
+  },
+  {
+   "line": 173,
+   "text": "العنوان",
+   "concat": false
+  },
+  {
+   "line": 174,
+   "text": "المنطقة",
+   "concat": false
+  },
+  {
+   "line": 174,
+   "text": "اختار المنطقة",
+   "concat": false
+  },
+  {
+   "line": 177,
+   "text": "الفئة",
+   "concat": false
+  },
+  {
+   "line": 177,
+   "text": "اختار الفئة",
+   "concat": false
+  },
+  {
+   "line": 182,
+   "text": "الخط",
+   "concat": false
+  },
+  {
+   "line": 183,
+   "text": "المعدة / الماكينة",
+   "concat": false
+  },
+  {
+   "line": 184,
+   "text": "المنتج",
+   "concat": false
+  },
+  {
+   "line": 185,
+   "text": "التشغيلة",
+   "concat": false
+  },
+  {
+   "line": 186,
+   "text": "الوصف",
+   "concat": false
+  },
+  {
+   "line": 188,
+   "text": "الإجراء الفوري",
+   "concat": false
+  },
+  {
+   "line": 189,
+   "text": "الحجز الفوري",
+   "concat": false
+  },
+  {
+   "line": 190,
+   "text": "التصحيح",
+   "concat": false
+  },
+  {
+   "line": 191,
+   "text": "تقييم الأثر",
+   "concat": false
+  },
+  {
+   "line": 193,
+   "text": "المسؤولية والمتابعة",
+   "concat": false
+  },
+  {
+   "line": 194,
+   "text": "اللي سجلها",
+   "concat": false
+  },
+  {
+   "line": 195,
+   "text": "المسؤول",
+   "concat": false
+  },
+  {
+   "line": 196,
+   "text": "تاريخ الاستحقاق",
+   "concat": false
+  },
+  {
+   "line": 196,
+   "text": "مفيش تاريخ",
+   "concat": false
+  },
+  {
+   "line": 200,
+   "text": "الفحص / الدليل",
+   "concat": false
+  },
+  {
+   "line": 201,
+   "text": "ملاحظات عن الإجراء التصحيحي",
+   "concat": false
+  },
+  {
+   "line": 218,
+   "text": "فتح CAPA من المشكلة دي",
+   "concat": false
+  },
+  {
+   "line": 219,
+   "text": " · افتحها",
+   "concat": true
+  },
+  {
+   "line": 240,
+   "text": "المشكلة دي مربوطة بالـCAPA دي، والربط بيتقرأ من سجل CAPA ",
+   "concat": false
+  },
+  {
+   "line": 241,
+   "text": "عشان الطرفين ميتفرقوش.",
+   "concat": true
+  },
+  {
+   "line": 301,
+   "text": "الخطورة",
+   "concat": false
+  },
+  {
+   "line": 334,
+   "text": "بدون منطقة",
+   "concat": false
+  },
+  {
+   "line": 336,
+   "text": "المنطقة",
+   "concat": false
+  },
+  {
+   "line": 341,
+   "text": "اختار المنطقة",
+   "concat": false
+  },
+  {
+   "line": 356,
+   "text": "الفئة",
+   "concat": false
+  },
+  {
+   "line": 377,
+   "text": "حفظ",
+   "concat": false
+  },
+  {
+   "line": 396,
+   "text": "اكتب عنوان المشكلة الأول.",
+   "concat": false
+  },
+  {
+   "line": 416,
+   "text": "اتسجلت · ",
+   "concat": true
+  },
+  {
+   "line": 419,
+   "text": "اتحفظت",
+   "concat": false
+  },
+  {
+   "line": 430,
+   "text": "أرشفة",
+   "concat": false
+  },
+  {
+   "line": 437,
+   "text": "أرشفة ",
+   "concat": true
+  },
+  {
+   "line": 437,
+   "text": "؟",
+   "concat": true
+  },
+  {
+   "line": 438,
+   "text": "المشكلة بتخرج من القائمة، وسجلها بيفضل في الملف. مفيش حاجة بتتمسح.",
+   "concat": false
+  },
+  {
+   "line": 439,
+   "text": "أرشفة",
+   "concat": false
+  },
+  {
+   "line": 445,
+   "text": "إلغاء",
+   "concat": false
+  }
+ ],
+ "Issues": [
+  {
+   "line": 34,
+   "text": "جديدة",
+   "concat": false
+  },
+  {
+   "line": 34,
+   "text": "تحت التقييم",
+   "concat": false
+  },
+  {
+   "line": 34,
+   "text": "محتواة",
+   "concat": false
+  },
+  {
+   "line": 34,
+   "text": "تحت التحقيق",
+   "concat": false
+  },
+  {
+   "line": 35,
+   "text": "محتاجة إجراء",
+   "concat": false
+  },
+  {
+   "line": 35,
+   "text": "مستنية تحقق",
+   "concat": false
+  },
+  {
+   "line": 35,
+   "text": "مقفولة",
+   "concat": false
+  },
+  {
+   "line": 35,
+   "text": "اتفتحت تاني",
+   "concat": false
+  },
+  {
+   "line": 41,
+   "text": "معدة / ماكينة",
+   "concat": false
+  },
+  {
+   "line": 42,
+   "text": "بارامتر عملية",
+   "concat": false
+  },
+  {
+   "line": 43,
+   "text": "تغليف",
+   "concat": false
+  },
+  {
+   "line": 44,
+   "text": "مستندات",
+   "concat": false
+  },
+  {
+   "line": 45,
+   "text": "تطهير الخط",
+   "concat": false
+  },
+  {
+   "line": 46,
+   "text": "مواد",
+   "concat": false
+  },
+  {
+   "line": 47,
+   "text": "أفراد / ممارسة GMP",
+   "concat": false
+  },
+  {
+   "line": 48,
+   "text": "فحص أثناء التشغيل",
+   "concat": false
+  },
+  {
+   "line": 49,
+   "text": "سلامة البيانات",
+   "concat": false
+  },
+  {
+   "line": 50,
+   "text": "تنظيف",
+   "concat": false
+  },
+  {
+   "line": 51,
+   "text": "بيئة",
+   "concat": false
+  },
+  {
+   "line": 52,
+   "text": "أخرى",
+   "concat": false
+  }
+ ],
+ "MainActivity": [
+  {
+   "line": 75,
+   "text": "تفتيش جودة",
+   "concat": false
+  },
+  {
+   "line": 75,
+   "text": "جولة",
+   "concat": false
+  },
+  {
+   "line": 75,
+   "text": "بحمّل المحتوى…",
+   "concat": false
+  },
+  {
+   "line": 102,
+   "text": "‹ مركز القيادة",
+   "concat": false
+  },
+  {
+   "line": 110,
+   "text": "قفل الجلسة",
+   "concat": false
+  },
+  {
+   "line": 125,
+   "text": "جولة",
+   "concat": false
+  },
+  {
+   "line": 144,
+   "text": "الجلسة بدأت ",
+   "concat": true
+  },
+  {
+   "line": 149,
+   "text": "٪",
+   "concat": true
+  },
+  {
+   "line": 153,
+   "text": "خلص ",
+   "concat": true
+  },
+  {
+   "line": 153,
+   "text": " من ",
+   "concat": true
+  },
+  {
+   "line": 180,
+   "text": "كمّل · ",
+   "concat": true
+  },
+  {
+   "line": 181,
+   "text": "ابدأ · ",
+   "concat": true
+  },
+  {
+   "line": 222,
+   "text": "بقت أسوأ من الجولة اللي فاتت",
+   "concat": false
+  },
+  {
+   "line": 245,
+   "text": "ابحث في ",
+   "concat": true
+  },
+  {
+   "line": 245,
+   "text": " بند…",
+   "concat": true
+  },
+  {
+   "line": 258,
+   "text": "الجلسات المقفولة · ",
+   "concat": true
+  },
+  {
+   "line": 275,
+   "text": "المقارنة مع اللي فاتت",
+   "concat": false
+  },
+  {
+   "line": 288,
+   "text": "اللي بيتكرر",
+   "concat": false
+  },
+  {
+   "line": 305,
+   "text": "التحليلات",
+   "concat": false
+  },
+  {
+   "line": 322,
+   "text": "المسودات",
+   "concat": false
+  },
+  {
+   "line": 327,
+   "text": "المسودات · ",
+   "concat": true
+  },
+  {
+   "line": 327,
+   "text": "المسودات",
+   "concat": true
+  },
+  {
+   "line": 339,
+   "text": "نسخة احتياطية",
+   "concat": false
+  },
+  {
+   "line": 352,
+   "text": "العرض والخط",
+   "concat": true
+  },
+  {
+   "line": 352,
+   "text": " · ليلي",
+   "concat": true
+  },
+  {
+   "line": 373,
+   "text": "محرر المحتوى وملف الموقع · ",
+   "concat": true
+  },
+  {
+   "line": 374,
+   "text": "محرر المحتوى وملف الموقع",
+   "concat": false
+  },
+  {
+   "line": 391,
+   "text": "في ",
+   "concat": true
+  },
+  {
+   "line": 392,
+   "text": " حاجة مش مقروءة · اعرضها واستعيد من نسخة",
+   "concat": true
+  },
+  {
+   "line": 413,
+   "text": "دوّر على منطقة بالاسم أو الكود",
+   "concat": false
+  },
+  {
+   "line": 462,
+   "text": "ملخص الجلسة",
+   "concat": false
+  },
+  {
+   "line": 472,
+   "text": "إجمالي",
+   "concat": false
+  },
+  {
+   "line": 472,
+   "text": "خلص",
+   "concat": false
+  },
+  {
+   "line": 472,
+   "text": "باقي",
+   "concat": false
+  },
+  {
+   "line": 472,
+   "text": "غير منطبق",
+   "concat": false
+  },
+  {
+   "line": 481,
+   "text": "تنقل سريع",
+   "concat": false
+  },
+  {
+   "line": 492,
+   "text": "سجل اليوم",
+   "concat": false
+  },
+  {
+   "line": 505,
+   "text": "الجلسة",
+   "concat": false
+  },
+  {
+   "line": 571,
+   "text": "مفيش منطقة بالاسم ده",
+   "concat": false
+  },
+  {
+   "line": 572,
+   "text": "جرّب كود المنطقة، أو امسح البحث ترجع كل المناطق.",
+   "concat": false
+  },
+  {
+   "line": 585,
+   "text": "أقل إنجاز",
+   "concat": false
+  },
+  {
+   "line": 586,
+   "text": "أكتر findings",
+   "concat": false
+  },
+  {
+   "line": 587,
+   "text": "أساسي الأول",
+   "concat": false
+  },
+  {
+   "line": 588,
+   "text": "الترتيب",
+   "concat": false
+  },
+  {
+   "line": 602,
+   "text": "فيه ",
+   "concat": false
+  },
+  {
+   "line": 602,
+   "text": " مسودة لسه مفتوحة، والجولة مش هتقفل قبل ما تتقفل:",
+   "concat": false
+  },
+  {
+   "line": 608,
+   "text": "و",
+   "concat": false
+  },
+  {
+   "line": 608,
+   "text": " غيرهم\\n",
+   "concat": false
+  },
+  {
+   "line": 609,
+   "text": "\\nافتح المسودة، احفظ النص كـfinding أو امسحه، وبعدين اقفل.",
+   "concat": false
+  },
+  {
+   "line": 612,
+   "text": "لسه فيه مسودات مفتوحة",
+   "concat": false
+  },
+  {
+   "line": 614,
+   "text": "افتح أول مسودة",
+   "concat": false
+  },
+  {
+   "line": 622,
+   "text": "ارجع وأكمل",
+   "concat": false
+  },
+  {
+   "line": 628,
+   "text": "بند حرج لسه مفتوح (",
+   "concat": false
+  },
+  {
+   "line": 633,
+   "text": "و",
+   "concat": false
+  },
+  {
+   "line": 633,
+   "text": " غيرهم\\n",
+   "concat": false
+  },
+  {
+   "line": 637,
+   "text": "بند أساسي لسه مفتوح: ",
+   "concat": false
+  },
+  {
+   "line": 641,
+   "text": "و",
+   "concat": false
+  },
+  {
+   "line": 641,
+   "text": " غيرهم\\n",
+   "concat": false
+  },
+  {
+   "line": 645,
+   "text": "مناطق دخلتها ومقفلتهاش: ",
+   "concat": false
+  },
+  {
+   "line": 649,
+   "text": "و",
+   "concat": false
+  },
+  {
+   "line": 649,
+   "text": " غيرهم\\n",
+   "concat": false
+  },
+  {
+   "line": 653,
+   "text": "مناطق نسبة «غير منطبق» فيها فوق الحد (",
+   "concat": false
+  },
+  {
+   "line": 653,
+   "text": "٪): ",
+   "concat": false
+  },
+  {
+   "line": 658,
+   "text": "و",
+   "concat": false
+  },
+  {
+   "line": 658,
+   "text": " غيرهم\\n",
+   "concat": false
+  },
+  {
+   "line": 665,
+   "text": "تقفل الجلسة؟",
+   "concat": false
+  },
+  {
+   "line": 665,
+   "text": "قبل ما تقفل: فيه حاجات لسه مفتوحة",
+   "concat": false
+  },
+  {
+   "line": 667,
+   "text": "هنحفظ الجلسة دي في الجلسات المقفولة بكل علاماتها والـfindings، ونبدأ جلسة جديدة. القديمة تفتحها في أي وقت من غير ما تتغير.",
+   "concat": false
+  },
+  {
+   "line": 669,
+   "text": "احفظ واقفل",
+   "concat": false
+  },
+  {
+   "line": 669,
+   "text": "اقفل على أي حال",
+   "concat": false
+  },
+  {
+   "line": 676,
+   "text": "تراجع",
+   "concat": false
+  },
+  {
+   "line": 676,
+   "text": "ارجع وأكمل",
+   "concat": false
+  },
+  {
+   "line": 715,
+   "text": " من ",
+   "concat": false
+  },
+  {
+   "line": 750,
+   "text": "أساسي ",
+   "concat": true
+  },
+  {
+   "line": 767,
+   "text": "٠ findings",
+   "concat": true
+  }
+ ],
+ "Migrate": [
+  {
+   "line": 92,
+   "text": "النسخة في الملف: ",
+   "concat": true
+  },
+  {
+   "line": 92,
+   "text": " · النسخة في التطبيق: ",
+   "concat": true
+  }
+ ],
+ "Model": [
+  {
+   "line": 190,
+   "text": "تغيير منتج",
+   "concat": false
+  },
+  {
+   "line": 190,
+   "text": "صيانة",
+   "concat": false
+  },
+  {
+   "line": 190,
+   "text": "انحراف",
+   "concat": false
+  },
+  {
+   "line": 190,
+   "text": "أول تشغيلة",
+   "concat": false
+  },
+  {
+   "line": 190,
+   "text": "معدة نادرة",
+   "concat": false
+  },
+  {
+   "line": 328,
+   "text": "بنود تانية",
+   "concat": false
+  },
+  {
+   "line": 339,
+   "text": "معدات",
+   "concat": false
+  },
+  {
+   "line": 339,
+   "text": "تنظيف",
+   "concat": false
+  },
+  {
+   "line": 339,
+   "text": "توثيق",
+   "concat": false
+  },
+  {
+   "line": 339,
+   "text": "خامات",
+   "concat": false
+  },
+  {
+   "line": 339,
+   "text": "تحكم في العمليات",
+   "concat": false
+  },
+  {
+   "line": 339,
+   "text": "ملصقات",
+   "concat": false
+  },
+  {
+   "line": 339,
+   "text": "سلامة",
+   "concat": false
+  },
+  {
+   "line": 339,
+   "text": "أفراد",
+   "concat": false
+  },
+  {
+   "line": 340,
+   "text": "معايرة",
+   "concat": false
+  },
+  {
+   "line": 340,
+   "text": "مكافحة الحشرات",
+   "concat": false
+  },
+  {
+   "line": 340,
+   "text": "ملابس الوقاية",
+   "concat": false
+  },
+  {
+   "line": 340,
+   "text": "مرافق",
+   "concat": false
+  },
+  {
+   "line": 340,
+   "text": "مخلفات",
+   "concat": false
+  },
+  {
+   "line": 340,
+   "text": "سلامة البيانات",
+   "concat": false
+  },
+  {
+   "line": 340,
+   "text": "أسطح",
+   "concat": false
+  },
+  {
+   "line": 340,
+   "text": "تخزين",
+   "concat": false
+  },
+  {
+   "line": 341,
+   "text": "مياه",
+   "concat": false
+  },
+  {
+   "line": 341,
+   "text": "سحب عينات",
+   "concat": false
+  },
+  {
+   "line": 341,
+   "text": "سجلات",
+   "concat": false
+  },
+  {
+   "line": 341,
+   "text": "نظافة عامة",
+   "concat": false
+  },
+  {
+   "line": 341,
+   "text": "تكييف وتهوية",
+   "concat": false
+  },
+  {
+   "line": 341,
+   "text": "متابعة",
+   "concat": false
+  },
+  {
+   "line": 341,
+   "text": "تتبع",
+   "concat": false
+  },
+  {
+   "line": 341,
+   "text": "تدريب",
+   "concat": false
+  },
+  {
+   "line": 342,
+   "text": "أمن",
+   "concat": false
+  },
+  {
+   "line": 342,
+   "text": "دخول",
+   "concat": false
+  },
+  {
+   "line": 342,
+   "text": "فصل",
+   "concat": false
+  },
+  {
+   "line": 342,
+   "text": "إجراءات",
+   "concat": false
+  },
+  {
+   "line": 342,
+   "text": "تفريغ الخط",
+   "concat": false
+  },
+  {
+   "line": 342,
+   "text": "صيانة",
+   "concat": false
+  },
+  {
+   "line": 342,
+   "text": "زجاج",
+   "concat": false
+  },
+  {
+   "line": 342,
+   "text": "إضاءة",
+   "concat": false
+  },
+  {
+   "line": 343,
+   "text": "حريق",
+   "concat": false
+  },
+  {
+   "line": 343,
+   "text": "معدات وقاية",
+   "concat": false
+  },
+  {
+   "line": 343,
+   "text": "وزن",
+   "concat": false
+  },
+  {
+   "line": 343,
+   "text": "فلاتر",
+   "concat": false
+  },
+  {
+   "line": 343,
+   "text": "أبواب",
+   "concat": false
+  },
+  {
+   "line": 343,
+   "text": "صرف",
+   "concat": false
+  },
+  {
+   "line": 343,
+   "text": "حوائط",
+   "concat": false
+  },
+  {
+   "line": 343,
+   "text": "أسقف",
+   "concat": false
+  },
+  {
+   "line": 343,
+   "text": "أرضيات",
+   "concat": false
+  },
+  {
+   "line": 343,
+   "text": "توزيع جيد",
+   "concat": false
+  },
+  {
+   "line": 648,
+   "text": "المنطقة,كود البند,البند,الدرجة,الملاحظة,الوقت\\n",
+   "concat": false
+  },
+  {
+   "line": 652,
+   "text": "مش منطبق",
+   "concat": false
+  },
+  {
+   "line": 652,
+   "text": "سليم",
+   "concat": false
+  }
+ ],
+ "Overlay": [
+  {
+   "line": 53,
+   "text": "مراجعة ",
+   "concat": false
+  },
+  {
+   "line": 54,
+   "text": "آخر مراجعة ",
+   "concat": false
+  },
+  {
+   "line": 55,
+   "text": "اعتماد ",
+   "concat": false
+  },
+  {
+   "line": 145,
+   "text": "مفيش تغيير",
+   "concat": false
+  },
+  {
+   "line": 147,
+   "text": "نص البند مينفعش يفضل فاضي",
+   "concat": false
+  },
+  {
+   "line": 150,
+   "text": "شرط «لو سليم» مينفعش يفضل فاضي",
+   "concat": false
+  },
+  {
+   "line": 156,
+   "text": "الدرجة لازم تكون واحدة من: حرج، رئيسي، بسيط، ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 163,
+   "text": "شرط مش معروف: ",
+   "concat": true
+  },
+  {
+   "line": 168,
+   "text": "لازم تكتب سبب إن البند مش منطبق على الموقع",
+   "concat": false
+  },
+  {
+   "line": 172,
+   "text": "لو كتبت رقم الـSOP لازم تكتب رقم المراجعة",
+   "concat": false
+  },
+  {
+   "line": 182,
+   "text": "مفيش تغيير",
+   "concat": false
+  },
+  {
+   "line": 209,
+   "text": "التغيير مش اتسجل",
+   "concat": false
+  },
+  {
+   "line": 271,
+   "text": "النسخة دي مش موجودة",
+   "concat": false
+  },
+  {
+   "line": 274,
+   "text": "النسخة دي فاضية",
+   "concat": false
+  },
+  {
+   "line": 352,
+   "text": "الملف مش مقروء",
+   "concat": false
+  },
+  {
+   "line": 356,
+   "text": "الملف ده مش ملف موقع",
+   "concat": false
+  },
+  {
+   "line": 361,
+   "text": "الملف مش فيه بنود",
+   "concat": false
+  }
+ ],
+ "PdfReport": [
+  {
+   "line": 233,
+   "text": "التقرير مش اتكتب صح، جرّب تاني",
+   "concat": false
+  },
+  {
+   "line": 251,
+   "text": "التقرير",
+   "concat": false
+  },
+  {
+   "line": 253,
+   "text": "مفيش تطبيق يقدر يشارك الملف",
+   "concat": false
+  },
+  {
+   "line": 303,
+   "text": "حرج",
+   "concat": false
+  },
+  {
+   "line": 303,
+   "text": "رئيسي",
+   "concat": false
+  },
+  {
+   "line": 303,
+   "text": "بسيط",
+   "concat": false
+  },
+  {
+   "line": 303,
+   "text": "ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 400,
+   "text": "التقرير مش اتكتب صح، جرّب تاني",
+   "concat": false
+  },
+  {
+   "line": 418,
+   "text": "تقرير الجلسة",
+   "concat": false
+  },
+  {
+   "line": 420,
+   "text": "مفيش تطبيق يقدر يشارك الملف",
+   "concat": false
+  }
+ ],
+ "QualityLogActivity": [
+  {
+   "line": 46,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 46,
+   "text": "سجل الجودة",
+   "concat": false
+  },
+  {
+   "line": 98,
+   "text": " مفتوحة · ",
+   "concat": true
+  },
+  {
+   "line": 98,
+   "text": " مقفولة",
+   "concat": true
+  },
+  {
+   "line": 99,
+   "text": " متأخرة",
+   "concat": true
+  },
+  {
+   "line": 100,
+   "text": " · مفيش تواريخ استحقاق",
+   "concat": true
+  },
+  {
+   "line": 101,
+   "text": " مؤرشفة",
+   "concat": true
+  },
+  {
+   "line": 115,
+   "text": "مفتوحة",
+   "concat": false
+  },
+  {
+   "line": 115,
+   "text": "مقفولة",
+   "concat": false
+  },
+  {
+   "line": 115,
+   "text": "الكل",
+   "concat": false
+  },
+  {
+   "line": 115,
+   "text": "مؤرشفة",
+   "concat": false
+  },
+  {
+   "line": 141,
+   "text": "تسجيل مشكلة",
+   "concat": false
+  },
+  {
+   "line": 152,
+   "text": "الفئات",
+   "concat": false
+  },
+  {
+   "line": 181,
+   "text": "مفيش مشاكل مفتوحة",
+   "concat": false
+  },
+  {
+   "line": 182,
+   "text": "أي مشكلة تسجلها من هنا بتاخد رقم ثابت وتفضل في السجل بحالتها وتاريخها.",
+   "concat": false
+  },
+  {
+   "line": 184,
+   "text": "مفيش حاجة في الجزء ده.",
+   "concat": false
+  },
+  {
+   "line": 235,
+   "text": "متأخرة",
+   "concat": false
+  },
+  {
+   "line": 245,
+   "text": "(بلا عنوان)",
+   "concat": false
+  },
+  {
+   "line": 259,
+   "text": " حركة في السجل",
+   "concat": true
+  },
+  {
+   "line": 260,
+   "text": " · الاستحقاق ",
+   "concat": true
+  },
+  {
+   "line": 272,
+   "text": "خط ",
+   "concat": true
+  }
+ ],
+ "Ratings": [
+  {
+   "line": 39,
+   "text": "جيد",
+   "concat": false
+  },
+  {
+   "line": 40,
+   "text": "مقبول",
+   "concat": false
+  },
+  {
+   "line": 41,
+   "text": "ضعيف",
+   "concat": false
+  },
+  {
+   "line": 42,
+   "text": "مش متقيّم",
+   "concat": false
+  },
+  {
+   "line": 72,
+   "text": "الالتزام ",
+   "concat": true
+  },
+  {
+   "line": 72,
+   "text": "٪ والتغطية ",
+   "concat": true
+  },
+  {
+   "line": 72,
+   "text": "٪، فوق خط ",
+   "concat": true
+  },
+  {
+   "line": 73,
+   "text": "٪ / ",
+   "concat": true
+  },
+  {
+   "line": 73,
+   "text": "٪.",
+   "concat": true
+  },
+  {
+   "line": 77,
+   "text": "الالتزام ",
+   "concat": true
+  },
+  {
+   "line": 77,
+   "text": "٪ بس اتفحص ",
+   "concat": true
+  },
+  {
+   "line": 78,
+   "text": "٪ من البنود، فمش ينفع يتسمى جيد.",
+   "concat": true
+  },
+  {
+   "line": 80,
+   "text": "الالتزام ",
+   "concat": true
+  },
+  {
+   "line": 80,
+   "text": "٪، تحت خط ",
+   "concat": true
+  },
+  {
+   "line": 80,
+   "text": "٪.",
+   "concat": true
+  },
+  {
+   "line": 83,
+   "text": "الالتزام ",
+   "concat": true
+  },
+  {
+   "line": 83,
+   "text": "٪، تحت خط ",
+   "concat": true
+  },
+  {
+   "line": 83,
+   "text": "٪.",
+   "concat": true
+  },
+  {
+   "line": 85,
+   "text": "ما اتفحصش أي بند، فمفيش تقييم.",
+   "concat": false
+  },
+  {
+   "line": 99,
+   "text": "الجولة دي ما اتفحصش فيها أي بند، فمفيش التزام يتحسب ومفيش تقييم.",
+   "concat": false
+  },
+  {
+   "line": 101,
+   "text": " اتسجل ",
+   "concat": false
+  },
+  {
+   "line": 101,
+   "text": " بند «مش منطبق» بسبب مكتوب.",
+   "concat": false
+  },
+  {
+   "line": 103,
+   "text": " اتغطى ",
+   "concat": false
+  },
+  {
+   "line": 103,
+   "text": " من ",
+   "concat": false
+  },
+  {
+   "line": 103,
+   "text": " منطقة.",
+   "concat": false
+  },
+  {
+   "line": 106,
+   "text": "اتغطى ",
+   "concat": false
+  },
+  {
+   "line": 106,
+   "text": " من ",
+   "concat": false
+  },
+  {
+   "line": 106,
+   "text": " منطقة، ",
+   "concat": false
+  },
+  {
+   "line": 107,
+   "text": "واتفحص ",
+   "concat": false
+  },
+  {
+   "line": 107,
+   "text": " بند من ",
+   "concat": false
+  },
+  {
+   "line": 109,
+   "text": "الالتزام ",
+   "concat": false
+  },
+  {
+   "line": 110,
+   "text": " من اللي اتفحص، والتغطية ",
+   "concat": false
+  },
+  {
+   "line": 112,
+   "text": "مفيش ملاحظات مسجلة في الجولة دي. ",
+   "concat": false
+  },
+  {
+   "line": 114,
+   "text": "فيه ",
+   "concat": false
+  },
+  {
+   "line": 114,
+   "text": " ملاحظة، منها ",
+   "concat": false
+  },
+  {
+   "line": 115,
+   "text": " حرجة. ",
+   "concat": false
+  },
+  {
+   "line": 139,
+   "text": "أضعف المناطق: ",
+   "concat": false
+  },
+  {
+   "line": 142,
+   "text": " و",
+   "concat": false
+  },
+  {
+   "line": 142,
+   "text": "، ",
+   "concat": false
+  },
+  {
+   "line": 143,
+   "text": " (التزام ",
+   "concat": false
+  },
+  {
+   "line": 144,
+   "text": " على تغطية ",
+   "concat": false
+  }
+ ],
+ "Recovery": [
+  {
+   "line": 54,
+   "text": "مجلد المحتوى نفسه مش مقروء",
+   "concat": false
+  },
+  {
+   "line": 64,
+   "text": "الملف مش مقروء",
+   "concat": false
+  },
+  {
+   "line": 64,
+   "text": "الملف مقطوع أو مش نسخة جولة",
+   "concat": false
+  },
+  {
+   "line": 74,
+   "text": "مجلد النسخ مش مقروء",
+   "concat": false
+  },
+  {
+   "line": 83,
+   "text": "الجلسة المقفولة مش مقروءة",
+   "concat": false
+  },
+  {
+   "line": 93,
+   "text": "الجلسات المقفولة مش مقروءة",
+   "concat": false
+  },
+  {
+   "line": 101,
+   "text": "منطقة في المحتوى",
+   "concat": false
+  },
+  {
+   "line": 102,
+   "text": "نسخة احتياطية",
+   "concat": false
+  },
+  {
+   "line": 103,
+   "text": "جلسة مقفولة",
+   "concat": false
+  },
+  {
+   "line": 104,
+   "text": "ملف",
+   "concat": false
+  }
+ ],
+ "RecoveryActivity": [
+  {
+   "line": 43,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 43,
+   "text": "استعادة البيانات",
+   "concat": false
+  },
+  {
+   "line": 44,
+   "text": "اللي مش مقروء، واللي سليم، والنسخ اللي ترجع منها",
+   "concat": false
+  },
+  {
+   "line": 88,
+   "text": "كله مقروء. ",
+   "concat": true
+  },
+  {
+   "line": 88,
+   "text": " منطقة و",
+   "concat": true
+  },
+  {
+   "line": 89,
+   "text": " جلسة مقفولة، ومفيش حاجة محتاجة استعادة.",
+   "concat": true
+  },
+  {
+   "line": 91,
+   "text": " حاجة مش مقروءة. الباقي سليم: ",
+   "concat": true
+  },
+  {
+   "line": 92,
+   "text": " منطقة و",
+   "concat": true
+  },
+  {
+   "line": 92,
+   "text": " جلسة مقفولة. ",
+   "concat": true
+  },
+  {
+   "line": 93,
+   "text": "مفيش حاجة اتمسحت.",
+   "concat": true
+  },
+  {
+   "line": 113,
+   "text": "النسخ التلقائية اللي ترجع منها",
+   "concat": false
+  },
+  {
+   "line": 119,
+   "text": "مفيش نسخة تلقائية مقروءة على الجهاز.",
+   "concat": false
+  },
+  {
+   "line": 127,
+   "text": "آخر نسخة تلقائية",
+   "concat": false
+  },
+  {
+   "line": 132,
+   "text": "استعيد من النسخة دي",
+   "concat": false
+  },
+  {
+   "line": 153,
+   "text": "النسخة دي نفسها مش مقروءة",
+   "concat": false
+  },
+  {
+   "line": 159,
+   "text": "مش هستعيد من النسخة دي",
+   "concat": false
+  },
+  {
+   "line": 160,
+   "text": "الملف مرفوض: ",
+   "concat": true
+  },
+  {
+   "line": 160,
+   "text": "\\nواللي على الجهاز زي ما هو.",
+   "concat": true
+  },
+  {
+   "line": 161,
+   "text": "تمام",
+   "concat": false
+  },
+  {
+   "line": 166,
+   "text": "استعادة ",
+   "concat": true
+  },
+  {
+   "line": 166,
+   "text": "؟",
+   "concat": true
+  },
+  {
+   "line": 168,
+   "text": "استعيد",
+   "concat": false
+  },
+  {
+   "line": 174,
+   "text": "اتعملت الاستعادة",
+   "concat": false
+  },
+  {
+   "line": 178,
+   "text": "مش اتغير حاجة",
+   "concat": false
+  },
+  {
+   "line": 179,
+   "text": "تمام",
+   "concat": false
+  },
+  {
+   "line": 183,
+   "text": "إلغاء",
+   "concat": false
+  }
+ ],
+ "RecurrenceActivity": [
+  {
+   "line": 33,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 33,
+   "text": "اللي بيتكرر",
+   "concat": false
+  },
+  {
+   "line": 34,
+   "text": "مفيش بند اتكرر",
+   "concat": true
+  },
+  {
+   "line": 34,
+   "text": " بند اتكرر في أكتر من جولة",
+   "concat": true
+  },
+  {
+   "line": 57,
+   "text": "مفيش بند اتسجل عليه finding في أكتر من جولة. لو حاجة رجعت تاني، هتلاقيها هنا.",
+   "concat": false
+  },
+  {
+   "line": 68,
+   "text": "أكتر منطقة بتتكرر فيها المشاكل",
+   "concat": false
+  },
+  {
+   "line": 70,
+   "text": " مرة تكرار",
+   "concat": true
+  },
+  {
+   "line": 105,
+   "text": " مرات",
+   "concat": true
+  }
+ ],
+ "Report": [
+  {
+   "line": 104,
+   "text": "جولة",
+   "concat": false
+  },
+  {
+   "line": 105,
+   "text": "تقرير جولة تفتيش",
+   "concat": false
+  },
+  {
+   "line": 106,
+   "text": "بدأت ",
+   "concat": false
+  },
+  {
+   "line": 107,
+   "text": " · قفلت ",
+   "concat": false
+  },
+  {
+   "line": 108,
+   "text": " بند",
+   "concat": false
+  },
+  {
+   "line": 110,
+   "text": " منطقة",
+   "concat": false
+  },
+  {
+   "line": 111,
+   "text": " مقفولة",
+   "concat": false
+  },
+  {
+   "line": 112,
+   "text": "حرج",
+   "concat": false
+  },
+  {
+   "line": 113,
+   "text": "رئيسي",
+   "concat": false
+  },
+  {
+   "line": 114,
+   "text": "بسيط",
+   "concat": false
+  },
+  {
+   "line": 115,
+   "text": "ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 116,
+   "text": "الملخص التنفيذي",
+   "concat": false
+  },
+  {
+   "line": 117,
+   "text": "سليم",
+   "concat": false
+  },
+  {
+   "line": 118,
+   "text": "ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 119,
+   "text": "غير منطبق",
+   "concat": false
+  },
+  {
+   "line": 120,
+   "text": "متبقي",
+   "concat": false
+  },
+  {
+   "line": 121,
+   "text": "الالتزام",
+   "concat": false
+  },
+  {
+   "line": 122,
+   "text": "بند اتفحص",
+   "concat": false
+  },
+  {
+   "line": 123,
+   "text": "اتفحص {a} من {b} بند",
+   "concat": false
+  },
+  {
+   "line": 124,
+   "text": "مفيش ملاحظات حرجة في الجلسة دي.",
+   "concat": false
+  },
+  {
+   "line": 125,
+   "text": "أهم الحرجة",
+   "concat": false
+  },
+  {
+   "line": 126,
+   "text": "المناطق اللي اتغطت",
+   "concat": false
+  },
+  {
+   "line": 127,
+   "text": "مفيش منطقة اتغطت.",
+   "concat": false
+  },
+  {
+   "line": 128,
+   "text": "كل سطر: سليم · ملاحظة · غير منطبق · متبقي، والمجموع هو بنود المنطقة.",
+   "concat": false
+  },
+  {
+   "line": 129,
+   "text": "مش منطبق (N/A)",
+   "concat": false
+  },
+  {
+   "line": 130,
+   "text": "{a} بند مش منطبق في الجلسة دي، ومعاه السبب.",
+   "concat": false
+  },
+  {
+   "line": 131,
+   "text": "مش منطبق · ",
+   "concat": false
+  },
+  {
+   "line": 132,
+   "text": "السبب: ",
+   "concat": false
+  },
+  {
+   "line": 133,
+   "text": "الملاحظات (findings)",
+   "concat": false
+  },
+  {
+   "line": 134,
+   "text": "مفيش findings في الجلسة دي.",
+   "concat": false
+  },
+  {
+   "line": 135,
+   "text": "ملاحظة: ",
+   "concat": false
+  },
+  {
+   "line": 136,
+   "text": "التغطية",
+   "concat": false
+  },
+  {
+   "line": 137,
+   "text": "٪",
+   "concat": false
+  },
+  {
+   "line": 138,
+   "text": "٫",
+   "concat": false
+  },
+  {
+   "line": 139,
+   "text": "تقرير جولة تفتيش",
+   "concat": false
+  },
+  {
+   "line": 140,
+   "text": "الموقع: ",
+   "concat": false
+  },
+  {
+   "line": 141,
+   "text": "تاريخ التقرير: ",
+   "concat": false
+  },
+  {
+   "line": 142,
+   "text": "المفتش: ",
+   "concat": false
+  },
+  {
+   "line": 143,
+   "text": "مناطق اتغطت: ",
+   "concat": false
+  },
+  {
+   "line": 144,
+   "text": "التوقيعات",
+   "concat": false
+  },
+  {
+   "line": 145,
+   "text": "المفتش",
+   "concat": false
+  },
+  {
+   "line": 146,
+   "text": "المراجع",
+   "concat": false
+  },
+  {
+   "line": 147,
+   "text": "مدير الجودة",
+   "concat": false
+  },
+  {
+   "line": 148,
+   "text": "التوقيع: ............................   التاريخ: ................",
+   "concat": false
+  },
+  {
+   "line": 149,
+   "text": "حالة الملاحظات السابقة",
+   "concat": false
+  },
+  {
+   "line": 150,
+   "text": "مفيش findings في الجلسة دي، فمفيش حاجة تتقارن بجلسة سابقة.",
+   "concat": false
+  },
+  {
+   "line": 151,
+   "text": "جديد",
+   "concat": false
+  },
+  {
+   "line": 152,
+   "text": "متكرر",
+   "concat": false
+  },
+  {
+   "line": 153,
+   "text": "من جلسة ",
+   "concat": false
+  },
+  {
+   "line": 154,
+   "text": "كان ",
+   "concat": false
+  },
+  {
+   "line": 155,
+   "text": "ملاحظة: {a} بند على الصفحات دي مالوش ترجمة إنجليزي، فاتطبع بالعربي زي ما هو.",
+   "concat": false
+  },
+  {
+   "line": 156,
+   "text": "التقييم العام",
+   "concat": false
+  },
+  {
+   "line": 157,
+   "text": "تقييم المناطق اللي اتفتحت",
+   "concat": false
+  },
+  {
+   "line": 158,
+   "text": "توزيع الملاحظات",
+   "concat": false
+  },
+  {
+   "line": 159,
+   "text": "صور من الملاحظات",
+   "concat": false
+  },
+  {
+   "line": 160,
+   "text": "قبل",
+   "concat": false
+  },
+  {
+   "line": 161,
+   "text": "بعد",
+   "concat": false
+  },
+  {
+   "line": 162,
+   "text": "المنطقة · البند · السبب · مين قرر · الوقت",
+   "concat": false
+  },
+  {
+   "line": 163,
+   "text": "قرر: ",
+   "concat": false
+  },
+  {
+   "line": 164,
+   "text": "خطة العمل على أهم الحرجة",
+   "concat": false
+  },
+  {
+   "line": 165,
+   "text": "الإجراء: ................   المسؤول: ................   الموعد: ................",
+   "concat": false
+  },
+  {
+   "line": 166,
+   "text": "توصيات المفتش",
+   "concat": false
+  },
+  {
+   "line": 167,
+   "text": "مساحة للتوصيات قبل الطباعة.",
+   "concat": false
+  },
+  {
+   "line": 168,
+   "text": "بنود",
+   "concat": false
+  },
+  {
+   "line": 169,
+   "text": "اتفحص",
+   "concat": false
+  },
+  {
+   "line": 170,
+   "text": "الالتزام",
+   "concat": false
+  },
+  {
+   "line": 171,
+   "text": "التغطية",
+   "concat": false
+  },
+  {
+   "line": 172,
+   "text": "التقييم",
+   "concat": false
+  },
+  {
+   "line": 173,
+   "text": "المحتوى الإنجليزي المتاح وقت التقرير: {a} من {b} بند",
+   "concat": false
+  },
+  {
+   "line": 174,
+   "text": "الالتزام = السليم ÷ (السليم + الملاحظات). البنود اللي مش منطبق مش داخلة في النسبة، ",
+   "concat": false
+  },
+  {
+   "line": 175,
+   "text": "واللي لسه ما اتفحصش مش داخلة فيها كمان — التغطية لوحدها في سطر تحتها.",
+   "concat": true
+  },
+  {
+   "line": 550,
+   "text": " من ",
+   "concat": true
+  },
+  {
+   "line": 650,
+   "text": " (من ",
+   "concat": true
+  },
+  {
+   "line": 656,
+   "text": " من ",
+   "concat": true
+  },
+  {
+   "line": 709,
+   "text": " من ",
+   "concat": true
+  }
+ ],
+ "ReportsActivity": [
+  {
+   "line": 39,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 39,
+   "text": "التقارير",
+   "concat": false
+  },
+  {
+   "line": 40,
+   "text": "تقريرين: ملخص الجودة من كل السجلات، وتقرير التفتيش من جولة مقفولة",
+   "concat": false
+  },
+  {
+   "line": 61,
+   "text": "ملخص الجودة",
+   "concat": false
+  },
+  {
+   "line": 66,
+   "text": "تقرير التفتيش",
+   "concat": false
+  },
+  {
+   "line": 103,
+   "text": "النطاق: ",
+   "concat": true
+  },
+  {
+   "line": 105,
+   "text": "التاريخ: ",
+   "concat": true
+  },
+  {
+   "line": 129,
+   "text": "مش نتيجة مقاسة",
+   "concat": false
+  },
+  {
+   "line": 142,
+   "text": "المقام: ",
+   "concat": true
+  },
+  {
+   "line": 148,
+   "text": "الفترة: ",
+   "concat": true
+  },
+  {
+   "line": 161,
+   "text": "مشاركة PDF",
+   "concat": false
+  },
+  {
+   "line": 169,
+   "text": "ملخص الجودة ",
+   "concat": true
+  },
+  {
+   "line": 174,
+   "text": "مشاركة نص",
+   "concat": false
+  },
+  {
+   "line": 182,
+   "text": "ملخص الجودة ",
+   "concat": true
+  },
+  {
+   "line": 185,
+   "text": "مشاركة الملخص",
+   "concat": false
+  },
+  {
+   "line": 187,
+   "text": "مفيش تطبيق يقدر يشارك النص",
+   "concat": false
+  },
+  {
+   "line": 200,
+   "text": "تقرير التفتيش بيتولد من جولة مقفولة: النطاق والتاريخ والمنطقة والخط، ",
+   "concat": false
+  },
+  {
+   "line": 201,
+   "text": "ونتايج التشيك ليست والتغطية والالتزام، والملاحظات وخطورتها، والصور، والإجراءات المرتبطة، ",
+   "concat": true
+  },
+  {
+   "line": 202,
+   "text": "وحالة الإغلاق. اختار الجولة من قايمة الجولات المقفولة.",
+   "concat": true
+  },
+  {
+   "line": 205,
+   "text": "الجولات المقفولة",
+   "concat": false
+  }
+ ],
+ "SearchActivity": [
+  {
+   "line": 42,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 42,
+   "text": "بحث",
+   "concat": false
+  },
+  {
+   "line": 57,
+   "text": "كلمة، أو كود زي BL-012، أو بند في المعيار زي 211.67",
+   "concat": false
+  },
+  {
+   "line": 115,
+   "text": "اكتب كلمة من نص البند، أو كود البند، أو رقم بند في المعيار زي 211.67 أو 3.34، وهتلاقيه في أي منطقة.",
+   "concat": false
+  },
+  {
+   "line": 125,
+   "text": "مفيش بند فيه «",
+   "concat": true
+  },
+  {
+   "line": 126,
+   "text": "جرّب كلمة أقصر، أو رقم البند من غير حروفه، زي 211.6.",
+   "concat": false
+  },
+  {
+   "line": 131,
+   "text": " نتيجة",
+   "concat": true
+  },
+  {
+   "line": 132,
+   "text": " نتيجة · بيظهر أول ",
+   "concat": true
+  },
+  {
+   "line": 159,
+   "text": "مش منطبق",
+   "concat": false
+  },
+  {
+   "line": 165,
+   "text": "سليم",
+   "concat": false
+  },
+  {
+   "line": 168,
+   "text": "لسه",
+   "concat": false
+  },
+  {
+   "line": 183,
+   "text": " · مقترح",
+   "concat": false
+  }
+ ],
+ "SessionActivity": [
+  {
+   "line": 41,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 41,
+   "text": "ملخص الجلسة",
+   "concat": false
+  },
+  {
+   "line": 42,
+   "text": "بدأت ",
+   "concat": true
+  },
+  {
+   "line": 72,
+   "text": "اتفحص",
+   "concat": true
+  },
+  {
+   "line": 72,
+   "text": " من ",
+   "concat": true
+  },
+  {
+   "line": 74,
+   "text": "مناطق مقفولة",
+   "concat": true
+  },
+  {
+   "line": 74,
+   "text": " من ",
+   "concat": true
+  },
+  {
+   "line": 78,
+   "text": "حالة بنود الجولة",
+   "concat": false
+  },
+  {
+   "line": 89,
+   "text": "غير منطبق على مستوى الجلسة: ",
+   "concat": true
+  },
+  {
+   "line": 90,
+   "text": " من ",
+   "concat": true
+  },
+  {
+   "line": 90,
+   "text": " بند)",
+   "concat": true
+  },
+  {
+   "line": 91,
+   "text": " · فوق الحد اللي في الإعدادات (",
+   "concat": true
+  },
+  {
+   "line": 91,
+   "text": "٪)",
+   "concat": true
+  },
+  {
+   "line": 99,
+   "text": "الـfindings بالدرجة",
+   "concat": false
+  },
+  {
+   "line": 111,
+   "text": "حرج",
+   "concat": false
+  },
+  {
+   "line": 111,
+   "text": "رئيسي",
+   "concat": false
+  },
+  {
+   "line": 111,
+   "text": "بسيط",
+   "concat": false
+  },
+  {
+   "line": 111,
+   "text": "ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 132,
+   "text": "بالمنطقة",
+   "concat": false
+  },
+  {
+   "line": 156,
+   "text": "مقفول",
+   "concat": false
+  },
+  {
+   "line": 168,
+   "text": "من ",
+   "concat": true
+  },
+  {
+   "line": 168,
+   "text": " بند في المنطقة · ",
+   "concat": true
+  },
+  {
+   "line": 169,
+   "text": "اتفحص ",
+   "concat": true
+  },
+  {
+   "line": 177,
+   "text": "غير منطبق ",
+   "concat": true
+  },
+  {
+   "line": 177,
+   "text": " من المنطقة",
+   "concat": true
+  },
+  {
+   "line": 178,
+   "text": " · فوق الحد اللي في الإعدادات (",
+   "concat": true
+  },
+  {
+   "line": 178,
+   "text": "٪)",
+   "concat": true
+  },
+  {
+   "line": 190,
+   "text": "توصيات المفتش (بتتحفظ مع الجلسة وبتطبع في التقرير)",
+   "concat": false
+  },
+  {
+   "line": 197,
+   "text": "اكتب التوصيات هنا قبل ما تصدّر التقرير…",
+   "concat": false
+  },
+  {
+   "line": 277,
+   "text": " من ",
+   "concat": true
+  },
+  {
+   "line": 280,
+   "text": "جولة · ",
+   "concat": true
+  },
+  {
+   "line": 284,
+   "text": "جولة · تقرير الجلسة",
+   "concat": false
+  },
+  {
+   "line": 291,
+   "text": "مفيش findings تتصدّر لسه",
+   "concat": false
+  },
+  {
+   "line": 310,
+   "text": "جولة · ",
+   "concat": true
+  },
+  {
+   "line": 318,
+   "text": "تصدير الجلسة",
+   "concat": false
+  },
+  {
+   "line": 320,
+   "text": "مفيش تطبيق يقدر يشارك الملف",
+   "concat": false
+  }
+ ],
+ "Sessions": [
+  {
+   "line": 188,
+   "text": "تكررت في X جولات",
+   "concat": false
+  }
+ ],
+ "SessionsActivity": [
+  {
+   "line": 35,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 35,
+   "text": "الجلسات المقفولة",
+   "concat": false
+  },
+  {
+   "line": 85,
+   "text": " جلسة محفوظة · تقدر تفتح أي واحدة زي ما قفلتها",
+   "concat": true
+  },
+  {
+   "line": 88,
+   "text": "مفيش جلسات مقفولة لسه. لما تقفل جلسة من الرئيسية هتلاقيها هنا بكل علاماتها.",
+   "concat": false
+  },
+  {
+   "line": 114,
+   "text": "بدأت ",
+   "concat": true
+  },
+  {
+   "line": 114,
+   "text": " · قفلت ",
+   "concat": true
+  },
+  {
+   "line": 120,
+   "text": " اتفحص · ",
+   "concat": true
+  },
+  {
+   "line": 121,
+   "text": " منطقة",
+   "concat": true
+  },
+  {
+   "line": 121,
+   "text": " مقفولة",
+   "concat": true
+  },
+  {
+   "line": 127,
+   "text": "تعديل الاسم",
+   "concat": false
+  },
+  {
+   "line": 127,
+   "text": "سمّي الجلسة",
+   "concat": false
+  },
+  {
+   "line": 153,
+   "text": "اسم الجلسة",
+   "concat": false
+  },
+  {
+   "line": 163,
+   "text": "اسم الجلسة",
+   "concat": false
+  },
+  {
+   "line": 164,
+   "text": "من غير اسم، الجلسة بتتسمى بتاريخ بدايتها.",
+   "concat": false
+  },
+  {
+   "line": 166,
+   "text": "حفظ",
+   "concat": false
+  },
+  {
+   "line": 172,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 173,
+   "text": "امسح الاسم",
+   "concat": false
+  }
+ ],
+ "SettingsActivity": [
+  {
+   "line": 44,
+   "text": "‹ رجوع",
+   "concat": false
+  },
+  {
+   "line": 44,
+   "text": "العرض والخط",
+   "concat": false
+  },
+  {
+   "line": 44,
+   "text": "بيتحفظ على الجهاز، ويفضل زي ما هو",
+   "concat": false
+  },
+  {
+   "line": 65,
+   "text": "حجم الخط",
+   "concat": false
+  },
+  {
+   "line": 74,
+   "text": "أصغر",
+   "concat": false
+  },
+  {
+   "line": 74,
+   "text": "عادي",
+   "concat": false
+  },
+  {
+   "line": 74,
+   "text": "أكبر",
+   "concat": false
+  },
+  {
+   "line": 74,
+   "text": "الأكبر",
+   "concat": false
+  },
+  {
+   "line": 93,
+   "text": "البند اللي هتقراه على الشاشة هيبان بالحجم ده. جرب واختار اللي مرتاح له.",
+   "concat": false
+  },
+  {
+   "line": 99,
+   "text": "الكثافة",
+   "concat": false
+  },
+  {
+   "line": 112,
+   "text": "مريح",
+   "concat": false
+  },
+  {
+   "line": 112,
+   "text": "مضغوط",
+   "concat": false
+  },
+  {
+   "line": 131,
+   "text": "الوضع الليلي",
+   "concat": false
+  },
+  {
+   "line": 188,
+   "text": "لغة التقرير",
+   "concat": false
+  },
+  {
+   "line": 200,
+   "text": "عربي",
+   "concat": false
+  },
+  {
+   "line": 218,
+   "text": "بيتحكم في لغة تقرير الـPDF بس. شاشات التطبيق بتفضل عربي زي ما هي.",
+   "concat": false
+  },
+  {
+   "line": 224,
+   "text": "بروفايل المصنع",
+   "concat": false
+  },
+  {
+   "line": 247,
+   "text": "بيانات التقرير والحوكمة",
+   "concat": false
+  },
+  {
+   "line": 252,
+   "text": "الاسمين دول بيطبعوا على غلاف التقرير. اسم المفتش كمان بيتختم على كل قرار ",
+   "concat": false
+  },
+  {
+   "line": 253,
+   "text": "«غير منطبق»، فمحدش يقدر يمسح سؤال «مين اللي قرر؟».",
+   "concat": true
+  },
+  {
+   "line": 259,
+   "text": "اسم المفتش",
+   "concat": false
+  },
+  {
+   "line": 264,
+   "text": "اسم الموقع أو المصنع",
+   "concat": false
+  },
+  {
+   "line": 269,
+   "text": "حد «غير منطبق»",
+   "concat": false
+  },
+  {
+   "line": 274,
+   "text": "لو نسبة «غير منطبق» في منطقة عدّت الحد ده، شاشة القفل بتنبّه قبل ما تقفل، ",
+   "concat": false
+  },
+  {
+   "line": 275,
+   "text": "وملخص الجلسة والتقرير بيوروها بالأحمر. «مقفول» بيطفي التنبيه.",
+   "concat": true
+  },
+  {
+   "line": 288,
+   "text": "مقفول",
+   "concat": false
+  },
+  {
+   "line": 288,
+   "text": "10٪",
+   "concat": false
+  },
+  {
+   "line": 288,
+   "text": "20٪",
+   "concat": false
+  },
+  {
+   "line": 288,
+   "text": "30٪",
+   "concat": false
+  },
+  {
+   "line": 288,
+   "text": "50٪",
+   "concat": false
+  },
+  {
+   "line": 308,
+   "text": "صور الـfindings",
+   "concat": false
+  },
+  {
+   "line": 318,
+   "text": "امسح الصور غير المستخدمة",
+   "concat": false
+  },
+  {
+   "line": 330,
+   "text": "المسح بيمسح بس الصور اللي مش مربوطة بأي ملاحظة ولا جلسة مقفولة. ",
+   "concat": false
+  },
+  {
+   "line": 331,
+   "text": "صورة عليها finding بتفضل زي ما هي.",
+   "concat": true
+  },
+  {
+   "line": 374,
+   "text": " بايت",
+   "concat": true
+  },
+  {
+   "line": 375,
+   "text": " ك.ب",
+   "concat": true
+  },
+  {
+   "line": 377,
+   "text": "٫",
+   "concat": true
+  },
+  {
+   "line": 377,
+   "text": " م.ب",
+   "concat": true
+  },
+  {
+   "line": 385,
+   "text": "مفيش صور غير مستخدمة. كل صورة على الجهاز مربوطة بحاجة.",
+   "concat": false
+  },
+  {
+   "line": 389,
+   "text": "مسح الصور غير المستخدمة؟",
+   "concat": false
+  },
+  {
+   "line": 390,
+   "text": "هيتمسح ",
+   "concat": true
+  },
+  {
+   "line": 390,
+   "text": " صورة مش مربوطة بأي ملاحظة ولا جلسة مقفولة (",
+   "concat": true
+  },
+  {
+   "line": 391,
+   "text": ").\\nو",
+   "concat": true
+  },
+  {
+   "line": 391,
+   "text": " صورة مربوطة هتفضل زي ما هي.\\n",
+   "concat": true
+  },
+  {
+   "line": 392,
+   "text": "ده مايترجعش بعد كده.",
+   "concat": true
+  },
+  {
+   "line": 393,
+   "text": "امسح",
+   "concat": false
+  },
+  {
+   "line": 397,
+   "text": "اتمسحت ",
+   "concat": true
+  },
+  {
+   "line": 397,
+   "text": " صورة · ",
+   "concat": true
+  },
+  {
+   "line": 402,
+   "text": "إلغاء",
+   "concat": false
+  },
+  {
+   "line": 409,
+   "text": "الصور على الجهاز: ",
+   "concat": true
+  },
+  {
+   "line": 410,
+   "text": "\\nمنها ",
+   "concat": true
+  },
+  {
+   "line": 410,
+   "text": " غير مستخدمة (",
+   "concat": true
+  },
+  {
+   "line": 410,
+   "text": ")، و",
+   "concat": true
+  },
+  {
+   "line": 411,
+   "text": " مربوطة بحاجة.",
+   "concat": true
+  },
+  {
+   "line": 434,
+   "text": "الوضع الليلي شغال · دوس تطفيه",
+   "concat": false
+  },
+  {
+   "line": 434,
+   "text": "الوضع الليلي مقفول · دوس تشغّله",
+   "concat": false
+  },
+  {
+   "line": 449,
+   "text": "بنود [site practice] مخفية · دوس ترجّعها",
+   "concat": false
+  },
+  {
+   "line": 450,
+   "text": "بنود [site practice] ظاهرة · دوس تخفيها",
+   "concat": false
+  },
+  {
+   "line": 464,
+   "text": "البنود اللي عليها مرجع [site practice] بس: ",
+   "concat": true
+  },
+  {
+   "line": 465,
+   "text": " بند في المحتوى. وإنت ضفت ",
+   "concat": true
+  },
+  {
+   "line": 465,
+   "text": " بند من عندك",
+   "concat": true
+  },
+  {
+   "line": 466,
+   "text": " — بتتضاف من آخر قائمة أي منطقة.",
+   "concat": false
+  },
+  {
+   "line": 466,
+   "text": "، محفوظة لوحدها ومش بتتمسح مع تحديث المحتوى.",
+   "concat": false
+  }
+ ],
+ "Site": [
+  {
+   "line": 104,
+   "text": "[بندك]",
+   "concat": false
+  }
+ ],
+ "State": [
+  {
+   "line": 1056,
+   "text": "[بندك]",
+   "concat": false
+  }
+ ],
+ "Strings": [
+  {
+   "line": 26,
+   "text": "لوحة القيادة",
+   "concat": false
+  },
+  {
+   "line": 27,
+   "text": "التفتيشات",
+   "concat": false
+  },
+  {
+   "line": 28,
+   "text": "سجل الجودة",
+   "concat": false
+  },
+  {
+   "line": 30,
+   "text": "التحليلات",
+   "concat": false
+  },
+  {
+   "line": 31,
+   "text": "التقارير",
+   "concat": false
+  },
+  {
+   "line": 32,
+   "text": "الإعدادات",
+   "concat": false
+  },
+  {
+   "line": 35,
+   "text": "قيد الإنشاء",
+   "concat": false
+  },
+  {
+   "line": 36,
+   "text": "سجل الجودة",
+   "concat": false
+  },
+  {
+   "line": 38,
+   "text": "هنا هيتسجل أي مشكلة جودة أثناء التشغيل: رقم المشكلة، الوقت، المنطقة والخط والمعدة، المنتج والدفعة، نوع المشكلة، الوصف، الخطورة، الإجراء الفوري والتصحيح، تقييم الأثر، صورة، مين بلّغ ومين مسؤول، تاريخ الاستحقاق، والحالة. وفيه ربط بالتفتيش والـCAPA.",
+   "concat": false
+  },
+  {
+   "line": 40,
+   "text": "بيتبني في Sprint 3.",
+   "concat": false
+  },
+  {
+   "line": 41,
+   "text": "CAPA والتحقيقات",
+   "concat": false
+  },
+  {
+   "line": 43,
+   "text": "هنا التحقيق الكامل: بيان المشكلة، تقييم المخاطر، التصحيح الفوري، الاحتواء، التحقيق بأدواته، السبب الجذري، الإجراء التصحيحي والوقائي، المسؤول والاستحقاق، الأدلة، التحقق من الفاعلية، والمراجعة والإقفال وإعادة الفتح.",
+   "concat": false
+  },
+  {
+   "line": 45,
+   "text": "بيتبني في Sprint 4.",
+   "concat": false
+  },
+  {
+   "line": 46,
+   "text": "التقارير",
+   "concat": false
+  },
+  {
+   "line": 48,
+   "text": "هنا تقرير التفتيش وتقرير ملخص الجودة بصيغة PDF وCSV، ومعاهم التوصيات مكتوب عليها إنها توصيات. لحد ما يوصل الدور ده، تقرير الـPDF بيتعمل من شاشة الجلسة زي ما هو.",
+   "concat": false
+  },
+  {
+   "line": 50,
+   "text": "بيتبني في Sprint 5.",
+   "concat": false
+  },
+  {
+   "line": 51,
+   "text": "ارجع للوحة القيادة",
+   "concat": false
+  },
+  {
+   "line": 54,
+   "text": "جولة",
+   "concat": false
+  },
+  {
+   "line": 55,
+   "text": "مركز قيادة الجودة",
+   "concat": false
+  },
+  {
+   "line": 56,
+   "text": "باقي الشاشات",
+   "concat": false
+  },
+  {
+   "line": 59,
+   "text": "لغة التطبيق",
+   "concat": false
+  },
+  {
+   "line": 61,
+   "text": "بتغيّر لغة الواجهة واتجاهها. الشاشات القديمة اللي لسه مااتنقلتش بتفضل عربي.",
+   "concat": false
+  },
+  {
+   "line": 63,
+   "text": "عربي",
+   "concat": false
+  }
+ ],
+ "Summary": [
+  {
+   "line": 23,
+   "text": "ملخص الجودة",
+   "concat": false
+  },
+  {
+   "line": 32,
+   "text": "التاريخ: ",
+   "concat": false
+  },
+  {
+   "line": 33,
+   "text": "النطاق: ",
+   "concat": false
+  },
+  {
+   "line": 37,
+   "text": "المقام: ",
+   "concat": false
+  },
+  {
+   "line": 38,
+   "text": "الفترة: ",
+   "concat": false
+  },
+  {
+   "line": 95,
+   "text": "الملخص التنفيذي",
+   "concat": false
+  },
+  {
+   "line": 97,
+   "text": "إجمالي السجلات في النطاق: ",
+   "concat": true
+  },
+  {
+   "line": 101,
+   "text": "إجمالي المشاكل وتوزيع الخطورة",
+   "concat": false
+  },
+  {
+   "line": 102,
+   "text": "المشاكل المفتوحة والمقفولة",
+   "concat": false
+  },
+  {
+   "line": 103,
+   "text": "الإجراءات المتأخرة",
+   "concat": false
+  },
+  {
+   "line": 104,
+   "text": "المشاكل المتكررة",
+   "concat": false
+  },
+  {
+   "line": 105,
+   "text": "حالة CAPA",
+   "concat": false
+  },
+  {
+   "line": 106,
+   "text": "الاتجاهات",
+   "concat": false
+  },
+  {
+   "line": 109,
+   "text": "المشاكل المسجلة في النطاق: ",
+   "concat": true
+  },
+  {
+   "line": 109,
+   "text": ". سجلات CAPA: ",
+   "concat": true
+  },
+  {
+   "line": 110,
+   "text": ". الجولات المقفولة: ",
+   "concat": true
+  },
+  {
+   "line": 112,
+   "text": " مفيش سجلات في النطاق ده، فالتقرير بيقول كده بدل ما يعرض أصفار كأنها نتائج.",
+   "concat": false
+  },
+  {
+   "line": 146,
+   "text": "مفيش بيانات كفاية لوضع توصيات. سجّل مشاكل أو CAPA الأول.",
+   "concat": false
+  },
+  {
+   "line": 149,
+   "text": "راجع الفئة الأعلى: ",
+   "concat": true
+  },
+  {
+   "line": 149,
+   "text": " — بتغطي ",
+   "concat": true
+  },
+  {
+   "line": 150,
+   "text": " من المشاكل في النطاق. التوصية دي مبنية على التكرار، مش على سبب مثبت.",
+   "concat": true
+  },
+  {
+   "line": 153,
+   "text": "في إجراءات فات تاريخها (",
+   "concat": true
+  },
+  {
+   "line": 153,
+   "text": "). راجع تواريخ الاستحقاق والمسؤولين.",
+   "concat": true
+  },
+  {
+   "line": 157,
+   "text": "فشلت",
+   "concat": false
+  },
+  {
+   "line": 159,
+   "text": "في ",
+   "concat": true
+  },
+  {
+   "line": 159,
+   "text": " CAPA فشلت في فحص الفاعلية. راجع الإجراء التصحيحي نفسه، ",
+   "concat": true
+  },
+  {
+   "line": 160,
+   "text": "لأن الفشل معناه إن السبب لسه موجود.",
+   "concat": true
+  },
+  {
+   "line": 164,
+   "text": "الاتجاه مش معروض لأن البيانات مش كفاية (",
+   "concat": true
+  },
+  {
+   "line": 164,
+   "text": "). كمّل تسجيل الجولات.",
+   "concat": true
+  },
+  {
+   "line": 167,
+   "text": "في بنود بتتكرر: ",
+   "concat": true
+  },
+  {
+   "line": 167,
+   "text": " اتسجلت في ",
+   "concat": true
+  },
+  {
+   "line": 168,
+   "text": " جولات. راجعها في التحقيق الجاي.",
+   "concat": true
+  },
+  {
+   "line": 173,
+   "text": "توصيات (مش نتائج مقاسة)",
+   "concat": false
+  },
+  {
+   "line": 178,
+   "text": "توصية ",
+   "concat": false
+  },
+  {
+   "line": 182,
+   "text": "مبنية على نفس النطاق والفترة فوق",
+   "concat": false
+  },
+  {
+   "line": 183,
+   "text": "مفيش: دي توصيات، مش نسبة",
+   "concat": false
+  },
+  {
+   "line": 201,
+   "text": "التاريخ: ",
+   "concat": true
+  },
+  {
+   "line": 202,
+   "text": "النطاق: ",
+   "concat": true
+  },
+  {
+   "line": 210,
+   "text": "المقام: ",
+   "concat": true
+  },
+  {
+   "line": 211,
+   "text": "الفترة: ",
+   "concat": true
+  },
+  {
+   "line": 215,
+   "text": "الملخص ده اتولد من السجلات اللي على الجهاز. مفيش رقم فيه من غير مقام، ",
+   "concat": false
+  },
+  {
+   "line": 216,
+   "text": "والتوصيات مكتوب عليها إنها توصيات.",
+   "concat": true
+  }
+ ],
+ "Ui": [
+  {
+   "line": 38,
+   "text": "٪",
+   "concat": true
+  },
+  {
+   "line": 160,
+   "text": "٠١٢٣٤٥٦٧٨٩",
+   "concat": false
+  },
+  {
+   "line": 176,
+   "text": "ص",
+   "concat": false
+  },
+  {
+   "line": 176,
+   "text": "م",
+   "concat": false
+  },
+  {
+   "line": 218,
+   "text": "سليم",
+   "concat": false
+  },
+  {
+   "line": 218,
+   "text": "ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 218,
+   "text": "غير منطبق",
+   "concat": false
+  },
+  {
+   "line": 218,
+   "text": "متبقي",
+   "concat": false
+  },
+  {
+   "line": 241,
+   "text": "ملاحظة",
+   "concat": false
+  },
+  {
+   "line": 243,
+   "text": "حرج",
+   "concat": false
+  },
+  {
+   "line": 244,
+   "text": "رئيسي",
+   "concat": false
+  },
+  {
+   "line": 245,
+   "text": "بسيط",
+   "concat": false
+  },
+  {
+   "line": 246,
+   "text": "ملاحظة",
+   "concat": false
+  }
+ ]
+}

@@ -1,0 +1,2559 @@
+{
+ "area_code": "IPC",
+ "area_name_ar": "محطة الفحص داخل العملية",
+ "items": [
+  {
+   "id": "IPC-001",
+   "text": "تحقق من معايرة الـbalance بشهادة سارية",
+   "good": "شهادة calibration سارية وملصقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "balance",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-002",
+   "text": "تحقق من ملصق الـcalibration على الـbalance",
+   "good": "ملصق بتاريخ المعايرة والـdue date",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "balance",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-003",
+   "text": "تحقق من إجراء الـdaily check للـbalance قبل الاستخدام",
+   "good": "check يومي مسجل بوزن معياري",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "balance",
+    "daily check"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-004",
+   "text": "راجع نتائج الـdaily check مقابل الحدود",
+   "good": "داخل الحدود المقبولة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "balance",
+    "acceptance"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-005",
+   "text": "تحقق من استخدام الأوزان المعيارية المعتمدة",
+   "good": "weights معتمدة وضمن فترة صلاحيتها",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 13.5",
+   "tags": [
+    "balance",
+    "weights"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-006",
+   "text": "تحقق من مستوى الـbalance الأفقي",
+   "good": "فقاعة المستوى في المنتصف",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.5",
+   "tags": [
+    "balance",
+    "level"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-007",
+   "text": "تحقق من نظافة صحن الـbalance",
+   "good": "نظيف بلا مسحوق أو بقايا",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 13.5",
+   "tags": [
+    "balance",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-008",
+   "text": "تحقق من وضع الـbalance بعيداً عن تيارات الهواء",
+   "good": "بعيدة عن الـAHU والفتحات",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.5",
+   "tags": [
+    "balance",
+    "environment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-009",
+   "text": "تحقق من إغلاق أبواب الـdraft shield أثناء الوزن",
+   "good": "مغلقة أثناء القراءة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.5",
+   "tags": [
+    "balance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-010",
+   "text": "تحقق من استخدام أوعية وزن مناسبة",
+   "good": "وعاء نظيف وجاف وموسوم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "weighing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-011",
+   "text": "تحقق من أن الوزن داخل نطاق الـbalance",
+   "good": "ضمن الحد الأدنى والأقصى للجهاز",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 13.5",
+   "tags": [
+    "balance",
+    "range"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-012",
+   "text": "تحقق من تسجيل كل وزن في الـweighing ticket",
+   "good": "ticket مطبوع وموقع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "weighing",
+    "record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-013",
+   "text": "تحقق من مطابقة الوزن المسجل للوزن المطلوب",
+   "good": "ضمن الحدود المسموحة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "weighing",
+    "accuracy"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-014",
+   "text": "تحقق من وجود check ثانٍ للأوزان الحرجة",
+   "good": "double check موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 6",
+   "tags": [
+    "weighing",
+    "verification"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-015",
+   "text": "تحقق من حفظ الأوزان المعيارية بشكل محمي",
+   "good": "محفوظة في علبة مقفلة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.5",
+   "tags": [
+    "weights",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-016",
+   "text": "تحقق من صلاحية الأوزان المعيارية ومواعيد إعادة معايرتها",
+   "good": "ضمن الدورة المعتمدة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 13.5",
+   "tags": [
+    "weights",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-017",
+   "text": "تحقق من عدم استخدام الـbalance أثناء الصيانة",
+   "good": "علامة out of service موضوعة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 13.10",
+   "tags": [
+    "balance",
+    "status"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "IPC-018",
+   "text": "تحقق من وجود ملصق out of service للـbalance المعطلة",
+   "good": "ملصق واضح ومقفل",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 13.10",
+   "tags": [
+    "balance",
+    "status"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "IPC-019",
+   "text": "تحقق من وجود سجل أعطال الـbalance",
+   "good": "كل عطل مسجل",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "balance",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-020",
+   "text": "تحقق من تقييم أثر أي عطل على الأوزان السابقة",
+   "good": "impact assessment موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "deviation",
+    "impact"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-021",
+   "text": "تحقق من درجة حرارة الغرفة أثناء الوزن",
+   "good": "مطابقة للمدى المعتمد",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "environment",
+    "weighing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-022",
+   "text": "تحقق من عدم وجود مسحوق متراكم حول الـbalance",
+   "good": "الـarea نظيفة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-023",
+   "text": "تحقق من وضع الـbalance على طاولة ثابتة",
+   "good": "غير معرضة للاهتزاز",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.5",
+   "tags": [
+    "balance",
+    "installation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-024",
+   "text": "تحقق من أن الـbalance مناسبة لدقة الوزن المطلوب",
+   "good": "readability مناسبة للوزن المطلوب",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 13.5",
+   "tags": [
+    "balance",
+    "suitability"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-025",
+   "text": "تحقق من معايرة الـhardness tester",
+   "good": "شهادة سارية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "hardness",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-026",
+   "text": "تحقق من الـdaily check بالـreference tablets",
+   "good": "نتائج داخل الحدود",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "hardness",
+    "daily check"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-027",
+   "text": "تحقق من نظافة الـjaw والـprobe",
+   "good": "نظيفة من البودرة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "hardness",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-028",
+   "text": "تحقق من استخدام الـtester في المدى الصحيح",
+   "good": "الأقراص داخل مدى الجهاز",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.5",
+   "tags": [
+    "hardness",
+    "range"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-029",
+   "text": "تحقق من تسجيل كل نتيجة hardness",
+   "good": "القيمة مسجلة في السجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "hardness",
+    "record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-030",
+   "text": "تحقق من عدد الأقراص المفحوصة لكل عينة",
+   "good": "مطابق لخطة الـsampling",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "hardness",
+    "sampling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-031",
+   "text": "تحقق من وجود الـspecification limits بجانب الجهاز",
+   "good": "حدود واضحة ومعتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "hardness",
+    "specification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-032",
+   "text": "تحقق من طريقة تثبيت القرص في الـtester",
+   "good": "موضع صحيح لكل قرص",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "hardness",
+    "technique"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-033",
+   "text": "تحقق من حساب الـaverage والـrange للنتائج",
+   "good": "محسوبان ومسجلان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "hardness",
+    "calculation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-034",
+   "text": "تحقق من التعامل مع القرص المكسور أثناء الفحص",
+   "good": "مسجل ولا يحتسب في المتوسط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "hardness",
+    "deviation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-036",
+   "text": "تحقق من وجود الـSOP بجانب الجهاز",
+   "good": "نسخة سارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.30",
+   "tags": [
+    "hardness",
+    "sop"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-037",
+   "text": "تحقق من فحص الجهاز بعد أي سقوط أو صدمة",
+   "good": "فحص موثق قبل الاستخدام",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "hardness",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "IPC-038",
+   "text": "تحقق من وجود سجل صيانة الجهاز",
+   "good": "زيارات الصيانة مسجلة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "hardness",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-039",
+   "text": "تحقق من معايرة الـfriabilator",
+   "good": "شهادة سارية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "friability",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-040",
+   "text": "تحقق من ضبط السرعة عند 25 rpm",
+   "good": "السرعة مطابقة للمعتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "friability",
+    "speed"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-041",
+   "text": "تحقق من ضبط عدد الدورات المطلوب",
+   "good": "العداد مضبوط ومطابق للطريقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "friability",
+    "cycles"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-042",
+   "text": "تحقق من نظافة الـdrum من الداخل",
+   "good": "نظيف وجاف",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "friability",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-043",
+   "text": "تحقق من وزن الأقراص قبل وبعد الاختبار",
+   "good": "الأوزان مسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "friability",
+    "record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-044",
+   "text": "تحقق من حساب نسبة الـfriability",
+   "good": "النسبة محسوبة ومسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "friability",
+    "calculation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-045",
+   "text": "تحقق من إزالة الـdust من الأقراص قبل الوزن",
+   "good": "إزالة موثقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "friability",
+    "technique"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-046",
+   "text": "تحقق من استخدام عدد الأقراص الصحيح",
+   "good": "مطابق للـSOP",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "friability"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-047",
+   "text": "تحقق من تسجيل النتيجة مقابل الـlimit",
+   "good": "داخل الحد المعتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "friability",
+    "acceptance"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-048",
+   "text": "تحقق من عدم وجود أقراص مكسورة قبل بدء الاختبار",
+   "good": "فحص بصري موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "friability",
+    "inspection"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-049",
+   "text": "تحقق من وجود سجل استخدام الجهاز",
+   "good": "كل تشغيل مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "friability",
+    "logbook"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-050",
+   "text": "تحقق من حالة الـdrum وعدم وجود خدوش",
+   "good": "سليم ونظيف",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 13.10",
+   "tags": [
+    "friability",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-051",
+   "text": "تحقق من معايرة الـthickness gauge",
+   "good": "شهادة سارية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "thickness",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-052",
+   "text": "تحقق من الـzero check للجهاز",
+   "good": "صفر مضبوط قبل الاستخدام",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "thickness",
+    "daily check"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-053",
+   "text": "تحقق من تسجيل قيم الـthickness لكل عينة",
+   "good": "القيم مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "thickness",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-054",
+   "text": "تحقق من استخدام الجهاز بشكل عمودي على القرص",
+   "good": "قياس صحيح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "thickness",
+    "technique"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-055",
+   "text": "تحقق من حدود الـthickness في الـspecification",
+   "good": "حدود معتمدة ومعلنة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "thickness",
+    "specification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-056",
+   "text": "تحقق من نظافة نقاط القياس",
+   "good": "نظيفة من البودرة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "thickness",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-057",
+   "text": "تحقق من قياس الـdiameter عند الحاجة",
+   "good": "مسجل حسب الـspecification",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "thickness",
+    "dimension"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-058",
+   "text": "تحقق من تسجيل استخدام الـthickness gauge في سجله",
+   "good": "مسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "thickness",
+    "logbook"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-060",
+   "text": "تحقق من حفظ الجهاز في مكانه المخصص",
+   "good": "لا يُترك على الـbench",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "thickness",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-061",
+   "text": "تحقق من معايرة الـmoisture analyser",
+   "good": "شهادة سارية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "moisture",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-062",
+   "text": "تحقق من إجراء اختبار بمرجع معروف",
+   "good": "check موثق",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "moisture",
+    "check"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-063",
+   "text": "تحقق من ضبط درجة حرارة التجفيف",
+   "good": "مطابقة للطريقة المعتمدة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "moisture",
+    "method"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-064",
+   "text": "تحقق من وزن العينة المطلوب",
+   "good": "مطابق للـSOP",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "moisture",
+    "sample"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-065",
+   "text": "تحقق من تجانس العينة قبل الوزن",
+   "good": "عينة ممثلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "moisture",
+    "sampling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-066",
+   "text": "تحقق من تسجيل وقت التجفيف",
+   "good": "الوقت مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "moisture",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-067",
+   "text": "تحقق من نظافة الـpan والـchamber",
+   "good": "نظيفان",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "moisture",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-068",
+   "text": "تحقق من وجود الـspecification limit للـLOD",
+   "good": "حد واضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "moisture",
+    "specification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-069",
+   "text": "تحقق من وضع الـanalyser في مكان مستقر بيئياً",
+   "good": "بعيد عن تيارات الهواء",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "moisture",
+    "environment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-070",
+   "text": "تحقق من تسجيل النتيجة في سجل الـIPC",
+   "good": "مسجلة وموقعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "moisture",
+    "record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-071",
+   "text": "تحقق من اتجاه نتائج الـmoisture",
+   "good": "داخل التوقع ولا اتجاه صاعد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "moisture",
+    "trend"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-072",
+   "text": "تحقق من تسجيل استخدام الـmoisture analyser في سجله",
+   "good": "مسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "moisture",
+    "logbook"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-073",
+   "text": "تحقق من عدم استخدام الجهاز أثناء المعايرة",
+   "good": "ملصق حالة واضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "moisture",
+    "status"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-075",
+   "text": "تحقق من سلامة الـsieves وعدم وجود ثقوب",
+   "good": "شبك سليم",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.10",
+   "tags": [
+    "sieve",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-076",
+   "text": "تحقق من رقم الـmesh على كل sieve",
+   "good": "مطابق للـspecification",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "sieve",
+    "identification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-077",
+   "text": "تحقق من التحقق الدوري من الـsieves",
+   "good": "verification موثقة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "sieve",
+    "verification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-078",
+   "text": "تحقق من نظافة الـsieves بين المنتجات",
+   "good": "تنظيف موثق",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "sieve",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "IPC-079",
+   "text": "تحقق من ضبط الـvibratory shaker بالسرعة المعتمدة",
+   "good": "إعداد مضبوط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "sieve",
+    "parameters"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-080",
+   "text": "تحقق من وقت الـsieving المطبق",
+   "good": "مطابق للطريقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "sieve",
+    "time"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-081",
+   "text": "تحقق من وزن العينة قبل النخل",
+   "good": "مطابق للـSOP",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sieve",
+    "sample"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-082",
+   "text": "تحقق من تسجيل الأوزان على كل sieve",
+   "good": "مسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "sieve",
+    "record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-083",
+   "text": "تحقق من حساب نسبة التوزيع الحجمي",
+   "good": "محسوبة ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "sieve",
+    "calculation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-084",
+   "text": "تحقق من عدم وجود تكتلات في العينة",
+   "good": "عينة متجانسة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sieve",
+    "sample"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-085",
+   "text": "تحقق من تخزين الـsieves في مكان جاف",
+   "good": "محمية من الرطوبة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "sieve",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-086",
+   "text": "تحقق من عزل الـsieve التالف ووسمه",
+   "good": "معزول وموسوم",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.10",
+   "tags": [
+    "sieve",
+    "status"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-087",
+   "text": "تحقق من وجود سجل استخدام الـsieves",
+   "good": "مسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "sieve",
+    "logbook"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-088",
+   "text": "تحقق من تطابق نتيجة النخل مع نتائج سابقة",
+   "good": "متسقة مع الـtrend",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "sieve",
+    "trend"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-089",
+   "text": "تحقق من معايرة جهاز الـtap density",
+   "good": "شهادة سارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "tap density",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-090",
+   "text": "تحقق من عدد الـtaps المطبق",
+   "good": "مطابق للطريقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "tap density",
+    "parameters"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-091",
+   "text": "تحقق من حساب الـbulk والـtapped density",
+   "good": "محسوبان ومسجلان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "density",
+    "calculation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-092",
+   "text": "تحقق من طريقة قياس الـangle of repose",
+   "good": "مطابقة للـSOP",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "flow",
+    "method"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-093",
+   "text": "تحقق من إجراء فحص الـmetal detector بالعينات المعيارية",
+   "good": "ناجح ومسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "metal detector",
+    "check"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-094",
+   "text": "تحقق من تسجيل فحص الـmetal detector في بداية ونهاية التشغيل",
+   "good": "مسجل وموقع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "metal detector",
+    "record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-095",
+   "text": "تحقق من قراءة وزن الأقراص على الـtablet press",
+   "good": "مطابقة للحدود",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "compression",
+    "weight"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-096",
+   "text": "تحقق من قراءة الـcompression force المسجلة",
+   "good": "مطابقة للمعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "compression",
+    "parameter"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-097",
+   "text": "تحقق من عمل الـdeduster وحالته",
+   "good": "يعمل ونظيف",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 13.10",
+   "tags": [
+    "deduster",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-098",
+   "text": "تحقق من سرعة الهواء في الـweighing booth",
+   "good": "مطابقة للحد المعتمد ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "weighing",
+    "airflow"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-099",
+   "text": "تحقق من وجود قائمة معايرة لكل أجهزة الـIPC",
+   "good": "قائمة محدثة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "inventory"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-100",
+   "text": "تحقق من ملصق المعايرة على كل جهاز",
+   "good": "ملصق واضح وساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "labelling"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-101",
+   "text": "تحقق من وجود شهادة معايرة لكل جهاز في الملف",
+   "good": "شهادة داخل الملف ومتاحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-102",
+   "text": "تحقق من تواريخ الـdue date لكل جهاز",
+   "good": "لا جهاز متأخر عن المعايرة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "calibration",
+    "schedule"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-103",
+   "text": "تحقق من إجراء check يومي للـhardness والـfriabilator",
+   "good": "checks مسجلة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "daily check"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-104",
+   "text": "تحقق من إجراء check دوري حسب الخطة",
+   "good": "مطابق للخطة المعتمدة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "calibration",
+    "schedule"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-105",
+   "text": "تحقق من تسجيل نتائج الـchecks في سجل مخصص",
+   "good": "سجل منظم ومحدث",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "calibration",
+    "logbook"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-106",
+   "text": "تحقق من التعامل مع نتيجة check خارج الحدود",
+   "good": "إجراء موثق وإبلاغ",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "calibration",
+    "deviation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "IPC-107",
+   "text": "تحقق من تقييم أثر جهاز خارج المعايرة على النتائج السابقة",
+   "good": "impact assessment موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "impact"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-108",
+   "text": "تحقق من عدم وجود أجهزة غير معروفة داخل الـarea",
+   "good": "كل جهاز مسجل في القائمة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "calibration",
+    "inventory"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-109",
+   "text": "تحقق من تعريف كل جهاز برقم فريد",
+   "good": "ID واضح على الجهاز",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "calibration",
+    "identification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-111",
+   "text": "تحقق من إجراء المعايرة بواسطة جهة معتمدة",
+   "good": "شهادة من مختبر معتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "vendor"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-112",
+   "text": "تحقق من مطابقة حدود القبول في شهادة المعايرة",
+   "good": "داخل حدود الـtolerance",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "acceptance"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-113",
+   "text": "تحقق من وجود بطاقة الجهاز محدثة",
+   "good": "بطاقة محدثة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "calibration",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-114",
+   "text": "تحقق من عدم استخدام أجهزة شخصية داخل الـarea",
+   "good": "لا أجهزة شخصية",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.10",
+   "tags": [
+    "equipment",
+    "control"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-115",
+   "text": "تحقق من وجود سجل صيانة وقائي لكل جهاز",
+   "good": "خطة PM مطبقة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "maintenance",
+    "schedule"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-116",
+   "text": "تحقق من إجراء check بعد كل صيانة",
+   "good": "check موثق",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "maintenance",
+    "check"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "IPC-117",
+   "text": "تحقق من صلاحية الـreference standards المستخدمة في الـchecks",
+   "good": "داخل الصلاحية",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "reference standard"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-118",
+   "text": "تحقق من تخزين الـreference standards بشكل صحيح",
+   "good": "حسب شروط الملصق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.13",
+   "tags": [
+    "reference standard",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-119",
+   "text": "تحقق من وجود خطة الـsampling السارية في الـarea",
+   "good": "نسخة سارية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sampling",
+    "plan"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-120",
+   "text": "تحقق من عدد العينات المطلوب لكل خطوة",
+   "good": "مطابق للخطة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sampling",
+    "plan"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-121",
+   "text": "تحقق من تحديد من يأخذ العينة",
+   "good": "شخص مصرح له فقط",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.36",
+   "tags": [
+    "sampling",
+    "authorization"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-122",
+   "text": "تحقق من تدريب من يأخذ العينة",
+   "good": "تدريب موثق",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.36",
+   "tags": [
+    "sampling",
+    "training"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-123",
+   "text": "تحقق من استخدام أدوات sampling نظيفة",
+   "good": "أدوات نظيفة ومخصصة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sampling",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-124",
+   "text": "تحقق من عدم استخدام أدوات من area أخرى بدون تنظيف",
+   "good": "أدوات مخصصة لكل area",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sampling",
+    "cross contamination"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-125",
+   "text": "تحقق من حجم العينة المأخوذة",
+   "good": "مطابق للمطلوب",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.37",
+   "tags": [
+    "sampling",
+    "sample size"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-126",
+   "text": "تحقق من طريقة أخذ العينة من أعلى وأسفل الـcontainer",
+   "good": "عينة ممثلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sampling",
+    "representative"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-127",
+   "text": "تحقق من وسم كل عينة فوراً",
+   "good": "label بالمنتج والدفعة والوقت",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.37",
+   "tags": [
+    "sampling",
+    "labelling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-128",
+   "text": "تحقق من توقيع من أخذ العينة على الـlabel",
+   "good": "توقيع وتاريخ",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.37",
+   "tags": [
+    "sampling",
+    "signature"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-129",
+   "text": "تحقق من حفظ العينات في حاويات مناسبة",
+   "good": "حاويات نظيفة ومغلقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sampling",
+    "container"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-130",
+   "text": "تحقق من تسجيل العينة في سجل الـsampling",
+   "good": "مسجلة بالوقت",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.37",
+   "tags": [
+    "sampling",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-131",
+   "text": "تحقق من نقل العينة للـQC بالسرعة المطلوبة",
+   "good": "ضمن الـtime limit",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.37",
+   "tags": [
+    "sampling",
+    "transfer"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-132",
+   "text": "تحقق من ظروف نقل العينة",
+   "good": "حماية من الرطوبة والتلوث",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sampling",
+    "transport"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-133",
+   "text": "تحقق من عدم وجود عينات غير موسومة في الـarea",
+   "good": "كل عينة موسومة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.37",
+   "tags": [
+    "sampling",
+    "labelling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-134",
+   "text": "تحقق من التخلص من بقايا العينة بشكل مسيطر",
+   "good": "إعادة للمادة أو إتلاف موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sampling",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-135",
+   "text": "تحقق من تنظيف أدوات الـsampling بعد الاستخدام",
+   "good": "تنظيف موثق",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "sampling",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-136",
+   "text": "تحقق من تخزين أدوات الـsampling في مكان مخصص",
+   "good": "مكان نظيف ومغلق",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "sampling",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-137",
+   "text": "تحقق من توافق خطة الـsampling للمواد الخام مع الـspecification",
+   "good": "متوافقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sampling",
+    "plan"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-138",
+   "text": "تحقق من أخذ عينات الـIPC في التوقيت الصحيح",
+   "good": "حسب الـfrequency المحددة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "ipc",
+    "frequency"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-139",
+   "text": "تحقق من أخذ العينة من مواقع مختلفة من الـblender",
+   "good": "عينة ممثلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "blending",
+    "sampling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-140",
+   "text": "تحقق من عدم تحريك الـsampler بشكل يسبب تلوثاً",
+   "good": "تقنية صحيحة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sampling",
+    "technique"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-141",
+   "text": "تحقق من وجود سجل للعينات المسحوبة للـretention",
+   "good": "مسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.170",
+   "tags": [
+    "sampling",
+    "retention"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-142",
+   "text": "تحقق من تسجيل هوية من سحب عينة الـIPC",
+   "good": "مسجل بالاسم",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.37",
+   "tags": [
+    "sampling",
+    "traceability"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-143",
+   "text": "تحقق من عدم أخذ عينات بأيدي مكشوفة",
+   "good": "قفازات وأدوات مناسبة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 3.1",
+   "tags": [
+    "sampling",
+    "hygiene"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-144",
+   "text": "تحقق من توفر أدوات الـsampling الكافية في المحطة",
+   "good": "أدوات كافية ومخصصة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sampling",
+    "tools"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-145",
+   "text": "تحقق من وجود سجل IPC لكل batch",
+   "good": "سجل مخصص ومرقم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "ipc",
+    "record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-146",
+   "text": "تحقق من تسجيل النتائج فور القياس",
+   "good": "لا تجميع للنتائج في نهاية الوردية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "ipc",
+    "data integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-147",
+   "text": "تحقق من توقيع كل نتيجة",
+   "good": "توقيع المنفذ",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "ipc",
+    "signature"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-148",
+   "text": "تحقق من وجود مراجعة المشرف على سجل الـIPC",
+   "good": "توقيع المشرف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "ipc",
+    "verification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-149",
+   "text": "تحقق من تسجيل وقت كل قياس",
+   "good": "الوقت مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "ipc",
+    "time"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-150",
+   "text": "تحقق من تسجيل رقم العينة أو الـcontainer",
+   "good": "مرجع واضح",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.37",
+   "tags": [
+    "ipc",
+    "traceability"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-151",
+   "text": "تحقق من مطابقة النتائج للحدود المعتمدة",
+   "good": "داخل الـspecification",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "ipc",
+    "acceptance"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-152",
+   "text": "تحقق من وجود حساب المتوسط والانحراف عند الحاجة",
+   "good": "محسوبان ومسجلان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "ipc",
+    "calculation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-153",
+   "text": "تحقق من عدم وجود أرقام مشطوبة بدون تفسير",
+   "good": "تصحيحات موثقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.9",
+   "tags": [
+    "ipc",
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-154",
+   "text": "تحقق من استخدام النموذج المعتمد للسجل",
+   "good": "نموذج مرقّم بسارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "ipc",
+    "forms"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-155",
+   "text": "تحقق من ترحيل نتائج الـIPC إلى الـBatch Record",
+   "good": "منقولة بدقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "ipc",
+    "batch record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-156",
+   "text": "تحقق من وجود سجل للـtrend الشهري لنتائج الـIPC",
+   "good": "محدث",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "ipc",
+    "trend"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-157",
+   "text": "تحقق من مطابقة النتائج مع نتائج الـvalidation",
+   "good": "متسقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "ipc",
+    "validation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-158",
+   "text": "تحقق من تسجيل أي انحراف في الـIPC",
+   "good": "مسجل ومحقق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "ipc",
+    "deviation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "IPC-159",
+   "text": "تحقق من وجود سجل للعينات المرفوضة",
+   "good": "مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "ipc",
+    "rejects"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-160",
+   "text": "تحقق من أرشفة سجلات الـIPC",
+   "good": "مؤرشفة ومتاحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.11",
+   "tags": [
+    "ipc",
+    "archive"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-161",
+   "text": "تحقق من عدم استخدام سجل IPC لمنتج آخر",
+   "good": "سجل منفصل لكل batch",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "ipc",
+    "record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-162",
+   "text": "تحقق من تسجيل رقم الـequipment المستخدم في القياس",
+   "good": "مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-163",
+   "text": "تحقق من وجود توقيع الـQA على سجل الـIPC عند الحاجة",
+   "good": "حسب السياسة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.27",
+   "tags": [
+    "ipc",
+    "qa"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-164",
+   "text": "تحقق من تسجيل ظروف القياس عند الحاجة",
+   "good": "حرارة ورطوبة مسجلتان",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "ipc",
+    "environment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "IPC-165",
+   "text": "تحقق من وجود إجراء واضح للتعامل مع نتيجة خارج الحدود",
+   "good": "SOP متاح ومطبق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "oos",
+    "sop"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-166",
+   "text": "تحقق من إيقاف العملية عند نتيجة OOS",
+   "good": "العملية موقوفة ومسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "oos",
+    "stop"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "IPC-167",
+   "text": "تحقق من إبلاغ المشرف فوراً عند OOS",
+   "good": "إبلاغ موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "oos",
+    "escalation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "IPC-168",
+   "text": "تحقق من عدم إعادة الاختبار بدون موافقة",
+   "good": "إعادة الاختبار معتمدة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "oos",
+    "retest"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-169",
+   "text": "تحقق من حفظ العينة الأصلية للتحقيق",
+   "good": "محفوظة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "oos",
+    "sample"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "IPC-170",
+   "text": "تحقق من تسجيل الـOOS في سجل الانحرافات",
+   "good": "مسجل برقم مرجعي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "oos",
+    "deviation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "IPC-171",
+   "text": "تحقق من إجراء تقييم أولي للسبب",
+   "good": "investigation مبدئي",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "oos",
+    "investigation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "IPC-172",
+   "text": "تحقق من عدم تعديل الـspecification لتبرير النتيجة",
+   "good": "لا تغيير بدون change control",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "oos",
+    "change control"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-173",
+   "text": "تحقق من فصل المنتج المتأثر ووسمه",
+   "good": "معزول وموسوم",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "oos",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "IPC-174",
+   "text": "تحقق من وجود قرار موثق للمنتج المتأثر",
+   "good": "قرار من الـQA",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.27",
+   "tags": [
+    "oos",
+    "qa"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "IPC-175",
+   "text": "تحقق من التحقق من الجهاز عند الشك في نتيجة OOS",
+   "good": "check موثق",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "oos",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "IPC-176",
+   "text": "تحقق من مراجعة نتائج الـIPC السابقة عند OOS",
+   "good": "مراجعة موثقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "oos",
+    "trend"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "IPC-177",
+   "text": "تحقق من الإجراء التصحيحي بعد الـOOS",
+   "good": "CAPA مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "oos",
+    "capa"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "IPC-178",
+   "text": "تحقق من عدم استمرار التشغيل بموافقة شفهية",
+   "good": "أي موافقة مكتوبة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "oos",
+    "authorization"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-180",
+   "text": "تحقق من إغلاق الـOOS في الوقت المحدد",
+   "good": "ضمن الـtimeline",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "oos",
+    "timeline"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "IPC-181",
+   "text": "تحقق من وجود عينات retention للدفعة عند الحاجة",
+   "good": "حسب السياسة",
+   "sev": "Major",
+   "ref": "21 CFR 211.170",
+   "tags": [
+    "retention",
+    "sample"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-182",
+   "text": "تحقق من تخزين عينات الـretention في مكان مخصص",
+   "good": "مكان محمي",
+   "sev": "Major",
+   "ref": "21 CFR 211.170",
+   "tags": [
+    "retention",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-183",
+   "text": "تحقق من وسم عينات الـretention بشكل كامل",
+   "good": "label كامل",
+   "sev": "Major",
+   "ref": "21 CFR 211.170",
+   "tags": [
+    "retention",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-184",
+   "text": "تحقق من كميات عينات الـretention",
+   "good": "كافية للاختبار المزدوج",
+   "sev": "Major",
+   "ref": "21 CFR 211.170",
+   "tags": [
+    "retention",
+    "quantity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-185",
+   "text": "تحقق من ظروف تخزين عينات الـretention",
+   "good": "حسب الـspecification",
+   "sev": "Major",
+   "ref": "21 CFR 211.170",
+   "tags": [
+    "retention",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-186",
+   "text": "تحقق من وجود سجل لعينات الـretention",
+   "good": "سجل محدث",
+   "sev": "Major",
+   "ref": "21 CFR 211.170",
+   "tags": [
+    "retention",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-187",
+   "text": "تحقق من عدم استخدام عينات الـretention في الإنتاج",
+   "good": "محفوظة فقط",
+   "sev": "Critical",
+   "ref": "21 CFR 211.170",
+   "tags": [
+    "retention",
+    "control"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "IPC-188",
+   "text": "تحقق من إتلاف عينات الـretention بعد الفترة المحددة",
+   "good": "إتلاف موثق",
+   "sev": "Minor",
+   "ref": "21 CFR 211.170",
+   "tags": [
+    "retention",
+    "destruction"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-189",
+   "text": "تحقق من نظافة أسطح محطة الـIPC",
+   "good": "أسطح نظيفة وخالية من البودرة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "cleaning",
+    "station"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-190",
+   "text": "تحقق من ترتيب المحطة وتحديد أماكن الأدوات",
+   "good": "كل شيء في مكانه المخصص",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "5s",
+    "station"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-191",
+   "text": "تحقق من وجود ملصق حالة الـarea",
+   "good": "ملصق cleaned أو in use صحيح ومحدث",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "status",
+    "station"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-192",
+   "text": "تحقق من عدم وجود أواني مفتوحة بدون وسم",
+   "good": "كل وعاء موسوم ومغلق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "station",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-194",
+   "text": "تحقق من عدم وجود بقايا أقراص أو بودرة على الأرض",
+   "good": "الأرضية نظيفة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-195",
+   "text": "تحقق من وجود سلة مهملات مناسبة في المحطة",
+   "good": "سلة مغلقة وموسومة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "waste",
+    "station"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-197",
+   "text": "تحقق من عدم وجود مواد غذائية أو مشروبات في المحطة",
+   "good": "ممنوعة تماماً",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 3.1",
+   "tags": [
+    "hygiene",
+    "station"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "IPC-199",
+   "text": "تحقق من عدم وجود تلوث متقاطع بين المنتجات في المحطة",
+   "good": "منتج واحد في وقت واحد",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 16.12",
+   "tags": [
+    "cross contamination"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "IPC-200",
+   "text": "تحقق من وجود مساحة كافية لتنفيذ القياسات بأمان",
+   "good": "محطة غير مزدحمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.27",
+   "tags": [
+    "station",
+    "layout"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

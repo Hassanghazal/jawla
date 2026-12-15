@@ -1,0 +1,916 @@
+{
+  "area_code": "UTIL",
+  "area_sha256": "d07a4ff6d2d794159efe69c62b6c55c02178321d544b7198edac0f9fbb1f115c",
+  "items": {
+    "UTIL-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a compressed air point in the area",
+      "good_en": "Approved and labelled point"
+    },
+    "UTIL-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the air point with pressure and use",
+      "good_en": "Clear label"
+    },
+    "UTIL-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a filter on the air point",
+      "good_en": "Filter installed and functional"
+    },
+    "UTIL-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the filter change date",
+      "good_en": "Within the approved period"
+    },
+    "UTIL-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a filters change log",
+      "good_en": "Log up to date"
+    },
+    "UTIL-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the results of the oil test in the air",
+      "good_en": "Free of oil according to the specification"
+    },
+    "UTIL-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the results of the particles test",
+      "good_en": "Within limit"
+    },
+    "UTIL-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the results of the microbiology test when required",
+      "good_en": "Within limit"
+    },
+    "UTIL-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the dew point measurement",
+      "good_en": "Within the approved limit"
+    },
+    "UTIL-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the network pressure reading",
+      "good_en": "Matching the approved value"
+    },
+    "UTIL-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a pressure gauge at each critical point",
+      "good_en": "Gauge intact and calibrated"
+    },
+    "UTIL-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the pressure gauges",
+      "good_en": "Valid certificate"
+    },
+    "UTIL-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of leaks in the air connections",
+      "good_en": "No sound of leakage"
+    },
+    "UTIL-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of a suitable quick coupling",
+      "good_en": "Matching and approved coupling"
+    },
+    "UTIL-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that damaged hoses are not used",
+      "good_en": "Hoses intact"
+    },
+    "UTIL-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the hoses are stored in a way that prevents contamination",
+      "good_en": "Hung and closed"
+    },
+    "UTIL-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the air nozzle is directed away from the product",
+      "good_en": "No direct blowing onto the product"
+    },
+    "UTIL-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a shut-off valve at each point",
+      "good_en": "Valve working"
+    },
+    "UTIL-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the valves with direction and function",
+      "good_en": "Clear marking"
+    },
+    "UTIL-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a condensate drain in the network",
+      "good_en": "Drain working"
+    },
+    "UTIL-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the condensate is drained periodically",
+      "good_en": "Drain log"
+    },
+    "UTIL-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a working air dryer",
+      "good_en": "Dryer functional"
+    },
+    "UTIL-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the dryer status is recorded in the log",
+      "good_en": "Recorded"
+    },
+    "UTIL-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of rust in the air pipes",
+      "good_en": "Pipes intact"
+    },
+    "UTIL-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the air flow direction",
+      "good_en": "Clear arrow"
+    },
+    "UTIL-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of temporary connections",
+      "good_en": "No unapproved connections"
+    },
+    "UTIL-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a visual inspection of the air points is performed periodically",
+      "good_en": "Documented inspection"
+    },
+    "UTIL-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an air point away from dust areas",
+      "good_en": "Suitable location"
+    },
+    "UTIL-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the air point nozzle",
+      "good_en": "Clean and protected with a cover"
+    },
+    "UTIL-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the air is used only in the approved applications",
+      "good_en": "Matching the authorised use"
+    },
+    "UTIL-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a log of air network failures",
+      "good_en": "Recorded"
+    },
+    "UTIL-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the assessment of the impact of air interruption on the product",
+      "good_en": "Documented assessment"
+    },
+    "UTIL-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an emergency procedure for air interruption",
+      "good_en": "Documented procedure"
+    },
+    "UTIL-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of accumulated water in the filter housing",
+      "good_en": "Housing dry"
+    },
+    "UTIL-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the air meets the product requirements where there is direct contact",
+      "good_en": "Approved specification"
+    },
+    "UTIL-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an identification card for each air point",
+      "good_en": "Card with the point number"
+    },
+    "UTIL-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the review of the air test reports by QA",
+      "good_en": "Documented review"
+    },
+    "UTIL-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a vacuum point in the area",
+      "good_en": "Approved point"
+    },
+    "UTIL-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the vacuum point",
+      "good_en": "Clear label"
+    },
+    "UTIL-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a filter on the vacuum line",
+      "good_en": "Filter functional"
+    },
+    "UTIL-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the condition of the filter and that it is not blocked",
+      "good_en": "Filter clean"
+    },
+    "UTIL-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the vacuum gauge reading",
+      "good_en": "Within range"
+    },
+    "UTIL-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of leaks in the vacuum line",
+      "good_en": "No leak"
+    },
+    "UTIL-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a solids separator",
+      "good_en": "Trap present and clean"
+    },
+    "UTIL-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the trap is cleaned periodically",
+      "good_en": "Cleaning log"
+    },
+    "UTIL-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the vacuum is not used to suction toxic materials without filtration",
+      "good_en": "Suitable filtration"
+    },
+    "UTIL-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the air direction in the vacuum line",
+      "good_en": "Clear arrow"
+    },
+    "UTIL-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of accumulated powder around the suction point",
+      "good_en": "Clean"
+    },
+    "UTIL-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the condition of the vacuum hose",
+      "good_en": "Intact with no cracks"
+    },
+    "UTIL-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the vacuum point is closed when not in use",
+      "good_en": "Closed"
+    },
+    "UTIL-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a maintenance log for the vacuum system",
+      "good_en": "Recorded"
+    },
+    "UTIL-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the assessment of the impact of weak vacuum on the process",
+      "good_en": "Documented assessment"
+    },
+    "UTIL-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of dust extraction at the dust generation points",
+      "good_en": "Suction points at every location"
+    },
+    "UTIL-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the hood works effectively",
+      "good_en": "Noticeable suction"
+    },
+    "UTIL-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the proximity of the hood to the dust source",
+      "good_en": "Suitable distance"
+    },
+    "UTIL-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the DP readings are recorded daily",
+      "good_en": "Recorded"
+    },
+    "UTIL-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an alarm when the dust extraction filter is blocked",
+      "good_en": "Alarm functional"
+    },
+    "UTIL-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the date of the last change of the filter bags in the extraction system",
+      "good_en": "Within the approved period"
+    },
+    "UTIL-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a log of filter bags changes for the dust extraction",
+      "good_en": "Log up to date"
+    },
+    "UTIL-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the filter bags against holes",
+      "good_en": "Intact"
+    },
+    "UTIL-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of dust leakage from the ducts",
+      "good_en": "No dust traces"
+    },
+    "UTIL-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the ducts are cleaned according to the plan",
+      "good_en": "Documented cleaning"
+    },
+    "UTIL-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of access points for cleaning the ducts",
+      "good_en": "Suitable access points"
+    },
+    "UTIL-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the dust is collected in a closed container",
+      "good_en": "Closed and labelled container"
+    },
+    "UTIL-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the collected dust is disposed of in a documented manner",
+      "good_en": "Documented destruction"
+    },
+    "UTIL-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the recirculated air is treated before being blown into the area",
+      "good_en": "According to design"
+    },
+    "UTIL-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the pressure balance in the room during operation",
+      "good_en": "Negative pressure or according to design"
+    },
+    "UTIL-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the measurement of the air velocity at the hood",
+      "good_en": "Within the approved limit"
+    },
+    "UTIL-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the air velocity is recorded in the area log",
+      "good_en": "Recorded"
+    },
+    "UTIL-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a running indicator for the fan",
+      "good_en": "Indicator working"
+    },
+    "UTIL-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the condition of the fan and the vibration",
+      "good_en": "Running smoothly"
+    },
+    "UTIL-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the dust extraction is not used to suction unapproved materials",
+      "good_en": "Matching the use"
+    },
+    "UTIL-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a procedure for failure of the dust extraction",
+      "good_en": "Stop the process"
+    },
+    "UTIL-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of dust accumulation on the upper surfaces",
+      "good_en": "Surfaces clean"
+    },
+    "UTIL-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of dust accumulation on the floors",
+      "good_en": "Floor clean"
+    },
+    "UTIL-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the review of the dust monitoring results",
+      "good_en": "Documented review"
+    },
+    "UTIL-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the availability of a filter backup",
+      "good_en": "Available"
+    },
+    "UTIL-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the extraction system matches the design requirements",
+      "good_en": "Matching"
+    },
+    "UTIL-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an identification card for the extraction system",
+      "good_en": "Card with the system number"
+    },
+    "UTIL-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an approved water point in the area",
+      "good_en": "Approved point"
+    },
+    "UTIL-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the water type on the point",
+      "good_en": "potable or purified according to the type"
+    },
+    "UTIL-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a filter on the water point when needed",
+      "good_en": "Filter functional"
+    },
+    "UTIL-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the colour of the water and the absence of turbidity",
+      "good_en": "Clear water"
+    },
+    "UTIL-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of leaks at the point",
+      "good_en": "No leak"
+    },
+    "UTIL-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no hose is submerged in water",
+      "good_en": "Prohibited"
+    },
+    "UTIL-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that stagnant water is drained periodically",
+      "good_en": "Drain log"
+    },
+    "UTIL-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of dead legs in the water line",
+      "good_en": "No dead legs"
+    },
+    "UTIL-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a sampling valve on the water point",
+      "good_en": "Suitable valve"
+    },
+    "UTIL-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the performance of a periodic water test",
+      "good_en": "Documented results"
+    },
+    "UTIL-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the test results match the specification",
+      "good_en": "Matching"
+    },
+    "UTIL-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a log of use of the water point",
+      "good_en": "Recorded"
+    },
+    "UTIL-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the tap and the area around it",
+      "good_en": "Clean"
+    },
+    "UTIL-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a strainer on the tap",
+      "good_en": "Strainer clean"
+    },
+    "UTIL-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that water not designated for cleaning is not used",
+      "good_en": "Use matching the type"
+    },
+    "UTIL-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the hoses used for water",
+      "good_en": "Dedicated and labelled"
+    },
+    "UTIL-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the hoses are stored in a hygienic manner",
+      "good_en": "Hung and dry"
+    },
+    "UTIL-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a working floor drain near the point",
+      "good_en": "Drain functional"
+    },
+    "UTIL-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of odour or change in the taste of the water",
+      "good_en": "Normal"
+    },
+    "UTIL-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a procedure for a non-conforming water result",
+      "good_en": "Documented procedure"
+    },
+    "UTIL-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a production water point is not used for general cleaning",
+      "good_en": "Separation of uses"
+    },
+    "UTIL-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the water points are included in the monitoring plan",
+      "good_en": "Included"
+    },
+    "UTIL-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of each electrical panel with its number",
+      "good_en": "Clear label"
+    },
+    "UTIL-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the panel doors are closed",
+      "good_en": "Closed"
+    },
+    "UTIL-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a lock on the panels",
+      "good_en": "Locked"
+    },
+    "UTIL-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no materials are stored in front of the panel",
+      "good_en": "Empty space in front of it"
+    },
+    "UTIL-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an updated breakers diagram",
+      "good_en": "Updated diagram"
+    },
+    "UTIL-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of each breaker with the circuit it feeds",
+      "good_en": "Clear marking"
+    },
+    "UTIL-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of exposed wires",
+      "good_en": "No bare wires"
+    },
+    "UTIL-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the cables and the absence of damage",
+      "good_en": "Cables intact"
+    },
+    "UTIL-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a clear earthing for the equipment",
+      "good_en": "Connected earth point"
+    },
+    "UTIL-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the earth test is performed periodically",
+      "good_en": "Documented results"
+    },
+    "UTIL-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of signs of heat or burning",
+      "good_en": "No signs"
+    },
+    "UTIL-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of humidity inside the panel",
+      "good_en": "Dry"
+    },
+    "UTIL-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of residual current circuit breakers",
+      "good_en": "RCD or ELCB present and functional"
+    },
+    "UTIL-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the RCD is tested periodically",
+      "good_en": "Documented results"
+    },
+    "UTIL-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the panel is not used to store tools",
+      "good_en": "Prohibited"
+    },
+    "UTIL-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the high voltage",
+      "good_en": "Warning label"
+    },
+    "UTIL-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a maintenance card on the panel",
+      "good_en": "Up to date"
+    },
+    "UTIL-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the panels are included in the maintenance plan",
+      "good_en": "Included"
+    },
+    "UTIL-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the unused openings in the panel are closed",
+      "good_en": "Closed"
+    },
+    "UTIL-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the cable entries to the panel are sealed",
+      "good_en": "Sealed"
+    },
+    "UTIL-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of emergency lighting inside the panel room",
+      "good_en": "Present"
+    },
+    "UTIL-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the panel can be accessed without obstruction",
+      "good_en": "Safe access"
+    },
+    "UTIL-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of water or pipes above the panels",
+      "good_en": "No leak"
+    },
+    "UTIL-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a valid electrical inspection report for the site",
+      "good_en": "Valid report"
+    },
+    "UTIL-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a UPS for the critical equipment",
+      "good_en": "Present and working"
+    },
+    "UTIL-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the UPS status indicators",
+      "good_en": "Normal without alarm"
+    },
+    "UTIL-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the UPS test is recorded periodically",
+      "good_en": "Test log"
+    },
+    "UTIL-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the age of the UPS batteries",
+      "good_en": "Within the expected life"
+    },
+    "UTIL-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a batteries change log",
+      "good_en": "Recorded"
+    },
+    "UTIL-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the actual UPS runtime",
+      "good_en": "Matching the design"
+    },
+    "UTIL-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of emergency lighting in the area",
+      "good_en": "Present and working"
+    },
+    "UTIL-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the emergency lighting is tested periodically",
+      "good_en": "Documented test"
+    },
+    "UTIL-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of illuminated exit signs",
+      "good_en": "Working"
+    },
+    "UTIL-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the clarity of the escape route",
+      "good_en": "Free of obstructions"
+    },
+    "UTIL-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of sufficient lighting on the escape route",
+      "good_en": "Sufficient"
+    },
+    "UTIL-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a procedure for power failure",
+      "good_en": "Documented and applied procedure"
+    },
+    "UTIL-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a working standby generator",
+      "good_en": "Working and tested"
+    },
+    "UTIL-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the generator test is recorded",
+      "good_en": "Test log"
+    },
+    "UTIL-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of sufficient fuel for the generator",
+      "good_en": "Sufficient quantity"
+    },
+    "UTIL-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of unauthorised loads on the UPS",
+      "good_en": "Approved loads only"
+    },
+    "UTIL-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a label on the UPS showing the connected equipment",
+      "good_en": "Updated label"
+    },
+    "UTIL-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the charge of the emergency lighting battery",
+      "good_en": "Charged"
+    },
+    "UTIL-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that any failure in the UPS or the lighting is recorded",
+      "good_en": "Recorded and verified"
+    },
+    "UTIL-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the insulation of the steam lines",
+      "good_en": "Fully insulated"
+    },
+    "UTIL-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the insulation and the absence of damage",
+      "good_en": "Intact"
+    },
+    "UTIL-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the steam lines",
+      "good_en": "Clear label"
+    },
+    "UTIL-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of working shut-off valves",
+      "good_en": "Operate easily"
+    },
+    "UTIL-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of steam leaks",
+      "good_en": "No leak"
+    },
+    "UTIL-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the pressure gauge reading on the steam line",
+      "good_en": "Within range"
+    },
+    "UTIL-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the gauge",
+      "good_en": "Valid certificate"
+    },
+    "UTIL-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the steam trap works correctly",
+      "good_en": "Working"
+    },
+    "UTIL-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the steam traps inspection is recorded",
+      "good_en": "Inspection log"
+    },
+    "UTIL-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the quality of the steam used where there is contact with the product",
+      "good_en": "Matching the specification"
+    },
+    "UTIL-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a filter on the steam line when needed",
+      "good_en": "Filter functional"
+    },
+    "UTIL-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that steam is not used for cleaning without approval",
+      "good_en": "Approved use"
+    },
+    "UTIL-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of heat protection for the operators",
+      "good_en": "Insulation and barriers"
+    },
+    "UTIL-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of water condensation in the lines",
+      "good_en": "Drains working"
+    },
+    "UTIL-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the condensate pipes",
+      "good_en": "Intact"
+    },
+    "UTIL-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an identification card for the steam line",
+      "good_en": "Clear card"
+    },
+    "UTIL-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the steam network is included in the preventive maintenance",
+      "good_en": "Included"
+    },
+    "UTIL-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of contact between the steam lines and the materials",
+      "good_en": "Suitable separation"
+    },
+    "UTIL-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an assessment of the impact of steam interruption",
+      "good_en": "Documented assessment"
+    },
+    "UTIL-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the steam network failures are recorded",
+      "good_en": "Recorded"
+    },
+    "UTIL-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of leaks in any utility in the area",
+      "good_en": "No leak"
+    },
+    "UTIL-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of rust on the metal surfaces of the utilities",
+      "good_en": "No rust"
+    },
+    "UTIL-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the insulation on all hot and cold lines",
+      "good_en": "Intact"
+    },
+    "UTIL-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the pipes are supported properly",
+      "good_en": "Fixed"
+    },
+    "UTIL-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of all the service lines",
+      "good_en": "Clear marking"
+    },
+    "UTIL-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the flow direction on the lines",
+      "good_en": "Clear arrows"
+    },
+    "UTIL-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the unused lines are closed and labelled",
+      "good_en": "Closed and labelled"
+    },
+    "UTIL-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of dead legs in the service lines",
+      "good_en": "No dead legs"
+    },
+    "UTIL-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the sight glasses on the lines",
+      "good_en": "Intact and clean"
+    },
+    "UTIL-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the HVAC grilles and that they are not blocked",
+      "good_en": "Clean"
+    },
+    "UTIL-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the drains and the absence of odours",
+      "good_en": "Working correctly"
+    },
+    "UTIL-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the drains are covered when not in use",
+      "good_en": "Covered"
+    },
+    "UTIL-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no pipes pass above exposed product areas",
+      "good_en": "None pass"
+    },
+    "UTIL-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of clean and unblocked ventilation openings",
+      "good_en": "Clean"
+    },
+    "UTIL-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the condition of the area doors and that they are closed",
+      "good_en": "Closed and intact"
+    },
+    "UTIL-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of any unapproved modification to the utilities",
+      "good_en": "Approved modifications only"
+    },
+    "UTIL-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an updated utilities diagram in the area",
+      "good_en": "Updated diagram"
+    },
+    "UTIL-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a log of inspection rounds for the utilities",
+      "good_en": "Recorded rounds"
+    }
+  }
+}

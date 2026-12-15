@@ -1,0 +1,2455 @@
+{
+ "area_code": "MAT",
+ "area_name_ar": "المواد: الاستلام والحالة والتخزين والتداول داخل المنطقة",
+ "items": [
+  {
+   "id": "MAT-001",
+   "text": "افحص ملصق الحالة على كل عبوة: Quarantine أو Approved أو Rejected",
+   "good": "كل عبوة تحمل ملصق حالة واضحا",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-002",
+   "text": "تأكد أن لون ملصق الحالة مطابق للتصنيف المعتمد",
+   "good": "الألوان مطابقة للدليل المعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-003",
+   "text": "تحقق من أن كل مادة في المنطقة Approved قبل الاستخدام",
+   "good": "لا استخدام لمادة غير مفرج عنها",
+   "sev": "Critical",
+   "ref": "21 CFR 211.86",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAT-004",
+   "text": "افحص وجود أي مادة Quarantine داخل منطقة التصنيع",
+   "good": "لا مواد تحت الحجر في منطقة الإنتاج",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.21",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-005",
+   "text": "تأكد من فصل المواد المرفوضة في مكان مقفل ومميز",
+   "good": "المواد المرفوضة معزولة ومقفلة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.82",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAT-006",
+   "text": "تحقق من أن المواد على Hold لا تستخدم قبل الإفراج",
+   "good": "لا صرف لمادة موقوفة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.34",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-007",
+   "text": "افحص مطابقة بيانات الملصق لبيانات الـbatch record",
+   "good": "الاسم والكود والتشغيلة متطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-008",
+   "text": "تحقق من اسم المادة والكود على العبوة",
+   "good": "الاسم والكود مقروءان ومطابقان للطلب",
+   "sev": "Critical",
+   "ref": "21 CFR 211.82",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAT-009",
+   "text": "افحص رقم التشغيلة على العبوة ومطابقته للسجل",
+   "good": "رقم التشغيلة واضح ومطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-010",
+   "text": "تأكد من وجود تاريخ الانتهاء أو إعادة الاختبار",
+   "good": "التاريخ موجود وساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.32",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-011",
+   "text": "تحقق من أن الكمية المعلنة على الملصق مطابقة للوزن الفعلي",
+   "good": "الوزن الفعلي داخل السماحية المعلنة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-012",
+   "text": "افحص حالة الملصق: مثبت بإحكام وواضح وغير ممزق",
+   "good": "الملصق ملتصق بالكامل ومقروء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-014",
+   "text": "تحقق من عدم وجود ملصقات قديمة تحت الملصق الجديد",
+   "good": "ملصق واحد فقط لكل عبوة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-015",
+   "text": "افحص وجود علامة على العبوة المفتوحة وتاريخ الفتح",
+   "good": "تاريخ الفتح مكتوب وواضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-016",
+   "text": "تحقق من صلاحية المادة بعد الفتح ومطابقتها للحد المعتمد",
+   "good": "الاستخدام داخل المدة المسموحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-017",
+   "text": "افحص وجود ملصق سحب عينة على العبوات المسحوبة منها",
+   "good": "كل عبوة مسحوبة منها عينة معلمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 6, 6.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-018",
+   "text": "تأكد من وضع العينات في مكان مخصص لا يختلط بالمواد",
+   "good": "العينات في منطقة معتمدة ومنفصلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-019",
+   "text": "تحقق من عدم وجود مواد مجهولة الهوية في المنطقة",
+   "good": "لا حاويات بدون ملصق أو بطاقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.12",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-020",
+   "text": "افحص وجود بطاقة تعريف لكل حاوية أو صينية",
+   "good": "كل صينية لها بطاقة صنف وتشغيلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-021",
+   "text": "تأكد من أن مواد تشغيلة معينة معزولة عن غيرها",
+   "good": "لا خلط بين تشغيلتين في نفس المكان",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-022",
+   "text": "تحقق من عدم فتح أكثر من عبوة بنفس الاسم في وقت واحد",
+   "good": "عبوة واحدة مفتوحة لكل صنف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-023",
+   "text": "افحص الفصل بين المواد المتشابهة الاسم أو اللون",
+   "good": "فاصل واضح أو رف منفصل لكل صنف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-024",
+   "text": "تحقق من وجود علامة تحذير للمواد عالية الفعالية",
+   "good": "الملصق التحذيري موجود ومقروء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "safety",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-026",
+   "text": "تأكد من أن ملصق الحالة موقّع ومؤرخ من المسؤول",
+   "good": "التوقيع والتاريخ موجودان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-027",
+   "text": "تحقق من أن تغيير الحالة تم بواسطة شخص مصرح له",
+   "good": "الاسم مطابق لقائمة الصلاحيات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.27",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-028",
+   "text": "افحص سجل تغيير حالة المواد",
+   "good": "السجل مكتمل بدون كشط أو تصحيح غير موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-029",
+   "text": "تأكد من عدم استخدام ملصقات يدوية غير معتمدة",
+   "good": "كل الملصقات مطبوعة من النظام المعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-030",
+   "text": "تحقق من مطابقة الملصق لبيانات النظام الإلكتروني",
+   "good": "البيانات متطابقة مع النظام",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-031",
+   "text": "افحص حالة منطقة الـquarantine: مقفلة ومعلّمة",
+   "good": "المنطقة مقفلة ولافتتها واضحة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.82",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAT-032",
+   "text": "تحقق من عدم تخزين مواد Approved في منطقة Quarantine",
+   "good": "كل منطقة تحتوي حالتها فقط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.21",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-033",
+   "text": "افحص علامات الفصل الأرضية بين حالات المواد",
+   "good": "الخطوط واضحة وغير مهترئة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-034",
+   "text": "تأكد من أن المواد المنتظرة للإفراج لا تخلط مع المفرج عنها",
+   "good": "فصل مادي واضح بين الحالتين",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.5",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-035",
+   "text": "تحقق من وجود سجل للمواد المرتجعة من الإنتاج",
+   "good": "كل مرتجع مسجل بالكمية والسبب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-036",
+   "text": "افحص حالة العبوات المرتجعة: مغلقة وملصقة بحالتها",
+   "good": "العبوة مغلقة وملصقها محدث",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-037",
+   "text": "تأكد من أن المواد المرتجعة لا تعاد إلا بموافقة QA",
+   "good": "الموافقة موثقة قبل الإعادة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAT-038",
+   "text": "تحقق من عدم وجود مواد منتهية الصلاحية في المنطقة",
+   "good": "لا مادة تجاوزت تاريخ الانتهاء",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAT-039",
+   "text": "افحص قائمة المواد قاربة الانتهاء وإجراءاتها",
+   "good": "القائمة محدثة ومعمول بها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-040",
+   "text": "تأكد من تمييز المواد قاربة الانتهاء بملصق واضح",
+   "good": "الملصق يميزها عن غيرها فورا",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-041",
+   "text": "افحص الحاويات الثانوية وسلامتها حول العبوة",
+   "good": "الكيس الثاني سليم ومغلق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-042",
+   "text": "تحقق من إغلاق العبوة الداخلية بإحكام بعد الاستخدام",
+   "good": "الإغلاق محكم ويمنع التسرب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.10",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-043",
+   "text": "افحص استخدام الأربطة أو الـclips المناسبة للإغلاق",
+   "good": "الغلق مناسب للمادة ولا يلوثها",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-044",
+   "text": "تأكد من عدم استخدام أربطة معدنية داخل المنطقة",
+   "good": "لا مشابك معدنية مكشوفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "materials",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-045",
+   "text": "تحقق من نظافة خارج العبوات قبل دخولها المنطقة",
+   "good": "لا أتربة أو بقايا تغليف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.3",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-046",
+   "text": "افحص وجود بقايا بودرة على العبوة من الخارج",
+   "good": "العبوة نظيفة من الخارج",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-047",
+   "text": "تأكد من عدم وجود تسريب من العبوة",
+   "good": "لا أثر مسحوق أو سائل على السطح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-048",
+   "text": "تحقق من سلامة الحاوية من التشققات أو الانبعاج",
+   "good": "الحاوية سليمة الشكل والحجم",
+   "sev": "Major",
+   "ref": "21 CFR 211.94",
+   "tags": [
+    "materials",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-049",
+   "text": "افحص وجود تلف في البطانات الداخلية",
+   "good": "البطانة سليمة ومطابقة للمادة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-050",
+   "text": "تحقق من أن الحاوية المخصصة هي نفسها المعتمدة في الـSOP",
+   "good": "لا حاويات بديلة غير معتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAT-051",
+   "text": "افحص وزن العبوة الفارغة عند إعادة التعبئة",
+   "good": "الوزن الفارغ مسجل ومعتمد",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-052",
+   "text": "تحقق من عدم استخدام حاويات غير مخصصة للمواد الدوائية",
+   "good": "كل الحاويات معتمدة للاستخدام",
+   "sev": "Major",
+   "ref": "21 CFR 211.94",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-053",
+   "text": "افحص حاويات المواد السائلة: سليمة ومغلقة ومكتوب عليها",
+   "good": "الغطاء محكم والملصق واضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.32",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-054",
+   "text": "تحقق من وضع المواد السائلة في صواني احتواء ثانوي",
+   "good": "كل سائل في صينية مناسبة الحجم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "safety",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-055",
+   "text": "افحص وجود مواد كيميائية غير متعلقة بالإنتاج في منطقة المواد",
+   "good": "لا مواد غريبة عن العملية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "safety",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAT-056",
+   "text": "تأكد من أن المواد تدخل المنطقة عبر الـmaterial airlock",
+   "good": "لا دخول من أبواب الأفراد أو مسارات غير معتمدة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-057",
+   "text": "تحقق من إزالة التغليف الخارجي في منطقة الفصل",
+   "good": "لا كرتون أو شرينك داخل المنطقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-058",
+   "text": "افحص مسح العبوة بالمطهر قبل الدخول",
+   "good": "التطهير منفذ لكل عبوة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-059",
+   "text": "تأكد من تسجيل دخول المواد في سجل المنطقة",
+   "good": "الاسم والكمية والتشغيلة مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-060",
+   "text": "تحقق من مطابقة الكمية الداخلة للمسجلة في السجل",
+   "good": "الفرق صفر أو مبرر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-061",
+   "text": "افحص طريقة النقل: عربة مخصصة ونظيفة",
+   "good": "العربة نظيفة ومخصصة للمواد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-062",
+   "text": "تحقق من أن العربة لا تخرج من المنطقة دون تنظيف",
+   "good": "التنظيف موثق قبل الخروج أو بعده",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-063",
+   "text": "افحص حالة الـpallets: بلاستيكية أو معتمدة فقط",
+   "good": "كل الـpallets من النوع المعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAT-064",
+   "text": "تأكد من عدم وجود pallets خشبية داخل المنطقة",
+   "good": "لا خشب مكشوف داخل المنطقة المصنفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "materials",
+    "pest"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-065",
+   "text": "تحقق من نظافة الـpallet من البودرة والبقايا",
+   "good": "الـpallet نظيف من الأعلى والأسفل",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAT-066",
+   "text": "افحص وضع العبوات على الـpallet بشكل مستقر",
+   "good": "لا بروز أو ميل يهدد السقوط",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "safety",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-067",
+   "text": "تأكد من عدم ملامسة العبوات للأرضية مباشرة",
+   "good": "كل العبوات على pallet أو رف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-069",
+   "text": "افحص ارتفاع التستيف وعدم تجاوز الحد",
+   "good": "الارتفاع داخل الحد المعلن",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "safety",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-070",
+   "text": "تحقق من أن التستيف لا يسبب انبعاج العبوات",
+   "good": "العبوات السفلية سليمة الشكل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-071",
+   "text": "افحص وجود مسافة بين الـpallets للتهوية والتنظيف",
+   "good": "لا التصاق بين الوحدات",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-073",
+   "text": "افحص ترتيب المواد حسب FIFO وFEFO",
+   "good": "الصرف يتبع الأقدم أولا",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-074",
+   "text": "تحقق من أن الأقدم تاريخا في المقدمة",
+   "good": "المواد القديمة في موقع الصرف الأول",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-075",
+   "text": "افحص سجل الصرف ومطابقته لترتيب الـFEFO",
+   "good": "كل صرف له مبرر إذا خالف الترتيب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-076",
+   "text": "تأكد من عدم وجود مواد بدون تاريخ على الرف",
+   "good": "كل عبوة تحمل تاريخا صالحا",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.32",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-077",
+   "text": "تحقق من أن كل رف مخصص لصنف محدد ومعلّم",
+   "good": "لافتة الرف مطابقة للمحتوى",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-078",
+   "text": "افحص لافتة الرف: اسم الصنف والكود",
+   "good": "اللافتة مقروءة ومحدثة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-079",
+   "text": "تحقق من عدم وجود أصناف مختلفة على رف واحد دون فصل",
+   "good": "كل صنف في مكانه المخصص",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-080",
+   "text": "افحص حالة الرفوف: نظيفة وغير صدئة",
+   "good": "الرفوف سليمة وطلاؤها كامل",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "surfaces",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-081",
+   "text": "تأكد من وجود حماية ضد السقوط على الرفوف",
+   "good": "حاجز أمامي موجود وسليم",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-082",
+   "text": "تحقق من أن المواد الحساسة للرطوبة مغلقة بإحكام",
+   "good": "الإغلاق محكم مع تجفيف مناسب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-083",
+   "text": "افحص وجود مجففات إن كانت مطلوبة وصلاحيتها",
+   "good": "المجفف موجود وصالح للاستخدام",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-084",
+   "text": "تحقق من درجة حرارة تخزين المواد داخل المنطقة",
+   "good": "القراءة داخل المدى المعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "utilities",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-085",
+   "text": "افحص سجل الحرارة ومطابقته للمدى المعتمد",
+   "good": "السجل مكتمل بدون فجوات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-086",
+   "text": "تأكد من عدم تعرض المواد لأشعة الشمس المباشرة",
+   "good": "لا نوافذ مكشوفة على العبوات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-088",
+   "text": "افحص المواد التي تحتاج تبريد داخل المنطقة",
+   "good": "محفوظة في المكان المخصص بدرجة الحرارة المطلوبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "materials",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-089",
+   "text": "تحقق من أن الثلاجة أو الكابينة مخصصة ومعلمة",
+   "good": "اللافتة تحدد المحتوى والمالك",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-090",
+   "text": "افحص سجل حرارة الثلاجة إن وجدت",
+   "good": "القراءات مسجلة وداخل المدى",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "documentation",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-091",
+   "text": "تأكد من عدم تخزين مواد غذائية أو شخصية في نفس المكان",
+   "good": "لا طعام أو مشروبات أو أشياء شخصية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people",
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAT-092",
+   "text": "تحقق من عدم وجود مواد مفتوحة بدون استخدام فوري",
+   "good": "لا عبوة مفتوحة بلا سبب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.10",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-093",
+   "text": "افحص المواد المخصصة للـstaging قبل التشغيل",
+   "good": "المواد المجهزة مطابقة لطلب التشغيلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-094",
+   "text": "تأكد من أن المواد المرحّلة مغطاة ومعلّمة",
+   "good": "غطاء نظيف وملصق واضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-095",
+   "text": "تحقق من زمن بقاء المواد في المنطقة قبل الاستخدام",
+   "good": "داخل الزمن المسموح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-096",
+   "text": "افحص وجود تقييم لزمن التعرض للمواد",
+   "good": "التقييم معتمد ومحدث",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 5",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-097",
+   "text": "تأكد من عدم استخدام مواد تجاوزت زمن التعرض",
+   "good": "لا استثناءات بدون تقييم QA",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAT-098",
+   "text": "تحقق من أن المواد المرتجعة للمخزن موثقة",
+   "good": "سجل إعادة يذكر الكمية والسبب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-099",
+   "text": "افحص ملصق المواد المرتجعة وحالتها الجديدة",
+   "good": "الملصق يعكس الحالة الفعلية بعد الإرجاع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-100",
+   "text": "تأكد من عدم وجود مواد بدون بطاقة في منطقة الـstaging",
+   "good": "كل صينية لها بطاقة معتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-101",
+   "text": "افحص منطقة الوزن ونظافتها قبل البدء",
+   "good": "الطاولة والأرضية نظيفتان من أي بودرة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-102",
+   "text": "تأكد من أن الوزن يتم داخل كابينة أو booth مخصص",
+   "good": "لا وزن في الهواء المكشوف للمنطقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "equipment",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-103",
+   "text": "تحقق من تشغيل شفط الغبار أثناء الوزن",
+   "good": "الشفط يعمل ومؤشره مضيء",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "utilities",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-104",
+   "text": "افحص مؤشر تدفق الهواء في كابينة الوزن",
+   "good": "القراءة داخل المدى المعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-105",
+   "text": "تأكد من معايرة الميزان وسريان ملصق المعايرة",
+   "good": "تاريخ المعايرة القادم لم يحن",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-106",
+   "text": "افحص استواء الميزان ومؤشر التسوية",
+   "good": "الفقاعة في المنتصف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-107",
+   "text": "تحقق من أن الميزان نظيف من البودرة",
+   "good": "الحوض والأرجل نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-108",
+   "text": "افحص سجل الفحص اليومي للميزان بالأوزان القياسية",
+   "good": "الفحص مسجل يوميا ونتيجته مقبولة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-109",
+   "text": "تأكد من أن الأوزان القياسية محفوظة ومعايرة",
+   "good": "العلبة مغلقة والمعايرة سارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-110",
+   "text": "تحقق من مطابقة الوزن المسجل للمطلوب في الـbatch record",
+   "good": "الأرقام متطابقة داخل السماحية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-111",
+   "text": "افحص وجود تحقق مزدوج على الوزن الحرج",
+   "good": "توقيع شخصين موجود",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-112",
+   "text": "تأكد من أن الوزن يتم بواسطة شخصين عند الحاجة",
+   "good": "العدد المطلوب حاضر فعلا",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-113",
+   "text": "افحص المادة الموزونة: في حاوية معتمدة ومعلّمة",
+   "good": "الحاوية نظيفة ومغلقة وملصقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-114",
+   "text": "تحقق من ملصق الحاوية الموزونة: الصنف والوزن والتشغيلة",
+   "good": "كل البيانات موجودة ومقروءة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-115",
+   "text": "تأكد من أن المادة الموزونة لا تبقى مكشوفة",
+   "good": "الحاوية مغلقة بعد الوزن",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.10",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-116",
+   "text": "افحص التخلص من الفائض بطريقة موثقة",
+   "good": "الفائض مسجل ولا يعاد دون موافقة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-117",
+   "text": "تحقق من أن الأدوات نظيفة ومخصصة للصنف",
+   "good": "الأدوات نظيفة ومحددة الاستخدام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-118",
+   "text": "افحص تنظيف الأدوات بين صنف وآخر",
+   "good": "التنظيف منفذ ومسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "MAT-119",
+   "text": "تأكد من عدم استخدام نفس الأداة لصنفين دون تنظيف",
+   "good": "لا انتقال للمادة بين الأصناف",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "ipc",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-120",
+   "text": "افحص وجود أدوات مخصصة للمواد عالية الفعالية",
+   "good": "الأدوات معلمة ومقصورة على الصنف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "safety",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-121",
+   "text": "تحقق من عدم وجود أثر بودرة على الميزان بعد الانتهاء",
+   "good": "الميزان نظيف تماما",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-122",
+   "text": "افحص تنظيف الميزان بعد كل تشغيلة وتسجيله",
+   "good": "التنظيف مسجل في السجل المخصص",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-123",
+   "text": "تأكد من تغطية الميزان عند عدم الاستخدام",
+   "good": "الغطاء نظيف وموضوع",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-124",
+   "text": "افحص سجل استخدام الميزان ومطابقته للتشغيلات",
+   "good": "كل استخدام مسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.182",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-125",
+   "text": "تحقق من عدم وجود مواد أخرى على طاولة الوزن",
+   "good": "فقط مواد التشغيلة الحالية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-126",
+   "text": "افحص ترتيب طاولة الوزن: فقط ما يخص التشغيلة",
+   "good": "لا أدوات أو أوراق غير لازمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "people",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-127",
+   "text": "تأكد من أن الـbatch record موجود في مكان الوزن",
+   "good": "النسخة المعتمدة حاضرة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-128",
+   "text": "تحقق من تسجيل الوزن بشكل متزامن",
+   "good": "التسجيل يحدث أثناء العمل لا بعده",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "data_integrity",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-130",
+   "text": "تأكد من استخدام قلم معتمد ولون محدد",
+   "good": "القلم مطابق لسياسة التسجيل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.7",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-131",
+   "text": "افحص سجل الصرف واكتماله",
+   "good": "كل خانة مكتملة وموقعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-132",
+   "text": "تحقق من مطابقة الكمية المصروفة للمطلوبة",
+   "good": "الفرق داخل السماحية أو مبرر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.38",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-133",
+   "text": "افحص حساب الـyield للكميات المصروفة",
+   "good": "الحساب صحيح ومراجع",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-134",
+   "text": "تأكد من أن الفاقد مسجل ومبرر",
+   "good": "كل فاقد له تفسير",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-135",
+   "text": "افحص وجود تحقق مزدوج من الحسابات",
+   "good": "شخص ثان راجع الحساب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.38",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-136",
+   "text": "تحقق من إعادة المادة المتبقية إلى حاوية مغلقة",
+   "good": "العبوة مغلقة ومعلّمة بالكمية المتبقية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-137",
+   "text": "افحص ختم العبوة الأصلية بعد الصرف",
+   "good": "الإغلاق محكم ولا تسريب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-138",
+   "text": "تأكد من تسجيل الكمية المتبقية على العبوة",
+   "good": "الرقم مكتوب وواضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-139",
+   "text": "افحص نظافة الحاوية بعد الصرف",
+   "good": "لا بقايا بودرة على السطح الخارجي",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-140",
+   "text": "تحقق من عدم وجود مواد متروكة على طاولة الوزن بعد الوردية",
+   "good": "الطاولة فارغة ونظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-141",
+   "text": "افحص منطقة سحب العينات وفصلها عن مسار الإنتاج",
+   "good": "المنطقة معلمة ومنفصلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-142",
+   "text": "تأكد من أن السحب يتم في booth مخصص بتدفق هواء",
+   "good": "الـbooth يعمل ومؤشره سليم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "equipment",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-143",
+   "text": "تحقق من استخدام أدوات سحب نظيفة ومرة واحدة",
+   "good": "الأدوات معقمة أو أحادية الاستخدام",
+   "sev": "Major",
+   "ref": "EU GMP Annex 8",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-144",
+   "text": "افحص سجل سحب العينات: الكمية والتاريخ والمسحوب منه",
+   "good": "كل سحب موثق بالكامل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 6, 6.11",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-145",
+   "text": "تأكد من أن العينة تحمل ملصقا كاملا قبل الخروج",
+   "good": "الملصق يشمل الصنف والتشغيلة والتاريخ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-146",
+   "text": "تحقق من إعادة إغلاق العبوة المسحوبة بإحكام",
+   "good": "الإغلاق سليم ولا تسريب",
+   "sev": "Major",
+   "ref": "EU GMP Annex 8",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-147",
+   "text": "افحص تنظيف أدوات السحب بعد الاستخدام",
+   "good": "التنظيف منفذ ومسجل",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-148",
+   "text": "تأكد من أن العينات لا تبقى في منطقة الإنتاج",
+   "good": "كل عينة انتقلت إلى المعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-149",
+   "text": "تحقق من مسار نقل العينات إلى المعمل",
+   "good": "المسار معتمد ومحكوم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-150",
+   "text": "افحص عدم وجود بقايا عينات في سلات المخلفات بالمنطقة",
+   "good": "لا عبوات عينات في المخلفات",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-151",
+   "text": "افحص وجود آثار انسكاب مواد على الأرض أو الرفوف",
+   "good": "لا بقع أو خطوط بودرة حول العبوات",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-152",
+   "text": "تحقق من الإجراء المتبع عند انسكاب مادة",
+   "good": "الإجراء معروف ومنفذ فورا",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "documentation",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-156",
+   "text": "تحقق من التخلص من مواد التنظيف الملوثة في المسار الصحيح",
+   "good": "المواد في أكياس النفايات المخصصة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-159",
+   "text": "افحص عدم خلط مخلفات المواد بالمخلفات العامة",
+   "good": "الفصل واضح ومطبق",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-160",
+   "text": "تأكد من التخلص من العبوات الفارغة أولا بأول",
+   "good": "لا تراكم عبوات فارغة في المنطقة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-161",
+   "text": "افحص عدم استخدام عبوات فارغة كحاويات ثانوية",
+   "good": "لا إعادة استخدام غير معتمدة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-162",
+   "text": "تحقق من وجود سجل للمخلفات الصادرة من المنطقة",
+   "good": "كل صرف نفايات مسجل بالكمية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "waste",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-164",
+   "text": "تأكد من عدم ترك مخلفات في نهاية الوردية",
+   "good": "المنطقة خالية من المخلفات",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-166",
+   "text": "افحص تسوية الكميات (reconciliation) بعد التشغيلة",
+   "good": "الحساب متوازن ومبرر",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.8",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-167",
+   "text": "تحقق من أن فرق التسوية مفتوح كتحقيق عند تجاوز الحد",
+   "good": "التحقيق موثق ومقيّم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 1, 1.4(xiv)",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-168",
+   "text": "افحص سجل استهلاك المواد ومطابقته للـbatch record",
+   "good": "الأرقام متطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-169",
+   "text": "تأكد من أن أي مادة زائدة أعيدت للمخزن بسجل",
+   "good": "سجل إعادة مكتمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-172",
+   "text": "تحقق من سلامة العبوات من أي ثقوب أو آثار قضم",
+   "good": "العبوات سليمة تماما",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "pest",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [
+    "pest"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-176",
+   "text": "تحقق من أن التخزين لا يعوق حركة التنظيف",
+   "good": "الممرات خالية وعرضها كاف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "cleaning",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-177",
+   "text": "افحص علامات الممرات وخطوط التخزين على الأرضية",
+   "good": "واضحة وغير مهترئة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-178",
+   "text": "تأكد من عدم تجاوز سعة منطقة التخزين",
+   "good": "الكميات داخل السعة المعتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "materials",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-180",
+   "text": "افحص حالة عربة النقل بعد الاستخدام",
+   "good": "نظيفة ومتروكة في مكانها",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-181",
+   "text": "تحقق من أن عربات النقل مخصصة ولا تخرج لغير المناطق المعتمدة",
+   "good": "الاستخدام مطابق للتخصيص",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAT-182",
+   "text": "افحص سجل الصيانة السنوية لمنطقة المواد",
+   "good": "الصيانة منفذة وموثقة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "maintenance",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MAT-183",
+   "text": "تحقق من أن أي إصلاح في المنطقة تم بعد تعطيلها",
+   "good": "التعطيل والتنظيف موثقان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "maintenance",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-184",
+   "text": "افحص عدم وجود أثر صيانة (قطع غيار أو شحم) في المنطقة",
+   "good": "لا مخلفات صيانة متروكة",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MAT-185",
+   "text": "تأكد من تحديث مخطط تخطيط المنطقة بعد أي تغيير",
+   "good": "المخطط مطابق للواقع",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-186",
+   "text": "تحقق من أن الـSOP الخاص باستلام المواد داخل المنطقة ساري",
+   "good": "النسخة المتاحة أحدث إصدار",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-188",
+   "text": "تحقق من معرفة العامل بمعنى كل ملصق حالة",
+   "good": "العامل يشرح الفروق بدقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-189",
+   "text": "افحص معرفة العامل بحدود درجة الحرارة والرطوبة",
+   "good": "العامل يذكر الحدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-190",
+   "text": "تأكد من وجود تقييم مخاطر لمناولة المواد بالمنطقة",
+   "good": "التقييم ساري ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-191",
+   "text": "افحص سجل الملاحظات السابقة على منطقة المواد",
+   "good": "الملاحظات مغلقة وبدون تكرار",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-192",
+   "text": "تحقق من عدم وجود مواد محجوزة لأمراض أو تحقيق جودة",
+   "good": "لا مادة موقوفة داخل المنطقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "MAT-193",
+   "text": "افحص سجل العينات المتبقية (retention) إن كانت تحفظ بالمنطقة",
+   "good": "الظروف والتوثيق مطابقان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-194",
+   "text": "تأكد من أن المواد عالية الفعالية مناولتها محكومة",
+   "good": "إجراءات خاصة مطبقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.24",
+   "tags": [
+    "safety",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-195",
+   "text": "تحقق من وجود ملصق تحذير على حاويات المواد الخطرة",
+   "good": "الملصق مطابق لتصنيف الخطر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "safety",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-196",
+   "text": "افحص توفر MSDS لكل مادة خطرة بالمنطقة",
+   "good": "النسخة متاحة وقريبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "safety",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAT-197",
+   "text": "تأكد من عدم تخزين مواد خطرة بجوار مواد أخرى غير متوافقة",
+   "good": "الفصل حسب التوافق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "safety",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-198",
+   "text": "افحص خلو المنطقة من أي مواد منتهية الصلاحية أو تالفة",
+   "good": "لا مواد تالفة داخل التخزين",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAT-199",
+   "text": "تحقق من أن الممرات بين الرفوف تسمح بالفحص البصري الكامل",
+   "good": "رؤية العبوات الخلفية ممكنة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAT-200",
+   "text": "افحص حالة الأرضية تحت الرفوف وعدم تراكم البودرة",
+   "good": "الأرضية نظيفة تحت الرفوف",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  }
+ ]
+}

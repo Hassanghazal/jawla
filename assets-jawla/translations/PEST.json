@@ -1,0 +1,851 @@
+{
+  "area_code": "PEST",
+  "area_sha256": "83d1fb7f6f265340bf39672f4db2f61d9b00f2dd60fbcb9fe10f165a9bed0aa7",
+  "items": {
+    "PEST-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a numbered bait station is present at every point fixed on the pest control map.",
+      "good_en": "Every point on the map has a station that is present and numbered."
+    },
+    "PEST-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the integrity of the bait station body against cracking or breakage.",
+      "good_en": "The body is intact and tightly closed."
+    },
+    "PEST-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bait station is stable on the floor or firmly fixed.",
+      "good_en": "The station is stable and does not move when touched."
+    },
+    "PEST-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the bait station is locked and cannot be opened easily.",
+      "good_en": "The station is locked and the key is with the pest control officer only."
+    },
+    "PEST-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the presence of the identification label on every bait station.",
+      "good_en": "The label is present, legible and carries the number and the date."
+    },
+    "PEST-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect inside the bait station for bait.",
+      "good_en": "The bait is present in sufficient quantity and is not mouldy."
+    },
+    "PEST-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the bait is intact and neither damp nor caked.",
+      "good_en": "The granules are dry and intact."
+    },
+    "PEST-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no bait is scattered outside the bait station.",
+      "good_en": "No granules on the floor around the station."
+    },
+    "PEST-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for droppings or footprints around the pest control point.",
+      "good_en": "No droppings and no footprints."
+    },
+    "PEST-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for gnaw marks on the bait or on the doors and cartons.",
+      "good_en": "No gnaw marks at any location."
+    },
+    "PEST-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an intact glue board is present at the internal points.",
+      "good_en": "The board is present and not contaminated with dust."
+    },
+    "PEST-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the glue board for stuck insects or rodents.",
+      "good_en": "Nothing is stuck to the board."
+    },
+    "PEST-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the glue board is not saturated with dust or water.",
+      "good_en": "The board surface is sticky and effective."
+    },
+    "PEST-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the bait station map and its correspondence with the numbers actually present.",
+      "good_en": "Full correspondence between the map and the site."
+    },
+    "PEST-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that every bait station is visible and not blocked by a pallet or carton.",
+      "good_en": "Access is available without moving anything."
+    },
+    "PEST-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the areas behind the pallets and the dark corners.",
+      "good_en": "Clean and free of rodent traces."
+    },
+    "PEST-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the tightness at the bottom of the external doors.",
+      "good_en": "The barrier is intact and touches the floor."
+    },
+    "PEST-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the door sweep on the warehouse doors.",
+      "good_en": "The rubber is intact and not torn."
+    },
+    "PEST-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the air curtain at the warehouse entrance and confirm that it is running.",
+      "good_en": "The unit is working and the air flow is downwards."
+    },
+    "PEST-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the operation of the strip curtain and the integrity of its strips.",
+      "good_en": "The strips are complete, not torn and overlapping."
+    },
+    "PEST-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the operation of the door closure that closes the door automatically.",
+      "good_en": "The door returns and closes by itself."
+    },
+    "PEST-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the floor drains and confirm that a cover or mesh is present.",
+      "good_en": "All the drains are covered and without accumulation."
+    },
+    "PEST-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no open ventilation openings without a filter or mesh.",
+      "good_en": "All the openings are protected."
+    },
+    "PEST-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the material receiving area for insect activity.",
+      "good_en": "No insects and no open bags."
+    },
+    "PEST-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the external cartons are disposed of at the receiving point.",
+      "good_en": "No storage cartons inside the area."
+    },
+    "PEST-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the stored cartons for larvae or nests.",
+      "good_en": "The cartons are intact and dry."
+    },
+    "PEST-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the waste bins and confirm that closed bags are present.",
+      "good_en": "The bags are closed and are emptied daily."
+    },
+    "PEST-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the area under the shelves.",
+      "good_en": "No accumulated dust and no residues."
+    },
+    "PEST-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the drains and wet areas for small flies.",
+      "good_en": "Dry and clean and without activity."
+    },
+    "PEST-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no stagnant water anywhere in the area.",
+      "good_en": "No water pools on the floor or on the shelves."
+    },
+    "PEST-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the pheromone traps, if present, and their replacement date.",
+      "good_en": "Recent and within the replacement date."
+    },
+    "PEST-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the operation of the insect light trap and the illumination of the UV lamp.",
+      "good_en": "The lamp works at full intensity."
+    },
+    "PEST-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the insect light trap is installed at the correct height and away from the doors.",
+      "good_en": "The installation matches the approved drawing."
+    },
+    "PEST-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the insect light trap tray and the number of insects caught.",
+      "good_en": "The number is recorded and within the usual limit."
+    },
+    "PEST-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the insect light trap and the date of the last cleaning.",
+      "good_en": "The unit is clean and the record is complete."
+    },
+    "PEST-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the UV lamp is replaced at its due time.",
+      "good_en": "The replacement is within the specified period."
+    },
+    "PEST-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a glue board inside the insect light trap and its date.",
+      "good_en": "The board is present, intact and dated."
+    },
+    "PEST-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify whether unusual insect species are present in the trap tray.",
+      "good_en": "No unusual or foreign species."
+    },
+    "PEST-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the air meshes and whether insects are stuck to them.",
+      "good_en": "The meshes are clean and intact."
+    },
+    "PEST-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that every insect sighting is recorded in the monitoring log.",
+      "good_en": "Every sighting is recorded with its date and its location."
+    },
+    "PEST-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a monthly trend report of insect counts exists.",
+      "good_en": "The report exists, is analysed and is compared with the previous months."
+    },
+    "PEST-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a written procedure for response when insect contamination is detected.",
+      "good_en": "The procedure is approved and available in the area."
+    },
+    "PEST-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the pest control workers use the appropriate PPE during work.",
+      "good_en": "PPE is complete and matches the material used."
+    },
+    "PEST-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a valid licence exists for the pest control company.",
+      "good_en": "The licence is valid and kept in the site file."
+    },
+    "PEST-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the latest contractor visit report and the officer's signature.",
+      "good_en": "The report is complete and signed by both parties."
+    },
+    "PEST-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the pesticides used are registered and approved.",
+      "good_en": "Every pesticide is on the approved list."
+    },
+    "PEST-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that every insect light trap is numbered and matches the map.",
+      "good_en": "The numbers match completely."
+    },
+    "PEST-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the traps are not blocked by shelves, pallets or bags.",
+      "good_en": "The light is exposed from all sides."
+    },
+    "PEST-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for flies on additional sticky traps in the area.",
+      "good_en": "No abnormal numbers on the sticky traps."
+    },
+    "PEST-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the area windows are closed during operation.",
+      "good_en": "All the windows are closed."
+    },
+    "PEST-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the walls and ceilings for crawling insects.",
+      "good_en": "No insects on the surfaces."
+    },
+    "PEST-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no ant nest or trail on the floor.",
+      "good_en": "No trails and no nests."
+    },
+    "PEST-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the spots and the corners under the shelves.",
+      "good_en": "Clean and without stains."
+    },
+    "PEST-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no plants or flowers inside the area.",
+      "good_en": "No plants inside the manufacturing area."
+    },
+    "PEST-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the air inlet and confirm the integrity of the mesh.",
+      "good_en": "The mesh is intact and fixed."
+    },
+    "PEST-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the ceiling and that there are no bird nests.",
+      "good_en": "The ceiling is clean and without nests."
+    },
+    "PEST-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the door seal on the clean room doors.",
+      "good_en": "The gasket is intact and adhering."
+    },
+    "PEST-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the gap between the door and the floor.",
+      "good_en": "No gap that allows an insect or a rodent to pass."
+    },
+    "PEST-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the operation of the door open alarm.",
+      "good_en": "The alarm works and is audible."
+    },
+    "PEST-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the airlock area and confirm that it is free of insects.",
+      "good_en": "Clean and completely free."
+    },
+    "PEST-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a record of the pest control visits exists regularly.",
+      "good_en": "The visits are at their agreed times."
+    },
+    "PEST-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the visit report: the points inspected and the observations.",
+      "good_en": "All the agreed points are mentioned."
+    },
+    "PEST-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the signature of the responsible person on the visit report.",
+      "good_en": "The report is signed and dated."
+    },
+    "PEST-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the open observations from the previous visit and their status.",
+      "good_en": "Every observation is closed or has a follow-up action."
+    },
+    "PEST-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an approved annual pest control plan exists.",
+      "good_en": "The plan is approved and valid."
+    },
+    "PEST-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that baits are used inside closed stations only.",
+      "good_en": "No random spraying and no exposed bait."
+    },
+    "PEST-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a record of the pesticides used and the quantities.",
+      "good_en": "Every use is recorded with the material, the quantity and the location."
+    },
+    "PEST-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an SDS exists for every pesticide on site.",
+      "good_en": "Every SDS is available and current."
+    },
+    "PEST-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the pesticides are stored in a locked and separate place.",
+      "good_en": "A locked, labelled store with ventilation."
+    },
+    "PEST-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the spraying equipment and whether it is labelled.",
+      "good_en": "The equipment is clean and labelled."
+    },
+    "PEST-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that any case of insect contamination is recorded in the deviation system.",
+      "good_en": "The case is recorded and investigated."
+    },
+    "PEST-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for rodent traps around the building perimeter.",
+      "good_en": "The traps are present and distributed."
+    },
+    "PEST-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no rodent traces in the empty carton area.",
+      "good_en": "Clean and without traces."
+    },
+    "PEST-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the orderliness of the empty carton area.",
+      "good_en": "The cartons are arranged and raised off the floor."
+    },
+    "PEST-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the empty cartons are closed and not left open.",
+      "good_en": "All the cartons are closed."
+    },
+    "PEST-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a weekly internal pest control inspection log exists.",
+      "good_en": "The log is complete and signed weekly."
+    },
+    "PEST-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the log for recurring observations that were not addressed.",
+      "good_en": "No recurring observations without action."
+    },
+    "PEST-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that environmental monitoring samples are taken at the specified points.",
+      "good_en": "The points match the monitoring plan."
+    },
+    "PEST-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the settle plate results and whether unusual colonies are present.",
+      "good_en": "The results are within the limits and without unusual species."
+    },
+    "PEST-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that contact plates are performed on the surfaces and the equipment.",
+      "good_en": "Performed according to the plan and dated."
+    },
+    "PEST-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the air sampling results and the CFU count.",
+      "good_en": "The count is within the approved limits."
+    },
+    "PEST-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an investigation is opened when the alert or action limits are exceeded.",
+      "good_en": "The investigation is open and has a corrective action."
+    },
+    "PEST-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a permanent means of insect monitoring exists in the sensitive areas.",
+      "good_en": "The traps are present and monitored."
+    },
+    "PEST-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the internal complaints relating to insects.",
+      "good_en": "No open complaints."
+    },
+    "PEST-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the cleanliness of the waste disposal area.",
+      "good_en": "Clean and without insect activity."
+    },
+    "PEST-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the waste bags are closed and tied.",
+      "good_en": "The bags are closed and tied."
+    },
+    "PEST-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the waste containers and whether they have covers.",
+      "good_en": "All the containers are covered."
+    },
+    "PEST-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the frequency of waste disposal in a way that prevents accumulation.",
+      "good_en": "No accumulation between shifts."
+    },
+    "PEST-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a quarterly report exists for evaluating the performance of the pest control company.",
+      "good_en": "The report exists and contains performance indicators."
+    },
+    "PEST-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a copy of the pest control plan exists in the area itself.",
+      "good_en": "The plan is available for review on request."
+    },
+    "PEST-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a pest control officer is designated by name at the site.",
+      "good_en": "The officer is designated and announced."
+    },
+    "PEST-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a procedure for receiving an insect report from the workers.",
+      "good_en": "The procedure is approved and available to everyone."
+    },
+    "PEST-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the insect reports are closed within the specified period.",
+      "good_en": "Every report is closed within the period."
+    },
+    "PEST-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the report log and their number per month.",
+      "good_en": "The number is recorded and its trend is monitored."
+    },
+    "PEST-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that annual training on reporting insects is carried out.",
+      "good_en": "The training is carried out and documented."
+    },
+    "PEST-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a physical barrier exists between the production area and the warehouse.",
+      "good_en": "The barrier is complete and without openings."
+    },
+    "PEST-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the operation of the door interlock in the critical rooms.",
+      "good_en": "It prevents two doors being opened together."
+    },
+    "PEST-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no reverse air current at the entrances.",
+      "good_en": "No reverse current."
+    },
+    "PEST-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the integrity of the HEPA filter in the packing area.",
+      "good_en": "The filter is intact and without damage or leakage."
+    },
+    "PEST-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the date of the last filter integrity test.",
+      "good_en": "The test is within the specified time."
+    },
+    "PEST-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a filter change log exists.",
+      "good_en": "The log is complete and dated."
+    },
+    "PEST-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the air handling unit and the integrity of its drainage.",
+      "good_en": "The unit is clean and the drainage works."
+    },
+    "PEST-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the operation of the condensate tray in the air handling unit.",
+      "good_en": "It works and without water accumulation."
+    },
+    "PEST-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no stagnant water inside the air handling unit.",
+      "good_en": "The unit is dry."
+    },
+    "PEST-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the recorded temperature and humidity against the limits.",
+      "good_en": "The values are within the approved limits."
+    },
+    "PEST-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a data logger exists at every monitoring point.",
+      "good_en": "The device is present and numbered."
+    },
+    "PEST-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the calibration of the data logger.",
+      "good_en": "A valid calibration certificate."
+    },
+    "PEST-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a high humidity alarm.",
+      "good_en": "The alarm is activated and tested."
+    },
+    "PEST-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the alarm settings match the approved limits.",
+      "good_en": "The settings match exactly."
+    },
+    "PEST-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the temperature deviation log and its investigations.",
+      "good_en": "Every deviation is investigated and closed."
+    },
+    "PEST-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a written procedure for handling a temperature deviation exists.",
+      "good_en": "The procedure is approved and available."
+    },
+    "PEST-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the deviation does not recur without a corrective action.",
+      "good_en": "No recurrence of the same cause."
+    },
+    "PEST-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a temperature mapping study of the warehouse.",
+      "good_en": "The study exists and is up to date."
+    },
+    "PEST-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the mapping is performed every three years or on change.",
+      "good_en": "Performed at the due time."
+    },
+    "PEST-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the mapping points include the hottest and the coldest.",
+      "good_en": "The points cover the risks."
+    },
+    "PEST-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for an approved mapping report.",
+      "good_en": "The report is approved by Quality."
+    },
+    "PEST-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that temperature records are available for the required period.",
+      "good_en": "The records are available on paper or electronically."
+    },
+    "PEST-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the temperature records are signed and reviewed.",
+      "good_en": "The records are signed and reviewed."
+    },
+    "PEST-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for gaps or missing periods in the records.",
+      "good_en": "No gaps in the recording."
+    },
+    "PEST-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the logger is fixed and protected against being moved.",
+      "good_en": "The device is fixed and protected."
+    },
+    "PEST-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the protection of the sensor against cleaning and moisture.",
+      "good_en": "The sensor is protected and is not affected by cleaning."
+    },
+    "PEST-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a status label is present on the cold storage room.",
+      "good_en": "The label is present and up to date."
+    },
+    "PEST-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the periodic alarm test.",
+      "good_en": "The test is recorded and dated."
+    },
+    "PEST-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an emergency procedure exists for cooling failure.",
+      "good_en": "The procedure is approved and available."
+    },
+    "PEST-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the power interruption log and its effect on the stock.",
+      "good_en": "Every interruption is recorded and assessed."
+    },
+    "PEST-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the cold room doors close automatically.",
+      "good_en": "The doors close by themselves."
+    },
+    "PEST-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that materials are not stacked in front of the cooling evaporator.",
+      "good_en": "Sufficient space for air movement."
+    },
+    "PEST-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the ice accumulation on the evaporator.",
+      "good_en": "No accumulation affecting the cooling."
+    },
+    "PEST-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the operation of the evaporator water drain.",
+      "good_en": "The drain works and without leakage."
+    },
+    "PEST-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for an independent thermometer in the room.",
+      "good_en": "The thermometer is present and readable."
+    },
+    "PEST-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the thermometer reading matches the logger.",
+      "good_en": "The difference is within the permitted limit."
+    },
+    "PEST-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an environmental monitoring plan approved annually exists.",
+      "good_en": "The plan is approved and valid."
+    },
+    "PEST-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the definition of alert and action limits for every area.",
+      "good_en": "The limits are defined and documented."
+    },
+    "PEST-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the log of non-conforming results and their actions.",
+      "good_en": "The log is complete and closed."
+    },
+    "PEST-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a record exists of the incubation temperature of the plates.",
+      "good_en": "The record is complete."
+    },
+    "PEST-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the monitoring plates are not expired.",
+      "good_en": "All the plates are valid."
+    },
+    "PEST-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the conditions for transporting the plates to the laboratory.",
+      "good_en": "The transport is compliant and without delay."
+    },
+    "PEST-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an identification label is present on every plate.",
+      "good_en": "Every plate is labelled."
+    },
+    "PEST-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the reconciliation of the number of plates used and discarded.",
+      "good_en": "The number is reconciled and recorded."
+    },
+    "PEST-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a barrier between the weighing area and the packing area.",
+      "good_en": "The barrier is present and effective."
+    },
+    "PEST-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the coving at the junction of the floor and the wall.",
+      "good_en": "The coving is curved and intact."
+    },
+    "PEST-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no damp or mould on the ceilings.",
+      "good_en": "The ceilings are dry and intact."
+    },
+    "PEST-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the doors are intact and free from damage or warping.",
+      "good_en": "The doors are intact and close tightly."
+    },
+    "PEST-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for covers on the electrical sockets.",
+      "good_en": "All the sockets are covered."
+    },
+    "PEST-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the unused floor drains are sealed.",
+      "good_en": "Sealed tightly."
+    },
+    "PEST-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the tightness of the cover of every drain in use.",
+      "good_en": "The cover is tight and stable."
+    },
+    "PEST-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no odour or blockage in the drain.",
+      "good_en": "No odour and no blockage."
+    },
+    "PEST-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for organic residues in the corners and the angles.",
+      "good_en": "Clean and without residues."
+    },
+    "PEST-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the cleanliness of the top shelf surfaces.",
+      "good_en": "Clean and without dust."
+    },
+    "PEST-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for dust on the high surfaces and the pipes.",
+      "good_en": "No accumulated dust."
+    },
+    "PEST-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness under the equipment and the pallets.",
+      "good_en": "Clean and accessible."
+    },
+    "PEST-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for tablet or powder residues on the floor.",
+      "good_en": "No residues on the floor."
+    },
+    "PEST-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that cleaning is carried out after every run.",
+      "good_en": "Performed and recorded."
+    },
+    "PEST-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the completeness of the daily and weekly cleaning log.",
+      "good_en": "The log is complete and signed."
+    },
+    "PEST-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that only approved cleaning materials are used.",
+      "good_en": "All the materials are approved."
+    },
+    "PEST-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a data sheet exists for the cleaning materials.",
+      "good_en": "The sheet is present and current."
+    },
+    "PEST-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no cleaning tools are left in the area.",
+      "good_en": "No tools left behind."
+    },
+    "PEST-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that cleaning tools are dedicated to each area.",
+      "good_en": "The tools are dedicated and colour-coded."
+    },
+    "PEST-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for an open maintenance report that affects pest prevention.",
+      "good_en": "There is no open report affecting it."
+    },
+    "PEST-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that any maintenance opening is closed after the work is finished.",
+      "good_en": "Closed and matching the original."
+    },
+    "PEST-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for an under maintenance label on any open equipment.",
+      "good_en": "The label is present and clear."
+    },
+    "PEST-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no construction debris or tools in the area.",
+      "good_en": "No debris and no tools."
+    },
+    "PEST-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a cleaning plan exists after maintenance work.",
+      "good_en": "The plan is carried out and recorded."
+    },
+    "PEST-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a previous internal inspection report for this area.",
+      "good_en": "The report is available."
+    },
+    "PEST-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the observations of the previous inspection are closed.",
+      "good_en": "All the observations are closed."
+    },
+    "PEST-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a documented monthly inspection by management exists.",
+      "good_en": "The inspection is complete and signed."
+    },
+    "PEST-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that photographs or attachments illustrating the observations exist.",
+      "good_en": "The photographs are attached to the report."
+    },
+    "PEST-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the observations are classified according to the degree of severity.",
+      "good_en": "The observations are classified."
+    },
+    "PEST-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for follow-up to confirm that the corrective action continues.",
+      "good_en": "The follow-up is documented."
+    }
+  }
+}

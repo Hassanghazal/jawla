@@ -1,0 +1,801 @@
+{
+ "area_code": "MAL",
+ "area_name_ar": "الـMaterial Airlock (MAL): نقل المواد والـpass boxes",
+ "items": [
+  {
+   "id": "MAL-001",
+   "text": "افحص باب الـpass box: يغلق بإحكام ولا يبقى مفتوحا",
+   "good": "الباب مغلق تلقائيا بعد كل استخدام",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-002",
+   "text": "تحقق أن بابي الـpass box لا يفتحان معا في أي وقت",
+   "good": "الـinterlock يعمل ويمنع الفتح المتزامن",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-003",
+   "text": "افحص gasket باب الـpass box: سليم وغير متصلب",
+   "good": "الـgasket مرن وملتصق بدون شقوق",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "equipment",
+    "surfaces"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAL-004",
+   "text": "تأكد من نظافة داخل الـpass box من البودرة والبقايا",
+   "good": "الداخل نظيف في الزوايا والأرضية",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-005",
+   "text": "افحص سطح الـpass box الداخلي: لا خدوش ولا مناطق صعبة التنظيف",
+   "good": "السطح أملس وسليم وقابل للتطهير",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "surfaces",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-006",
+   "text": "تحقق من أن الـpass box مخصص لنوع محدد من الاستخدام",
+   "good": "الاستخدام مطابق للافتة التعريف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "equipment",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-007",
+   "text": "افحص لافتة تحديد استخدام الـpass box ومدى الالتزام بها",
+   "good": "اللافتة واضحة والاستخدام مطابق لها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-008",
+   "text": "تأكد أن المواد تدخل الـpass box بعد إزالة التغليف الخارجي",
+   "good": "لا كراتين أو تغليف خارجي داخل المنطقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-009",
+   "text": "تحقق من وجود تطهير لسطح العبوة قبل دخولها المنطقة",
+   "good": "التطهير منفذ ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAL-010",
+   "text": "افحص سجل استخدام الـpass box ومطابقته للحركة الفعلية",
+   "good": "كل عملية مسجلة بالوقت والصنف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-011",
+   "text": "تحقق من أن الـpass box لا يستخدم لتخزين مواد لفترات طويلة",
+   "good": "لا مواد متروكة بعد انتهاء النقل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-012",
+   "text": "افحص UV lamp داخل الـpass box: يعمل عند إغلاق الباب",
+   "good": "اللمبة تعمل والمؤشر مضيء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-013",
+   "text": "تحقق من أن UV lamp لا يعمل والباب مفتوح",
+   "good": "اللمبة تنطفئ تلقائيا عند الفتح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-014",
+   "text": "افحص سجل ساعات تشغيل UV lamp والاستبدال في الموعد",
+   "good": "الساعات مسجلة والاستبدال لم يتجاوز الحد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-015",
+   "text": "تحقق من قياس شدة UV lamp وسجله",
+   "good": "الشدة داخل الحد المعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-016",
+   "text": "افحص غطاء UV lamp: نظيف وخالٍ من البودرة",
+   "good": "الغطاء نظيف ولا يحجب الأشعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-017",
+   "text": "تأكد أن UV lamp لا يعتمد عليه وحده لتطهير المواد",
+   "good": "التطهير يشمل مسح السطح بمطهر معتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "ipc",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAL-018",
+   "text": "تحقق من أن الـpass box المزود بـUV مغلق تماما أثناء التشغيل",
+   "good": "لا فتح أثناء دورة التعرض للأشعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-019",
+   "text": "افحص لافتة تحذير الأشعة فوق البنفسجية على الـpass box",
+   "good": "اللافتة موجودة وواضحة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-020",
+   "text": "افحص باب الـpass box الزجاجي: لا شروخ ويسمح بالرؤية",
+   "good": "الزجاج سليم وشفاف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAL-021",
+   "text": "تأكد من عمل مؤشر إنذار عند بقاء باب الـpass box مفتوحا",
+   "good": "الإنذار يعمل بعد الزمن المحدد",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAL-022",
+   "text": "تحقق من نظافة الـpass box الخارجي والمنطقة حوله",
+   "good": "لا بودرة أو بقايا على السطح الخارجي",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-023",
+   "text": "افحص الـpass box المتحرك وتأكد من تدفق الهواء الداخلي",
+   "good": "التدفق يعمل ومؤشر التشغيل مضيء",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "utilities",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAL-024",
+   "text": "تحقق من أن الـpass box المزود بـHEPA filter يعمل وفلتره ساري",
+   "good": "الفلتر مؤهل وتاريخه ساري",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 8",
+   "tags": [
+    "utilities",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-025",
+   "text": "افحص حدود الحجم والوزن المسموح في الـpass box والالتزام بها",
+   "good": "لا تحميل زائد ولا حاويات أكبر من الفتحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "materials",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-026",
+   "text": "تأكد من عدم مرور مواد سائلة أو زجاجية بدون حاوية ثانوية",
+   "good": "كل سائل في وعاء ثانوي محكم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "safety",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAL-027",
+   "text": "تحقق من أن المخلفات تخرج عبر المسار المخصص لها",
+   "good": "لا خلط بين مسار المخلفات ومسار المواد",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-028",
+   "text": "افحص نظافة الـpass box المخصص للمخلفات وحالته",
+   "good": "نظيف ومغلق ولا انبعاث روائح منه",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "waste",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-029",
+   "text": "تحقق من أن الـpass box لا ينقل مواد بين منطقتين مختلفتين في نفس الوقت",
+   "good": "كل نقل له وجهة واحدة معروفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "materials",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-030",
+   "text": "افحص آلية إغلاق الـpass box: لا تحتاج قوة زائدة ولا تصدر صريرا",
+   "good": "الإغلاق سلس وهادئ",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MAL-031",
+   "text": "تحقق من معرفة العاملين بزمن الانتظار قبل فتح الباب الثاني",
+   "good": "العامل يشرح الزمن الصحيح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-032",
+   "text": "افحص منع مرور أدوات الصيانة الملوثة عبر الـpass box النظيف",
+   "good": "الصيانة تستخدم المسار المخصص",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "maintenance",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-033",
+   "text": "تحقق من تسجيل أعطال الـpass box وإصلاحها قبل الاستخدام",
+   "good": "العطل مسجل والإصلاح موثق",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "maintenance",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MAL-034",
+   "text": "افحص إحكام توصيل الـpass box بالحائط: لا فجوات سيليكون",
+   "good": "السيليكون سليم ومستمر حول الإطار",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces",
+    "maintenance"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-035",
+   "text": "تأكد أن الـpass box مركب بمستوى لا يسبب انسكاب المواد",
+   "good": "القاعدة مستوية والحواف مرفوعة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-036",
+   "text": "تحقق من خلو الـpass box من الملصقات أو الأقلام أو الأشياء الشخصية",
+   "good": "لا شيء غير مخصص داخل الـpass box",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "people",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-037",
+   "text": "افحص ترميز الـpass box ومطابقته للسجل والمخطط",
+   "good": "الترميز مطابق للوثائق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "documentation",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-038",
+   "text": "تحقق من أن الـpass box يخضع لتنظيف دوري بجدول موثق",
+   "good": "الجدول معتمد ومنفذ",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-039",
+   "text": "افحص سجل تنظيف الـpass box: موقّع وحديث",
+   "good": "آخر تنظيف مسجل بالتاريخ والتوقيع",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-040",
+   "text": "افحص باب الـmaterial airlock وحالته العامة",
+   "good": "الباب سليم ومغلق ويغلق ذاتيا",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-041",
+   "text": "تحقق من أن الـmaterial airlock لا يستخدم لمرور الأفراد",
+   "good": "لا استخدام بشري للمسار المخصص للمواد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "people",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-042",
+   "text": "افحص منصات التحميل أو الرفوف داخل الـmaterial airlock",
+   "good": "الرفوف سليمة ونظيفة وغير صدئة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "equipment",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAL-043",
+   "text": "تحقق من خلو الـmaterial airlock من المواد المتروكة دون تسجيل",
+   "good": "كل مادة موجودة لها سجل ومبرر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-044",
+   "text": "تحقق من أن الـinterlock يمنع فتح بابي الـmaterial airlock معاً",
+   "good": "محاولة الفتح المتزامن تفشل دائما",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment",
+    "airlock"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-045",
+   "text": "اقرأ فرق الضغط عند الـmaterial airlock وقارنه بالمدى المعتمد",
+   "good": "القراءة داخل المدى والاتجاه من الأعلى نظافة إلى الأقل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-046",
+   "text": "تحقق من وجود ملصق حالة النظافة على الـmaterial airlock ومطابقته للحالة الفعلية",
+   "good": "الملصق مكتمل ويطابق الحالة الفعلية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-047",
+   "text": "افحص أسطح الـmaterial airlock وأرضيته: سليمة ونظيفة وقابلة للتطهير",
+   "good": "الأسطح ملساء وسليمة وبدون تراكم بودرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "surfaces",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-048",
+   "text": "تأكد من أن استخدام الـmaterial airlock مقصور على الأشخاص المصرح لهم",
+   "good": "لا دخول لغير المصرح لهم والصلاحيات محدثة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "access",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-049",
+   "text": "تحقق من توفر تعليمات نقل المواد عند الـmaterial airlock",
+   "good": "التعليمات معلقة وسارية ومقروءة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "documentation",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-050",
+   "text": "تأكد من وجود spill kit قريب من الـmaterial airlock ومكتمل المحتويات",
+   "good": "الـkit كامل وغير منتهي الصلاحية",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAL-051",
+   "text": "افحص إضاءة الـmaterial airlock: كافية وتسمح بقراءة الملصقات",
+   "good": "الإضاءة مستقرة وتسمح بقراءة التعيينات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "utilities",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-052",
+   "text": "افحص خلو الـairlock من الكراتين والتغليف الورقي",
+   "good": "لا كرتون داخل المنطقة المصنفة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-053",
+   "text": "تحقق من عدم استخدام كراتين أو أكياس كحاويات مؤقتة",
+   "good": "الحاويات معتمدة ومخصصة فقط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-054",
+   "text": "افحص حالة الرفوف إن وجدت: نظيفة وغير صدئة",
+   "good": "الرفوف سليمة وطلاؤها كامل",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "surfaces",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-055",
+   "text": "تحقق من أن العينات تخرج عبر المسار المعتمد وبتوثيق",
+   "good": "كل عينة مسجلة في سجل الخروج",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-056",
+   "text": "افحص حاوية العينات: مغلقة وملصقة قبل الخروج",
+   "good": "الملصق يحمل الصنف والتشغيلة والوقت",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAL-057",
+   "text": "تحقق من عدم خروج أي مادة من المنطقة دون إذن وتسجيل",
+   "good": "كل خروج موثق ومعتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

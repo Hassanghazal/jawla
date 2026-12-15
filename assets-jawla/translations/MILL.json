@@ -1,0 +1,911 @@
+{
+  "area_code": "MILL",
+  "area_sha256": "1f1d41c527d156a238c53da252ecf0f1acfa49525310559adf713149b3edca72",
+  "items": {
+    "MILL-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the screen in the comill and that it is free of holes or tears",
+      "good_en": "The screen is intact and taut with no holes"
+    },
+    "MILL-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the mesh size of the screen matches the required specification",
+      "good_en": "The size matches that in the batch record"
+    },
+    "MILL-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the impeller in the comill for wear or bending",
+      "good_en": "The impeller is intact and its blades are complete"
+    },
+    "MILL-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the impeller is installed in the correct direction",
+      "good_en": "The direction matches the instructions"
+    },
+    "MILL-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the spacer between the impeller and the screen for wear",
+      "good_en": "The spacer is intact and its thickness matches"
+    },
+    "MILL-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the clamp ring that secures the screen is tight",
+      "good_en": "The clamp is tight and does not vibrate"
+    },
+    "MILL-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the gasket between the comill parts for tears",
+      "good_en": "The gasket is intact and flexible"
+    },
+    "MILL-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the discharge chute is clean and free of hardened powder",
+      "good_en": "The chute is clean inside"
+    },
+    "MILL-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the rotor in the oscillator for breakage or missing teeth",
+      "good_en": "The rotor is intact and its teeth are complete"
+    },
+    "MILL-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the sieve or screen in the oscillator",
+      "good_en": "The sieve is intact and firmly secured"
+    },
+    "MILL-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the brushes or friction pads in the oscillator",
+      "good_en": "The brushes are intact and not worn out"
+    },
+    "MILL-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the guard on the impeller inlet in the comill is installed and not removed",
+      "good_en": "The guard is installed and tight"
+    },
+    "MILL-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the coupling between the motor and the rotor",
+      "good_en": "The coupling is intact with no slippage"
+    },
+    "MILL-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the brake or the rapid stop system works",
+      "good_en": "Stopping occurs quickly and safely"
+    },
+    "MILL-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the bearings for noise or heating",
+      "good_en": "Rotation is smooth and without noise"
+    },
+    "MILL-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the equipment base is stable and does not vibrate",
+      "good_en": "The equipment is stable"
+    },
+    "MILL-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the butterfly valve in the feed path",
+      "good_en": "The valve closes and opens smoothly"
+    },
+    "MILL-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a magnet is present in the product path if it is approved",
+      "good_en": "The magnet is present and clean"
+    },
+    "MILL-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the equipment number label is present on the comill and the oscillator",
+      "good_en": "The label is present and matches"
+    },
+    "MILL-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the impeller speed matches the set point",
+      "good_en": "The speed matches and is recorded"
+    },
+    "MILL-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the rpm display is calibrated and valid",
+      "good_en": "The calibration label is valid"
+    },
+    "MILL-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the comill is not operated at a speed higher than approved",
+      "good_en": "The speed is within the limit"
+    },
+    "MILL-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the screen opening size matches the specification",
+      "good_en": "The opening matches and has been measured"
+    },
+    "MILL-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the integrity of the screen is verified before and after installation",
+      "good_en": "The check is documented before and after"
+    },
+    "MILL-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the screen is inspected after completion for tears",
+      "good_en": "The screen is intact after use"
+    },
+    "MILL-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a sample is taken to determine the particle size distribution after milling",
+      "good_en": "The sample is representative and recorded"
+    },
+    "MILL-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the fines ratio is within the approved limit",
+      "good_en": "The result is within specification"
+    },
+    "MILL-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the product temperature does not rise during milling",
+      "good_en": "The temperature is within the limit"
+    },
+    "MILL-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the feed rate is adjusted to prevent blockage of the screen",
+      "good_en": "Feeding is regular with no blockage"
+    },
+    "MILL-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no hard agglomerates obstructing milling",
+      "good_en": "The product flows smoothly"
+    },
+    "MILL-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the quantity of product entering and leaving is recorded",
+      "good_en": "The quantities are recorded and match"
+    },
+    "MILL-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the maximum operating time is not exceeded",
+      "good_en": "The time is within the limit"
+    },
+    "MILL-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the screen is inspected for fine holes with backlight",
+      "good_en": "No visible holes"
+    },
+    "MILL-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the screen is not patched or welded",
+      "good_en": "The screen is original and intact"
+    },
+    "MILL-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that spare screens are stored flat and protected",
+      "good_en": "The screens are kept without bending"
+    },
+    "MILL-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a label on each screen states the size",
+      "good_en": "Every screen is labelled with its size"
+    },
+    "MILL-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no screen of a size not on the approved list is used",
+      "good_en": "The size is from the approved list"
+    },
+    "MILL-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the milled product matches the specification in appearance",
+      "good_en": "The appearance matches the description"
+    },
+    "MILL-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no foreign bodies in the milled product",
+      "good_en": "No impurities are present"
+    },
+    "MILL-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the recipe or settings match the approved version",
+      "good_en": "The settings match"
+    },
+    "MILL-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the speed cannot be changed without authorization",
+      "good_en": "Authorizations are defined"
+    },
+    "MILL-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the alarm log for blockage or overload alarms",
+      "good_en": "The alarms are addressed"
+    },
+    "MILL-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the calibration of the speed counter is valid",
+      "good_en": "The calibration label is valid"
+    },
+    "MILL-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the calibration of the milling time counter on the mill panel is valid",
+      "good_en": "The calibration label is valid"
+    },
+    "MILL-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the calibration of the balance used to weigh particle size samples is valid",
+      "good_en": "The calibration label is valid"
+    },
+    "MILL-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the calibration of the particle size measuring instrument, if present, is valid",
+      "good_en": "The calibration label is valid"
+    },
+    "MILL-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the printout report carries the batch number",
+      "good_en": "The report is complete"
+    },
+    "MILL-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that operator authorizations are up to date",
+      "good_en": "The authorizations match"
+    },
+    "MILL-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the control screen is clean",
+      "good_en": "The screen is clean and working"
+    },
+    "MILL-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the batch number entered on the comill panel matches the paper record",
+      "good_en": "The number matches"
+    },
+    "MILL-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the maintenance account is not used for operation",
+      "good_en": "The account is dedicated to maintenance"
+    },
+    "MILL-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a documented settings change log exists",
+      "good_en": "The log exists"
+    },
+    "MILL-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the calibration data is kept in the equipment file",
+      "good_en": "The data is present"
+    },
+    "MILL-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the milling steps are written in the batch record during execution and not after it",
+      "good_en": "The record is written in real time"
+    },
+    "MILL-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the screen size used is recorded",
+      "good_en": "The size is recorded"
+    },
+    "MILL-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the number of the screen or sieve used is recorded",
+      "good_en": "The number is recorded for follow-up"
+    },
+    "MILL-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the milling start and end times are recorded",
+      "good_en": "The times are recorded"
+    },
+    "MILL-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the particle size results are recorded",
+      "good_en": "The results are recorded within limits"
+    },
+    "MILL-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the cleaning record of the comill and the oscillator is signed after the last batch",
+      "good_en": "The record is complete"
+    },
+    "MILL-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the milled quantity produced is recorded",
+      "good_en": "The quantity is recorded"
+    },
+    "MILL-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that any deviation in milling is documented",
+      "good_en": "The deviation is recorded and approved"
+    },
+    "MILL-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a change log for the screens exists",
+      "good_en": "The log is complete with dates"
+    },
+    "MILL-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the screen and impeller check is recorded in the daily checklist",
+      "good_en": "The checklist is signed"
+    },
+    "MILL-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a breakdown and maintenance log exists",
+      "good_en": "The log is up to date"
+    },
+    "MILL-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the screen condition before and after use is recorded",
+      "good_en": "The condition is recorded"
+    },
+    "MILL-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that any milling stoppage and its cause are recorded",
+      "good_en": "The stoppage is recorded"
+    },
+    "MILL-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the temperature and humidity of the milling room are recorded at the start and end of operation",
+      "good_en": "The readings are recorded within limits"
+    },
+    "MILL-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a log exists for receipt of new screens",
+      "good_en": "The log exists"
+    },
+    "MILL-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a log exists for disposal of damaged screens",
+      "good_en": "The log exists"
+    },
+    "MILL-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the milling record is reviewed by the supervisor at the end of the shift",
+      "good_en": "The review is signed"
+    },
+    "MILL-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the floor around the comill base is clean of powder accumulated at the discharge",
+      "good_en": "The floor is clean around the base"
+    },
+    "MILL-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the walls behind the feed point for traces of adhering powder",
+      "good_en": "The walls are clean"
+    },
+    "MILL-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the ceiling above the milling area for accumulation of fine dust",
+      "good_en": "The ceiling is clean"
+    },
+    "MILL-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the air conditioning grilles near the milling area are clean",
+      "good_en": "The grilles are clean"
+    },
+    "MILL-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the milling room door is closed during operation",
+      "good_en": "The door is closed"
+    },
+    "MILL-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the room humidity does not cause the powder to stick to the screen",
+      "good_en": "The humidity is within the limit"
+    },
+    "MILL-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no stagnant water near the washing point for the screens",
+      "good_en": "The floor is dry"
+    },
+    "MILL-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the window glass near the mill is intact",
+      "good_en": "The glass is intact"
+    },
+    "MILL-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the floor under the hopper is clean",
+      "good_en": "The floor is clean"
+    },
+    "MILL-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the top surface of the mill control panel is clean",
+      "good_en": "The surface is clean"
+    },
+    "MILL-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no open openings behind the oscillator",
+      "good_en": "All the openings are sealed"
+    },
+    "MILL-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the table surface used for assembling comill parts",
+      "good_en": "The surface is intact and clean"
+    },
+    "MILL-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the corners behind the comill base are clean",
+      "good_en": "The corners are clean"
+    },
+    "MILL-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the rack for storing the screens is free of rust",
+      "good_en": "The rack is intact without rust"
+    },
+    "MILL-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the sink for washing the screens is clean of product residues",
+      "good_en": "The sink is clean"
+    },
+    "MILL-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a status label with the status Cleaned is present on the comill",
+      "good_en": "The label is present and valid"
+    },
+    "MILL-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a To Be Cleaned label is present on the comill after the end of milling",
+      "good_en": "The label is affixed on the hopper"
+    },
+    "MILL-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that line clearance is performed on the mill path before starting milling",
+      "good_en": "The checklist is signed"
+    },
+    "MILL-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the previous screen label does not remain on the clamp ring",
+      "good_en": "No previous traces remain"
+    },
+    "MILL-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the mill cleaning label carries the performer's name and the completion time",
+      "good_en": "The data is complete"
+    },
+    "MILL-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the product name on the mill label matches the batch",
+      "good_en": "The name matches"
+    },
+    "MILL-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a label on the milled product container carries the batch number",
+      "good_en": "The label is complete"
+    },
+    "MILL-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the reason for rejecting the milled batch is recorded on the container label",
+      "good_en": "The reason is written"
+    },
+    "MILL-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a status card is present on the stored screens",
+      "good_en": "The card defines the status"
+    },
+    "MILL-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the calibration label of the impeller speed counter",
+      "good_en": "The label is valid"
+    },
+    "MILL-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no hand-written label on the screen without a signature",
+      "good_en": "Every label is signed"
+    },
+    "MILL-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an Out of Service label is present when the comill is out of order",
+      "good_en": "The label is clear on the cover"
+    },
+    "MILL-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a sign is present stating that a damaged screen is not reused",
+      "good_en": "The sign is present"
+    },
+    "MILL-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a label is present on the screen installation tool",
+      "good_en": "The tool is labelled"
+    },
+    "MILL-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a label is present on the container for damaged screens",
+      "good_en": "The container is clearly labelled"
+    },
+    "MILL-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the rotating parts warning signs on the mill are clean",
+      "good_en": "The signs are intact"
+    },
+    "MILL-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a label on the particle size samples states the sampling time",
+      "good_en": "The time is written"
+    },
+    "MILL-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the container label states the net weight after milling",
+      "good_en": "The weight is written"
+    },
+    "MILL-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the old cleaning label is removed before installing a new screen",
+      "good_en": "No overlapping labels are present"
+    },
+    "MILL-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the feed container above the hopper is tightly closed",
+      "good_en": "The container is closed"
+    },
+    "MILL-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no open bags next to the comill",
+      "good_en": "All the bags are closed"
+    },
+    "MILL-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the receiving container under the discharge point is clean",
+      "good_en": "The container is clean and dry"
+    },
+    "MILL-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no residues of a previous product in the receiving container",
+      "good_en": "The container is empty"
+    },
+    "MILL-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the fines or accumulated dust are not returned to the product without a decision",
+      "good_en": "Segregation is applied"
+    },
+    "MILL-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no materials in excess of the batch requirement in the room",
+      "good_en": "The materials are the batch quantity only"
+    },
+    "MILL-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a labelled container exists for damaged screen parts",
+      "good_en": "The container is present and closed"
+    },
+    "MILL-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no powder on the floor of the discharge area",
+      "good_en": "The floor is clean"
+    },
+    "MILL-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the spare screens are stored flat in their sleeve",
+      "good_en": "The storage matches"
+    },
+    "MILL-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no product containers from another batch next to the mill",
+      "good_en": "No mixing is present"
+    },
+    "MILL-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the weight of product entering and leaving the mill matches",
+      "good_en": "The weights match"
+    },
+    "MILL-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the particle size samples are placed in closed containers",
+      "good_en": "The samples are closed"
+    },
+    "MILL-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the installation tool is not left on the clamp ring",
+      "good_en": "The tool has been removed"
+    },
+    "MILL-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a designated place for clean tools exists away from the discharge point",
+      "good_en": "The place is defined"
+    },
+    "MILL-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the container is clean on the outside before it enters the room",
+      "good_en": "The container is clean"
+    },
+    "MILL-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a screen dedicated to a potent product is not used for a normal product without approved cleaning",
+      "good_en": "Dedication is applied"
+    },
+    "MILL-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a designated waste container is present near the comill",
+      "good_en": "The container is present and labelled"
+    },
+    "MILL-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no powder residues on the feed platform",
+      "good_en": "The platform is clean"
+    },
+    "MILL-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that unused screens are kept outside the operating path",
+      "good_en": "The place is defined"
+    },
+    "MILL-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the gowning of the operators matches the milling room requirement",
+      "good_en": "The gowning is complete and closed"
+    },
+    "MILL-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a dust protective mask is used during milling",
+      "good_en": "The mask matches"
+    },
+    "MILL-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the gloves are intact during screen installation",
+      "good_en": "The gloves are intact"
+    },
+    "MILL-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the earthing of the comill is connected before operation",
+      "good_en": "The earth is connected"
+    },
+    "MILL-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the emergency stop on the mill panel works",
+      "good_en": "The button works"
+    },
+    "MILL-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the interlock prevents access to the impeller while it is rotating",
+      "good_en": "The interlock works"
+    },
+    "MILL-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the hand is not inserted into the hopper during operation",
+      "good_en": "A dedicated pusher is used"
+    },
+    "MILL-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a dust warning sign is present on the room door",
+      "good_en": "The sign is affixed"
+    },
+    "MILL-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the operator is trained in correct screen installation",
+      "good_en": "The training is documented"
+    },
+    "MILL-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the operator knows the screen size required for the current batch",
+      "good_en": "The answer matches"
+    },
+    "MILL-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the operator's apron is clean after milling",
+      "good_en": "The apron is clean"
+    },
+    "MILL-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the number of operators at the feed is appropriate",
+      "good_en": "The number is appropriate"
+    },
+    "MILL-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no jewellery is visible during screen installation",
+      "good_en": "No jewellery is present"
+    },
+    "MILL-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the shoe covers are clean of milling powder before leaving",
+      "good_en": "The cover is clean"
+    },
+    "MILL-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the operator knows the procedure for handling a screen tear during operation",
+      "good_en": "The answer matches"
+    },
+    "MILL-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the screen edge at the clamp ring is inspected for tears",
+      "good_en": "The edge is intact"
+    },
+    "MILL-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the area under the screen is inspected for residual powder",
+      "good_en": "The area is clean"
+    },
+    "MILL-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the impeller cavity is inspected for hardened powder",
+      "good_en": "The cavity is clean"
+    },
+    "MILL-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the comill base and the area around the bolts are inspected",
+      "good_en": "The base is clean"
+    },
+    "MILL-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the screen holder is inspected for wear",
+      "good_en": "The holder is intact"
+    },
+    "MILL-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the area behind the rotor in the oscillator is inspected",
+      "good_en": "The area is clean"
+    },
+    "MILL-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the rotor teeth are inspected for hardened residues",
+      "good_en": "The teeth are clean"
+    },
+    "MILL-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the inner hopper flange is inspected",
+      "good_en": "The flange is clean"
+    },
+    "MILL-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the magnet area is inspected for metal filings",
+      "good_en": "The magnet is clean without filings"
+    },
+    "MILL-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the floor under the discharge point is inspected",
+      "good_en": "The floor is clean"
+    },
+    "MILL-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the back of the comill control panel is inspected for dust",
+      "good_en": "It is clean without dust"
+    },
+    "MILL-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the trolley wheels are inspected for powder",
+      "good_en": "The wheels are clean"
+    },
+    "MILL-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the gap between the mill and the wall where powder collects is inspected",
+      "good_en": "The gap is clean"
+    },
+    "MILL-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the dust extraction near the feed point is inspected",
+      "good_en": "The extraction works"
+    },
+    "MILL-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the dust extraction filter is inspected for blockage",
+      "good_en": "The filter is clean"
+    },
+    "MILL-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the drip tray under the equipment is inspected",
+      "good_en": "The tray is clean and dry"
+    },
+    "MILL-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the bolts and fasteners are inspected for looseness",
+      "good_en": "All the bolts are tight"
+    },
+    "MILL-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the cables are inspected for tears or exposed conductors",
+      "good_en": "The cables are intact"
+    },
+    "MILL-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the corner behind the container for the screens is inspected",
+      "good_en": "The corner is clean"
+    },
+    "MILL-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an approved validation study exists for the milling process",
+      "good_en": "The study is present and valid"
+    },
+    "MILL-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the screen size is linked to the approved particle size specification",
+      "good_en": "The link is documented"
+    },
+    "MILL-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a traceability record exists for each screen from receipt to damage",
+      "good_en": "The record is complete"
+    },
+    "MILL-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the particle size results are not recorded before they are performed",
+      "good_en": "Recording is concurrent"
+    },
+    "MILL-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a documented operational qualification of the comill exists after the last modification",
+      "good_en": "The qualification is complete"
+    },
+    "MILL-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the preventive maintenance of the comill is performed on its due date",
+      "good_en": "The visit is not overdue"
+    },
+    "MILL-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that QA is notified of any deviation in the milling size or speed",
+      "good_en": "The notification is documented"
+    },
+    "MILL-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the milling readings are not written on paper separate from the record",
+      "good_en": "All the data is in the official record"
+    },
+    "MILL-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an annual review record of the equipment data exists",
+      "good_en": "The review is present"
+    },
+    "MILL-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no superseded version of the milling SOP is posted in the room",
+      "good_en": "No superseded version is present"
+    },
+    "MILL-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a risk assessment exists for the dust generated by milling",
+      "good_en": "The assessment is present"
+    },
+    "MILL-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a procedure exists for handling a damaged screen during operation",
+      "good_en": "The procedure is present and known"
+    },
+    "MILL-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that any case of a damaged screen and its impact on the batch is documented",
+      "good_en": "The documentation is complete with a QA assessment"
+    },
+    "MILL-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a calculated MACO limit exists for potent products",
+      "good_en": "The limit is calculated and documented"
+    },
+    "MILL-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the record matches the batch number on every page",
+      "good_en": "The number is present"
+    },
+    "MILL-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a record of retained samples of the milled product exists",
+      "good_en": "The samples are retained with quantity and date"
+    },
+    "MILL-201": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the rotor speed sensor by simulating a stop or a drop in rotation and confirm that the feed stops and the alarm appears, and record the result",
+      "good_en": "The feed stops, the alarm appears and the result is recorded"
+    },
+    "MILL-202": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the feed rate sensor by cutting or reducing the feed and confirm the alarm and that operation does not continue without feed",
+      "good_en": "The alarm appears and operation does not continue without feed"
+    },
+    "MILL-203": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that screen damage detection or an interlock exists that prevents operation without an intact screen, and test it by removing the screen or simulating a tear",
+      "good_en": "Operation is prevented without an intact screen and the test is recorded"
+    },
+    "MILL-204": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the oversize and reject path sensor or gate by passing non-conforming product and confirm that it is diverted to a separate labelled path and that the count is recorded",
+      "good_en": "The non-conforming product is diverted to the separate path and the count is recorded"
+    },
+    "MILL-205": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no sensor on the machine is bypassed, muted or covered, and that the bypass function is locked with a password",
+      "good_en": "No sensor is bypassed and the bypass function is locked"
+    },
+    "MILL-206": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the sensor lenses are clean and aligned to the distance specified in the machine instructions",
+      "good_en": "The lenses are clean and the distance matches"
+    },
+    "MILL-207": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the machine response on failure of any sensor (stop, reject or alarm) is the qualified behaviour and is recorded in the qualification report",
+      "good_en": "The behaviour matches what is qualified in the report"
+    },
+    "MILL-208": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the test of every sensor and its result are recorded in the BMR before the batch starts",
+      "good_en": "Every test is recorded and signed before starting"
+    }
+  }
+}

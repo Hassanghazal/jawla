@@ -1,0 +1,881 @@
+{
+  "area_code": "WASH",
+  "area_sha256": "b74c303e6a9659b79d6a359911d969c741a60f258ec6632a468ea848f6832893",
+  "items": {
+    "WASH-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the presence of a line or marking that separates the dirty side from the clean side inside the Washbay",
+      "good_en": "The boundary is clear on the floor and the wall and understood by every operator"
+    },
+    "WASH-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the movement of equipment from the dirty side to the clean side is in one direction",
+      "good_en": "No return of clean equipment to the dirty side"
+    },
+    "WASH-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the floor slope is towards the drain and that water does not collect at any point",
+      "good_en": "No pools of stagnant water after washing"
+    },
+    "WASH-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the operation of the extraction and the ventilation in the Washbay",
+      "good_en": "The air pulls the vapour and it does not condense on the surfaces"
+    },
+    "WASH-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the pipes above the washing area for leakage or condensation",
+      "good_en": "No dripping from the pipes onto the equipment or the floor"
+    },
+    "WASH-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the Washbay door closes completely and that there is no opening onto the corridor",
+      "good_en": "The door is closed and has an intact seal when closed"
+    },
+    "WASH-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the Washbay is not used as a passageway to the production areas",
+      "good_en": "Entry is restricted to the personnel and the designated purpose"
+    },
+    "WASH-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the Washbay itself from the inside: floor, walls and corners",
+      "good_en": "The place is clean and tidy and there is no accumulation of dust or residues"
+    },
+    "WASH-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the cleaning programme of the Washbay itself and the log of its execution",
+      "good_en": "The programme is defined with frequency and method and the log is complete and signed"
+    },
+    "WASH-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that no production materials or raw materials are stored inside the Washbay",
+      "good_en": "The Washbay is free of any materials belonging to manufacturing"
+    },
+    "WASH-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of cardboard or paper in the washing area",
+      "good_en": "There is no cardboard or materials affected by water"
+    },
+    "WASH-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Observe how spilled water is handled: is it removed immediately",
+      "good_en": "The water is wiped and dried immediately and recorded if it is large"
+    },
+    "WASH-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the presence of guidance boards: required PPE and water type",
+      "good_en": "The boards are clear, intact and in the approved language"
+    },
+    "WASH-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of bad odours from the drains",
+      "good_en": "There is no smell of sewage or rot in the area"
+    },
+    "WASH-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the drain covers for safety and cleanliness",
+      "good_en": "The cover is present, fixed, clean and free of residues"
+    },
+    "WASH-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the drain traps are filled with water and that there is no backflow",
+      "good_en": "No return of water from the network to the floor"
+    },
+    "WASH-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the log of cleaning and disinfection of the drains and its match with the defined frequency",
+      "good_en": "The log is complete and signed and there are no missing periods"
+    },
+    "WASH-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of stagnant water near the clean side",
+      "good_en": "The clean equipment area is completely dry"
+    },
+    "WASH-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the waste bin in the Washbay is closed and labelled and is emptied according to the frequency",
+      "good_en": "The bin is closed and named and the emptying is recorded"
+    },
+    "WASH-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a Washbay status board: clean or under cleaning",
+      "good_en": "The board is updated and reflects the actual status"
+    },
+    "WASH-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure a footwear change point before entry",
+      "good_en": "Footwear dedicated to the area and a clear changing place"
+    },
+    "WASH-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the separator between the two sides: does it extend the full height",
+      "good_en": "The separator is complete and does not allow the spray or water to pass"
+    },
+    "WASH-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that temperature and humidity are recorded if they are required for the area",
+      "good_en": "The readings are within the limits and the log is complete"
+    },
+    "WASH-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of leaks from the ceiling or the pipes onto the equipment",
+      "good_en": "No water traces or rust spots on the surfaces"
+    },
+    "WASH-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of algae or mould in the corners and behind the equipment",
+      "good_en": "Hidden surfaces clean and dry"
+    },
+    "WASH-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the washing sinks from the inside: deposits, stains or cracking",
+      "good_en": "The sinks are clean and shiny without scale or cracks"
+    },
+    "WASH-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the absence of leakage or dripping from the taps",
+      "good_en": "The tap is tight and does not drip after closing"
+    },
+    "WASH-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the aerator in the tap for cleanliness and biofilm",
+      "good_en": "The aerator is dismantled and clean and the scale is removed according to the programme"
+    },
+    "WASH-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no hose is connected to the hand wash sink",
+      "good_en": "The hand sink is dedicated to that only without any connections"
+    },
+    "WASH-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no equipment parts or tools are stored inside the sinks",
+      "good_en": "The sinks are empty when not in use"
+    },
+    "WASH-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the sink water drains quickly without accumulation",
+      "good_en": "The drainage is free and there is no partial blockage"
+    },
+    "WASH-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the plumbing for temporary repairs or adhesive tape",
+      "good_en": "The pipes are intact without tape or rags or patching"
+    },
+    "WASH-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of dead legs or unused pipes",
+      "good_en": "All the connections are in use and connected to the loop"
+    },
+    "WASH-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the hoses from the outside: cracks, bulging or black spots",
+      "good_en": "The hose is intact inside and outside without rot"
+    },
+    "WASH-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the hoses are hung or coiled away from the floor",
+      "good_en": "The hose end is raised and does not touch the floor"
+    },
+    "WASH-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the nozzle does not touch the floor or the sinks",
+      "good_en": "The nozzle is hung in a designated place"
+    },
+    "WASH-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the hose is emptied of water after use",
+      "good_en": "No stagnant water inside the hose at storage"
+    },
+    "WASH-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that each hose is dedicated to one area and labelled with the colour code",
+      "good_en": "The hose is labelled and does not move between areas"
+    },
+    "WASH-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the presence of a backflow preventer or an air gap at the hose connection point",
+      "good_en": "No direct connection between the washing water and the network"
+    },
+    "WASH-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the adequacy of the water pressure at the point of use",
+      "good_en": "The pressure is sufficient for washing without a weak spray"
+    },
+    "WASH-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the temperature of the water used matches what is in the SOP",
+      "good_en": "The temperature is measured and recorded when needed"
+    },
+    "WASH-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of water accumulation under the sinks or the pipes",
+      "good_en": "The floor is dry and under the sinks is clean"
+    },
+    "WASH-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the labelling of the pipes: water type and direction",
+      "good_en": "The marking is clear and matches the P&ID"
+    },
+    "WASH-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the integrity of the pipes insulation and the absence of exposed lagging",
+      "good_en": "The insulation is closed and intact and free of damage"
+    },
+    "WASH-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the dedication of the sinks: equipment, hands and cleaning tools",
+      "good_en": "Each sink is dedicated and named and there is no overlap between them"
+    },
+    "WASH-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the tools sink is separate from the equipment sink",
+      "good_en": "No washing of the mops in the equipment sink"
+    },
+    "WASH-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the mops are not left in dirty water",
+      "good_en": "The mop is washed, wrung and dried after use"
+    },
+    "WASH-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the drainage of the washing area reaches a gully with an air break",
+      "good_en": "No direct connection between the floor and the network"
+    },
+    "WASH-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of cross connection between drinking water and washing water",
+      "good_en": "The two networks are separate and clear"
+    },
+    "WASH-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the type of water used in the last rinse is defined in the SOP",
+      "good_en": "The type is clearly defined: purified or potable according to the case"
+    },
+    "WASH-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the water actually used is the same as that mentioned in the SOP",
+      "good_en": "No substitution with a lower grade of water"
+    },
+    "WASH-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the sampling points are labelled and can be reached",
+      "good_en": "Each point has a code and a location matching the diagram"
+    },
+    "WASH-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the actual sampling frequency against the approved programme",
+      "good_en": "No missing points or late periods"
+    },
+    "WASH-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the completeness of the sampling log: date, point and responsible person",
+      "good_en": "The log is complete and signed at the time of the activity"
+    },
+    "WASH-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the conductivity and TOC results and their match with the limits",
+      "good_en": "All the results within the limits and without an upward trend"
+    },
+    "WASH-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the microbial results of the water and their comparison with the limits",
+      "good_en": "The results are within the limits and there is no increasing trend"
+    },
+    "WASH-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the execution of flushing of the points of use according to the programme",
+      "good_en": "The log proves the execution at the due times"
+    },
+    "WASH-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the points are used or flushed before any stagnation period",
+      "good_en": "No point left without use for a long period"
+    },
+    "WASH-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the type of water used in the last rinse is recorded for each equipment",
+      "good_en": "The log states the type and the date"
+    },
+    "WASH-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the chlorine or hardness test is performed when needed",
+      "good_en": "The test is performed and the strips or reagents are within validity"
+    },
+    "WASH-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the validity of the kits and reagents for the water test and their storage conditions",
+      "good_en": "All the reagents are valid and stored according to the instructions"
+    },
+    "WASH-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that tap water is not used where purified water is required",
+      "good_en": "No exceptions without documented QA approval"
+    },
+    "WASH-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a point of use filter and that it is within validity",
+      "good_en": "The filter is installed and its date is valid and there is no bypass"
+    },
+    "WASH-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the filters change log and its dates",
+      "good_en": "The log is complete and matches the frequency"
+    },
+    "WASH-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the trend review by QA and its timing",
+      "good_en": "The review is signed and covers all the results"
+    },
+    "WASH-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the water is not used after a failed result before the investigation is completed",
+      "good_en": "The use is stopped and recorded"
+    },
+    "WASH-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the retest after any repair in the water line",
+      "good_en": "The retest is performed before resuming the use"
+    },
+    "WASH-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the correctness of the sampling technique and that the sample is not contaminated",
+      "good_en": "The technique matches the SOP and the sample is labelled and preserved"
+    },
+    "WASH-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the sample bottles, their labelling and the way they are transported",
+      "good_en": "The bottles are clean and labelled and are transported under suitable conditions"
+    },
+    "WASH-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the last rinse of the product contact equipment is with approved water",
+      "good_en": "The log shows that for each equipment"
+    },
+    "WASH-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the drying method after the rinse: is only approved water used",
+      "good_en": "No wiping or unapproved water"
+    },
+    "WASH-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the Washbay tap water is not used to rinse product parts except with documented permission",
+      "good_en": "No exceptions without a risk assessment"
+    },
+    "WASH-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the loop for unused branches or dead legs",
+      "good_en": "All the branches are in service or isolated and approved"
+    },
+    "WASH-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the continuity of the water circulation in the loop where applicable",
+      "good_en": "The circulation is continuous and recorded"
+    },
+    "WASH-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the log of disinfection or UV of the loop and its dates",
+      "good_en": "The execution matches the programme and the lamp is replaced on time"
+    },
+    "WASH-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the current P&ID matches the actual situation",
+      "good_en": "The drawing is updated and reflects all the connections"
+    },
+    "WASH-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the absence of temporary hoses that bypass the loop",
+      "good_en": "No unapproved bypass"
+    },
+    "WASH-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Observe any change in the colour or the odour of the water and report it",
+      "good_en": "No open complaints without follow-up"
+    },
+    "WASH-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the hand washing water matches drinking water",
+      "good_en": "The periodic tests are available"
+    },
+    "WASH-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the quarterly or periodic trends summary for the water",
+      "good_en": "The summary is present, signed and presented to QA"
+    },
+    "WASH-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the availability of an approved and updated list of cleaning materials",
+      "good_en": "The list is valid and the changes are approved"
+    },
+    "WASH-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the material actually used is the one mentioned in the SOP of the equipment",
+      "good_en": "No substitution without approval"
+    },
+    "WASH-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the secondary containers: are they labelled with the name, the concentration, the date and the responsible person",
+      "good_en": "Each container carries a complete and clear card"
+    },
+    "WASH-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the absence of containers or sprayers without labelling",
+      "good_en": "No unidentified containers in the area"
+    },
+    "WASH-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of calibrated measuring tools to determine the dilution",
+      "good_en": "No dilution by eye or by estimation"
+    },
+    "WASH-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the dilution ratio matches what is on the label or in the SOP",
+      "good_en": "The ratio is calculated and recorded accurately"
+    },
+    "WASH-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the measurement of the concentration by conductivity or titration where required",
+      "good_en": "The measurement is within range and recorded"
+    },
+    "WASH-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure respect of the validity of the prepared solution and its disposal after it",
+      "good_en": "The preparation date is written and there is no use after the validity"
+    },
+    "WASH-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the dilution water is of the approved type",
+      "good_en": "No use of unapproved water in preparing the solution"
+    },
+    "WASH-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the material containers: within expiry, closed and not contaminated",
+      "good_en": "The container is intact and the cap tight and the content clean"
+    },
+    "WASH-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the materials are stored in a designated closed place separate from the raw materials",
+      "good_en": "The cabinet is dedicated, tidy and locked when necessary"
+    },
+    "WASH-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the availability of the MSDS for each material at the point of use",
+      "good_en": "The MSDS is available, updated and easy to access"
+    },
+    "WASH-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that cleaning materials are not filled into beverage or water containers",
+      "good_en": "All the containers are dedicated and coded"
+    },
+    "WASH-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that different cleaning materials are not mixed without approval",
+      "good_en": "No random mixing in the same container"
+    },
+    "WASH-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure respect of the contact time defined in the SOP",
+      "good_en": "The time is calculated and recorded when needed"
+    },
+    "WASH-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the execution of the rinse step after the cleaning material",
+      "good_en": "The rinse is performed with approved water and the defined volume"
+    },
+    "WASH-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the inspection of the residues after rinsing: visually, with water or by pH",
+      "good_en": "No trace of the material on the surface and the inspection is recorded"
+    },
+    "WASH-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the rotation of the disinfectants according to the approved programme",
+      "good_en": "The rotation is applied and recorded and one material is not always repeated"
+    },
+    "WASH-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the validity of the disinfectant after opening is recorded",
+      "good_en": "The date is recorded and there is no use after the validity"
+    },
+    "WASH-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the spray bottles: the nozzle is clean, not blocked and not rusty",
+      "good_en": "The spray is regular and the bottle is intact"
+    },
+    "WASH-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of a dedicated scoop for powder materials and the prevention of cross-contamination",
+      "good_en": "The scoop is dedicated and kept dry and clean"
+    },
+    "WASH-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the compatibility of the material with the stainless surface and that it does not cause corrosion",
+      "good_en": "No corrosion spots or dulling on the equipment"
+    },
+    "WASH-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of household detergents in the area",
+      "good_en": "All the materials are approved for use in GMP"
+    },
+    "WASH-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the materials are stored away from product contact surfaces",
+      "good_en": "No containers above the sinks or on contaminated shelves"
+    },
+    "WASH-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that any spill of a cleaning material is cleaned and recorded",
+      "good_en": "The spill is fully removed and the log is complete"
+    },
+    "WASH-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the rinsing of the empty containers before their disposal",
+      "good_en": "No chemical residues in the waste bin"
+    },
+    "WASH-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the colour coding of the brushes and their dedication to each area",
+      "good_en": "Each colour is linked to an area and declared in a scheme"
+    },
+    "WASH-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the cleaning of the brushes after use and their drying",
+      "good_en": "The brushes are clean and dry at storage"
+    },
+    "WASH-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the brushes are hung or placed on a holder and not on the floor",
+      "good_en": "No brushes on the floor or in stagnant water"
+    },
+    "WASH-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the same brush is not used for the dirty side and the clean side",
+      "good_en": "The brushes are separate and labelled"
+    },
+    "WASH-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the squeegee: the blade is intact and there is no mould between the blade and the frame",
+      "good_en": "The blade is clean and tightly fixed"
+    },
+    "WASH-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that metal scrapers that scratch the stainless are not used",
+      "good_en": "The tools are suitable for the surface"
+    },
+    "WASH-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the use of wipes that do not leave lint and not pieces of cloth",
+      "good_en": "The wipes are approved and dedicated"
+    },
+    "WASH-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the mop heads: clean and washed according to the programme",
+      "good_en": "The mop head is clean and without odour"
+    },
+    "WASH-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the mop bucket is emptied and cleaned after use",
+      "good_en": "The bucket is empty, clean and dry"
+    },
+    "WASH-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the mop handles and the absence of cracking",
+      "good_en": "The handles are intact and clean"
+    },
+    "WASH-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the presence of a dedicated holder for the tools identified by area",
+      "good_en": "The holder is labelled and the arrangement matches the scheme"
+    },
+    "WASH-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of rusty or damaged tools in the area",
+      "good_en": "All the tools are intact and serviceable"
+    },
+    "WASH-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the separation of the drains brushes and their clear labelling",
+      "good_en": "The drains brushes are separate and are not used for product surfaces"
+    },
+    "WASH-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the covering of the tools dedicated to product surfaces after cleaning",
+      "good_en": "The tools are kept clean and covered"
+    },
+    "WASH-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the inventory and status board of the cleaning tools",
+      "good_en": "The board is updated and matches the actual situation"
+    },
+    "WASH-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that no tool is left inside the equipment after cleaning",
+      "good_en": "All the tools are accounted for before reassembly"
+    },
+    "WASH-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that sponges or absorbent materials are not used unless they are approved",
+      "good_en": "The materials used are approved for cleaning"
+    },
+    "WASH-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the air of the air gun is filtered and free of oil and water",
+      "good_en": "The filter is present and replaced according to the programme"
+    },
+    "WASH-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the vacuum cleaner: dedicated to GMP and in good condition",
+      "good_en": "The filter is clean and the device intact and not a household one"
+    },
+    "WASH-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the log of the vacuum bag changes",
+      "good_en": "The log is complete and matches the frequency"
+    },
+    "WASH-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a cleaning log for the tools themselves",
+      "good_en": "The log is present and signed"
+    },
+    "WASH-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that any damaged tool is removed from the area immediately",
+      "good_en": "No damaged tools in service"
+    },
+    "WASH-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the tools do not move between areas of different products without cleaning",
+      "good_en": "The cleaning is documented before the transfer"
+    },
+    "WASH-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the tools are stored dry without stagnant water in the holder",
+      "good_en": "The holder is dry and without odour"
+    },
+    "WASH-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the display of the colour coding scheme in the area",
+      "good_en": "The scheme is visible and updated"
+    },
+    "WASH-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the setting of the temperature of the drying oven or the cabinet according to the SOP",
+      "good_en": "The set point matches and the indicator works"
+    },
+    "WASH-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the temperature log: are there missing periods",
+      "good_en": "The log is continuous without gaps and the values within range"
+    },
+    "WASH-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the oven temperature is verified with a calibrated probe",
+      "good_en": "The probe is calibrated and its certificate is valid"
+    },
+    "WASH-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify respect of the drying time before removing the parts",
+      "good_en": "The parts are completely dry at removal"
+    },
+    "WASH-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the parts are placed in a way that allows the water to drain",
+      "good_en": "No piling of the parts on top of each other"
+    },
+    "WASH-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the parts after drying: is there water collected inside them",
+      "good_en": "No water in the cavities or the connections"
+    },
+    "WASH-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the cleanliness of the inside of the oven and the absence of rust or residues",
+      "good_en": "The inside is clean and free of foreign matter"
+    },
+    "WASH-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the oven door seal and the absence of heat leakage",
+      "good_en": "The seal is intact and the door closes tightly"
+    },
+    "WASH-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the oven is not loaded beyond its capacity",
+      "good_en": "The load allows air circulation"
+    },
+    "WASH-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the last rinse before drying is with approved water only",
+      "good_en": "The log shows the water type"
+    },
+    "WASH-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the air nozzle does not touch the product contact surface",
+      "good_en": "The nozzle is hung and does not touch the equipment"
+    },
+    "WASH-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the product surfaces are not dried with pieces of cloth",
+      "good_en": "Drying with air or with a material that does not leave lint"
+    },
+    "WASH-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the hoses are hung vertically to drain the water after washing",
+      "good_en": "No stagnant water inside the hose"
+    },
+    "WASH-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the drying area is designated and is not inside the dirty side",
+      "good_en": "The place is defined and labelled"
+    },
+    "WASH-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the dry equipment is covered immediately after drying",
+      "good_en": "The cover is clean and dedicated"
+    },
+    "WASH-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the drying cabinet is used for clean equipment only",
+      "good_en": "No contaminated parts inside it"
+    },
+    "WASH-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the log of the start and end of drying and the name of the performer",
+      "good_en": "The log is complete and signed"
+    },
+    "WASH-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the validity of the oven calibration and the integrity of its certificate",
+      "good_en": "The certificate is valid and hung or available"
+    },
+    "WASH-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the condensation does not drip onto the parts during drying",
+      "good_en": "No water traces on the parts after drying"
+    },
+    "WASH-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the clean equipment is stored in a designated and labelled area",
+      "good_en": "The place is defined and not used for other purposes"
+    },
+    "WASH-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a CLEAN card with the washing date and the expiry date",
+      "good_en": "The card is complete and clear"
+    },
+    "WASH-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the clarity of the card and its signature by the performer and the reviewer",
+      "good_en": "The signatures are present and the date is correct"
+    },
+    "WASH-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the covering of the clean equipment when necessary",
+      "good_en": "The cover is clean and intact and does not touch wet surfaces"
+    },
+    "WASH-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the equipment is not placed on the floor and that holders or trolleys are used",
+      "good_en": "All the equipment is raised off the floor"
+    },
+    "WASH-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the holders and trolleys: clean, not rusty and not peeling",
+      "good_en": "The surfaces are intact and fully coated"
+    },
+    "WASH-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that clean equipment is not stored with contaminated or used equipment",
+      "good_en": "Complete separation in place and time"
+    },
+    "WASH-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure respect of the clean hold time and the re-washing after its end",
+      "good_en": "No equipment past its validity in waiting"
+    },
+    "WASH-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that clean equipment does not remain in the Washbay or the corridor",
+      "good_en": "Transfer to the clean store immediately"
+    },
+    "WASH-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the inspection of the clean storage area according to the defined frequency",
+      "good_en": "The inspection is recorded and the results are acceptable"
+    },
+    "WASH-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the dedication and labelling of the trolleys and that they are not used for other purposes",
+      "good_en": "Each trolley is dedicated and recorded"
+    },
+    "WASH-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the assembly status of the equipment at storage and its match with the SOP",
+      "good_en": "Assembly or disassembly as specified"
+    },
+    "WASH-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the gaskets and small parts are placed in labelled bags",
+      "good_en": "Each part is bagged and labelled with the equipment number"
+    },
+    "WASH-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of equipment without a card or identification in the storage area",
+      "good_en": "Every equipment has a known status"
+    },
+    "WASH-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the integrity of the conditions of the place: no leakage, no condensation and no dust",
+      "good_en": "The surfaces are dry and clean and the atmosphere is stable"
+    },
+    "WASH-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the washing log of each equipment and its match with the actual uses",
+      "good_en": "Every use is recorded and there are no gaps"
+    },
+    "WASH-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the log contains the material, the concentration, the contact time, the performer and the reviewer",
+      "good_en": "All the fields are complete"
+    },
+    "WASH-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the data are recorded at the time of the activity and that there is no late entry",
+      "good_en": "The dates and times are consistent"
+    },
+    "WASH-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that one signature does not cover two different operators",
+      "good_en": "Each performer signs for himself"
+    },
+    "WASH-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review a cleaning report or validation covering the worst case of the products",
+      "good_en": "The report is approved and covers the current products"
+    },
+    "WASH-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the presence of hold time studies that support the period the equipment stays clean",
+      "good_en": "The studies are approved and support the declared value"
+    },
+    "WASH-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of deviations on the washing work and their handling",
+      "good_en": "Every open deviation has a corrective action"
+    },
+    "WASH-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the signature of the review of the washing records by the supervisor or QA",
+      "good_en": "The review is signed and at a defined frequency"
+    },
+    "WASH-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that the equipment number in the log matches the number on the equipment itself",
+      "good_en": "The numbers match and there are no transcription errors"
+    },
+    "WASH-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the actual status of the equipment matches its cards at the end of the round",
+      "good_en": "No conflict between the card and the reality"
+    }
+  }
+}

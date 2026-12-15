@@ -1,0 +1,2133 @@
+{
+ "area_code": "BL",
+ "area_name_ar": "Robotainer (خلاط البين الدوّار)",
+ "items": [
+  {
+   "id": "BL-001",
+   "text": "تأكد من سلامة shell الـ blender من الداخل وخلوه من الخدوش أو التآكل",
+   "good": "الـ shell نظيف وسطحه سليم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-002",
+   "text": "افحص baffles الداخلية من الاهتزاز أو الفك",
+   "good": "الـ baffles مثبتة بإحكام ولا تهتز",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-003",
+   "text": "تأكد من إحكام charging port lid والـ gasket الخاص به",
+   "good": "الغطاء محكم ولا يوجد تسريب بودرة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-004",
+   "text": "افحص discharge valve من الإحكام وعدم التسريب",
+   "good": "الـ valve يغلق تماماً",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-005",
+   "text": "افحص seal صمام تفريغ الـ blender من التآكل أو التصلب",
+   "good": "الـ seal سليم ومرن",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-006",
+   "text": "تأكد من سلامة trunnion أو محور الدوران من الاهتزاز",
+   "good": "المحور ثابت ولا يوجد لعب",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BL-007",
+   "text": "افحص bearings من الصوت غير الطبيعي أو التسخين",
+   "good": "الدوران سلس وبلا صوت",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-008",
+   "text": "تأكد من عمل brake أو نظام التوقف عند الوضع الأفقي",
+   "good": "التوقف يحدث في الوضع الصحيح",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-009",
+   "text": "افحص coupling بين الموتور والـ shell",
+   "good": "الـ coupling سليم ولا يوجد انزلاق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-010",
+   "text": "تأكد من تركيب guard على الأجزاء الدوارة",
+   "good": "الـ guard مركب ومحكم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-012",
+   "text": "تأكد من ثبات أرجل المعدة وعدم وجود اهتزاز",
+   "good": "المعدة ثابتة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-013",
+   "text": "تأكد من عمل clamping system للـ bin أو الـ shell",
+   "good": "الـ clamps تحكم الإغلاق تماماً",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-014",
+   "text": "افحص bin clamping من التآكل أو الانحناء",
+   "good": "القطعة سليمة وتغلق بإحكام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-015",
+   "text": "تأكد من سلامة عجلات أو بكرات الدوران",
+   "good": "البكرات سليمة وتدور بحرية",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-016",
+   "text": "افحص سلسلة أو حزام النقل إن وجد من التمدد",
+   "good": "الحزام مشدود وسليم",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-017",
+   "text": "تأكد من نظافة فتحة العينة وغطائها ومن فحصها من الداخل",
+   "good": "الفتحة نظيفة من الداخل والغطاء مغلق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-018",
+   "text": "افحص sample port seal من التسريب",
+   "good": "الـ seal سليم ومحكم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-019",
+   "text": "تأكد من سلامة زجاج المشاهدة وزجاج النافذة القريبة من الـ shell ووضوحه",
+   "good": "الزجاج سليم وواضح",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-020",
+   "text": "تأكد من وجود label رقم المعدة على الـ blender",
+   "good": "الملصق موجود ومطابق",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-021",
+   "text": "تأكد من أن نسبة تحميل الـ blender داخل الحد المعتمد",
+   "good": "النسبة بين الحد الأدنى والأقصى",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-022",
+   "text": "تأكد من عدم تجاوز الحد الأقصى للحجم داخل الـ shell",
+   "good": "المستوى أسفل الحد الأقصى",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-023",
+   "text": "تأكد من مطابقة سرعة الدوران للـ set point المعتمد",
+   "good": "السرعة مطابقة ومسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-024",
+   "text": "تأكد من تسجيل عدد اللفات الكلي revolutions",
+   "good": "العدد مطابق للمطلوب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-025",
+   "text": "تأكد من أن timer التشغيل يعمل ويطابق الزمن المسجل",
+   "good": "الزمن مطابق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-026",
+   "text": "تأكد من عدم تجاوز زمن الخلط الأقصى خاصة مع lubricant",
+   "good": "الزمن داخل الحد المعتمد",
+   "sev": "Critical",
+   "ref": "21 CFR 211.111",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BL-027",
+   "text": "تأكد من أخذ عينات uniformity من المواقع المحددة في الـ protocol",
+   "good": "كل المواقع مسجلة وأخذت",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-028",
+   "text": "تأكد من استخدام sample thief مناسب وبقطر كافٍ",
+   "good": "الأداة مطابقة للمواصفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 6, 6.11",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-029",
+   "text": "تأكد من أخذ عينات من منطقة القاع والزوايا حيث يصعب الخلط",
+   "good": "المواقع الصعبة مشمولة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-030",
+   "text": "تأكد من تجانس لون وقوام الخليط بالعين المجردة",
+   "good": "الخليط متجانس بلا تفاوت واضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-031",
+   "text": "تأكد من عدم وجود تكتلات أو كتل في الخليط",
+   "good": "الخليط ناعم ومتجانس",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-032",
+   "text": "تأكد من وجود label على كل عينة باسم المنتج ورقم الـ batch وموقع السحب، بما فيها عينات الـ uniformity",
+   "good": "كل عينة معنونة بالمنتج والدفعة والموقع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "ipc",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-033",
+   "text": "تأكد من تسجيل ترتيب إضافة المكونات حسب الـ record",
+   "good": "الترتيب مطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-034",
+   "text": "تأكد من إضافة الـ lubricant في نهاية الدورة وبالزمن المحدد",
+   "good": "الإضافة مطابقة للتعليمات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-035",
+   "text": "تأكد من عدم وجود بقايا خليط من batch سابق في الـ shell",
+   "good": "الـ shell نظيف تماماً",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "BL-036",
+   "text": "تأكد من مطابقة كتلة الخليط الناتجة للمتوقع",
+   "good": "الكتلة داخل الحدود",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-037",
+   "text": "تأكد من أن الخليط لا يحتوي على أجسام غريبة معدنية",
+   "good": "لا توجد أي شوائب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.10",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-038",
+   "text": "تأكد من استخدام magnet أو sieve في مسار التصريف إن كان معتمداً",
+   "good": "الوسيلة موجودة وتعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-039",
+   "text": "تأكد من عدم وجود منطقة ميتة dead spot في الـ shell",
+   "good": "التصميم والـ baffles سليمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-040",
+   "text": "تأكد من أن الـ blender متوقف في الوضع الصحيح بعد نهاية الدورة",
+   "good": "الوضع مطابق للتعليمات",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-041",
+   "text": "تأكد من مطابقة الـ recipe المحمل للنسخة المعتمدة",
+   "good": "الـ recipe مطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BL-044",
+   "text": "تأكد من عدم إمكانية تعديل عدد اللفات دون صلاحية",
+   "good": "الصلاحيات محددة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BL-045",
+   "text": "افحص alarm log بحثاً عن إنذارات تجاوز السرعة أو الزمن",
+   "good": "الإنذارات معالجة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "BL-048",
+   "text": "تأكد من صلاحية معايرة speed sensor أو rpm display",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-049",
+   "text": "تأكد من صلاحية معايرة الـ timer",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-050",
+   "text": "تأكد من عمل revolution counter ومطابقته للعداد اليدوي",
+   "good": "العدادان متطابقان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-051",
+   "text": "تأكد من صلاحية معايرة الميزان المستخدم في وزن العينات",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-052",
+   "text": "تأكد من عدم وجود رسالة خطأ غير معالجة على شاشة الـ blender",
+   "good": "لا توجد رسائل غير معالجة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-054",
+   "text": "تأكد من أن تقرير دوران الـ blender المطبوع يحمل اسم المنتج وعدد اللفات",
+   "good": "التقرير مكتمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-055",
+   "text": "تأكد من أن أرقام الـ batch المدخلة صحيحة",
+   "good": "الرقم مطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BL-056",
+   "text": "تأكد من نظافة شاشة الـ HMI من البقع والغبار",
+   "good": "الشاشة نظيفة وتعمل",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-057",
+   "text": "تأكد من صلاحيات المشغلين محدثة حسب الوظيفة",
+   "good": "الصلاحيات مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-058",
+   "text": "تأكد من عدم استخدام حساب الصيانة في التشغيل الروتيني",
+   "good": "الحساب مخصص للصيانة فقط",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-060",
+   "text": "تأكد من أن بيانات المعايرة مطبوعة ومحفوظة في ملف المعدة",
+   "good": "البيانات موجودة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-061",
+   "text": "تأكد من وجود الـ batch record في الغرفة وكتابته متزامنة",
+   "good": "السجل مكتوب في الوقت الفعلي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-062",
+   "text": "تأكد من تسجيل وقت بداية ونهاية الخلط",
+   "good": "الأزمنة مسجلة بدقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-063",
+   "text": "تأكد من تسجيل سرعة الدوران وعدد اللفات في السجل",
+   "good": "البيانات مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-064",
+   "text": "تأكد من تسجيل نتائج uniformity مع أرقام المواقع",
+   "good": "النتائج كاملة ومطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-066",
+   "text": "تأكد من تسجيل كمية الخليط الناتج",
+   "good": "الكمية مسجلة",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-067",
+   "text": "تأكد من توثيق أي انحراف في زمن أو سرعة الخلط",
+   "good": "الانحراف مسجل ومعتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-068",
+   "text": "تأكد من وجود سجل الفحص اليومي قبل التشغيل",
+   "good": "القائمة موقعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-069",
+   "text": "تأكد من وجود سجل أعطال وصيانة محدث",
+   "good": "السجل محدث",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "BL-071",
+   "text": "تأكد من تسجيل ترتيب وأوزان المكونات المضافة",
+   "good": "الأوزان مسجلة بالقيمة والوحدة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-072",
+   "text": "تأكد من مطابقة إجمالي الوزن الداخل مع الـ theoretical",
+   "good": "المطابقة محققة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.101",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BL-073",
+   "text": "تأكد من تسجيل وقت سحب كل عينة",
+   "good": "الوقت مسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-074",
+   "text": "تأكد من وجود سجل استخدام الـ sample thief وتنظيفه",
+   "good": "السجل موجود",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-075",
+   "text": "تأكد من توقيع منفذ التحميل ومنفذ سحب العينات في السجل",
+   "good": "كل خطوة موقعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-076",
+   "text": "تأكد من تسجيل حالة الغرفة من حيث الحرارة والرطوبة",
+   "good": "القراءات مسجلة داخل الحدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-077",
+   "text": "تأكد من وجود مراجعة ثانية لأوزان المكونات الحرجة",
+   "good": "المراجعة موقعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-078",
+   "text": "تأكد من تسجيل عدد مرات إعادة الخلط إن حدثت",
+   "good": "العدد مسجل ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-079",
+   "text": "تأكد من وجود سجل استلام وتسليم الحاويات",
+   "good": "السجل مكتمل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-080",
+   "text": "تأكد من وجود قائمة تحقق للـ line clearance",
+   "good": "القائمة موقعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-081",
+   "text": "تأكد من نظافة الأرضية حول قاعدة الـ blender ونقطة التصريف ومن عدم تراكم البودرة على القاعدة",
+   "good": "الأرضية حول القاعدة ونقطة التصريف نظيفة والقاعدة بلا تراكم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-083",
+   "text": "افحص الحيطان خلف مسار دوران الـ shell من أثر بودرة ملتصقة",
+   "good": "الحيطان نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-084",
+   "text": "افحص السقف فوق الـ blender من تراكم غبار ناعم",
+   "good": "السقف نظيف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-086",
+   "text": "تأكد من نظافة فتحات التكييف القريبة من فتحة تحميل الـ blender",
+   "good": "الفتحات نظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-087",
+   "text": "تأكد من إغلاق باب الغرفة أثناء الدوران لمنع انتشار البودرة",
+   "good": "الباب مغلق دائماً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-089",
+   "text": "تأكد من أن حرارة ورطوبة الغرفة لا تؤثر على تجانس الخليط",
+   "good": "القراءات داخل الحدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-090",
+   "text": "تأكد من عدم وجود مياه راكدة تحت الـ blender",
+   "good": "الأرض جافة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-093",
+   "text": "تأكد من نظافة الأرضية في مسار عربة الـ bin",
+   "good": "الأرض نظيفة بلا بودرة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-094",
+   "text": "تأكد من نظافة السطح العلوي للوحة التحكم من الغبار",
+   "good": "السطح نظيف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "dust"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-095",
+   "text": "تأكد من عدم وجود فتحات مفتوحة خلف الـ blender",
+   "good": "كل الفتحات مسدودة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-096",
+   "text": "تأكد من سلامة أسطح المنصة أو السلم المستخدم للوصول لفتحة التحميل",
+   "good": "الأسطح سليمة وجافة",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-098",
+   "text": "تأكد من سلامة رف حفظ الـ bins من الصدأ",
+   "good": "الرف سليم بلا صدأ",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-099",
+   "text": "تأكد من نظافة حوض الغسل المستخدم لأجزاء الـ blender",
+   "good": "الحوض نظيف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.52",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-101",
+   "text": "تأكد من وجود status label بحالة Cleaned على الـ shell",
+   "good": "الملصق موجود وساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-102",
+   "text": "تأكد من وجود label To Be Cleaned على الـ blender بعد نهاية batch دون تنظيف",
+   "good": "الملصق مثبت على الـ shell",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-103",
+   "text": "تأكد من تنفيذ line clearance على الـ shell وفتحة التحميل قبل التحميل",
+   "good": "القائمة موقعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-104",
+   "text": "تأكد من عدم بقاء label الـ batch السابق على الـ shell",
+   "good": "لا توجد آثار سابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-105",
+   "text": "تأكد من أن label تنظيف الـ shell يحمل اسم المنفذ ووقت الانتهاء",
+   "good": "البيانات كاملة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-106",
+   "text": "تأكد من مطابقة اسم المنتج على label الـ shell مع الـ batch المحمل",
+   "good": "الاسم مطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-107",
+   "text": "تأكد من وجود label على كل bin خارج من الخلاط يحمل رقم الـ batch، ويظل مثبتاً أثناء التخزين المؤقت مع بيان الحالة",
+   "good": "الملصق كامل على كل bin عند الخروج وأثناء التخزين المؤقت",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-109",
+   "text": "تأكد من أن label حاوية الـ rejects يحمل سبب الرفض",
+   "good": "السبب مكتوب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-110",
+   "text": "تأكد من وجود بطاقة حالة على الـ bins الفارغة في منطقة الخلط",
+   "good": "البطاقة تحدد الحالة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-111",
+   "text": "تأكد من سلامة ملصق معايرة عداد اللفات",
+   "good": "الملصق ساري وغير ممزق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-112",
+   "text": "تأكد من عدم وجود label مكتوب باليد على الـ shell دون توقيع",
+   "good": "كل label موقّع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-113",
+   "text": "تأكد من وجود label Out of Service عند تعطل نظام التدوير",
+   "good": "الملصق واضح على لوحة التحكم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-114",
+   "text": "تأكد من وجود لافتة توضح اتجاه فتح باب الغرفة",
+   "good": "اللافتة موجودة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-115",
+   "text": "تأكد من وجود label على الأدوات المخصصة لسحب العينات",
+   "good": "الأدوات معنونة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-116",
+   "text": "تأكد من وجود label على الـ baffles المستبدلة يوضح تاريخ التركيب",
+   "good": "الملصق موجود",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-117",
+   "text": "تأكد من نظافة لافتات تحذير الأجزاء الدوارة وعدم تمزقها",
+   "good": "اللافتات سليمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-119",
+   "text": "تأكد من أن label الحاوية يحمل الوزن الصافي ورقم الـ batch",
+   "good": "البيانات كاملة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-120",
+   "text": "تأكد من إزالة label التنظيف القديم عند إعادة التنظيف",
+   "good": "لا توجد ملصقات متراكبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-121",
+   "text": "تأكد من أن الـ bin المحمل في الـ blender مغلق بإحكام عند التوقف",
+   "good": "الـ bin مغلق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-122",
+   "text": "تأكد من عدم وجود أكياس مواد مفتوحة بجوار الـ blender",
+   "good": "كل الأكياس مغلقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.10",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-123",
+   "text": "تأكد من نظافة الـ bin من الداخل وجفافه، ومن نظافته من الخارج قبل دخوله الغرفة",
+   "good": "الـ bin نظيف وجاف من الداخل ونظيف من الخارج",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BL-124",
+   "text": "تأكد من عدم وجود بقايا خليط سابق ملتصقة بجدار الـ bin",
+   "good": "الجدار نظيف تماماً",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-125",
+   "text": "تأكد من أن الـ lubricant يضاف في حاوية منفصلة معنونة",
+   "good": "الحاوية معنونة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-126",
+   "text": "تأكد من عدم وجود مواد زائدة عن حاجة الـ batch داخل الغرفة",
+   "good": "المواد بمقدار الـ batch فقط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-127",
+   "text": "تأكد من وجود حاوية معنونة للـ rejects الناتجة عن سحب العينات",
+   "good": "الحاوية موجودة ومغلقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-128",
+   "text": "تأكد من عدم وجود بودرة على أرضية منطقة تفريغ الـ bin",
+   "good": "الأرض نظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "dust",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-129",
+   "text": "تأكد من أن الأكياس المستخدمة لتغطية الـ bin مخصصة ونظيفة وسليمة قبل الاستخدام",
+   "good": "الأكياس مخصصة ونظيفة وسليمة",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-130",
+   "text": "تأكد من عدم وجود حاويات مواد من batch آخر في الغرفة",
+   "good": "لا يوجد خلط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.9",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-131",
+   "text": "تأكد من مطابقة وزن الخليط في كل bin مع المسجل",
+   "good": "الأوزان متطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-132",
+   "text": "تأكد من أن العينات المسحوبة موضوعة في حاويات مغلقة",
+   "good": "العينات مغلقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-133",
+   "text": "تأكد من عدم ترك السكوب داخل الـ bin بعد التحميل",
+   "good": "الأدوات أزيلت",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-134",
+   "text": "تأكد من وجود مكان مخصص للأدوات النظيفة بعيداً عن المنتج",
+   "good": "المكان محدد ومعنون",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.32",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-136",
+   "text": "تأكد من عدم استخدام الـ bin المخصص لمنتج potent لمنتج عادي دون تنظيف معتمد",
+   "good": "التخصيص مطبق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-138",
+   "text": "تأكد من وجود حاوية فوارغ مخصصة قرب الـ blender",
+   "good": "الحاوية موجودة ومعنونة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-139",
+   "text": "تأكد من عدم وجود بقايا خليط على أرضية منصة التحميل",
+   "good": "المنصة نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-140",
+   "text": "تأكد من حفظ الـ bins الفارغة في مكان محدد خارج مسار التشغيل",
+   "good": "المكان محدد",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-141",
+   "text": "تأكد من مطابقة الزي (gowning) لمتطلب غرفة الخلط واكتمال إغلاقه",
+   "good": "الزي مطابق للمتطلب وكامل ومغلق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-146",
+   "text": "تأكد من توصيل earthing للـ bin قبل التحميل",
+   "good": "الأرضي موصول",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-147",
+   "text": "تأكد من عمل emergency stop أثناء دوران الـ shell",
+   "good": "الزر يوقف الدوران فوراً",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BL-148",
+   "text": "تأكد من أن الـ interlock يمنع فتح فتحة التحميل أثناء الدوران",
+   "good": "الفتحة لا تفتح أثناء الدوران",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-149",
+   "text": "تأكد من عدم وجود شخص في مسار دوران الـ shell",
+   "good": "المسار خالٍ",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BL-151",
+   "text": "تأكد من وجود لافتة تحذير على باب الغرفة أثناء الدوران",
+   "good": "اللافتة مثبتة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-152",
+   "text": "تأكد من تدريب العامل على إيقاف الـ blender في وضع آمن",
+   "good": "التدريب موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.10",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-153",
+   "text": "تأكد من معرفة العامل بعدد اللفات المطلوب للـ batch الحالي",
+   "good": "الإجابة مطابقة للسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-154",
+   "text": "تأكد من نظافة مريلة العامل بعد التعامل مع الـ bin",
+   "good": "المريلة نظيفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-156",
+   "text": "تأكد من أن عدد العاملين على التحميل لا يزيد عن الحاجة",
+   "good": "العدد مناسب",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-157",
+   "text": "تأكد من عدم وجود مجوهرات ظاهرة أثناء التحميل",
+   "good": "لا توجد مجوهرات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-159",
+   "text": "تأكد من استخدام كمامة عند التعامل مع خليط يحتوي مواد potent",
+   "good": "الكمامة مطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-160",
+   "text": "تأكد من معرفة العامل بإجراء التعامل مع انسكاب خليط",
+   "good": "الإجابة مطابقة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-161",
+   "text": "تأكد من فحص المنطقة خلف الـ baffles والزوايا خلف إطار الـ blender",
+   "good": "المنطقة خلف الـ baffles والزوايا خلف الإطار نظيفة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BL-162",
+   "text": "تأكد من فحص تجويف discharge valve من الداخل",
+   "good": "التجويف نظيف",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BL-163",
+   "text": "تأكد من فحص المناطق المخفية: منطقة الـ trunnion، والمسافة بين المعدة والجدار، وعجلات الـ bin من البودرة",
+   "good": "كل المناطق المخفية نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-164",
+   "text": "تأكد من فحص مجرى gasket في فتحة التحميل",
+   "good": "المجرى نظيف",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-165",
+   "text": "تأكد من فحص قاع الـ shell عند الزوايا المدببة وأطراف اللحام",
+   "good": "الزوايا المدببة وأطراف اللحام نظيفة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BL-168",
+   "text": "تأكد من نظافة السطح الخارجي للـ blender والجزء الخلفي من لوحة التحكم من الغبار",
+   "good": "السطح الخارجي وخلف اللوحة نظيفان",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-169",
+   "text": "تأكد من فحص الأرضية تحت نقاط التحميل",
+   "good": "الأرض نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-174",
+   "text": "تأكد من فحص الحواف العلوية للـ shell",
+   "good": "الحواف نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-175",
+   "text": "تأكد من فحص صمام تنفيس الضغط إن وجد",
+   "good": "الصمام نظيف ويعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-176",
+   "text": "تأكد من فحص الـ dust extraction قرب فتحة التحميل",
+   "good": "السحب يعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-177",
+   "text": "تأكد من فحص ركن الغرفة خلف باب الدخول",
+   "good": "الركن نظيف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-179",
+   "text": "تأكد من فحص أي بقايا خليط ملتصقة بالـ sample thief",
+   "good": "الأداة نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-180",
+   "text": "تأكد من فحص حوض التجميع أو صينية التسريب تحت المعدة",
+   "good": "الصينية نظيفة وجافة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-181",
+   "text": "تأكد من وجود دراسة uniformity معتمدة لكل منتج",
+   "good": "الدراسة موجودة وسارية",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 5",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-182",
+   "text": "تأكد من مطابقة مواقع العينات في الدراسة مع التطبيق الفعلي",
+   "good": "المواقع مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 5",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-183",
+   "text": "تأكد من عدم تسجيل نتائج uniformity قبل تنفيذها",
+   "good": "التسجيل متزامن",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-184",
+   "text": "تأكد من وجود حد قبول واضح للتجانس",
+   "good": "الحد معتمد وموثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 6",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BL-185",
+   "text": "تأكد من إجراء تقييم مخاطر للتلوين المتبادل cross contamination",
+   "good": "التقييم موجود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-186",
+   "text": "تأكد من وجود برنامج تنظيف معتمد للمنتجات potent",
+   "good": "البرنامج معتمد",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-187",
+   "text": "تأكد من وجود حد مسموح للمتبقي MACO محسوب",
+   "good": "الحد محسوب وموثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.20",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-190",
+   "text": "تأكد من وجود تقرير تأهيل ساري للمعدة",
+   "good": "التأهيل مكتمل",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 3",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "first_batch"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-191",
+   "text": "تأكد من وجود سجل صيانة وقائية ساري",
+   "good": "الزيارة غير متأخرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "BL-192",
+   "text": "تأكد من توثيق أي انحراف وإبلاغ QA",
+   "good": "الإبلاغ موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-193",
+   "text": "تأكد من مطابقة عدد اللفات المطبوع مع المسجل في الـ batch record",
+   "good": "البيانات متطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-195",
+   "text": "تأكد من وجود مراجعة للـ record بعد الوردية",
+   "good": "المراجعة موقعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-196",
+   "text": "تأكد من أن الـ batch record يحمل رقم التشغيلة على كل صفحة",
+   "good": "الرقم موجود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-197",
+   "text": "تأكد من وجود سجل لتقييم الـ over-blending إن حدث",
+   "good": "التقييم موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-198",
+   "text": "تأكد من وجود سجل مراجعة الـ cleaning validation سنوياً",
+   "good": "المراجعة موجودة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-199",
+   "text": "تأكد من مطابقة الـ SOP المتاح في الغرفة للنسخة السارية",
+   "good": "النسخة سارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BL-200",
+   "text": "تأكد من عدم وجود نسخ ملغاة متداولة في الغرفة",
+   "good": "لا توجد نسخة ملغاة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

@@ -1,0 +1,956 @@
+{
+  "area_code": "WH",
+  "area_sha256": "64a95c537da9b37841876e86d7de179c746ffe65d5691c6857f5641dec6fe233",
+  "items": {
+    "WH-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there is a clear status label on every material container.",
+      "good_en": "Every container is labelled with its current status."
+    },
+    "WH-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Match the label colour to the status system approved at the site.",
+      "good_en": "The colour matches the system."
+    },
+    "WH-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the label includes the material name and the batch number.",
+      "good_en": "The details are complete and legible."
+    },
+    "WH-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a Quarantine label is placed on untested materials.",
+      "good_en": "Every untested material is labelled."
+    },
+    "WH-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no released material without a release label.",
+      "good_en": "Every released material is labelled."
+    },
+    "WH-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a Rejected label is present on rejected materials.",
+      "good_en": "The label is clear on every container."
+    },
+    "WH-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that rejected materials are placed in a separate and locked place.",
+      "good_en": "Separate and locked."
+    },
+    "WH-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the signature and the date on the status label from Quality.",
+      "good_en": "Signed and dated."
+    },
+    "WH-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that there are no old labels superimposed on the container.",
+      "good_en": "Only one label is visible."
+    },
+    "WH-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the old label is removed before a new label is placed.",
+      "good_en": "No superimposition and no alteration."
+    },
+    "WH-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the label adheres firmly to the container.",
+      "good_en": "The label adheres and does not fall off."
+    },
+    "WH-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the writing on the label is legible and not faded.",
+      "good_en": "The writing is legible."
+    },
+    "WH-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no unapproved manual alteration on the label.",
+      "good_en": "No manual alteration."
+    },
+    "WH-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is a label on the pallet itself.",
+      "good_en": "The pallet is labelled."
+    },
+    "WH-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a status card is present on the shelf or the location.",
+      "good_en": "The card is present and up to date."
+    },
+    "WH-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no materials without any identification in the area.",
+      "good_en": "No unidentified materials."
+    },
+    "WH-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a label is present on the inner packages as well.",
+      "good_en": "The inner packages are labelled."
+    },
+    "WH-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the batch number on the label matches the certificate.",
+      "good_en": "The match is complete."
+    },
+    "WH-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the receipt date is present on the label.",
+      "good_en": "The date is present."
+    },
+    "WH-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the expiry date or the retest date is present on the label.",
+      "good_en": "The date is present and clear."
+    },
+    "WH-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the label does not cover the original manufacturer data.",
+      "good_en": "The original data is visible."
+    },
+    "WH-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the materials under test are in a defined area.",
+      "good_en": "The materials are in the quarantine area."
+    },
+    "WH-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that there are clear boundaries for the quarantine area.",
+      "good_en": "The boundaries are defined by the floor and the signs."
+    },
+    "WH-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a sign is present on the quarantine area.",
+      "good_en": "The sign is present and clear."
+    },
+    "WH-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that released materials do not enter the quarantine area.",
+      "good_en": "No mixing between the two areas."
+    },
+    "WH-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a record of material status changes is present.",
+      "good_en": "The record is complete and dated."
+    },
+    "WH-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the status change was made with Quality approval.",
+      "good_en": "The approval is documented."
+    },
+    "WH-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a Sampled label is present on materials from which samples were taken.",
+      "good_en": "The label is present."
+    },
+    "WH-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a label is present on returned or repacked materials.",
+      "good_en": "Labelled with their new status."
+    },
+    "WH-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the physical separation of rejected materials from released materials.",
+      "good_en": "Complete physical separation."
+    },
+    "WH-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is a barrier or a distance between the different material statuses.",
+      "good_en": "A clear barrier between the areas."
+    },
+    "WH-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that materials with strong odours are not stored near other materials.",
+      "good_en": "The materials are separated."
+    },
+    "WH-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that toxic or hazardous materials are segregated in a dedicated place.",
+      "good_en": "Fully separated."
+    },
+    "WH-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the segregation of sensitive or high-potency materials, if present.",
+      "good_en": "Separated in a dedicated area."
+    },
+    "WH-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the segregation of flammable materials in a dedicated store.",
+      "good_en": "Separated and labelled."
+    },
+    "WH-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that raw materials are segregated from packaging materials.",
+      "good_en": "They are separated."
+    },
+    "WH-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that finished products are segregated from raw materials.",
+      "good_en": "Separated."
+    },
+    "WH-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that there is clear segregation between the materials of different products.",
+      "good_en": "Complete segregation."
+    },
+    "WH-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no materials are stored in the aisles.",
+      "good_en": "The aisles are clear."
+    },
+    "WH-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that there is a gap under the shelves for cleaning and inspection.",
+      "good_en": "The gap is available."
+    },
+    "WH-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a space between the pallets.",
+      "good_en": "The space is sufficient for movement."
+    },
+    "WH-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the materials do not touch the ceilings or the pipes.",
+      "good_en": "No contact."
+    },
+    "WH-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a dedicated space is present for materials under test.",
+      "good_en": "The space is defined."
+    },
+    "WH-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that retest materials are segregated from materials for immediate use.",
+      "good_en": "Separated and clear."
+    },
+    "WH-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that floor markings show the storage areas.",
+      "good_en": "The boundaries are drawn and clear."
+    },
+    "WH-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that signs are present on every storage area.",
+      "good_en": "The signs are present."
+    },
+    "WH-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that different batches are not mixed on one pallet.",
+      "good_en": "Every batch is separate."
+    },
+    "WH-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a record showing the current storage locations is present.",
+      "good_en": "The record is up to date."
+    },
+    "WH-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a clear expiry date is present on every material.",
+      "good_en": "The date is present on every container."
+    },
+    "WH-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no expired materials are present in the production area.",
+      "good_en": "No expired materials."
+    },
+    "WH-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a list of materials close to expiry is present.",
+      "good_en": "The list is present and up to date."
+    },
+    "WH-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a procedure for handling materials close to expiry is present.",
+      "good_en": "The procedure is approved."
+    },
+    "WH-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a retest date is present for the materials that require it.",
+      "good_en": "The date is present."
+    },
+    "WH-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the retest is carried out before the date expires.",
+      "good_en": "Carried out within the deadline."
+    },
+    "WH-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the label is updated after the retest.",
+      "good_en": "The label is updated with a new date."
+    },
+    "WH-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that expired materials are not used without a Quality decision.",
+      "good_en": "No use without a decision."
+    },
+    "WH-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a clear label is present on expired materials.",
+      "good_en": "The label is present and clear."
+    },
+    "WH-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that expired materials are segregated in the rejection area.",
+      "good_en": "Fully separated."
+    },
+    "WH-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a record of the disposal of expired materials is present.",
+      "good_en": "The record is complete."
+    },
+    "WH-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the date in the system matches the actual label.",
+      "good_en": "The match is complete."
+    },
+    "WH-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the dates are correctly calculated from the manufacturing date.",
+      "good_en": "The calculation is correct."
+    },
+    "WH-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an electronic alert is present before expiry.",
+      "good_en": "The alert is active."
+    },
+    "WH-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a weekly review of the dates is carried out.",
+      "good_en": "The review is recorded."
+    },
+    "WH-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no material without a date is present in the area.",
+      "good_en": "No material without a date."
+    },
+    "WH-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the permitted storage period after opening the package is defined.",
+      "good_en": "The period is defined."
+    },
+    "WH-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the opening date is written on the opened package.",
+      "good_en": "The date is written."
+    },
+    "WH-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify compliance with the period of use after opening.",
+      "good_en": "The period is applied."
+    },
+    "WH-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the store temperature is recorded daily.",
+      "good_en": "The recording is daily and complete."
+    },
+    "WH-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Match the temperature against the approved limit for each material.",
+      "good_en": "Matches the limits."
+    },
+    "WH-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the relative humidity is recorded.",
+      "good_en": "The recording is complete."
+    },
+    "WH-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a data logger is present in every storage area.",
+      "good_en": "The device is present and numbered."
+    },
+    "WH-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the calibration of the measuring instruments is valid.",
+      "good_en": "The calibration is valid."
+    },
+    "WH-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a temperature alarm is present.",
+      "good_en": "The alarm is active."
+    },
+    "WH-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a record of the periodic alarm test is present.",
+      "good_en": "The record is complete."
+    },
+    "WH-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a temperature distribution map is present for the store.",
+      "good_en": "The map is present and up to date."
+    },
+    "WH-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the measuring points cover the worst cases.",
+      "good_en": "The points are comprehensive."
+    },
+    "WH-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a record of temperature deviations is present.",
+      "good_en": "The record is complete."
+    },
+    "WH-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an investigation is opened for any temperature deviation.",
+      "good_en": "The investigation is opened and closed with an action."
+    },
+    "WH-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that heat-sensitive materials are stored in a cold room.",
+      "good_en": "Applied as required."
+    },
+    "WH-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the cold room door is not opened for long periods.",
+      "good_en": "Opening is limited."
+    },
+    "WH-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an air curtain is present at the cold room entrance.",
+      "good_en": "Present and working."
+    },
+    "WH-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that sensitive materials are not stored near a heat source.",
+      "good_en": "No source nearby."
+    },
+    "WH-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the materials are protected from direct sunlight.",
+      "good_en": "The materials are protected."
+    },
+    "WH-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the ventilation in the store is adequate.",
+      "good_en": "The ventilation is adequate."
+    },
+    "WH-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no materials are wet or damaged by moisture.",
+      "good_en": "The materials are intact."
+    },
+    "WH-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a cleaning schedule is applied for the store.",
+      "good_en": "The schedule is applied and recorded."
+    },
+    "WH-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the cleanliness of the floors and the shelves.",
+      "good_en": "Clean and free of dust."
+    },
+    "WH-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the store is not used to store equipment or waste.",
+      "good_en": "Dedicated to materials only."
+    },
+    "WH-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a visitor log is present for the store.",
+      "good_en": "The record is complete."
+    },
+    "WH-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an identification card is present on every storage area.",
+      "good_en": "The cards are present."
+    },
+    "WH-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the storage instructions issued by the manufacturer are available.",
+      "good_en": "The instructions are available."
+    },
+    "WH-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the storage conditions match the manufacturer instructions.",
+      "good_en": "A complete match."
+    },
+    "WH-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that materials requiring freezing are not stored in ordinary cooling.",
+      "good_en": "The storage matches the requirement."
+    },
+    "WH-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a maintenance record is present for the cooling systems.",
+      "good_en": "The record is complete."
+    },
+    "WH-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the wooden pallets are intact and not broken.",
+      "good_en": "All the pallets are intact."
+    },
+    "WH-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no protruding nails in the pallet.",
+      "good_en": "No protruding nails."
+    },
+    "WH-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no pallets are wet or mouldy.",
+      "good_en": "The pallets are dry."
+    },
+    "WH-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the heat treatment mark is present on the wooden pallets.",
+      "good_en": "The mark is present."
+    },
+    "WH-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the pallets are clean of dust and dirt.",
+      "good_en": "The pallets are clean."
+    },
+    "WH-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that broken pallets are not used to carry materials.",
+      "good_en": "No use of damaged pallets."
+    },
+    "WH-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that empty pallets are not stacked in the aisles.",
+      "good_en": "Placed in a dedicated place."
+    },
+    "WH-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a defined place is present for storing empty pallets.",
+      "good_en": "The place is defined and marked."
+    },
+    "WH-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the packaging wrap around the pallet is intact.",
+      "good_en": "The wrap is intact and taut."
+    },
+    "WH-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the permitted stacking height on the pallet is not exceeded.",
+      "good_en": "The height is within the limit."
+    },
+    "WH-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no materials overhang beyond the pallet boundaries.",
+      "good_en": "The materials are within the boundaries."
+    },
+    "WH-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a card showing its contents is present on the pallet.",
+      "good_en": "The card is present."
+    },
+    "WH-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that pallets suitable for wet areas are used.",
+      "good_en": "The type is suitable."
+    },
+    "WH-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no materials are placed directly on the floor.",
+      "good_en": "No materials on the floor."
+    },
+    "WH-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that supports or shelves are present for all materials.",
+      "good_en": "All materials are on supports."
+    },
+    "WH-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check for bags or packages on the floor in the corners.",
+      "good_en": "Nothing on the floor."
+    },
+    "WH-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the materials are raised off the floor by an adequate distance.",
+      "good_en": "The distance matches."
+    },
+    "WH-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that drums are not placed directly on the floor.",
+      "good_en": "The drums are on stands."
+    },
+    "WH-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that no materials are present in the aisles or in front of the exits.",
+      "good_en": "The aisles and the exits are clear."
+    },
+    "WH-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that markings define the places permitted for storage.",
+      "good_en": "The markings are present."
+    },
+    "WH-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the floor is not used as temporary storage space.",
+      "good_en": "No temporary use."
+    },
+    "WH-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check for empty pallets on the floor in the materials area.",
+      "good_en": "No pallets in the materials area."
+    },
+    "WH-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the floor is clear enough to allow full cleaning.",
+      "good_en": "The floor is clear."
+    },
+    "WH-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that every container is closed tightly after use.",
+      "good_en": "All the containers are closed."
+    },
+    "WH-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a suitable lid is present for every container.",
+      "good_en": "The lid is present and matching."
+    },
+    "WH-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the material bags inside the drums are tied.",
+      "good_en": "The bags are tied."
+    },
+    "WH-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the inner package is re-tied after every use.",
+      "good_en": "Always tied."
+    },
+    "WH-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a label is present on every inner package.",
+      "good_en": "Every package is labelled."
+    },
+    "WH-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that there are no containers without a lid or with a missing stopper.",
+      "good_en": "All of them are closed."
+    },
+    "WH-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that opened containers are placed in a dedicated place.",
+      "good_en": "The place is dedicated and marked."
+    },
+    "WH-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no leakage from any container.",
+      "good_en": "No leakage."
+    },
+    "WH-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the drum body is intact and free of rust or damage.",
+      "good_en": "The body is intact."
+    },
+    "WH-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that damaged containers are not used to store materials.",
+      "good_en": "No use."
+    },
+    "WH-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a card with the opening date is present on the opened container.",
+      "good_en": "The card is present."
+    },
+    "WH-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the label matches the type of material inside the container.",
+      "good_en": "The match is complete."
+    },
+    "WH-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a container is not used for another material without cleaning and changing the label.",
+      "good_en": "No use without the procedure."
+    },
+    "WH-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a suitable stopper is present for the small packages.",
+      "good_en": "The stopper is present."
+    },
+    "WH-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the container neck is clean of material residues.",
+      "good_en": "The neck is clean."
+    },
+    "WH-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that opened packages are stored in a way that prevents the entry of moisture.",
+      "good_en": "The packages are protected."
+    },
+    "WH-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no tools are placed inside the containers.",
+      "good_en": "No tools inside them."
+    },
+    "WH-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a scoop or a dedicated tool is present for every container.",
+      "good_en": "The tool is dedicated."
+    },
+    "WH-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the tool is cleaned after every use.",
+      "good_en": "The tool is clean."
+    },
+    "WH-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that one tool is not used for different materials.",
+      "good_en": "Every material has its own tool."
+    },
+    "WH-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a mark on the container shows the material and the batch number.",
+      "good_en": "The mark is present."
+    },
+    "WH-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the label is legible from a reasonable reading distance.",
+      "good_en": "The label is clear."
+    },
+    "WH-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no smudged or illegible labels.",
+      "good_en": "All the labels are legible."
+    },
+    "WH-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check for small packages without a label on the shelf.",
+      "good_en": "None present."
+    },
+    "WH-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a record of opened and used packages is present.",
+      "good_en": "The record is complete."
+    },
+    "WH-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a dedicated and isolated sampling area is present.",
+      "good_en": "The area is dedicated and isolated from storage."
+    },
+    "WH-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a barrier or an air curtain is present between the sampling area and the store.",
+      "good_en": "The barrier is present and effective."
+    },
+    "WH-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the laminar air flow unit or the sampling booth is working.",
+      "good_en": "The unit works efficiently."
+    },
+    "WH-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the sampling area is cleaned before every use.",
+      "good_en": "The area is clean."
+    },
+    "WH-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that PPE dedicated to sampling is present in the area.",
+      "good_en": "PPE is available."
+    },
+    "WH-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the operator wears PPE during sampling.",
+      "good_en": "PPE is complete and in use."
+    },
+    "WH-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that clean and ready sampling tools are present.",
+      "good_en": "The tools are clean and dedicated."
+    },
+    "WH-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a container for waste is present in the sampling area.",
+      "good_en": "The container is present and labelled."
+    },
+    "WH-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the sample is closed immediately after sampling.",
+      "good_en": "The sample is closed immediately."
+    },
+    "WH-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a label with the material name and the batch number is present on the sample.",
+      "good_en": "The label is complete."
+    },
+    "WH-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a sampling record showing the quantity, the date and the responsible person is present.",
+      "good_en": "The record is complete."
+    },
+    "WH-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the original package is re-closed after sampling.",
+      "good_en": "The container is closed tightly."
+    },
+    "WH-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a Sampled label is placed on the package after sampling.",
+      "good_en": "The label is present."
+    },
+    "WH-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the quantity drawn balances with the quantity remaining.",
+      "good_en": "The balance matches."
+    },
+    "WH-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the samples are transferred in suitable containers.",
+      "good_en": "The containers are suitable and closed."
+    },
+    "WH-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no open samples are left in the area.",
+      "good_en": "No open samples."
+    },
+    "WH-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a waiting place for the samples is present before transfer.",
+      "good_en": "The place is dedicated and marked."
+    },
+    "WH-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the floor and the surfaces are cleaned after sampling is finished.",
+      "good_en": "The area is clean."
+    },
+    "WH-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the ventilation in the sampling area is adequate.",
+      "good_en": "The ventilation is adequate."
+    },
+    "WH-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that clear dates are present on every pallet for dispensing.",
+      "good_en": "The dates are present."
+    },
+    "WH-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a new batch is not dispensed before an older batch.",
+      "good_en": "No random dispensing."
+    },
+    "WH-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a system that prevents dispensing out of order is present.",
+      "good_en": "The system is present."
+    },
+    "WH-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a weekly review of the dispensing dates is carried out.",
+      "good_en": "The review is recorded."
+    },
+    "WH-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a record showing the dispensing order followed is present.",
+      "good_en": "The record is present."
+    },
+    "WH-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the older materials are placed at the front of the shelf.",
+      "good_en": "The order is applied."
+    },
+    "WH-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a label showing the dispensing order is present on the shelf.",
+      "good_en": "The label is present."
+    },
+    "WH-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that no old materials are blocked behind new materials.",
+      "good_en": "No blocking."
+    },
+    "WH-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the stock balances are reviewed periodically.",
+      "good_en": "The review is carried out."
+    },
+    "WH-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a receipt record is present for every shipment.",
+      "good_en": "Every shipment is recorded."
+    },
+    "WH-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an issue record is present for every material movement.",
+      "good_en": "Every movement is recorded."
+    },
+    "WH-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the actual balances match the records.",
+      "good_en": "The match is complete."
+    },
+    "WH-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the receiver's signature is present on every movement.",
+      "good_en": "The signature is present."
+    },
+    "WH-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a record of transfer between areas is present.",
+      "good_en": "The record is complete."
+    },
+    "WH-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that there is no unrecorded material movement.",
+      "good_en": "No movement without a record."
+    },
+    "WH-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that any discrepancy in the inventory is recorded.",
+      "good_en": "The discrepancy is recorded."
+    },
+    "WH-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an investigation is present for any discrepancy in the inventory.",
+      "good_en": "The investigation is opened and closed."
+    },
+    "WH-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a bin card is present for every storage location.",
+      "good_en": "The card is present."
+    },
+    "WH-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the bin card is updated after every movement.",
+      "good_en": "The card is up to date."
+    },
+    "WH-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a record of the issue of materials to production is present.",
+      "good_en": "The record is complete."
+    },
+    "WH-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a record of the materials returned from production is present.",
+      "good_en": "The record is complete."
+    },
+    "WH-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that damaged packages are segregated immediately on discovery.",
+      "good_en": "Segregated immediately."
+    },
+    "WH-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a clear label is present on damaged packages.",
+      "good_en": "The label is present."
+    },
+    "WH-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that materials from damaged packages are not used.",
+      "good_en": "No use."
+    },
+    "WH-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a Quality assessment of the damaged package is present.",
+      "good_en": "The assessment is documented."
+    },
+    "WH-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the damage is recorded in the deviation log.",
+      "good_en": "Recorded and investigated."
+    },
+    "WH-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a dedicated place for damaged packages is present.",
+      "good_en": "The place is dedicated."
+    },
+    "WH-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no exposed or spilled materials are present in the area.",
+      "good_en": "No exposed materials."
+    },
+    "WH-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that any damaged package is closed temporarily before assessment.",
+      "good_en": "Closed and protected."
+    }
+  }
+}

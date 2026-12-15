@@ -1,0 +1,2382 @@
+{
+ "area_code": "PEST",
+ "area_name_ar": "مكافحة الحشرات والبيئة",
+ "items": [
+  {
+   "id": "PEST-001",
+   "text": "تأكد من وجود bait station مرقّم عند كل نقطة مثبتة على خريطة المكافحة.",
+   "good": "كل نقطة على الخريطة لها محطة موجودة ومرقّمة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "rodent"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-002",
+   "text": "افحص سلامة جسم bait station من التشقق أو الكسر.",
+   "good": "الجسم سليم ومغلق بإحكام.",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "pest",
+    "rodent"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-003",
+   "text": "تحقق من ثبات bait station على الأرض أو تثبيتها بإحكام.",
+   "good": "المحطة ثابتة ولا تتحرك عند اللمس.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "rodent"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-004",
+   "text": "تأكد من قفل bait station وعدم إمكانية فتحها بسهولة.",
+   "good": "المحطة مقفولة والمفتاح مع مسؤول المكافحة فقط.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "rodent"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-005",
+   "text": "راجع وجود ملصق التعريف على كل bait station.",
+   "good": "الملصق موجود ومقروء ويحمل الرقم والتاريخ.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "records"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-006",
+   "text": "افحص داخل bait station بحثاً عن الطعم.",
+   "good": "الطعم موجود بكمية كافية وغير متعفن.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "bait"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-007",
+   "text": "تأكد من أن الطعم سليم وغير رطب أو متكتل.",
+   "good": "الحبيبات جافة وسليمة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "bait"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-008",
+   "text": "تحقق من عدم وجود طعم مبعثر خارج bait station.",
+   "good": "لا حبيبات على الأرض حول المحطة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "bait"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-009",
+   "text": "افحص وجود فضلات أو آثار أقدام حول نقطة المكافحة.",
+   "good": "لا فضلات ولا آثار أقدام.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "pest",
+    "evidence"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-010",
+   "text": "افحص علامات قضم على الطعم أو على الأبواب والكراتين.",
+   "good": "لا علامات قضم في أي موضع.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "evidence"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-011",
+   "text": "تحقق من وجود glue board سليمة في النقاط الداخلية.",
+   "good": "اللوح موجود وغير ملوث بالغبار.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "traps"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-012",
+   "text": "تأكد من كتابة تاريخ بدء glue board وموعد استبدالها.",
+   "good": "التاريخ مكتوب وضمن الفترة المسموحة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-013",
+   "text": "افحص glue board بحثاً عن حشرات أو قوارض ملتصقة.",
+   "good": "لا يوجد أي التصاق.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "traps"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-014",
+   "text": "تأكد من عدم تشبع glue board بالغبار أو الماء.",
+   "good": "سطح اللوح لاصق وفعّال.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "traps"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-015",
+   "text": "راجع خريطة bait stations ومطابقتها للأرقام الموجودة فعلياً.",
+   "good": "التطابق كامل بين الخريطة والموقع.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "records"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-016",
+   "text": "تحقق من أن كل bait station ظاهر وغير محجوب ببالتة أو كرتون.",
+   "good": "الوصول متاح بدون تحريك أشياء.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "access"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-017",
+   "text": "افحص المناطق خلف البالتات والزوايا المظلمة.",
+   "good": "نظيفة وخالية من آثار القوارض.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "housekeeping"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-019",
+   "text": "افحص الإحكام أسفل الأبواب الخارجية.",
+   "good": "الحاجز سليم ويلامس الأرض.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-020",
+   "text": "تحقق من سلامة door sweep على أبواب المخزن.",
+   "good": "المطاط سليم وغير ممزق.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-021",
+   "text": "افحص air curtain على مدخل المخزن وتأكد من تشغيله.",
+   "good": "الجهاز يعمل وتدفق الهواء لأسفل.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-022",
+   "text": "تأكد من تشغيل strip curtain وسلامة ألواحها.",
+   "good": "الألواح كاملة وغير ممزقة ومتداخلة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.4",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-024",
+   "text": "تحقق من عمل door closure الذي يغلق الباب تلقائياً.",
+   "good": "الباب يعود ويغلق وحده.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-025",
+   "text": "افحص مصارف الأرضية وتأكد من وجود غطاء أو شبك.",
+   "good": "كل المصارف مغطاة وبدون تراكم.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "pest",
+    "drains"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-026",
+   "text": "تأكد من عدم وجود فتحات تهوية مفتوحة بدون فلتر أو شبك.",
+   "good": "كل الفتحات محمية.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-027",
+   "text": "افحص منطقة استلام المواد بحثاً عن نشاط حشري.",
+   "good": "لا حشرات ولا أكياس مفتوحة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "receiving"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-028",
+   "text": "تحقق من التخلص من الكراتين الخارجية عند نقطة الاستلام.",
+   "good": "لا كراتين تخزين داخل المنطقة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "pest",
+    "receiving"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-029",
+   "text": "افحص صناديق الكرتون المخزنة بحثاً عن يرقات أو عشش.",
+   "good": "الكراتين سليمة وجافة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "pest",
+    "evidence"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-031",
+   "text": "افحص سلال المهملات وتأكد من وجود أكياس مغلقة.",
+   "good": "الأكياس مغلقة وتُفرغ يومياً.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-032",
+   "text": "تحقق من نظافة المنطقة أسفل الرفوف.",
+   "good": "لا غبار متراكم ولا بقايا.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-033",
+   "text": "افحص المصارف والمناطق الرطبة بحثاً عن ذباب صغير.",
+   "good": "جافة ونظيفة وبدون نشاط.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "pest",
+    "drains"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-034",
+   "text": "تأكد من عدم وجود مياه راكدة في أي مكان بالمنطقة.",
+   "good": "لا تجمعات مياه على الأرض أو الرفوف.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "water"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-035",
+   "text": "افحص مصائد الفيرومون إن وجدت وتاريخ استبدالها.",
+   "good": "حديثة وضمن تاريخ الاستبدال.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "traps"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-036",
+   "text": "تحقق من عمل insect light trap وإضاءة لمبة UV.",
+   "good": "اللمبة تعمل بكامل شدتها.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "ilt"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-037",
+   "text": "تأكد من تركيب insect light trap على الارتفاع الصحيح وبعيداً عن الأبواب.",
+   "good": "التركيب مطابق للمخطط المعتمد.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "ilt"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-038",
+   "text": "افحص صينية insect light trap وعدد الحشرات الملتقطة.",
+   "good": "العدد مسجل وضمن الحد المعتاد.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "ilt"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-039",
+   "text": "تحقق من نظافة insect light trap وتاريخ آخر تنظيف.",
+   "good": "الجهاز نظيف والسجل مكتمل.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "ilt"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-040",
+   "text": "تأكد من استبدال لمبة UV في موعدها.",
+   "good": "الاستبدال داخل الفترة المحددة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "ilt"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-041",
+   "text": "افحص وجود glue board داخل insect light trap وتاريخها.",
+   "good": "اللوح موجود وسليم ومؤرخ.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "ilt"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-042",
+   "text": "تحقق من وجود أنواع حشرات غير معتادة في صينية المصيدة.",
+   "good": "لا أنواع غير معتادة أو غريبة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "evidence"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-043",
+   "text": "افحص مناخل الهواء ووجود حشرات ملتصقة بها.",
+   "good": "المناخل نظيفة وسليمة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "hvac"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-044",
+   "text": "تحقق من تسجيل كل مشاهدة حشرات في سجل الرصد.",
+   "good": "كل مشاهدة مسجلة بتاريخها وموقعها.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "records"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-045",
+   "text": "تأكد من وجود تقرير اتجاه شهري لأعداد الحشرات.",
+   "good": "التقرير موجود ومُحلل ويقارن بالأشهر السابقة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-046",
+   "text": "افحص وجود إجراء مكتوب للاستجابة عند اكتشاف تلوث حشري.",
+   "good": "الإجراء معتمد ومتاح في المنطقة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "pest",
+    "sop"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-047",
+   "text": "تحقق من استخدام عمال المكافحة لـPPE المناسب أثناء العمل.",
+   "good": "PPE كامل مطابق للمادة المستخدمة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §11",
+   "tags": [
+    "pest",
+    "ppe"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PEST-048",
+   "text": "تأكد من وجود ترخيص ساري لشركة مكافحة الحشرات.",
+   "good": "الترخيص ساري ومحفوظ في ملف الموقع.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "contractor"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-049",
+   "text": "راجع تقرير زيارة contractor الأخيرة وتوقيع المسؤول.",
+   "good": "التقرير مكتمل وموقّع من الطرفين.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pest",
+    "contractor"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-050",
+   "text": "تحقق من أن المبيدات المستخدمة مسجلة ومعتمدة.",
+   "good": "كل مبيد موجود في القائمة المعتمدة.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "chemicals"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-051",
+   "text": "تأكد من أن كل insect light trap مرقّم ومطابق للخريطة.",
+   "good": "الأرقام مطابقة بالكامل.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "ilt"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-052",
+   "text": "تحقق من أن المصائد غير محجوبة برفوف أو بالتات أو أكياس.",
+   "good": "الإضاءة مكشوفة من جميع الجهات.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "ilt"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-053",
+   "text": "افحص وجود ذباب في مصائد لاصقة إضافية بالمنطقة.",
+   "good": "لا أعداد غير طبيعية على اللواصق.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "evidence"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-054",
+   "text": "تأكد من أن نوافذ المنطقة مغلقة أثناء التشغيل.",
+   "good": "كل النوافذ مغلقة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-055",
+   "text": "افحص الجدران والأسقف بحثاً عن حشرات زاحفة.",
+   "good": "لا حشرات على الأسطح.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "evidence"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-056",
+   "text": "تحقق من عدم وجود عش نملي أو مسارات على الأرض.",
+   "good": "لا مسارات ولا أعشاش.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "pest",
+    "evidence"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-057",
+   "text": "افحص البقع والزوايا تحت الرفوف.",
+   "good": "نظيفة وبدون بقع.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-058",
+   "text": "تأكد من عدم وجود نباتات أو أزهار داخل المنطقة.",
+   "good": "لا نباتات داخل منطقة التصنيع.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-059",
+   "text": "افحص مدخل الهواء وتأكد من سلامة الشبك.",
+   "good": "الشبك سليم ومثبت.",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "pest",
+    "hvac"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PEST-060",
+   "text": "تحقق من نظافة السقف وعدم وجود أعشاش طيور.",
+   "good": "السقف نظيف وبدون أعشاش.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-063",
+   "text": "تحقق من سلامة door seal على أبواب الغرف النظيفة.",
+   "good": "الحشو سليم ومتلاصق.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-064",
+   "text": "افحص الفراغ بين الباب والأرضية.",
+   "good": "لا فراغ يسمح بمرور حشرة أو قارض.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-065",
+   "text": "تحقق من عمل إنذار الباب المفتوح.",
+   "good": "الإنذار يعمل ويُسمع.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "pest",
+    "alarm"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-066",
+   "text": "افحص منطقة airlock وخلوها من الحشرات.",
+   "good": "نظيفة وخالية تماماً.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "airlock"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-067",
+   "text": "تأكد من وجود سجل لزيارات المكافحة بانتظام.",
+   "good": "الزيارات في مواعيدها المتفق عليها.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pest",
+    "contractor"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-068",
+   "text": "راجع تقرير الزيارة: النقاط المفحوصة والملاحظات.",
+   "good": "كل النقاط المتفق عليها مذكورة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "pest",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-069",
+   "text": "تحقق من توقيع المسؤول على تقرير الزيارة.",
+   "good": "التقرير موقّع ومؤرخ.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pest",
+    "records"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-070",
+   "text": "راجع الملاحظات المفتوحة من الزيارة السابقة وحالتها.",
+   "good": "كل ملاحظة مغلقة أو لها إجراء متابعة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "capa"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-071",
+   "text": "تأكد من وجود خطة سنوية للمكافحة معتمدة.",
+   "good": "الخطة معتمدة وسارية.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "pest",
+    "program"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PEST-072",
+   "text": "تحقق من استخدام الطعوم داخل محطات مغلقة فقط.",
+   "good": "لا رش عشوائي أو طعم مكشوف.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "bait"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-073",
+   "text": "افحص وجود سجل للمبيدات المستخدمة والكميات.",
+   "good": "كل استخدام مسجل بالمادة والكمية والموقع.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pest",
+    "chemicals"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-074",
+   "text": "تأكد من وجود SDS لكل مبيد في الموقع.",
+   "good": "كل SDS متاح وحديث.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "chemicals"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PEST-075",
+   "text": "تحقق من تخزين المبيدات في مكان مقفل ومنفصل.",
+   "good": "مخزن مقفل وموسوم وبه تهوية.",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "chemicals"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PEST-076",
+   "text": "افحص نظافة معدات الرش ووجود ملصق عليها.",
+   "good": "المعدات نظيفة وموسومة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "pest",
+    "chemicals"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-078",
+   "text": "تحقق من تسجيل أي حالة تلوث بالحشرات في نظام الانحرافات.",
+   "good": "الحالة مسجلة ومحققة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "deviation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-079",
+   "text": "افحص وجود مصائد للفئران حول محيط المبنى.",
+   "good": "المصائد موجودة وموزعة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "rodent"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-080",
+   "text": "تحقق من عدم وجود آثار قوارض في منطقة الكراتين الفارغة.",
+   "good": "نظيفة وبدون آثار.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "rodent"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-081",
+   "text": "افحص ترتيب منطقة الكراتين الفارغة.",
+   "good": "الكراتين مرتبة ومرفوعة عن الأرض.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-082",
+   "text": "تأكد من إغلاق الكراتين الفارغة وعدم تركها مفتوحة.",
+   "good": "كل الكراتين مغلقة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-083",
+   "text": "تحقق من وجود سجل تفتيش أسبوعي داخلي للمكافحة.",
+   "good": "السجل مكتمل وموقّع أسبوعياً.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pest",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-084",
+   "text": "افحص السجل بحثاً عن ملاحظات متكررة لم تُعالج.",
+   "good": "لا ملاحظات متكررة بدون إجراء.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pest",
+    "capa"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-085",
+   "text": "تأكد من أخذ عينات environmental monitoring في النقاط المحددة.",
+   "good": "النقاط مطابقة لخطة المراقبة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §17",
+   "tags": [
+    "pest",
+    "em"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PEST-086",
+   "text": "افحص نتائج settle plates ووجود مستعمرات غير معتادة.",
+   "good": "النتائج ضمن الحدود وبدون أنواع غير معتادة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §17",
+   "tags": [
+    "pest",
+    "em"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PEST-087",
+   "text": "تحقق من تنفيذ contact plates على الأسطح والمعدات.",
+   "good": "منفذة حسب الخطة ومؤرخة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §17",
+   "tags": [
+    "pest",
+    "em"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PEST-088",
+   "text": "افحص نتائج air sampling وعدد CFU.",
+   "good": "العدد داخل الحدود المعتمدة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §17",
+   "tags": [
+    "pest",
+    "em"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PEST-090",
+   "text": "تحقق من فتح تحقيق عند تجاوز حدود التنبيه أو التدخل.",
+   "good": "التحقيق مفتوح وله إجراء تصحيحي.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "pest",
+    "em"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-093",
+   "text": "تحقق من وجود وسيلة رصد دائمة للحشرات في المناطق الحساسة.",
+   "good": "المصائد موجودة ومراقبة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "ilt"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-094",
+   "text": "افحص الشكاوى الداخلية المتعلقة بالحشرات.",
+   "good": "لا شكاوى مفتوحة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "records"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-095",
+   "text": "تأكد من نظافة منطقة تصريف النفايات.",
+   "good": "نظيفة وبدون نشاط حشري.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-096",
+   "text": "تحقق من إغلاق أكياس النفايات وربطها.",
+   "good": "الأكياس مغلقة ومربوطة.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-097",
+   "text": "افحص حاويات النفايات ووجود أغطية عليها.",
+   "good": "كل الحاويات مغطاة.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-098",
+   "text": "تأكد من وتيرة التخلص من النفايات بما يمنع التراكم.",
+   "good": "لا تراكم بين الورديات.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-100",
+   "text": "تحقق من وجود تقرير ربع سنوي لتقييم أداء شركة المكافحة.",
+   "good": "التقرير موجود وبه مؤشرات أداء.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 7, 7.7",
+   "tags": [
+    "pest",
+    "contractor"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-101",
+   "text": "تأكد من وجود نسخة من خطة المكافحة في المنطقة نفسها.",
+   "good": "الخطة متاحة للمراجعة عند الطلب.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "pest",
+    "program"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-102",
+   "text": "تحقق من تحديد مسؤول مكافحة بالاسم في الموقع.",
+   "good": "المسؤول محدد ومعلن.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.3",
+   "tags": [
+    "pest",
+    "program"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-103",
+   "text": "افحص وجود إجراء لاستلام بلاغ حشرة من العاملين.",
+   "good": "الإجراء معتمد ومتاح للجميع.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "sop"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-104",
+   "text": "تحقق من إغلاق بلاغات الحشرات خلال المدة المحددة.",
+   "good": "كل بلاغ مغلق داخل المدة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "capa"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-105",
+   "text": "افحص سجل البلاغات وعددها شهرياً.",
+   "good": "العدد مسجل ومراقب اتجاهه.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pest",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-106",
+   "text": "تأكد من تنفيذ تدريب سنوي عن الإبلاغ عن الحشرات.",
+   "good": "التدريب منفذ وموثق.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §11",
+   "tags": [
+    "pest",
+    "training"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-108",
+   "text": "تحقق من وجود حاجز مادي بين منطقة الإنتاج والمخزن.",
+   "good": "الحاجز كامل وبدون فتحات.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-109",
+   "text": "افحص عمل door interlock في الغرف الحرجة.",
+   "good": "يمنع فتح بابين معاً.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-111",
+   "text": "تأكد من عدم وجود تيار هواء عكسي عند المداخل.",
+   "good": "لا تيار عكسي.",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "pest",
+    "hvac"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-112",
+   "text": "افحص سلامة فلتر HEPA في منطقة التعبئة.",
+   "good": "الفلتر سليم وبدون تلف أو تسريب.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "pest",
+    "hvac"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PEST-113",
+   "text": "تحقق من تاريخ آخر اختبار تكامل للفلتر.",
+   "good": "الاختبار داخل الموعد المحدد.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "pest",
+    "hvac"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-114",
+   "text": "تأكد من وجود سجل تغيير الفلاتر.",
+   "good": "السجل مكتمل ومؤرخ.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pest",
+    "hvac"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-116",
+   "text": "افحص نظافة وحدة معالجة الهواء وسلامة صرفها.",
+   "good": "الوحدة نظيفة والصرف يعمل.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "pest",
+    "hvac"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-117",
+   "text": "تأكد من عمل صينية التكثيف في وحدة الهواء.",
+   "good": "تعمل وبدون تراكم مياه.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "pest",
+    "hvac"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-118",
+   "text": "تحقق من عدم وجود مياه راكدة داخل وحدة الهواء.",
+   "good": "الوحدة جافة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "pest",
+    "water"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-119",
+   "text": "افحص درجة الحرارة والرطوبة المسجلة مقابل الحدود.",
+   "good": "القيم ضمن الحدود المعتمدة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "pest",
+    "temp"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-120",
+   "text": "تحقق من وجود data logger في كل نقطة مراقبة.",
+   "good": "الجهاز موجود ومرقّم.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "pest",
+    "temp"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-121",
+   "text": "تأكد من معايرة data logger.",
+   "good": "شهادة معايرة سارية.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "pest",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-122",
+   "text": "افحص وجود إنذار للرطوبة العالية.",
+   "good": "الإنذار مفعّل ومختبر.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "pest",
+    "alarm"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-123",
+   "text": "تحقق من مطابقة إعدادات الإنذار للحدود المعتمدة.",
+   "good": "الإعدادات مطابقة تماماً.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "pest",
+    "alarm"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-124",
+   "text": "افحص سجل الانحرافات الحرارية وتحقيقاتها.",
+   "good": "كل انحراف محقق ومغلق.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pest",
+    "deviation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-125",
+   "text": "تأكد من وجود إجراء مكتوب للتعامل مع انحراف حراري.",
+   "good": "الإجراء معتمد ومتاح.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "pest",
+    "sop"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-126",
+   "text": "تحقق من عدم تكرار الانحراف دون إجراء تصحيحي.",
+   "good": "لا تكرار لنفس السبب.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "pest",
+    "capa"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-127",
+   "text": "افحص وجود temperature mapping للمخزن.",
+   "good": "الدراسة موجودة ومحدثة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "pest",
+    "temp"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-128",
+   "text": "تأكد من تنفيذ mapping كل ثلاث سنوات أو عند التغيير.",
+   "good": "منفذ في الموعد.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "pest",
+    "temp"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-129",
+   "text": "تحقق من أن نقاط mapping تشمل الأكثر حرارة وبرودة.",
+   "good": "النقاط شاملة للمخاطر.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "pest",
+    "temp"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-130",
+   "text": "افحص وجود تقرير mapping معتمد.",
+   "good": "التقرير معتمد من الجودة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "temp"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-131",
+   "text": "تأكد من توفر سجلات الحرارة للفترة المطلوبة.",
+   "good": "السجلات متاحة ورقياً أو إلكترونياً.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pest",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-132",
+   "text": "تحقق من توقيع ومراجعة سجلات الحرارة.",
+   "good": "السجلات موقعة ومراجعة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pest",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-133",
+   "text": "افحص وجود فجوات أو فترات مفقودة في السجلات.",
+   "good": "لا فجوات في التسجيل.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pest",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-135",
+   "text": "تحقق من تثبيت الـlogger وحمايته من النقل.",
+   "good": "الجهاز مثبت ومحمي.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "pest",
+    "temp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-136",
+   "text": "افحص حماية الحساس من التنظيف والرطوبة.",
+   "good": "الحساس محمي ولا يتأثر بالتنظيف.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "pest",
+    "temp"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-139",
+   "text": "تأكد من وجود بطاقة حالة على غرفة التخزين المبردة.",
+   "good": "البطاقة موجودة ومحدثة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "pest",
+    "status"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-141",
+   "text": "افحص اختبار الإنذار الدوري.",
+   "good": "الاختبار مسجل ومؤرخ.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "pest",
+    "alarm"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-142",
+   "text": "تأكد من وجود إجراء طوارئ عند تعطل التبريد.",
+   "good": "الإجراء معتمد ومتاح.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "pest",
+    "sop"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-144",
+   "text": "افحص سجل انقطاع الكهرباء وتأثيره على المخزون.",
+   "good": "كل انقطاع مسجل ومقيّم.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pest",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-145",
+   "text": "تأكد من إغلاق أبواب الغرف المبردة تلقائياً.",
+   "good": "الأبواب تغلق وحدها.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-146",
+   "text": "تحقق من عدم تكدس المواد أمام مبخر التبريد.",
+   "good": "مساحة كافية لحركة الهواء.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "pest",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-147",
+   "text": "افحص تراكم الثلج على المبخر.",
+   "good": "لا تراكم يؤثر على التبريد.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "pest",
+    "hvac"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-148",
+   "text": "تأكد من عمل تصريف مياه المبخر.",
+   "good": "التصريف يعمل وبدون تسريب.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "pest",
+    "water"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-149",
+   "text": "افحص وجود مقياس حرارة مستقل في الغرفة.",
+   "good": "المقياس موجود ومقروء.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "pest",
+    "temp"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-150",
+   "text": "تحقق من تطابق قراءة المقياس مع الـlogger.",
+   "good": "الفرق داخل الحد المسموح.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "pest",
+    "temp"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-151",
+   "text": "تحقق من وجود خطة مراقبة بيئية معتمدة سنوياً.",
+   "good": "الخطة معتمدة وسارية.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §17",
+   "tags": [
+    "pest",
+    "em"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-152",
+   "text": "افحص تحديد حدود تنبيه وتدخل لكل منطقة.",
+   "good": "الحدود محددة وموثقة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §17",
+   "tags": [
+    "pest",
+    "em"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-155",
+   "text": "افحص سجل النتائج غير المطابقة وإجراءاتها.",
+   "good": "السجل مكتمل ومغلق.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pest",
+    "em"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-156",
+   "text": "تأكد من وجود سجل لدرجة حرارة حضانة الأطباق.",
+   "good": "السجل مكتمل.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "pest",
+    "em"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-157",
+   "text": "تحقق من عدم انتهاء صلاحية أطباق المراقبة.",
+   "good": "كل الأطباق سارية.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "pest",
+    "em"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-158",
+   "text": "افحص ظروف نقل الأطباق إلى المعمل.",
+   "good": "النقل مطابق وبدون تأخير.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "pest",
+    "em"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-159",
+   "text": "تأكد من وجود بطاقة تعريف على كل طبق.",
+   "good": "كل طبق معنون.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "pest",
+    "em"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-160",
+   "text": "تحقق من توازن عدد الأطباق المستخدمة والمُلقاة.",
+   "good": "العدد متوازن ومسجل.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "em"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-161",
+   "text": "افحص وجود حاجز بين منطقة الوزن ومنطقة التعبئة.",
+   "good": "الحاجز موجود وفعال.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-164",
+   "text": "تأكد من سلامة الحواف عند التقاء الأرضية بالجدار.",
+   "good": "الحواف منحنية وسليمة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-166",
+   "text": "تحقق من عدم وجود رطوبة أو تعفن في الأسقف.",
+   "good": "الأسقف جافة وسليمة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-168",
+   "text": "تأكد من سلامة الأبواب من التلف أو الالتواء.",
+   "good": "الأبواب سليمة وتغلق بإحكام.",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-170",
+   "text": "افحص وجود أغطية على المقابس الكهربائية.",
+   "good": "كل المقابس مغطاة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "pest",
+    "structure"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-173",
+   "text": "تحقق من إغلاق مصارف الأرضية غير المستخدمة.",
+   "good": "مغلقة بإحكام.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "pest",
+    "drains"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-174",
+   "text": "افحص إحكام غطاء كل مصرف مستخدم.",
+   "good": "الغطاء محكم وثابت.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "pest",
+    "drains"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-175",
+   "text": "تأكد من عدم وجود رائحة أو انسداد في التصريف.",
+   "good": "لا رائحة ولا انسداد.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "drains"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-177",
+   "text": "افحص وجود بقايا عضوية في الزوايا والأركان.",
+   "good": "نظيفة وبدون بقايا.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-178",
+   "text": "تأكد من نظافة أسطح الرفوف العلوية.",
+   "good": "نظيفة وبدون غبار.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-179",
+   "text": "افحص وجود غبار على الأسطح العالية والأنابيب.",
+   "good": "لا غبار متراكم.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-180",
+   "text": "تحقق من نظافة أسفل المعدات والبالتات.",
+   "good": "نظيفة ويمكن الوصول إليها.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-181",
+   "text": "افحص وجود بقايا أقراص أو مساحيق على الأرض.",
+   "good": "لا بقايا على الأرض.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-182",
+   "text": "تأكد من تنفيذ التنظيف بعد كل تشغيلة.",
+   "good": "منفذ ومسجل.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "pest",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-183",
+   "text": "افحص اكتمال سجل التنظيف اليومي والأسبوعي.",
+   "good": "السجل مكتمل وموقّع.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "pest",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-184",
+   "text": "تحقق من استخدام مواد تنظيف معتمدة فقط.",
+   "good": "كل المواد معتمدة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "pest",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-185",
+   "text": "تأكد من وجود بطاقة بيانات لمواد التنظيف.",
+   "good": "البطاقة موجودة وحديثة.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "chemicals"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-187",
+   "text": "تحقق من عدم ترك أدوات تنظيف في المنطقة.",
+   "good": "لا أدوات متروكة.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-188",
+   "text": "تأكد من تخصيص أدوات تنظيف لكل منطقة.",
+   "good": "الأدوات مخصصة وملونة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "pest",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-189",
+   "text": "افحص وجود تقرير صيانة مفتوح يؤثر على الوقاية.",
+   "good": "لا يوجد تقرير مفتوح مؤثر.",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "pest",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "PEST-190",
+   "text": "تحقق من إغلاق أي فتحة صيانة بعد انتهاء العمل.",
+   "good": "مغلقة ومطابقة للأصل.",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "pest",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "PEST-191",
+   "text": "افحص وجود بطاقة تحت الصيانة على أي معدة مفتوحة.",
+   "good": "البطاقة موجودة وواضحة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "pest",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "PEST-192",
+   "text": "تأكد من عدم وجود مخلفات بناء أو أدوات في المنطقة.",
+   "good": "لا مخلفات ولا أدوات.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pest",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "PEST-193",
+   "text": "تحقق من وجود خطة تنظيف بعد أعمال الصيانة.",
+   "good": "الخطة منفذة ومسجلة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "pest",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-194",
+   "text": "افحص وجود تقرير تفتيش داخلي سابق لهذه المنطقة.",
+   "good": "التقرير متاح.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 1, 1.4(xvii)",
+   "tags": [
+    "pest",
+    "audit"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-195",
+   "text": "تأكد من إغلاق ملاحظات التفتيش السابق.",
+   "good": "كل الملاحظات مغلقة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1, 1.4(xvii)",
+   "tags": [
+    "pest",
+    "capa"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-196",
+   "text": "تحقق من وجود تفتيش شهري موثق من الإدارة.",
+   "good": "التفتيش مكتمل وموقّع.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 1, 1.4(xvii)",
+   "tags": [
+    "pest",
+    "audit"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PEST-197",
+   "text": "افحص وجود خطة عمل لتحسين الحالة البيئية للمنطقة.",
+   "good": "الخطة معتمدة ولها مسؤول.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 1",
+   "tags": [
+    "pest",
+    "program"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-198",
+   "text": "تأكد من وجود صور أو مرفقات توضح الملاحظات.",
+   "good": "الصور مرفقة بالتقرير.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "pest",
+    "audit"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-199",
+   "text": "تحقق من تصنيف الملاحظات حسب درجة الخطورة.",
+   "good": "الملاحظات مصنفة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "pest",
+    "audit"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PEST-200",
+   "text": "افحص وجود متابعة للتأكد من استمرار الإجراء التصحيحي.",
+   "good": "المتابعة موثقة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "pest",
+    "capa"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

@@ -1,0 +1,2481 @@
+{
+ "area_code": "FBD",
+ "area_name_ar": "المجفف الهوائي - Glatt fluid bed dryer (Fluid Bed Dryer)",
+ "items": [
+  {
+   "id": "FBD-001",
+   "text": "تأكد من سلامة product bowl من الداخل وخلوه من الخدوش أو التآكل",
+   "good": "الـ bowl نظيف وسطحه سليم بلا خدوش",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-002",
+   "text": "افحص gasket بين الـ bowl والـ column من التمزق أو التصلب",
+   "good": "الـ gasket سليم ومرن ويحقق إغلاقاً محكماً",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-003",
+   "text": "تأكد من إحكام clamp bands حول وصلات الـ bowl",
+   "good": "كل الـ clamps محكمة وبلا فراغات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-005",
+   "text": "تأكد من نظافة air distribution plate وعدم انسداد ثقوبها",
+   "good": "كل الثقوب مفتوحة ومتساوية التوزيع",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-006",
+   "text": "افحص filter bags من التمزق أو الترقيع أو التمدد",
+   "good": "كل الأكياس سليمة وغير مرقعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-007",
+   "text": "تأكد من تركيب filter bags بإحكام على حواملها",
+   "good": "كل كيس مثبت بإحكام على حامله",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-008",
+   "text": "افحص آلية shaking للـ filter bags من عملها",
+   "good": "الآلية تعمل وتهز الأكياس بالكامل",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-009",
+   "text": "تأكد من إحكام discharge flap أو valve أسفل الـ bowl",
+   "good": "الغلق محكم ولا يوجد تسريب بودرة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-010",
+   "text": "افحص seal الـ discharge من التآكل أو التصلب",
+   "good": "الـ seal سليم ومرن",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-011",
+   "text": "تأكد من نظافة expansion chamber من الداخل بما فيها السقف",
+   "good": "السقف والجدران نظيفة تماماً",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-012",
+   "text": "افحص retarding chamber إن وجدت من بقايا المنتج",
+   "good": "الغرفة نظيفة بلا بقايا",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-013",
+   "text": "تأكد من سلامة حوامل filter bags من الانحناء أو الكسر",
+   "good": "الحوامل مستقيمة وسليمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-014",
+   "text": "تأكد من عدم وجود بودرة متحجرة على حواف الـ bowl العلوية",
+   "good": "الحواف نظيفة تماماً",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-015",
+   "text": "افحص product container أو الـ trolley أسفل الـ bowl من النظافة",
+   "good": "الحاوية نظيفة وجافة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-016",
+   "text": "تأكد من عمل عجلات الـ trolley وعدم وجود بودرة عليها",
+   "good": "العجلات تعمل ونظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-017",
+   "text": "تأكد من سلامة مقبض رفع الـ bowl أو نظام الرفع الهيدروليكي",
+   "good": "الرفع سلس وبلا تسريب زيت",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-018",
+   "text": "افحص hose الوصل بين الـ bowl والـ column إن وجد",
+   "good": "الخرطوم سليم ومحكم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-020",
+   "text": "تأكد من وجود label رقم المعدة على الـ bowl والـ column",
+   "good": "الملصق موجود ومطابق للسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-021",
+   "text": "افحص inlet air filter من تاريخ التغيير وحالة السطح",
+   "good": "الفلتر نظيف وتاريخ تغييره داخل الجدول",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-022",
+   "text": "تأكد من تركيب HEPA filter بإحكام وعدم وجود تسريب على الحواف",
+   "good": "الفلتر محكم والحواف سليمة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-023",
+   "text": "افحص pre-filter من الانسداد أو التمزق",
+   "good": "الفلتر سليم وغير مسدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-024",
+   "text": "تأكد من وجود تقرير اختبار سلامة HEPA الخاص بمدخل هواء الـ FBD ساري",
+   "good": "التقرير ساري ومطابق للمعدة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 8",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-027",
+   "text": "افحص manometer أو magnehelic من كسر الزجاج أو انحراف المؤشر",
+   "good": "الجهاز سليم والمؤشر على الصفر عند التوقف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-029",
+   "text": "افحص steam line أو hot water line من العزل السليم",
+   "good": "العزل سليم وسطحه غير ساخن للّمس",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.21",
+   "tags": [
+    "safety",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-030",
+   "text": "تأكد من نظافة fan blades من تراكم الأتربة",
+   "good": "الشفرات نظيفة ومتوازنة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-031",
+   "text": "تأكد من أن damper الهواء يعمل ويضبط التدفق",
+   "good": "الـ damper يتحرك بسلاسة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-032",
+   "text": "افحص ductwork من التسريب أو الفك",
+   "good": "الوصلات محكمة ولا يوجد تسريب هواء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-033",
+   "text": "تأكد من نظافة مجرى الهواء الداخل قبل الفلتر",
+   "good": "المجرى نظيف بلا أتربة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-034",
+   "text": "تأكد من قراءة inlet air temperature ومطابقتها للـ set point",
+   "good": "القراءة مطابقة داخل الحدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-035",
+   "text": "تأكد من قراءة outlet air temperature وتسجيلها",
+   "good": "القراءة مسجلة ومطابقة للـ batch record",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-036",
+   "text": "تأكد من أن product temperature probe مثبت في مكانه الصحيح",
+   "good": "الـ probe مثبت ويقرأ بشكل منطقي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-037",
+   "text": "افحص كابل product temperature probe من التلف أو العزل المكشوف",
+   "good": "الكابل سليم ومعزول",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-038",
+   "text": "تأكد من صلاحية معايرة inlet air temperature sensor",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-039",
+   "text": "تأكد من صلاحية معايرة outlet air temperature sensor",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-040",
+   "text": "تأكد من أن هواء التشغيل جاف وضمن مواصفة dew point",
+   "good": "القراءة داخل الحد المعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-041",
+   "text": "تأكد من مطابقة الـ recipe المحمل على الـ HMI للنسخة المعتمدة",
+   "good": "الـ recipe مطابق بالإصدار الصحيح",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-044",
+   "text": "افحص alarm log بحثاً عن إنذارات تجاوز حرارة أو فلتر مسدود",
+   "good": "كل الإنذارات معالجة وموثقة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "FBD-048",
+   "text": "تأكد من أن تقرير الطباعة يحمل اسم المنتج ورقم الـ batch",
+   "good": "التقرير مكتمل البيانات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-052",
+   "text": "تأكد من صلاحية معايرة product temperature sensor",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-054",
+   "text": "تأكد من عمل الميزان المستخدم في وزن عينات الـ LOD",
+   "good": "الفحص اليومي مسجل ومقبول",
+   "sev": "Major",
+   "ref": "21 CFR 211.160",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-055",
+   "text": "تأكد من صلاحية معايرة الـ LOD balance المستخدم في الغرفة",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-056",
+   "text": "تأكد من أن الـ timer المستخدم لزمن التجفيف يعمل بدقة",
+   "good": "الزمن مطابق للمسجل",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-057",
+   "text": "تأكد من أن حساس الرطوبة إن وجد معاير",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-058",
+   "text": "تأكد من أن أرقام الـ batch المدخلة على الـ HMI صحيحة",
+   "good": "الرقم مطابق للـ batch record",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-059",
+   "text": "تأكد من عدم إدخال بيانات يدوية دون تحقق مزدوج",
+   "good": "البيانات مدخلة ومراجعة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-060",
+   "text": "تأكد من أن صلاحيات الـ HMI محدثة بعد تغيير الوظائف",
+   "good": "الصلاحيات مطابقة للقائمة المعتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-061",
+   "text": "تأكد من كتابة قراءات التجفيف في الـ record أثناء التشغيل",
+   "good": "السجل مكتوب في الوقت الفعلي",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-062",
+   "text": "تأكد من تسجيل زمن بداية التجفيف ونهايته",
+   "good": "الأزمنة مسجلة بدقة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-063",
+   "text": "تأكد من تسجيل نتائج LOD في الفترات المحددة",
+   "good": "النتائج مسجلة داخل الحدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-064",
+   "text": "تأكد من أخذ عينة الـ LOD من نقاط ممثلة في الـ bowl",
+   "good": "العينات ممثلة والمواقع موثقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-065",
+   "text": "تأكد من وجود sample thief نظيف ومخصص لأخذ العينات",
+   "good": "الأداة نظيفة ومخصصة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-066",
+   "text": "تأكد من تنظيف sample thief بين كل عينة وأخرى",
+   "good": "التنظيف موثق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-067",
+   "text": "تأكد من تسجيل inlet air temperature كل فترة معتمدة",
+   "good": "السجل مكتمل بلا فراغات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-068",
+   "text": "تأكد من عدم تجاوز زمن التجفيف الأقصى المعتمد",
+   "good": "الزمن داخل الحد",
+   "sev": "Major",
+   "ref": "21 CFR 211.111",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-069",
+   "text": "تأكد من توثيق أي تجاوز في درجة الحرارة وسببه",
+   "good": "التجاوز مسجل وتم إبلاغ QA",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-070",
+   "text": "تأكد من وجود سجل تغيير filter bags باسم المنفذ والتاريخ",
+   "good": "السجل مكتمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-072",
+   "text": "تأكد من تسجيل وزن المنتج الناتج ومقارنته بالمتوقع",
+   "good": "الوزن مسجل ومطابق",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-073",
+   "text": "تأكد من توثيق أي فقد غير مبرر أثناء التجفيف",
+   "good": "الفقد مبرر ومسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "FBD-074",
+   "text": "تأكد من تسجيل عدد أكياس الفلتر المركبة",
+   "good": "العدد مسجل ومطابق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-075",
+   "text": "تأكد من أن الـ record يحمل توقيع منفذ كل خطوة",
+   "good": "كل خطوة موقعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-078",
+   "text": "تأكد من وجود سجل الفحص اليومي للمعدة قبل التشغيل",
+   "good": "القائمة موقعة قبل البدء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-079",
+   "text": "تأكد من وجود سجل أعطال وصيانة محدث للمعدة",
+   "good": "السجل محدث وموقع",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "FBD-080",
+   "text": "تأكد من تسجيل وقت تحميل الـ bowl ووقت التفريغ",
+   "good": "الأوقات مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-083",
+   "text": "افحص الحيطان من تقشير الدهان أو الثقوب",
+   "good": "الحيطان سليمة وقابلة للتنظيف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.9",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-087",
+   "text": "تأكد من إغلاق أبواب الـ airlock وعدم تعليقها مفتوحة",
+   "good": "الأبواب مغلقة وتغلق ذاتياً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-089",
+   "text": "تأكد من تسجيل درجة الحرارة والرطوبة في الغرفة",
+   "good": "السجل مكتمل والقراءات داخل الحدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "utilities",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-090",
+   "text": "تأكد من عدم وجود تجمع مياه على الأرض",
+   "good": "الأرضية جافة تماماً",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-094",
+   "text": "تأكد من نظافة الأسطح العلوية للوحدات والكابلات",
+   "good": "الأسطح العلوية نظيفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "dust"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-096",
+   "text": "تأكد من سلامة إطار الأبواب والحواف المعدنية",
+   "good": "الإطار سليم ومحكم",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-097",
+   "text": "تأكد من عدم وجود تراكم بودرة في زوايا الغرفة",
+   "good": "الزوايا نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-098",
+   "text": "تأكد من أن لوحة الخدمات على الحائط مغلقة ومعنونة",
+   "good": "اللوحة مغلقة وبها label",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-099",
+   "text": "تأكد من سلامة عزل الأنابيب الظاهرة في الغرفة",
+   "good": "العزل سليم وغير ممزق",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-102",
+   "text": "تأكد من وجود label To Be Cleaned عند التوقف دون تنظيف",
+   "good": "الملصق واضح ومثبت",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-103",
+   "text": "تأكد من مطابقة equipment ID على الـ bowl والـ column مع السجل",
+   "good": "الأرقام متطابقة",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-104",
+   "text": "تأكد من وجود label على الـ filter bags يوضح المنتج وتاريخ التركيب",
+   "good": "الملصق موجود ومكتمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-105",
+   "text": "تأكد من تنفيذ line clearance قبل بدء الـ batch",
+   "good": "القائمة موقعة قبل البدء",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-106",
+   "text": "تأكد من عدم وجود ملصقات قديمة متراكبة على المعدة",
+   "good": "كل label ساري وواحد فقط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-107",
+   "text": "تأكد من أن label تنظيف الـ bowl يحمل اسم المنفذ وتاريخ الانتهاء",
+   "good": "البيانات كاملة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-108",
+   "text": "تأكد من وجود label على حاويات العينات باسم المنتج ورقم الـ batch",
+   "good": "كل عينة معنونة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-109",
+   "text": "تأكد من وجود label على حاوية الـ granules الناتجة",
+   "good": "الملصق كامل ومطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-110",
+   "text": "تأكد من مطابقة اسم المنتج المكتوب على المعدة مع الـ batch الحالي",
+   "good": "الاسم مطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.12",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-111",
+   "text": "تأكد من وجود label يوضح أن الـ bowl فارغ بعد التفريغ",
+   "good": "الملصق موجود",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-112",
+   "text": "تأكد من أن label المعايرة على المؤشرات غير ممزق",
+   "good": "الملصقات سليمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-113",
+   "text": "تأكد من وجود بطاقة حالة على الـ trolley أو الحاوية الفارغة",
+   "good": "البطاقة تحدد الحالة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-114",
+   "text": "تأكد من أن لافتات المنطقة نظيفة وغير ممزقة",
+   "good": "اللافتات سليمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-115",
+   "text": "تأكد من وجود label على أي عينة مرتجعة من الـ LOD",
+   "good": "العينة معنونة بتاريخها",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-116",
+   "text": "تأكد من أن label الـ rejects واضح ومنفصل",
+   "good": "الملصق واضح ولا خلط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "waste"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-117",
+   "text": "تأكد من وجود label على حاوية مسحوق الفلترة أو الغبار",
+   "good": "الحاوية معنونة ومغلقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-118",
+   "text": "تأكد من أن label يشير إلى آخر معايرة للـ HMI إن وجد",
+   "good": "الملصق ساري",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-119",
+   "text": "تأكد من أن أرقام الأكياس المركبة مكتوبة على المعدة",
+   "good": "الأرقام ظاهرة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-120",
+   "text": "تأكد من عدم وجود ملصقات مكتوبة بخط اليد دون توقيع",
+   "good": "كل label موقّع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-121",
+   "text": "تأكد من أن حاويات الـ granules مغلقة بإحكام بعد التفريغ",
+   "good": "الحاويات مغلقة تماماً",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-122",
+   "text": "تأكد من عدم وجود حاويات بدون label في الغرفة",
+   "good": "لا توجد حاوية مجهولة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-123",
+   "text": "تأكد من نظافة الحاوية المستقبلة للـ granules قبل الاستخدام",
+   "good": "الحاوية نظيفة وجافة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-124",
+   "text": "تأكد من عدم وجود بقايا granules من batch سابق في حاوية الاستقبال",
+   "good": "الحاوية خالية من أي بقايا",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-125",
+   "text": "تأكد من وزن كمية الـ granules الخارجة وتسجيلها",
+   "good": "الوزن مسجل ومطابق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-126",
+   "text": "تأكد من أن الـ rejects موضوعة في حاوية معنونة ومنفصلة",
+   "good": "الفصل واضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-127",
+   "text": "تأكد من أن سلة waste مغلقة وبها كيس سليم",
+   "good": "السلة مغلقة ونظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-128",
+   "text": "تأكد من عدم وجود بودرة مسكوبة داخل الغرفة",
+   "good": "الأرض نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "dust",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-129",
+   "text": "تأكد من عدم وجود أكياس فلتر مستعملة متروكة في الغرفة",
+   "good": "الأكياس المستعملة في حاوية مخصصة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "FBD-130",
+   "text": "تأكد من أن الأكياس المستبدلة موضوعة في كيس مغلق معنون",
+   "good": "الكيس مغلق ومعنون",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-131",
+   "text": "تأكد من عدم خلط منتج من batch آخر في نفس الغرفة",
+   "good": "لا يوجد خلط بين الـ batches",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.9",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-132",
+   "text": "تأكد من أن العينات محفوظة في مكان مخصص ونظيف",
+   "good": "العينات في رف مخصص",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-133",
+   "text": "تأكد من عدم بقاء عينات مكشوفة على المعدة",
+   "good": "العينات مغطاة أو محفوظة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-134",
+   "text": "تأكد من نظافة السكوب والأدوات الملامسة للمنتج",
+   "good": "الأدوات نظيفة ومخصصة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-135",
+   "text": "تأكد من عدم وجود أدوات متروكة على الـ bowl أو الـ trolley",
+   "good": "الأسطح خالية من الأدوات",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-136",
+   "text": "تأكد من حفظ spare filter bags في مكان جاف ونظيف",
+   "good": "الأكياس محفوظة ومغلقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-137",
+   "text": "تأكد من عدم استخدام كيس فلتر مرقع أو مخيط",
+   "good": "كل الأكياس أصلية وسليمة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-138",
+   "text": "تأكد من أن بودرة التنظيف أو الغبار من الـ filter لا تعود للمنتج",
+   "good": "الفصل تام ولا خلط",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-139",
+   "text": "تأكد من عدم وجود حاويات فارغة تعوق الحركة",
+   "good": "الممر خالٍ من العوائق",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-140",
+   "text": "تأكد من مطابقة كميات المواد الداخلة والخارجة في الـ record",
+   "good": "الكميات متطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.8",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-141",
+   "text": "تأكد من مطابقة الزي (gowning) لمتطلب منطقة المجفف الهوائي",
+   "good": "الزي مطابق للمتطلب ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-145",
+   "text": "تأكد من عدم لمس الأسطح الداخلية للـ bowl باليد المجردة",
+   "good": "التعامل بأدوات أو قفازات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-146",
+   "text": "تأكد من توصيل earthing للمعدة والحاويات",
+   "good": "سلك الأرضي موصول وسليم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-147",
+   "text": "افحص كابل الأرضي من التمزق أو الفك",
+   "good": "الكابل سليم وموصول بإحكام",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-148",
+   "text": "تأكد من عدم استخدام أكياس غير مضادة للكهرباء الساكنة إن كان مطلوباً",
+   "good": "الأكياس مطابقة للمواصفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-149",
+   "text": "تأكد من سلامة explosion vent أو نظام الحماية من الانفجار",
+   "good": "الوسيلة مركبة وسليمة",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-150",
+   "text": "تأكد من وجود لافتة تحذير من الأسطح الساخنة",
+   "good": "اللافتة موجودة وواضحة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-152",
+   "text": "تأكد من عمل emergency stop على لوحة التحكم",
+   "good": "الزر يعمل ويوقف التشغيل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-153",
+   "text": "تأكد من عمل safety interlock على باب غرفة الـ bowl إن وجد",
+   "good": "الـ interlock يعمل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-155",
+   "text": "تأكد من أن العاملين لا يقفون أسفل الـ bowl أثناء الرفع",
+   "good": "الوقوف في المكان الآمن",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-156",
+   "text": "تأكد من وجود تدريب ساري على معدّة الـ FBD",
+   "good": "سجل التدريب ساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.10",
+   "tags": [
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-157",
+   "text": "تأكد من معرفة العامل بحدود inlet air temperature",
+   "good": "الإجابة مطابقة للسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-158",
+   "text": "تأكد من نظافة مريلة العاملين من بقايا المنتج",
+   "good": "المريلة نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-161",
+   "text": "تأكد من فحص الجزء السفلي من الـ bowl تحت air distribution plate",
+   "good": "المنطقة نظيفة تماماً",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-162",
+   "text": "تأكد من فحص سقف expansion chamber بضوء قوي",
+   "good": "السقف نظيف بلا بقايا",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-163",
+   "text": "تأكد من فحص مجرى الهواء الداخلي من الداخل",
+   "good": "المجرى نظيف",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-164",
+   "text": "تأكد من فحص درزات filter bags بحثاً عن ضعف أو تمزق دقيق",
+   "good": "كل الدرزات سليمة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-165",
+   "text": "تأكد من فحص مجرى gasket حول الـ bowl بالإصبع بحثاً عن فجوات",
+   "good": "المجرى نظيف والـ gasket يجلس بإحكام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-166",
+   "text": "تأكد من فحص السطح الداخلي لزجاج المشاهدة",
+   "good": "السطح الداخلي نظيف بلا بقع",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-167",
+   "text": "تأكد من فحص الـ plenum خلف الأكياس",
+   "good": "المنطقة نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-168",
+   "text": "تأكد من فحص بيت الفلتر الداخلي من تراكم البودرة",
+   "good": "البيت نظيف",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-169",
+   "text": "تأكد من فحص عجلات الـ trolley من البودرة الملتصقة",
+   "good": "العجلات نظيفة وتدور بحرية",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-170",
+   "text": "تأكد من فحص الجزء الخلفي من لوحة تحكم الـ FBD من الغبار",
+   "good": "المنطقة نظيفة بلا أتربة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-171",
+   "text": "تأكد من فحص حوامل الأكياس من البودرة المتصلبة عند القاعدة",
+   "good": "القواعد نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-172",
+   "text": "تأكد من فحص براغي الـ clamp bands من البودرة داخلها",
+   "good": "البراغي نظيفة ومحكمة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-173",
+   "text": "تأكد من فحص فتحة العينة وغطائها من البقايا",
+   "good": "الفتحة نظيفة ومغلقة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FBD-174",
+   "text": "تأكد من فحص مجرى تصريف الهواء الخلفي",
+   "good": "المجرى نظيف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-175",
+   "text": "تأكد من فحص الأرضية أسفل الـ bowl",
+   "good": "الأرضية نظيفة وجافة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-176",
+   "text": "تأكد من فحص المنطقة بين الـ bowl والجدار",
+   "good": "المسافة نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-177",
+   "text": "تأكد من فحص الجزء العلوي من الـ column",
+   "good": "السطح نظيف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-178",
+   "text": "تأكد من فحص مؤشرات الـ manometer من البودرة داخلها",
+   "good": "المؤشرات نظيفة وتقرأ بوضوح",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-179",
+   "text": "تأكد من فحص ركن الغرفة خلف باب الـ airlock",
+   "good": "الركن نظيف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-180",
+   "text": "تأكد من فحص خزان تجميع الغبار إن وجد",
+   "good": "الخزان نظيف ومغلق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-181",
+   "text": "تأكد من عدم تسجيل نتائج الـ LOD قبل تنفيذها",
+   "good": "التسجيل متزامن مع التنفيذ",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-182",
+   "text": "تأكد من أن الـ LOD balance يعطي قراءة مستقرة وصفرية قبل الوزن",
+   "good": "القراءة مستقرة وعلى صفر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-183",
+   "text": "تأكد من تسجيل وزن العينة المستخدمة في الـ LOD",
+   "good": "الوزن مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-184",
+   "text": "تأكد من حفظ العينات المتبقية بعد الـ LOD بشكل صحيح",
+   "good": "العينات محفوظة ومعنونة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-185",
+   "text": "تأكد من وجود منحنى التجفيف أو جدول القراءات في الـ record",
+   "good": "البيانات مكتملة ومتسلسلة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-186",
+   "text": "تأكد من أن نتيجة الرطوبة النهائية داخل المواصفة",
+   "good": "النتيجة داخل الحد المعتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-187",
+   "text": "تأكد من توثيق أي إعادة تجفيف وسببها",
+   "good": "إعادة التجفيف مسجلة ومعتمدة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-188",
+   "text": "تأكد من عدم تجاوز عدد مرات إعادة التجفيف المسموح",
+   "good": "العدد داخل الحد",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-189",
+   "text": "تأكد من تسجيل درجة حرارة المنتج النهائية",
+   "good": "القراءة مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-190",
+   "text": "تأكد من توثيق أي توقف غير مخطط أثناء التجفيف",
+   "good": "التوقف مسجل مع المدة والسبب",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-191",
+   "text": "تأكد من إبلاغ QA عن أي انحراف قبل استكمال العملية",
+   "good": "الإبلاغ موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.15",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-193",
+   "text": "تأكد من وجود سجل صيانة وقائية ساري للمعدة",
+   "good": "الزيارة القادمة غير متأخرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "FBD-194",
+   "text": "تأكد من وجود تقرير تأهيل ساري للمعدة بعد أي تعديل",
+   "good": "التأهيل مكتمل",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 3",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-195",
+   "text": "تأكد من توثيق معايرة كل المؤشرات في السجل المركزي",
+   "good": "السجل محدث",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-196",
+   "text": "تأكد من عدم وجود أي تعديل في الـ recipe دون إصدار جديد",
+   "good": "الإصدار مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "FBD-197",
+   "text": "تأكد من مطابقة منحنى الحرارة المطبوع مع القراءات المسجلة يدوياً",
+   "good": "البيانات متطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-198",
+   "text": "تأكد من وجود توقيع المراجع على الـ record بعد الوردية",
+   "good": "التوقيع موجود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-200",
+   "text": "تأكد من أن الـ batch record يحمل رقم التشغيلة الصحيح على كل صفحة",
+   "good": "الرقم موجود على كل صفحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-201",
+   "text": "تأكد من عدد ونوع filter bags المركبة في Glatt مطابقين لتعليمات الماكينة والـrecipe",
+   "good": "العدد والنوع مطابقان ومسجلان في السجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-202",
+   "text": "تأكد من مطابقة طول filter bags لطول حوامل Glatt وعدم تركيب كيس أقصر أو أطول",
+   "good": "الأطوال مطابقة والحوامل كاملة العدد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-203",
+   "text": "تأكد من ضبط فترة وزمن shaking للـfilter bags في Glatt مطابقين للـrecipe",
+   "good": "الفترة والزمن مطابقان ومسجلان",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-204",
+   "text": "تحقق من ضغط هواء الـshaking على regulator ماكينة Glatt ومطابقته للقيمة المعتمدة",
+   "good": "الضغط مطابق والحركة تصل لكل الأكياس",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-205",
+   "text": "تأكد من جلوس حوامل filter bags على قضيب الـshaking في Glatt وعدم وجود كيس غير مشبوك",
+   "good": "كل الحوامل مشبوكة والحركة تصل لكل الأكياس",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.38",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-206",
+   "text": "تأكد من نظافة retarding chamber في Glatt وعدم وجود بودرة متراكبة على الحاجز الداخلي",
+   "good": "الغرفة نظيفة والحاجز خالٍ من التراكم",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-207",
+   "text": "افحص gasket غطاء بيت الفلتر في Glatt من التصلب أو التمزق",
+   "good": "الـgasket سليم ويغلق دون تسريب هواء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-208",
+   "text": "تحقق من فرق الضغط على pre-filter وHEPA في وحدة هواء Glatt وبقائه داخل الحد",
+   "good": "القراءات داخل الحد ولا يوجد ارتفاع مستمر",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-209",
+   "text": "تأكد من أن inlet air temperature على Glatt لم يُغيَّر أثناء التجفيف بدون توثيق وموافقة",
+   "good": "القيمة ثابتة وأي تغيير موثق ومعتمد",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-210",
+   "text": "تأكد من أن product temperature probe في Glatt مغمور في كتلة المنتج أثناء التجفيف",
+   "good": "الـprobe داخل الكتلة وقراءته مستقرة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-211",
+   "text": "تحقق من استجابة product temperature probe في Glatt عند بدء التسخين قبل تحميل المنتج",
+   "good": "القراءة ترتفع بشكل منطقي مع هواء الدخول",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-212",
+   "text": "تأكد من تركيب air distribution plate في Glatt في اتجاهه الصحيح وبلا ميل",
+   "good": "اللوح مركب في اتجاهه وثابت بلا ميل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-213",
+   "text": "تأكد من أن discharge flap في Glatt يبقى مغلقاً أثناء التجفيف ولا يفتح بفرق الضغط",
+   "good": "الـflap مغلق طوال التجفيف ولا يوجد تسريب",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-214",
+   "text": "تأكد من توصيل الأرضي لحوامل filter bags في Glatt",
+   "good": "التوصيل موجود ونتيجة اختبار الاستمرارية مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-215",
+   "text": "تأكد من إحكام غطاء فتحة العينة في bowl Glatt أثناء التجفيف",
+   "good": "الغطاء محكم ولا يدخل هواء غير مفلتر",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-216",
+   "text": "اختبر حساس حرارة هواء الدخول (inlet air temperature) بمقارنته بجهاز مرجعي وتسجيل الفرق قبل الدفعة",
+   "good": "الفرق داخل الحد ومسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-217",
+   "text": "تحقق من استجابة حساس حرارة هواء الخروج (outlet air temperature) عند تغير حمل التجفيف وتسجيل القراءة",
+   "good": "الاستجابة منطقية والقراءة مسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-218",
+   "text": "اختبر product temperature probe بمقارنته بجهاز مرجعي في وسيط معلوم الحرارة وتسجيل الفرق",
+   "good": "الفرق داخل الحد ومسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-219",
+   "text": "اختبر حساس تدفق الهواء (air flow) بمحاكاة انخفاض التدفق وتأكد من الإنذار ومنع استكمال التجفيف",
+   "good": "الإنذار يظهر والتجفيف لا يستكمل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-220",
+   "text": "اختبر حساس فرق الضغط على الفلاتر (filter differential pressure) بمحاكاة انسداد وتأكد من الإنذار قبل تجاوز الحد",
+   "good": "الإنذار يظهر قبل الحد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-221",
+   "text": "اختبر حساس ضغط هواء الـshaking (shaking air pressure) بقطع الهواء وتأكد من الإنذار وتوقف التجفيف",
+   "good": "الإنذار يظهر والتجفيف يتوقف",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-222",
+   "text": "تأكد من عمل كاشف تمزق أكياس الفلتر (bag burst) إن كان مركباً، واختبره بمحاكاة تمزق وتأكد من إيقاف العملية",
+   "good": "العملية تتوقف والاختبار مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-223",
+   "text": "اختبر حساس موضع فتحة الانفجار (explosion vent) وتأكد من منع التشغيل وفتحة الانفجار غير مقيدة",
+   "good": "التشغيل ممنوع والفتحة حرة",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FBD-224",
+   "text": "تحقق من حساس نقطة الندى أو الرطوبة (dew point) إن كان مركباً، ومن سريان معايرته ومطابقة قراءته لجهاز مرجعي",
+   "good": "المعايرة سارية والقراءة مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-225",
+   "text": "تأكد من عدم تجاوز أي حساس في الماكينة أو كتمه أو تغطيته، ومن أن وظيفة التجاوز (bypass) مقفلة بكلمة مرور",
+   "good": "لا يوجد حساس متجاوز ووظيفة التجاوز مقفلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-226",
+   "text": "تأكد من نظافة عدسات الحساسات ومحاذاتها للمسافة المحددة في تعليمات الماكينة",
+   "good": "العدسات نظيفة والمسافة مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-227",
+   "text": "تأكد من أن استجابة الماكينة عند فشل أي حساس (توقف أو رفض أو إنذار) هي السلوك المؤهل ومسجلة في تقرير التأهيل",
+   "good": "السلوك مطابق للمؤهل في التقرير",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FBD-228",
+   "text": "تحقق من تسجيل اختبار كل حساس ونتيجته في الـBMR قبل بدء الدفعة",
+   "good": "كل اختبار مسجل وموقع قبل البدء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

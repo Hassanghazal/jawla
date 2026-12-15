@@ -1,0 +1,316 @@
+{
+  "area_code": "PAL",
+  "area_sha256": "f848e6dcd1dac43e16b8608f5a05b91a79045fd01955fc6cf477cffc7101b463",
+  "items": {
+    "PAL-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the airlock door from the inside: no scratches and no damage to the surface that prevents cleaning",
+      "good_en": "The surface is smooth, intact and fully disinfectable"
+    },
+    "PAL-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the airlock door closes fully by itself after every entry",
+      "good_en": "The door is fully closed and does not remain ajar"
+    },
+    "PAL-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the door gasket: no cracks, no detachment and no blackening at the corners",
+      "good_en": "The gasket is intact and firmly adhered around the entire perimeter"
+    },
+    "PAL-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the gasket prevents an air gap on closing",
+      "good_en": "No light or air flow is visible between the door and the frame"
+    },
+    "PAL-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the door closer: it works smoothly and does not slam the door violently",
+      "good_en": "Closure is even and quiet every time"
+    },
+    "PAL-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the door handle is clean, disinfectable and not loose",
+      "good_en": "The handle is secured, clean and free of powder"
+    },
+    "PAL-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the door glass: no cracks and no unapproved stickers on it",
+      "good_en": "The glass is intact and clear, with no random stickers"
+    },
+    "PAL-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the door opens only with an authorized card",
+      "good_en": "Entry is restricted to qualified persons only"
+    },
+    "PAL-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the card reader works and that there is no bypass of entry",
+      "good_en": "The reader works and every entry is recorded under its holder's name"
+    },
+    "PAL-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the door threshold and the floor beneath it: no hollows and no powder accumulation",
+      "good_en": "The threshold is intact and clean with no pockets that collect powder"
+    },
+    "PAL-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the door opening direction allows movement from the cleaner to the less clean",
+      "good_en": "The opening follows the approved personnel flow direction"
+    },
+    "PAL-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the classification sign of the airlock and the area on the door",
+      "good_en": "The sign matches the classification plan and is clearly legible"
+    },
+    "PAL-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the permitted number of persons inside the airlock is written and complied with",
+      "good_en": "The actual number does not exceed the posted limit"
+    },
+    "PAL-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the door is not left open during conversation or equipment transfer",
+      "good_en": "No prolonged opening and no propping of the door in any way"
+    },
+    "PAL-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the door and frame edges: no paint peeling and no rust",
+      "good_en": "The edges are intact and smooth without rust"
+    },
+    "PAL-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the interlock prevents both doors from opening together",
+      "good_en": "Simultaneous opening attempts always fail"
+    },
+    "PAL-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the interlock in practice and record the test result",
+      "good_en": "The test is documented with date, result and signature"
+    },
+    "PAL-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the interlock alarm is audible and visible on incorrect opening",
+      "good_en": "The alarm works with sound and light together"
+    },
+    "PAL-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the opening delay time of the second door matches the design",
+      "good_en": "The delay is sufficient to prevent cross-contamination"
+    },
+    "PAL-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the interlock panel: no recorded faults that have not been corrected",
+      "good_en": "Every fault is recorded and closed with a documented repair"
+    },
+    "PAL-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that any interlock override requires a permit and QA approval",
+      "good_en": "No override without an approved form and a justification"
+    },
+    "PAL-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the interlock override log and whether every override is justified",
+      "good_en": "The log is complete and every case has a reason and a signature"
+    },
+    "PAL-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the emergency opening button and its conformity with the written procedure",
+      "good_en": "The button is present and works according to the procedure"
+    },
+    "PAL-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the emergency button is protected by a cover that prevents accidental use",
+      "good_en": "The cover is intact and does not open unintentionally"
+    },
+    "PAL-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a label explaining the use of the emergency button and what follows it is present",
+      "good_en": "The label is clear and legible in Arabic and English"
+    },
+    "PAL-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the door status indicator on the control panel and its match to the actual state",
+      "good_en": "The indicator reflects the true state of the door"
+    },
+    "PAL-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the interlock is connected to the central alarm and does not operate in isolation",
+      "good_en": "The alarm appears in the central system"
+    },
+    "PAL-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that interlock alarms are recorded in the system and reviewed periodically",
+      "good_en": "The review is documented with name and date"
+    },
+    "PAL-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the visible cables and connections of the interlock",
+      "good_en": "The cables are secured, intact and not exposed"
+    },
+    "PAL-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the door cannot be propped open with any tool or rope",
+      "good_en": "No means of propping is present near the door"
+    },
+    "PAL-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the differential pressure gauge at the airlock",
+      "good_en": "The reading is within the approved range for the area"
+    },
+    "PAL-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the posted airlock diagram: current and matching the actual state",
+      "good_en": "The diagram is current, approved and matches the site"
+    },
+    "PAL-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the air grilles are open and not blocked or covered with powder",
+      "good_en": "The grilles are clean and air passes freely"
+    },
+    "PAL-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the air grilles: clean and free of rust or flaking",
+      "good_en": "The grilles are intact and disinfected"
+    },
+    "PAL-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the airlock floor: no cracks and no broken parts",
+      "good_en": "The floor is intact and continuous without cracks"
+    },
+    "PAL-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the floor and wall corners: coved and intact",
+      "good_en": "The corners are coved without gaps or flaking"
+    },
+    "PAL-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the paint or cladding on the walls",
+      "good_en": "No flaking, no blistering and no exposed areas"
+    },
+    "PAL-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the airlock panels are of a cleanable material",
+      "good_en": "The materials are smooth and resistant to disinfectants"
+    },
+    "PAL-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the top of the doors and the top of the airlock",
+      "good_en": "No powder accumulation in high areas"
+    },
+    "PAL-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the garment hanger or hook inside the airlock, if present",
+      "good_en": "It is clean and secured and does not hold personal clothing"
+    },
+    "PAL-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the log of faults relating to the airlock doors",
+      "good_en": "Faults are recorded and closed"
+    },
+    "PAL-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the behaviour of the doors on power failure",
+      "good_en": "The doors remain closed and the alarm works"
+    },
+    "PAL-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that backup power exists for critical airlock systems",
+      "good_en": "The alternative source is tested and recorded"
+    },
+    "PAL-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the maintenance signature on the last airlock inspection",
+      "good_en": "The inspection is documented with date and signature"
+    },
+    "PAL-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the airlock is included in the environmental monitoring plan",
+      "good_en": "The monitoring points are defined and known"
+    },
+    "PAL-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the microbial surface monitoring results inside the airlock",
+      "good_en": "The results are within limits and without an upward trend"
+    },
+    "PAL-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness status label on the airlock: dated and signed",
+      "good_en": "The label is complete and matches the actual state"
+    },
+    "PAL-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the cleanliness label matches the actual state of the place",
+      "good_en": "The place is actually clean when it is marked clean"
+    },
+    "PAL-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a nearby spill kit with complete contents",
+      "good_en": "The kit is complete and not expired"
+    },
+    "PAL-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of insects or their traces at the doors and grilles",
+      "good_en": "No live or dead insects and no droppings"
+    },
+    "PAL-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the outer door of the area: always closed",
+      "good_en": "No door propped open and no permanent opening"
+    },
+    "PAL-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the operation of the air curtain if it is required",
+      "good_en": "The curtain works and the operation indicator is lit"
+    },
+    "PAL-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the tacky mat at the entrance and its replacement",
+      "good_en": "The mat is clean and its layers are intact"
+    },
+    "PAL-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the replacement timing of the mat and the number of layers",
+      "good_en": "The replacement is recorded according to the schedule"
+    },
+    "PAL-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for the absence of use of a wet or dirty mat",
+      "good_en": "The mat is dry and adheres well"
+    },
+    "PAL-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that everything inside the airlock has a clear, recorded reason",
+      "good_en": "No items of unknown origin or purpose"
+    },
+    "PAL-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the airlock is not used as a temporary storage passage",
+      "good_en": "No permanent or unapproved temporary storage"
+    },
+    "PAL-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOP for use of the airlock and the pass box is available at the point",
+      "good_en": "The version is available and legible"
+    },
+    "PAL-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the operator's knowledge of the DP limits permitted for their area",
+      "good_en": "The operator states the limits accurately"
+    },
+    "PAL-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the operator's knowledge of what must be done on an interlock alarm",
+      "good_en": "The operator explains the correct action"
+    },
+    "PAL-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the personnel entry and exit log and its match to the actual number",
+      "good_en": "The log matches those actually present"
+    },
+    "PAL-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the condition of the airlock after maintenance is completed",
+      "good_en": "Cleaning and requalification are documented"
+    }
+  }
+}

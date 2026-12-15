@@ -1,0 +1,806 @@
+{
+  "area_code": "BL",
+  "area_sha256": "ef2da204073841be3ebc02b33d9cae4c4976004bc6229d19a87cbcde458b4a6e",
+  "items": {
+    "BL-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the blender shell is intact inside and free from scratches or corrosion.",
+      "good_en": "The shell is clean and its surface is intact."
+    },
+    "BL-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the internal baffles for vibration or loosening.",
+      "good_en": "The baffles are firmly fixed and do not vibrate."
+    },
+    "BL-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the charging port lid and its gasket are tight.",
+      "good_en": "The lid is tight and there is no powder leakage."
+    },
+    "BL-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the discharge valve for tightness and absence of leakage.",
+      "good_en": "The valve closes completely."
+    },
+    "BL-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the seal of the blender discharge valve for wear or hardening.",
+      "good_en": "The seal is intact and flexible."
+    },
+    "BL-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the trunnion or the rotation axis is intact and free from vibration.",
+      "good_en": "The axis is stable and there is no play."
+    },
+    "BL-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the bearings for abnormal noise or heating.",
+      "good_en": "Rotation is smooth and silent."
+    },
+    "BL-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the brake or the stopping system works at the horizontal position.",
+      "good_en": "Stopping occurs at the correct position."
+    },
+    "BL-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the coupling between the motor and the shell.",
+      "good_en": "The coupling is intact and there is no slipping."
+    },
+    "BL-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a guard is fitted on the rotating parts.",
+      "good_en": "The guard is fitted and tight."
+    },
+    "BL-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the machine legs are stable and that there is no vibration.",
+      "good_en": "The machine is stable."
+    },
+    "BL-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the bin clamping for wear or bending.",
+      "good_en": "The part is intact and closes tightly."
+    },
+    "BL-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rotation wheels or rollers are intact.",
+      "good_en": "The rollers are intact and rotate freely."
+    },
+    "BL-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the drive chain or belt, if present, for stretching.",
+      "good_en": "The belt is taut and intact."
+    },
+    "BL-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sample port and its cover are clean and that it has been inspected from inside.",
+      "good_en": "The port is clean inside and the cover is closed."
+    },
+    "BL-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the sample port seal for leakage.",
+      "good_en": "The seal is intact and tight."
+    },
+    "BL-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sight glass and the window glass near the shell are intact and clear.",
+      "good_en": "The glass is intact and clear."
+    },
+    "BL-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the equipment number label is present on the blender.",
+      "good_en": "The label is present and matching."
+    },
+    "BL-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the blender loading percentage is within the approved limit.",
+      "good_en": "The percentage is between the minimum and the maximum limit."
+    },
+    "BL-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the maximum volume limit inside the shell is not exceeded.",
+      "good_en": "The level is below the maximum limit."
+    },
+    "BL-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rotation speed matches the approved set point.",
+      "good_en": "The speed is matching and recorded."
+    },
+    "BL-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the total number of revolutions is recorded.",
+      "good_en": "The number matches the required."
+    },
+    "BL-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the run timer works and matches the recorded time.",
+      "good_en": "The time is matching."
+    },
+    "BL-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the maximum mixing time is not exceeded, especially with lubricant.",
+      "good_en": "The time is within the approved limit."
+    },
+    "BL-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that uniformity samples are taken from the locations defined in the protocol.",
+      "good_en": "All locations are recorded and sampled."
+    },
+    "BL-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a suitable sample thief of sufficient diameter is used.",
+      "good_en": "The tool matches the specification."
+    },
+    "BL-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that samples are taken from the bottom area and the corners, where mixing is difficult.",
+      "good_en": "The difficult locations are included."
+    },
+    "BL-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the homogeneity of the colour and texture of the mixture by the naked eye.",
+      "good_en": "The mixture is homogeneous with no clear variation."
+    },
+    "BL-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no agglomerates or lumps in the mixture.",
+      "good_en": "The mixture is smooth and homogeneous."
+    },
+    "BL-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a label is present on each sample with the product name, the batch number and the sampling location, including the uniformity samples.",
+      "good_en": "Every sample is labelled with the product, the batch and the location."
+    },
+    "BL-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the order of addition of the components is recorded as per the record.",
+      "good_en": "The order is matching."
+    },
+    "BL-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the lubricant is added at the end of the cycle and at the defined time.",
+      "good_en": "The addition matches the instructions."
+    },
+    "BL-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no mixture residue from a previous batch in the shell.",
+      "good_en": "The shell is completely clean."
+    },
+    "BL-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the resulting mixture mass matches the expected.",
+      "good_en": "The mass is within limits."
+    },
+    "BL-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the mixture does not contain metallic foreign bodies.",
+      "good_en": "There are no foreign bodies at all."
+    },
+    "BL-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a magnet or sieve is used in the discharge path if it is approved.",
+      "good_en": "The device is present and working."
+    },
+    "BL-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no dead spot in the shell.",
+      "good_en": "The design and the baffles are intact."
+    },
+    "BL-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the blender is stopped in the correct position after the end of the cycle.",
+      "good_en": "The position matches the instructions."
+    },
+    "BL-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the loaded recipe matches the approved version.",
+      "good_en": "The recipe is matching."
+    },
+    "BL-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the number of revolutions cannot be modified without authorisation.",
+      "good_en": "The permissions are defined."
+    },
+    "BL-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the alarm log for speed or time exceedance alarms.",
+      "good_en": "The alarms are handled."
+    },
+    "BL-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the validity of the calibration of the speed sensor or the rpm display.",
+      "good_en": "The calibration label is valid."
+    },
+    "BL-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the validity of the calibration of the timer.",
+      "good_en": "The calibration label is valid."
+    },
+    "BL-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the revolution counter works and matches the manual counter.",
+      "good_en": "The two counters are matching."
+    },
+    "BL-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the validity of the calibration of the balance used for weighing the samples.",
+      "good_en": "The calibration label is valid."
+    },
+    "BL-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no unhandled error message on the blender screen.",
+      "good_en": "There are no unhandled messages."
+    },
+    "BL-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the printed blender rotation report carries the product name and the number of revolutions.",
+      "good_en": "The report is complete."
+    },
+    "BL-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the batch numbers entered are correct.",
+      "good_en": "The number is matching."
+    },
+    "BL-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the HMI screen is clean from stains and dust.",
+      "good_en": "The screen is clean and working."
+    },
+    "BL-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the operator permissions are updated according to the job function.",
+      "good_en": "The permissions are matching."
+    },
+    "BL-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the maintenance account is not used for routine operation.",
+      "good_en": "The account is reserved for maintenance only."
+    },
+    "BL-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the calibration data is printed and kept in the equipment file.",
+      "good_en": "The data is present."
+    },
+    "BL-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the batch record is present in the room and that it is written concurrently.",
+      "good_en": "The record is written in real time."
+    },
+    "BL-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the start and end time of mixing are recorded.",
+      "good_en": "The times are recorded accurately."
+    },
+    "BL-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rotation speed and the number of revolutions are recorded in the record.",
+      "good_en": "The data is recorded."
+    },
+    "BL-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the uniformity results are recorded with the location numbers.",
+      "good_en": "The results are complete and matching."
+    },
+    "BL-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the quantity of mixture produced is recorded.",
+      "good_en": "The quantity is recorded."
+    },
+    "BL-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that any deviation in mixing time or speed is documented.",
+      "good_en": "The deviation is recorded and approved."
+    },
+    "BL-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the daily inspection record is present before operation.",
+      "good_en": "The checklist is signed."
+    },
+    "BL-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an up-to-date breakdown and maintenance record is present.",
+      "good_en": "The record is up to date."
+    },
+    "BL-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the order and the weights of the components added are recorded.",
+      "good_en": "The weights are recorded with the value and the unit."
+    },
+    "BL-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the total weight charged matches the theoretical.",
+      "good_en": "The match is achieved."
+    },
+    "BL-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the time of withdrawal of each sample is recorded.",
+      "good_en": "The time is recorded."
+    },
+    "BL-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a record of the use and cleaning of the sample thief is present.",
+      "good_en": "The record is present."
+    },
+    "BL-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the loading operator and the sampling operator sign the record.",
+      "good_en": "Every step is signed."
+    },
+    "BL-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the room condition is recorded in terms of temperature and humidity.",
+      "good_en": "The readings are recorded within limits."
+    },
+    "BL-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a second review of the weights of the critical components is present.",
+      "good_en": "The review is signed."
+    },
+    "BL-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the number of re-mixing times is recorded if it occurred.",
+      "good_en": "The number is recorded and approved."
+    },
+    "BL-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a record of receipt and handover of the containers is present.",
+      "good_en": "The record is complete."
+    },
+    "BL-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a line clearance checklist is present.",
+      "good_en": "The checklist is signed."
+    },
+    "BL-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the floor around the blender base and the discharge point is clean and that no powder has accumulated on the base.",
+      "good_en": "The floor around the base and the discharge point is clean and the base is free from accumulation."
+    },
+    "BL-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the walls behind the rotation path of the shell for traces of adhering powder.",
+      "good_en": "The walls are clean."
+    },
+    "BL-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the ceiling above the blender for fine dust accumulation.",
+      "good_en": "The ceiling is clean."
+    },
+    "BL-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the air conditioning vents near the blender charging port are clean.",
+      "good_en": "The vents are clean."
+    },
+    "BL-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the room door is closed during rotation to prevent the spread of powder.",
+      "good_en": "The door is always closed."
+    },
+    "BL-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the room temperature and humidity do not affect the homogeneity of the mixture.",
+      "good_en": "The readings are within limits."
+    },
+    "BL-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no stagnant water under the blender.",
+      "good_en": "The floor is dry."
+    },
+    "BL-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the floor on the path of the bin trolley is clean.",
+      "good_en": "The floor is clean with no powder."
+    },
+    "BL-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the top surface of the control panel is clean from dust.",
+      "good_en": "The surface is clean."
+    },
+    "BL-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no open openings behind the blender.",
+      "good_en": "All the openings are sealed."
+    },
+    "BL-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the surfaces of the platform or the ladder used to reach the charging port are intact.",
+      "good_en": "The surfaces are intact and dry."
+    },
+    "BL-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bin storage rack is intact and free from rust.",
+      "good_en": "The rack is intact with no rust."
+    },
+    "BL-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the washing sink used for the blender parts is clean.",
+      "good_en": "The sink is clean."
+    },
+    "BL-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a status label with the status Cleaned is present on the shell.",
+      "good_en": "The label is present and valid."
+    },
+    "BL-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a To Be Cleaned label is present on the blender after the end of the batch without cleaning.",
+      "good_en": "The label is affixed on the shell."
+    },
+    "BL-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that line clearance is performed on the shell and the charging port before loading.",
+      "good_en": "The checklist is signed."
+    },
+    "BL-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no label of the previous batch remains on the shell.",
+      "good_en": "There are no traces of a previous one."
+    },
+    "BL-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the shell cleaning label carries the operator name and the completion time.",
+      "good_en": "The data is complete."
+    },
+    "BL-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the product name on the shell label matches the loaded batch.",
+      "good_en": "The name is matching."
+    },
+    "BL-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the label of the rejects container carries the reason for rejection.",
+      "good_en": "The reason is written."
+    },
+    "BL-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a status card is present on the empty bins in the mixing area.",
+      "good_en": "The card defines the status."
+    },
+    "BL-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the calibration label of the revolution counter is intact.",
+      "good_en": "The label is valid and not torn."
+    },
+    "BL-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no hand-written label on the shell without a signature.",
+      "good_en": "Every label is signed."
+    },
+    "BL-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an Out of Service label is present when the rotation system is out of order.",
+      "good_en": "The label is clear on the control panel."
+    },
+    "BL-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a sign showing the opening direction of the room door is present.",
+      "good_en": "The sign is present."
+    },
+    "BL-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a label is present on the tools dedicated to sample withdrawal.",
+      "good_en": "The tools are labelled."
+    },
+    "BL-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a label is present on the replaced baffles showing the installation date.",
+      "good_en": "The label is present."
+    },
+    "BL-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the warning signs of the rotating parts are clean and not torn.",
+      "good_en": "The signs are intact."
+    },
+    "BL-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the container label carries the net weight and the batch number.",
+      "good_en": "The data is complete."
+    },
+    "BL-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the old cleaning label is removed on re-cleaning.",
+      "good_en": "There are no overlapping labels."
+    },
+    "BL-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bin loaded in the blender is tightly closed when stopped.",
+      "good_en": "The bin is closed."
+    },
+    "BL-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no open material bags beside the blender.",
+      "good_en": "All the bags are closed."
+    },
+    "BL-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bin is clean and dry inside, and clean outside, before it enters the room.",
+      "good_en": "The bin is clean and dry inside and clean outside."
+    },
+    "BL-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no residue of a previous mixture is adhering to the wall of the bin.",
+      "good_en": "The wall is completely clean."
+    },
+    "BL-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the lubricant is added in a separate labelled container.",
+      "good_en": "The container is labelled."
+    },
+    "BL-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no materials in excess of the batch requirement inside the room.",
+      "good_en": "The materials are the batch quantity only."
+    },
+    "BL-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a labelled container is present for the rejects resulting from sample withdrawal.",
+      "good_en": "The container is present and closed."
+    },
+    "BL-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no powder on the floor of the bin discharge area.",
+      "good_en": "The floor is clean."
+    },
+    "BL-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bags used to cover the bin are dedicated, clean and intact before use.",
+      "good_en": "The bags are dedicated, clean and intact."
+    },
+    "BL-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no material containers of another batch in the room.",
+      "good_en": "There is no mixing."
+    },
+    "BL-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the weight of the mixture in each bin matches the recorded.",
+      "good_en": "The weights are matching."
+    },
+    "BL-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the samples withdrawn are placed in closed containers.",
+      "good_en": "The samples are closed."
+    },
+    "BL-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the scoop is not left inside the bin after loading.",
+      "good_en": "The tools are removed."
+    },
+    "BL-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a defined place for clean tools is present away from the product.",
+      "good_en": "The place is defined and labelled."
+    },
+    "BL-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bin dedicated to a potent product is not used for a normal product without approved cleaning.",
+      "good_en": "The dedication is applied."
+    },
+    "BL-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a dedicated empties container is present near the blender.",
+      "good_en": "The container is present and labelled."
+    },
+    "BL-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no mixture residue on the floor of the loading platform.",
+      "good_en": "The platform is clean."
+    },
+    "BL-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the empty bins are kept in a defined place outside the operating path.",
+      "good_en": "The place is defined."
+    },
+    "BL-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the gowning matches the requirement of the mixing room and that it is completely closed.",
+      "good_en": "The gowning matches the requirement, is complete and is closed."
+    },
+    "BL-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that earthing of the bin is connected before loading.",
+      "good_en": "The earth is connected."
+    },
+    "BL-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the emergency stop works during rotation of the shell.",
+      "good_en": "The button stops rotation immediately."
+    },
+    "BL-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the interlock prevents the charging port from opening during rotation.",
+      "good_en": "The port does not open during rotation."
+    },
+    "BL-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no person is in the rotation path of the shell.",
+      "good_en": "The path is clear."
+    },
+    "BL-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a warning sign is present on the room door during rotation.",
+      "good_en": "The sign is affixed."
+    },
+    "BL-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker is trained to stop the blender in a safe position.",
+      "good_en": "The training is documented."
+    },
+    "BL-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows the number of revolutions required for the current batch.",
+      "good_en": "The answer matches the record."
+    },
+    "BL-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker's apron is clean after handling the bin.",
+      "good_en": "The apron is clean."
+    },
+    "BL-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the number of workers on loading does not exceed the requirement.",
+      "good_en": "The number is appropriate."
+    },
+    "BL-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no jewellery is visible during loading.",
+      "good_en": "There is no jewellery."
+    },
+    "BL-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a mask is used when handling a mixture containing potent materials.",
+      "good_en": "The mask is matching."
+    },
+    "BL-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the area behind the baffles and the corners behind the blender frame are inspected.",
+      "good_en": "The area behind the baffles and the corners behind the frame are clean."
+    },
+    "BL-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the discharge valve cavity is inspected from inside.",
+      "good_en": "The cavity is clean."
+    },
+    "BL-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the hidden areas are inspected for powder: the trunnion area, the distance between the machine and the wall, and the bin wheels.",
+      "good_en": "All the hidden areas are clean."
+    },
+    "BL-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the gasket groove in the charging port is inspected.",
+      "good_en": "The groove is clean."
+    },
+    "BL-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bottom of the shell at the sharp corners and the weld edges is inspected.",
+      "good_en": "The sharp corners and the weld edges are clean."
+    },
+    "BL-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the external surface of the blender and the back of the control panel are clean from dust.",
+      "good_en": "The external surface and the back of the panel are clean."
+    },
+    "BL-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the floor under the charging points is inspected.",
+      "good_en": "The floor is clean."
+    },
+    "BL-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the upper edges of the shell are inspected.",
+      "good_en": "The edges are clean."
+    },
+    "BL-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the pressure relief valve, if present, is inspected.",
+      "good_en": "The valve is clean and working."
+    },
+    "BL-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the dust extraction near the charging port is inspected.",
+      "good_en": "The extraction is working."
+    },
+    "BL-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the corner of the room behind the entry door is inspected.",
+      "good_en": "The corner is clean."
+    },
+    "BL-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that any mixture residue adhering to the sample thief is inspected.",
+      "good_en": "The tool is clean."
+    },
+    "BL-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the collection basin or the drip tray under the machine is inspected.",
+      "good_en": "The tray is clean and dry."
+    },
+    "BL-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an approved uniformity study exists for each product.",
+      "good_en": "The study is present and valid."
+    },
+    "BL-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sampling locations in the study match the actual application.",
+      "good_en": "The locations are matching."
+    },
+    "BL-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that uniformity results are not recorded before they are performed.",
+      "good_en": "The recording is concurrent."
+    },
+    "BL-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a clear acceptance limit for homogeneity exists.",
+      "good_en": "The limit is approved and documented."
+    },
+    "BL-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a risk assessment for cross-contamination is carried out.",
+      "good_en": "The assessment is present."
+    },
+    "BL-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an approved cleaning programme for potent products exists.",
+      "good_en": "The programme is approved."
+    },
+    "BL-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a calculated permitted residue limit MACO exists.",
+      "good_en": "The limit is calculated and documented."
+    },
+    "BL-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a valid qualification report for the equipment exists.",
+      "good_en": "The qualification is complete."
+    },
+    "BL-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a valid preventive maintenance record exists.",
+      "good_en": "The visit is not overdue."
+    },
+    "BL-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that any deviation is documented and reported to QA.",
+      "good_en": "The reporting is documented."
+    },
+    "BL-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the printed number of revolutions matches that recorded in the batch record.",
+      "good_en": "The data is matching."
+    },
+    "BL-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a review of the record after the shift exists.",
+      "good_en": "The review is signed."
+    },
+    "BL-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the batch record carries the batch number on every page.",
+      "good_en": "The number is present."
+    },
+    "BL-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a record exists for the evaluation of over-blending if it occurred.",
+      "good_en": "The evaluation is documented."
+    },
+    "BL-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a record of the annual cleaning validation review exists.",
+      "good_en": "The review is present."
+    },
+    "BL-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOP available in the room matches the effective version.",
+      "good_en": "The version is effective."
+    },
+    "BL-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no cancelled copies are in circulation in the room.",
+      "good_en": "There is no cancelled copy."
+    }
+  }
+}

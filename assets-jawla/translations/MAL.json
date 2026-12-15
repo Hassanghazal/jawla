@@ -1,0 +1,291 @@
+{
+  "area_code": "MAL",
+  "area_sha256": "e61daaec29f79d844921b601379c3d20ed08df61bcddcf4af7b9e96f3f4511da",
+  "items": {
+    "MAL-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the pass box door: it closes tightly and is not left open.",
+      "good_en": "The door closes automatically after each use."
+    },
+    "MAL-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the two pass box doors do not open together at any time.",
+      "good_en": "The interlock works and prevents simultaneous opening."
+    },
+    "MAL-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the pass box door gasket: intact and not hardened.",
+      "good_en": "The gasket is flexible and adhering without cracks."
+    },
+    "MAL-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the inside of the pass box is clean of powder and residues.",
+      "good_en": "The inside is clean in the corners and on the floor."
+    },
+    "MAL-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the inner surface of the pass box: no scratches and no areas that are difficult to clean.",
+      "good_en": "The surface is smooth, intact and sanitizable."
+    },
+    "MAL-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the pass box is dedicated to a specific type of use.",
+      "good_en": "The use matches the identification label."
+    },
+    "MAL-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the label identifying the use of the pass box and the extent of compliance with it.",
+      "good_en": "The label is clear and the use matches it."
+    },
+    "MAL-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that materials enter the pass box after removal of the outer packaging.",
+      "good_en": "No cartons or outer packaging inside the area."
+    },
+    "MAL-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the surface of the container is sanitized before it enters the area.",
+      "good_en": "The sanitization is implemented and recorded."
+    },
+    "MAL-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the pass box usage log and its match to the actual movement.",
+      "good_en": "Every operation is recorded with the time and the item."
+    },
+    "MAL-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the pass box is not used to store materials for long periods.",
+      "good_en": "No materials left behind after the transfer is finished."
+    },
+    "MAL-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the UV lamp inside the pass box: it operates when the door is closed.",
+      "good_en": "The lamp works and the indicator is lit."
+    },
+    "MAL-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the UV lamp does not operate while the door is open.",
+      "good_en": "The lamp switches off automatically on opening."
+    },
+    "MAL-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the log of UV lamp operating hours and of replacement on schedule.",
+      "good_en": "The hours are recorded and the replacement has not exceeded the limit."
+    },
+    "MAL-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the measurement of the UV lamp intensity and its record.",
+      "good_en": "The intensity is within the approved limit."
+    },
+    "MAL-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the UV lamp cover: clean and free of powder.",
+      "good_en": "The cover is clean and does not block the rays."
+    },
+    "MAL-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the UV lamp is not relied on alone to sanitize materials.",
+      "good_en": "The sanitization includes wiping the surface with an approved disinfectant."
+    },
+    "MAL-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the UV-equipped pass box is completely closed during operation.",
+      "good_en": "No opening during the exposure cycle."
+    },
+    "MAL-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the ultraviolet radiation warning label on the pass box.",
+      "good_en": "The label is present and clear."
+    },
+    "MAL-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the glass door of the pass box: no cracks and it allows visibility.",
+      "good_en": "The glass is intact and transparent."
+    },
+    "MAL-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an alarm indicator works when the pass box door is left open.",
+      "good_en": "The alarm works after the defined time."
+    },
+    "MAL-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the outside of the pass box and of the area around it.",
+      "good_en": "No powder or residues on the outer surface."
+    },
+    "MAL-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the mobile pass box and confirm the internal air flow.",
+      "good_en": "The flow works and the operation indicator is lit."
+    },
+    "MAL-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the pass box equipped with a HEPA filter works and that its filter is valid.",
+      "good_en": "The filter is qualified and its date is valid."
+    },
+    "MAL-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the permitted size and weight limits in the pass box and compliance with them.",
+      "good_en": "No overloading and no containers larger than the opening."
+    },
+    "MAL-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that liquid or glass materials do not pass without secondary containment.",
+      "good_en": "Every liquid is in a tightly closed secondary container."
+    },
+    "MAL-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that waste leaves through the route designated for it.",
+      "good_en": "No mixing between the waste route and the material route."
+    },
+    "MAL-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the cleanliness and condition of the pass box designated for waste.",
+      "good_en": "Clean and closed, and no odour emitted from it."
+    },
+    "MAL-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the pass box does not transfer materials between two different areas at the same time.",
+      "good_en": "Every transfer has a single known destination."
+    },
+    "MAL-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the closing mechanism of the pass box: it does not require excessive force and does not squeak.",
+      "good_en": "The closing is smooth and quiet."
+    },
+    "MAL-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the operators know the waiting time before opening the second door.",
+      "good_en": "The operator explains the correct time."
+    },
+    "MAL-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that contaminated maintenance tools are prevented from passing through the clean pass box.",
+      "good_en": "Maintenance uses the designated route."
+    },
+    "MAL-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that pass box breakdowns are recorded and repaired before use.",
+      "good_en": "The breakdown is recorded and the repair is documented."
+    },
+    "MAL-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the tightness of the pass box connection to the wall: no silicone gaps.",
+      "good_en": "The silicone is intact and continuous around the frame."
+    },
+    "MAL-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the pass box is installed level so that it does not cause materials to spill.",
+      "good_en": "The base is level and the edges are raised."
+    },
+    "MAL-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the pass box is free of labels, pens or personal items.",
+      "good_en": "Nothing that is not designated is inside the pass box."
+    },
+    "MAL-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the coding of the pass box and its match with the record and the drawing.",
+      "good_en": "The coding matches the documents."
+    },
+    "MAL-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the pass box is subject to periodic cleaning on a documented schedule.",
+      "good_en": "The schedule is approved and implemented."
+    },
+    "MAL-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the pass box cleaning log: signed and recent.",
+      "good_en": "The last cleaning is recorded with the date and signature."
+    },
+    "MAL-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the material airlock door and its general condition.",
+      "good_en": "The door is intact, closed and closes by itself."
+    },
+    "MAL-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the material airlock is not used for the passage of personnel.",
+      "good_en": "No human use of the route designated for materials."
+    },
+    "MAL-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the loading platforms or shelves inside the material airlock.",
+      "good_en": "The shelves are intact, clean and not rusty."
+    },
+    "MAL-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the material airlock is free of materials left behind without recording.",
+      "good_en": "Every material present has a record and a justification."
+    },
+    "MAL-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the interlock prevents both material airlock doors from opening together.",
+      "good_en": "An attempt at simultaneous opening always fails."
+    },
+    "MAL-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Read the differential pressure at the material airlock and compare it with the approved range.",
+      "good_en": "The reading is within the range and the direction is from the higher cleanliness to the lower."
+    },
+    "MAL-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a cleanliness status label is present on the material airlock and that it matches the actual status.",
+      "good_en": "The label is complete and matches the actual status."
+    },
+    "MAL-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the surfaces and the floor of the material airlock: intact, clean and sanitizable.",
+      "good_en": "The surfaces are smooth, intact and free of powder accumulation."
+    },
+    "MAL-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the use of the material airlock is restricted to authorized persons.",
+      "good_en": "No entry by unauthorized persons and the authorizations are up to date."
+    },
+    "MAL-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that material transfer instructions are available at the material airlock.",
+      "good_en": "The instructions are posted, valid and have been read."
+    },
+    "MAL-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a spill kit is present near the material airlock and that its contents are complete.",
+      "good_en": "The kit is complete and not expired."
+    },
+    "MAL-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the lighting of the material airlock: adequate and it allows the labels to be read.",
+      "good_en": "The lighting is stable and allows the designations to be read."
+    },
+    "MAL-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the airlock is free of cartons and paper packaging.",
+      "good_en": "No carton inside the classified area."
+    },
+    "MAL-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that cartons or bags are not used as temporary containers.",
+      "good_en": "Containers are approved and designated only."
+    },
+    "MAL-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the condition of the shelves if present: clean and not rusty.",
+      "good_en": "The shelves are intact and their coating is complete."
+    },
+    "MAL-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that samples leave through the approved route and with documentation.",
+      "good_en": "Every sample is recorded in the exit log."
+    },
+    "MAL-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the sample container: closed and labelled before exit.",
+      "good_en": "The label carries the item, the batch and the time."
+    },
+    "MAL-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no material leaves the area without permission and recording.",
+      "good_en": "Every exit is documented and approved."
+    }
+  }
+}

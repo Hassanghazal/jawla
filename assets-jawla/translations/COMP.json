@@ -1,0 +1,911 @@
+{
+  "area_code": "COMP",
+  "area_sha256": "fa03c60a88c562dc84e424be31812c8e954089ca8fbde46e857838c9365a0234",
+  "items": {
+    "COMP-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the upper and lower punch are fitted in the turret and match the tool number recorded in the BMR",
+      "good_en": "The tool is fitted in its place, matches the record and is secure"
+    },
+    "COMP-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the punch tip under the magnifier to confirm there is no burr, chipping or wear",
+      "good_en": "The compression edges are intact and shiny without cracks or burrs"
+    },
+    "COMP-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the die bore from the inside to confirm there are no scratches that change the tablet diameter",
+      "good_en": "The bore is smooth and its diameter matches the tool specification"
+    },
+    "COMP-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the alignment of the punch with the die and that no metallic friction is heard during rotation",
+      "good_en": "The movement is smooth without friction or abnormal noise"
+    },
+    "COMP-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the tool set is recorded in the tooling log book with the set name and number",
+      "good_en": "The record is complete and matches the tools actually fitted"
+    },
+    "COMP-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the tool cabinet to confirm the punches and dies are stored in their holders and protected from rust",
+      "good_en": "The tools are in their holders, oiled and without direct contact"
+    },
+    "COMP-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the punch polishing log and confirm it is performed at the number specified in the procedure",
+      "good_en": "The polishing is performed on time and recorded with the signature of the performer and the reviewer"
+    },
+    "COMP-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the tightening of the punch fixing screws to the torque specified in the machine instructions",
+      "good_en": "All screws are tightened to the correct torque and not loose"
+    },
+    "COMP-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the die table surface to confirm it is free of scratches and grooves that trap dust",
+      "good_en": "The surface is smooth and clean and without visible scratches"
+    },
+    "COMP-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the die table brush is clean and its bristles are intact and not shedding",
+      "good_en": "The brush is clean and its bristles are complete"
+    },
+    "COMP-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the granules level in the hopper and confirm it stays within the specified range",
+      "good_en": "The level is steady and does not approach the minimum during operation"
+    },
+    "COMP-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the force feeder speed and confirm the granules flow regularly to the die table",
+      "good_en": "The flow is regular without interruption or build-up in the hopper"
+    },
+    "COMP-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the hopper is covered to prevent moisture loss or ingress of contamination from the room air",
+      "good_en": "The cover is in place and the hopper is correctly closed"
+    },
+    "COMP-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the upper and lower compression rollers to confirm there is no flatting or wear",
+      "good_en": "The rolling surfaces are smooth and round without flatting"
+    },
+    "COMP-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the relation of the compression force to the target hardness value and its match to the product specification",
+      "good_en": "The compression force is set and the hardness is within the approved range"
+    },
+    "COMP-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the ejection cam and the take-off arm and that they do not rub against the tablet on exit",
+      "good_en": "The tablet exits without scratching or breakage"
+    },
+    "COMP-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the hydraulic system oil level and confirm there is no leakage under the machine",
+      "good_en": "The level is within the mark and there is no trace of oil"
+    },
+    "COMP-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a valid calibration label is present on the oil pressure gauge and on every gauge on the machine",
+      "good_en": "The label is valid and the gauge is within the calibration date"
+    },
+    "COMP-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the dust extraction at the die table works and the suction is strong during rotation",
+      "good_en": "The suction is strong and no dust rises from the compression area"
+    },
+    "COMP-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the dust extraction duct to confirm there is no accumulation or blockage",
+      "good_en": "The duct is clean inside and without powder accumulation"
+    },
+    "COMP-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the deduster works and does not cause breakage or scratching of the tablets",
+      "good_en": "The tablets exit clean and without damage"
+    },
+    "COMP-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the metal detector test pieces are passed at the start and end of the run and the result is recorded",
+      "good_en": "The three tests are rejected and recorded with signature and time"
+    },
+    "COMP-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the three test pieces (Fe, Non-Fe and SS) are present and intact in their dedicated place",
+      "good_en": "The three pieces are present, intact and documented with their weight"
+    },
+    "COMP-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the metal detector reject gate actually opens and directs the tablet to a locked box",
+      "good_en": "The practical test passed and the box is locked and identified"
+    },
+    "COMP-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the calibration of the IPC balance and confirm the daily check with the standard weight is performed",
+      "good_en": "The calibration is valid and the daily check is recorded"
+    },
+    "COMP-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the weighing of 20 tablets and the calculation of the average weight in the specified interval are performed",
+      "good_en": "The result is within range and recorded on the IPC sheet"
+    },
+    "COMP-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the individual tablet weight variation limits and the conformity of all readings",
+      "good_en": "No tablet is outside the allowed variation limits"
+    },
+    "COMP-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the thickness is measured with the calibrated gauge and recorded with the weight in the same interval",
+      "good_en": "The thickness is within range and recorded next to the weight"
+    },
+    "COMP-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the hardness is measured on the specified number of tablets and the individual values and the average are recorded",
+      "good_en": "All values are within range and the average matches the specification"
+    },
+    "COMP-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the friability check on the friability tester and the recording of the loss percentage",
+      "good_en": "The loss percentage is within the limit and recorded with date and time"
+    },
+    "COMP-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the disintegration of the sample is checked in the specified interval and the result is recorded",
+      "good_en": "The result is within the time limit of the specification"
+    },
+    "COMP-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the general appearance check of the tablet to confirm there is no capping, lamination or chipping",
+      "good_en": "The tablets are intact and without visible defects"
+    },
+    "COMP-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the appearance check after the deduster and that there are no spots or colour change",
+      "good_en": "The colour is uniform and without spots or adhered dust"
+    },
+    "COMP-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm all IPC results are recorded in the designated place immediately and not on a separate sheet",
+      "good_en": "The results are on the official IPC form inside the BMR"
+    },
+    "COMP-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there is a written procedure for what happens when an IPC result goes out of limit",
+      "good_en": "The procedure is posted, understood and the team has been trained on it"
+    },
+    "COMP-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the segregation of the tablets produced during the period of a non-conforming IPC result",
+      "good_en": "The batch is segregated with a clear label until the decision"
+    },
+    "COMP-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the retained IPC sample, its number and its storage place according to the procedure",
+      "good_en": "The sample is kept in a container labelled with the batch name and time"
+    },
+    "COMP-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the weight uniformity check is performed at the start of the batch and after any adjustment to the machine",
+      "good_en": "The check is repeated after the adjustment and its result is recorded"
+    },
+    "COMP-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the calibration of the hardness tester with reference tablets and confirm its validity",
+      "good_en": "The calibration is valid and the result is within the acceptance limits"
+    },
+    "COMP-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the calibration of the friabilator and the number of rotations and the rotation speed according to the specification",
+      "good_en": "The apparatus is calibrated and the speed and rotations match"
+    },
+    "COMP-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the thickness gauge and that there is no zero deviation",
+      "good_en": "The reading is zero when closed and the label is valid"
+    },
+    "COMP-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a Machine Status label is present showing the status (in operation, cleaning or out of service)",
+      "good_en": "The label is posted on the machine and matches the actual status"
+    },
+    "COMP-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the cleaning label after the last cleaning and confirm the date, signature and validity",
+      "good_en": "The label is signed with a valid date and matches the cleaning log"
+    },
+    "COMP-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the hopper level sensor and its effect on the low granules alarm",
+      "good_en": "The sensor works and the alarm appears at the minimum level"
+    },
+    "COMP-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the accuracy of the tablet counter by comparing the actual count with a known number",
+      "good_en": "The difference is within the allowed limit and recorded"
+    },
+    "COMP-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the reject gate sensor and its opening timing so that no rejected tablet passes to the main stream",
+      "good_en": "The rejection occurs in time and there is no rejected tablet in the packaging"
+    },
+    "COMP-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Measure the punch length with the length gauge and confirm it has not reached the wear limit",
+      "good_en": "The length is within the limit and the wear is documented in the tooling log"
+    },
+    "COMP-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the correct die fixing key is used and that no die is loose",
+      "good_en": "All dies are fully fixed and without movement"
+    },
+    "COMP-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the turret rotation speed and its setting at the value recorded in the BMR",
+      "good_en": "The speed matches and any increase above it is justified and documented"
+    },
+    "COMP-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the pre-compression roller setting and that the final compression roller alone is not relied on",
+      "good_en": "The setting matches the product instructions and is recorded"
+    },
+    "COMP-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the take-off blade to confirm there is no wear causing scratching of the tablet surface",
+      "good_en": "The blade is intact and its edge is not sharp against the tablet"
+    },
+    "COMP-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the dust seal around the lower punch and confirm powder does not leak into the cam area",
+      "good_en": "The area is dry and without powder accumulation"
+    },
+    "COMP-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the guard interlock and confirm the machine stops when it is opened",
+      "good_en": "The machine stops immediately when the guard is opened"
+    },
+    "COMP-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the emergency stop button and confirm it works and document the test",
+      "good_en": "The button works and the test is recorded with the date"
+    },
+    "COMP-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the earthing of the machine to prevent static electricity in the presence of dust",
+      "good_en": "The earth cable is connected, bonded and undamaged"
+    },
+    "COMP-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the extraction pump filter and confirm it is replaced on time and the bags are not blocked",
+      "good_en": "The filter is replaced on time and the bag is not full"
+    },
+    "COMP-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the appropriate lubrication of the punch tips is present and that oil does not reach the die",
+      "good_en": "The lubrication matches the specification and the die is dry"
+    },
+    "COMP-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the equipment log book and confirm the start and end of operation and the batch number are recorded",
+      "good_en": "The log is complete and signed on the same day"
+    },
+    "COMP-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the BMR pages for compression to confirm all fields are complete",
+      "good_en": "All fields are complete or marked N/A with a reason"
+    },
+    "COMP-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the metal detector printouts attached to the BMR and confirm they are signed",
+      "good_en": "The printout is attached, signed and matches the actual test"
+    },
+    "COMP-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the IPC balance printout is attached and linked to the batch number and the time interval",
+      "good_en": "The printout is attached and carries the batch number"
+    },
+    "COMP-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that every user logs in with their own name and password on the machine screen",
+      "good_en": "There is no shared account and no login under another person's name"
+    },
+    "COMP-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm no shared password is used among shift members on the HMI",
+      "good_en": "Each person has an independent account and a specified authority"
+    },
+    "COMP-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the operator authority level does not allow modification of the compression parameters without authorization",
+      "good_en": "Modifying the parameters requires higher authority and a documented reason"
+    },
+    "COMP-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the record of recipe parameter changes and the reason for every change",
+      "good_en": "Every change has a reason, a signature and a review"
+    },
+    "COMP-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the USB port in the machine system is not used without documented authorization",
+      "good_en": "The ports are locked or the use is recorded and authorized"
+    },
+    "COMP-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that any handwritten data exists only in the official form",
+      "good_en": "There is no recording on plain paper inside the room"
+    },
+    "COMP-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the completeness of the electronic batch entry in the EBR system before closing the shift",
+      "good_en": "All steps are complete and signed electronically"
+    },
+    "COMP-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the granules bag received from the dispensary is closed and labelled with the product name and batch number",
+      "good_en": "The label is complete and the bag is closed and intact"
+    },
+    "COMP-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the container label to confirm the material name, its code, the batch number, the quantity and the status",
+      "good_en": "All label data match the BMR"
+    },
+    "COMP-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the granules container is closed between every filling and is not left open",
+      "good_en": "The container is always closed after use"
+    },
+    "COMP-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm every bulk container within the process is labelled with the batch number and the stage",
+      "good_en": "Every container is labelled and there is no container without identity"
+    },
+    "COMP-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify there is no more than one batch on the machine or in its surroundings at the same time",
+      "good_en": "Only one batch is in the area and it is declared on the board"
+    },
+    "COMP-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the yield calculation at the end of the batch and its comparison with the approved percentage",
+      "good_en": "The yield is within the percentage and the difference is justified and documented"
+    },
+    "COMP-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the actual quantity against the theoretical is recorded for the number of tablets produced",
+      "good_en": "Both figures are recorded and the difference is calculated accurately"
+    },
+    "COMP-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the return of excess granules to the dispensary with documentation of the quantity and signature",
+      "good_en": "The return is documented with the quantity, signature and time"
+    },
+    "COMP-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there is a clear procedure for what remains in the hopper at the end of the batch",
+      "good_en": "The residue is segregated and labelled and not mixed with the next batch"
+    },
+    "COMP-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm QC samples are taken from the batch and identified with a label carrying the batch number and stage",
+      "good_en": "The sample is labelled and recorded in the sampling log"
+    },
+    "COMP-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the reject box is present, locked and labelled with the batch number and start date",
+      "good_en": "The box is locked and its label matches the current batch"
+    },
+    "COMP-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the segregation of the rejected tablets, their weighing and the recording of the quantity in the rejection log",
+      "good_en": "The quantity is recorded and matches the actual rejected count"
+    },
+    "COMP-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there are no tablets on the floor, under the machine or around the bases",
+      "good_en": "The floor is completely free of any tablet or powder"
+    },
+    "COMP-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the extraction dust bags are closed, labelled and outside the production room",
+      "good_en": "The bags are closed and labelled and are not inside the room"
+    },
+    "COMP-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of the destruction of the rejected tablets in the presence of a witness and their signature",
+      "good_en": "The destruction record is signed by the performer and the witness"
+    },
+    "COMP-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the total rejects match the difference in the yield calculation",
+      "good_en": "The figures match and the difference is justified"
+    },
+    "COMP-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the start-up tablets are segregated and not included in the batch",
+      "good_en": "They are segregated and labelled and do not enter the final packaging"
+    },
+    "COMP-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm line clearance is performed before starting and all materials and documents of the previous batch are removed",
+      "good_en": "The room is free of any trace of the previous batch and the clearance form is signed"
+    },
+    "COMP-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the hopper is emptied and the die table cleaned after the end of the batch before handing over the room",
+      "good_en": "The hopper is empty and the surface clean and without residue"
+    },
+    "COMP-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the machine cavities, cams and dust channels to confirm no tablets or powder are trapped",
+      "good_en": "All cavities are open and clean and without residue"
+    },
+    "COMP-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the machine and the bases are lifted and the area underneath is searched for fallen tablets",
+      "good_en": "There is no tablet or accumulation under the machine"
+    },
+    "COMP-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the line clearance form signed by the operator and QA before starting the run",
+      "good_en": "Both signatures are present before the first tablet"
+    },
+    "COMP-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm all documents of the previous batch are removed from the room before the new batch starts",
+      "good_en": "There is no document belonging to another batch"
+    },
+    "COMP-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the gowning matches the requirement of the compression room",
+      "good_en": "The gowning matches the requirement and is approved"
+    },
+    "COMP-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the doors are closed and not opened during operation to maintain the differential pressure",
+      "good_en": "The doors are closed and there is no reverse air flow"
+    },
+    "COMP-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the supply air vents to confirm they are clean and without dust around the frame",
+      "good_en": "The vents are clean and without any accumulation"
+    },
+    "COMP-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the air extraction vents are not blocked and nothing is stored in front of them",
+      "good_en": "The vents are open and without obstruction"
+    },
+    "COMP-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the temperature and humidity reading and its match to the approved range and its recording",
+      "good_en": "The reading is within range and recorded in the same shift"
+    },
+    "COMP-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the differential pressure reading between the room and the adjacent area and the validity of the calibration",
+      "good_en": "The difference is within range and the gauge is calibrated and clear"
+    },
+    "COMP-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm no cardboard boxes or wood enter the compression room",
+      "good_en": "All containers are plastic or metal and clean"
+    },
+    "COMP-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the stainless steel surfaces to confirm there are no rust spots or deep scratches",
+      "good_en": "The surfaces are shiny and without rust or scratches"
+    },
+    "COMP-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm no keys, spare parts or tools are left on the machine surfaces",
+      "good_en": "There is nothing not designated on the machine"
+    },
+    "COMP-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Count the punches and dies before fitting and confirm all positions in the turret are complete",
+      "good_en": "The number matches the number of positions and is recorded in the log"
+    },
+    "COMP-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the punch absence or breakage detection sensor works if it is present on the machine",
+      "good_en": "The sensor works and the test is documented"
+    },
+    "COMP-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the punch face to confirm there is no powder sticking or incomplete embossing",
+      "good_en": "The embossing is clear and without sticking or blocking"
+    },
+    "COMP-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm no black spots or lines appear on the tablet as a result of punch wear",
+      "good_en": "The tablet surface is clean and without metallic spots"
+    },
+    "COMP-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the possible causes of weight variation (granules flow, punch length or feeder speed) at any deviation",
+      "good_en": "The cause is identified, corrected and documented before resuming operation"
+    },
+    "COMP-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify there is no lamination due to excessive force or air entrapped in the tablet",
+      "good_en": "The tablets are cohesive and without separated layers"
+    },
+    "COMP-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the pre-compression setting when capping appears and do not rely on raising the final compression",
+      "good_en": "The capping was addressed from its cause and is recorded"
+    },
+    "COMP-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the dwell time is appropriate for the current turret speed",
+      "good_en": "The speed does not exceed the limit the product was designed for"
+    },
+    "COMP-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a food grade lubricating oil is used on the parts in contact with the product",
+      "good_en": "The oil matches the specification and is recorded in the log"
+    },
+    "COMP-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a valid qualification or validation label is present for the machine and the product",
+      "good_en": "The label is present and covers the current product"
+    },
+    "COMP-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the availability of the critical spare parts (punches, dies and brushes) in the store",
+      "good_en": "The critical parts are available and recorded with a minimum stock"
+    },
+    "COMP-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the tachometer if it is used",
+      "good_en": "The calibration is valid and the reading matches the machine screen"
+    },
+    "COMP-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the approved standard weights for the IPC balance are present and their calibration certificate",
+      "good_en": "The weights are present and accompanied by a valid certificate"
+    },
+    "COMP-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the second person check of the critical operating parameters before starting",
+      "good_en": "The second signature is present on the critical values"
+    },
+    "COMP-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the weight of the granules charged to the hopper is recorded and matches the required",
+      "good_en": "The weight is recorded and matches the batch calculation"
+    },
+    "COMP-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the hold time of the granules before compression and its compliance with the approved limit",
+      "good_en": "The operation is within the approved time and recorded with the time"
+    },
+    "COMP-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the semi-finished tablet container is labelled with the batch, quantity, date and time",
+      "good_en": "The label is complete and legible on the container"
+    },
+    "COMP-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the inner liner and its closure after filling the tablets",
+      "good_en": "The liner is intact and closed without holes"
+    },
+    "COMP-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of the transfer of the tablets from the compression room to staging with the exit time",
+      "good_en": "The exit time is recorded and signed by the recipient"
+    },
+    "COMP-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a Room Status Label is present showing the cleanliness and the current status of the room",
+      "good_en": "The label matches the actual status and is signed"
+    },
+    "COMP-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the machine status label (in use) matches the product name and batch number",
+      "good_en": "The label carries the current batch data"
+    },
+    "COMP-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of the changeover between two products and confirm a cleaning verification is performed when needed",
+      "good_en": "The changeover is documented and the verification is performed according to the matrix"
+    },
+    "COMP-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify QA release of the cleaning before starting the next product on the same machine",
+      "good_en": "The release is documented before the first tablet"
+    },
+    "COMP-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the line clearance form to include the change of punches, dies and labels",
+      "good_en": "The form covers the tools, labels and materials"
+    },
+    "COMP-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the previous product's tools are completely removed from the room after the changeover",
+      "good_en": "There is no punch or die from another product"
+    },
+    "COMP-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the tool tray is labelled after dismantling with the product code and the dismantling date",
+      "good_en": "The tray is labelled and stored in its place"
+    },
+    "COMP-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there is no mixing between the tools of two products in the tool cabinet",
+      "good_en": "Every set is in its separate holder and labelled"
+    },
+    "COMP-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the tools after washing to confirm no rust or water damage has appeared",
+      "good_en": "The tools are dry and shiny and without rust"
+    },
+    "COMP-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the tools are completely dried before storage or fitting",
+      "good_en": "There is no trace of water on the tools"
+    },
+    "COMP-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the tool washing area is separated from the compression room and that water is not carried into it",
+      "good_en": "Washing is in a separate area and the room is dry"
+    },
+    "COMP-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify no wet tools are fitted on the machine at the start of the batch",
+      "good_en": "All tools are dry before fitting"
+    },
+    "COMP-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the return of relative humidity to the approved range after wet cleaning before starting production",
+      "good_en": "The reading is within range and recorded before starting"
+    },
+    "COMP-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there is no dust accumulation on high surfaces, beams and the top of the machine",
+      "good_en": "The high surfaces are clean and without a dust layer"
+    },
+    "COMP-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the procedure for handling the tablets produced before the deviation decision (segregation or release)",
+      "good_en": "The batch is segregated with a decision documented by QA"
+    },
+    "COMP-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify there are no blank or pre-printed labels in the compression area",
+      "good_en": "There is no unused or pre-printed label"
+    },
+    "COMP-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm unauthorized persons cannot access the reject tablet box",
+      "good_en": "The box is locked and its key is with the responsible person"
+    },
+    "COMP-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the hopper cover gasket and its integrity against cracking or hardening",
+      "good_en": "The gasket is intact and flexible and without cracks"
+    },
+    "COMP-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the turret guard is fitted and there are no access openings for hands",
+      "good_en": "The guard is fitted and tight and the turret cannot be reached"
+    },
+    "COMP-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the dust seal around the rotating parts and that powder does not leak",
+      "good_en": "The seal is intact and the area around it is clean"
+    },
+    "COMP-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there are no tablets or powder in or around the discharge openings",
+      "good_en": "The openings are clean and covered and without any residue"
+    },
+    "COMP-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify there is no vibration or abnormal noise from the machine during operation",
+      "good_en": "Operation is quiet and regular without vibration"
+    },
+    "COMP-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the tablet edges to confirm there are no chipped edges as a result of the take-off",
+      "good_en": "The edges are intact and without breakage"
+    },
+    "COMP-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the embossing on the tablet matches the approved product code",
+      "good_en": "The embossing is clear and matches the approved sample"
+    },
+    "COMP-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify colour homogeneity between the tablets at the start and at the end of the run",
+      "good_en": "The colour is homogeneous and without difference between the ends"
+    },
+    "COMP-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the batch is free of any foreign tablet or tablet from another product",
+      "good_en": "There is no tablet of different shape or colour"
+    },
+    "COMP-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the number of samples inspected for appearance and its match to the approved sample size",
+      "good_en": "The number matches and is recorded on the inspection sheet"
+    },
+    "COMP-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the air gun is not used to clean dust off the machine during operation",
+      "good_en": "Cleaning is by vacuum and not by blowing"
+    },
+    "COMP-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the dust extraction runs throughout the operation and is not stopped to save time",
+      "good_en": "The extraction runs from beginning to end"
+    },
+    "COMP-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the semi-finished container data is written in clear handwriting and not relied on from memory",
+      "good_en": "All data are written and clear on the label"
+    },
+    "COMP-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the supervisor's observations log on the room and confirm every observation is closed before the end of the batch",
+      "good_en": "All observations are closed or have a documented plan"
+    },
+    "COMP-201": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the tool set matches the standard of the compression machine used and that Fette tools are not fitted in the Korsch XL400 or the reverse",
+      "good_en": "The set matches the standard recorded for the machine"
+    },
+    "COMP-202": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the number of compression stations and the number of punches fitted in the Fette 2090 both match the tooling record",
+      "good_en": "The number matches and the record is signed"
+    },
+    "COMP-203": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm both sides of the turret in the Fette 3090 are equipped with the same punches and dies and the same setting",
+      "good_en": "Both sides are identical and the setting is the same"
+    },
+    "COMP-204": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the speed of the two feeders in the Fette 3090 is equal and their match to the BMR",
+      "good_en": "The two speeds are equal and matching"
+    },
+    "COMP-205": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the punch penetration depth and the ejection height setting in the Fette 2090 according to the machine instructions",
+      "good_en": "The setting matches and the instructions are available"
+    },
+    "COMP-207": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the turret guard is fitted and the interlock works on both sides of the Fette 3090",
+      "good_en": "Both guards are fitted and the interlock stops both sides"
+    },
+    "COMP-208": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the turret fixing screws in the Korsch XL400 enter their positions and are tightened to the approved torque",
+      "good_en": "The screws are in their positions and tightened to the torque"
+    },
+    "COMP-209": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the die table segments in the Korsch XL400 are level and there is no difference between the segments",
+      "good_en": "The segments are level without difference at the joints"
+    },
+    "COMP-210": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the force feeder speed in the Korsch XL400 and the granules level in the feed window",
+      "good_en": "The speed matches and the level is steady"
+    },
+    "COMP-211": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the dismantling and fitting of the turret in the Korsch XL400 is documented with the torque and the name of the performer",
+      "good_en": "The documentation is complete and the signatories are authorized"
+    },
+    "COMP-212": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the recorded compression force values belong to the machine actually used (Fette 2090 or Fette 3090 or Korsch XL400)",
+      "good_en": "The machine name on the record matches the machine in operation"
+    },
+    "COMP-213": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the turret speed does not exceed the maximum approved in the qualification of the machine used",
+      "good_en": "The speed is within the qualified limit"
+    },
+    "COMP-214": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the die table or fill cam height setting and its match to the target tablet weight",
+      "good_en": "The setting matches and the weight is within the limit"
+    },
+    "COMP-215": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the feeder drive coupling in the compression machines for noise or grease leakage",
+      "good_en": "The coupling is quiet and there is no leakage"
+    },
+    "COMP-216": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the tool set is recorded in the log of each machine separately (Fette 2090 and Fette 3090 and Korsch XL400)",
+      "good_en": "Every machine has a matching record"
+    },
+    "COMP-217": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the tool sets are labelled and stored with the machine name and the product after dismantling",
+      "good_en": "Every set is labelled and its machine is written on it"
+    },
+    "COMP-218": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the punch is stable in the turret bore and there is no play or tilting when fitted",
+      "good_en": "The punch is stable without play"
+    },
+    "COMP-219": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the turret bores and the feed frame teeth in the compression machines are cleaned of hardened powder",
+      "good_en": "The bores are clean and the feed frame is without powder"
+    },
+    "COMP-220": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the punch overload sensor by simulating an overload and confirm the machine stops immediately and record the test",
+      "good_en": "The machine stops immediately and the test is recorded"
+    },
+    "COMP-221": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the response of the compression force sensor by comparing its value with a reference device and record the difference before the batch",
+      "good_en": "The difference is within the limit and recorded"
+    },
+    "COMP-222": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the turret speed sensor reading matches the actual speed measured with the reference device",
+      "good_en": "The two readings match"
+    },
+    "COMP-223": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the hopper level sensor by simulating a low level and confirm the alert appears before the hopper empties",
+      "good_en": "The alert appears before emptying"
+    },
+    "COMP-224": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the feeder drive sensor and confirm the feed stops when the drive stops or jams",
+      "good_en": "The feed stops when the drive stops"
+    },
+    "COMP-225": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the tablet ejection sensor and confirm that tablets not ejected or broken are rejected at exit",
+      "good_en": "Tablets not ejected or broken are rejected"
+    },
+    "COMP-226": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the defective tablet reject gate and the reject confirmation sensor together and confirm the rejected tablet reaches the locked box",
+      "good_en": "Every rejected tablet reaches the box"
+    },
+    "COMP-227": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Open every guard door interlock while the machine is running and confirm it stops immediately and record the test for every door",
+      "good_en": "All doors stop the machine and the test is recorded"
+    },
+    "COMP-228": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the weight control feedback adjusts the force gradually and does not take it outside the approved hardness limits",
+      "good_en": "The adjustment is gradual and the hardness is within the limits"
+    },
+    "COMP-229": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm no sensor in the compression machine is bypassed, muted or covered, and that the bypass function is locked with a password",
+      "good_en": "There is no bypassed sensor and the bypass function is locked"
+    },
+    "COMP-230": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the sensor lenses are clean and aligned at the distance specified in the machine instructions",
+      "good_en": "The lenses are clean and the distance matches"
+    },
+    "COMP-231": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the machine response on failure of any sensor (stop, reject or alarm) is the qualified behaviour and is recorded in the qualification report",
+      "good_en": "The behaviour matches the qualified one in the report"
+    },
+    "COMP-232": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify every sensor test and its result are recorded in the BMR before the batch starts",
+      "good_en": "Every test is recorded and signed before starting"
+    }
+  }
+}

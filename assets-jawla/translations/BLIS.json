@@ -1,0 +1,981 @@
+{
+  "area_code": "BLIS",
+  "area_sha256": "b9c5d4180323bd5714cde6bef75ad5a3678038d1b9fc6ef8ae3e973f49446c1c",
+  "items": {
+    "BLIS-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the forming dies to verify that they are clean from PVC residue and free from scratches.",
+      "good_en": "The dies are clean and shiny and without scratches."
+    },
+    "BLIS-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the forming cavities are intact and not widened in a way that changes the pocket size.",
+      "good_en": "Every cavity matches the approved dimension."
+    },
+    "BLIS-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the forming plugs to verify that they are not worn or broken.",
+      "good_en": "The plugs are intact and without wear."
+    },
+    "BLIS-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the heating plate surface is clean and flat and free from burnt PVC residue.",
+      "good_en": "The surface is flat and clean and without trace of burning."
+    },
+    "BLIS-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the temperature setting of the upper and lower heating plates and its recording at the defined intervals.",
+      "good_en": "The temperature matches the approved and is recorded."
+    },
+    "BLIS-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the temperature of the cooling plates and its conformity to the approved range.",
+      "good_en": "The temperature is within the range and recorded."
+    },
+    "BLIS-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the forming air pressure at the value defined in the recipe.",
+      "good_en": "The pressure is matching and stable."
+    },
+    "BLIS-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the vacuum level required to draw the PVC inside the cavities.",
+      "good_en": "The vacuum is sufficient and the pocket is completely formed."
+    },
+    "BLIS-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Measure the pocket depth with a depth gauge and compare it with the specification.",
+      "good_en": "The depth is within the range and recorded."
+    },
+    "BLIS-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the uniformity of the pocket shape across the full width of the strip.",
+      "good_en": "All the pockets have the same shape and depth."
+    },
+    "BLIS-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the pocket wall thickness at the corners for excessive thinning.",
+      "good_en": "There is no thinning that threatens the integrity of the pocket."
+    },
+    "BLIS-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the PVC roll matches the specification (type, thickness and width) and the batch number.",
+      "good_en": "The specification is matching and the batch number is recorded."
+    },
+    "BLIS-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the recording of the PVC and Alu batch numbers in the BMR at each roll change.",
+      "good_en": "Every roll change is recorded with the number and the time."
+    },
+    "BLIS-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the Alu roll matches the specification, the width and the required printing.",
+      "good_en": "The roll is matching and the printing is approved."
+    },
+    "BLIS-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rolls are correctly installed in place and aligned with the strip path.",
+      "good_en": "The rolls are straight and the path is regular."
+    },
+    "BLIS-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the roll brake tension and that the strip is neither slack nor over-tensioned.",
+      "good_en": "The tension is balanced and the strip is tensioned evenly."
+    },
+    "BLIS-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the detection of splices in the roll and the rejection of the joined parts.",
+      "good_en": "The splice detector works and the parts are rejected."
+    },
+    "BLIS-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the end-of-roll alarm works and that a strip without Alu is prevented from passing.",
+      "good_en": "The alarm works and the machine stops."
+    },
+    "BLIS-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the sealing roller for wear or blockage of the pattern.",
+      "good_en": "The pattern is complete and the roller is not worn."
+    },
+    "BLIS-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the sealing roller pressure and its conformity to the approved value.",
+      "good_en": "The pressure is matching and stable during operation."
+    },
+    "BLIS-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the sealing temperature for each zone, its conformity to the approved and its recording.",
+      "good_en": "All the zones are within the range and recorded."
+    },
+    "BLIS-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the dwell time setting according to the line speed.",
+      "good_en": "The time matches the approved at the current speed."
+    },
+    "BLIS-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the regularity of the seal pattern along and across the strip.",
+      "good_en": "The seal is regular and without unbonded areas."
+    },
+    "BLIS-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sealing plate or roller is clean from adhering Alu residue.",
+      "good_en": "The surface is clean and without accumulation."
+    },
+    "BLIS-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the Alu strip runs without wrinkles or twisting before sealing.",
+      "good_en": "The strip is flat and without wrinkles."
+    },
+    "BLIS-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no fold or scratch in the Alu that causes a puncture in the lid.",
+      "good_en": "The lid is intact and without scratches."
+    },
+    "BLIS-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cutting knives to verify that they are sharp and free from nicks.",
+      "good_en": "The knives are sharp and without nicks."
+    },
+    "BLIS-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the accuracy of the cutting position (registration) and the conformity of the strip to the mark.",
+      "good_en": "The cut is in its position and the mark is matching."
+    },
+    "BLIS-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the quality of the cut or the perforation and the ease of separating the strip without tearing.",
+      "good_en": "Separation is clean and without tearing or residue."
+    },
+    "BLIS-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the straightness of the web tracking and that it does not deviate to the right or to the left.",
+      "good_en": "The path is straight throughout operation."
+    },
+    "BLIS-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the edge trim is removed continuously and does not accumulate on the machine.",
+      "good_en": "The trim is drawn off continuously and without accumulation."
+    },
+    "BLIS-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the trim take-up reel works and that the accumulated strip does not break.",
+      "good_en": "The reel works and the trim does not pile up."
+    },
+    "BLIS-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the vacuum pump filter to verify that it is clean and not blocked by tablet dust.",
+      "good_en": "The filter is clean and the vacuum is strong."
+    },
+    "BLIS-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cooling water flow and temperature and the absence of leakage around the connections.",
+      "good_en": "The flow is regular, the temperature is within the range and there is no leakage."
+    },
+    "BLIS-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the machine earthing is connected to prevent static electricity from the PVC and the Alu.",
+      "good_en": "The earthing is connected and tested."
+    },
+    "BLIS-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the guards and the interlocks and verify that the machine stops when they are opened.",
+      "good_en": "The machine stops immediately when the guard is opened."
+    },
+    "BLIS-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the emergency button and record the test.",
+      "good_en": "The button works and the test is documented."
+    },
+    "BLIS-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the missing tablet sensor works and that it is tested with an incomplete sample.",
+      "good_en": "The sensor detects the shortage and rejects the strip."
+    },
+    "BLIS-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the vision inspection system works and that it is tested with samples of known defects.",
+      "good_en": "The system rejects all the defective samples and the test is recorded."
+    },
+    "BLIS-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the reject gate or the blow-off works and that the rejected strip reaches the reject box.",
+      "good_en": "The rejection works and no rejected strip reaches the main stream."
+    },
+    "BLIS-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the reject box is locked and assigned with the batch number.",
+      "good_en": "The box is locked and its label is complete."
+    },
+    "BLIS-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the coding printer works and that the printing is clear on the Alu.",
+      "good_en": "The printing is clear and fully legible."
+    },
+    "BLIS-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the position of the code on the strip and that it does not fall on the sealing area.",
+      "good_en": "The code is in its approved position and clear."
+    },
+    "BLIS-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the leak test is performed with the dye solution at the approved number and frequency.",
+      "good_en": "The number is performed and the result is recorded."
+    },
+    "BLIS-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the leak test result and verify that the dye has not entered any pocket.",
+      "good_en": "There is no pocket dyed from inside."
+    },
+    "BLIS-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the dye solution is prepared at the correct concentration and labelled with the preparation date.",
+      "good_en": "The concentration is matching and the label is complete."
+    },
+    "BLIS-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the immersion time of the sample in the dye and its conformity to the procedure.",
+      "good_en": "The time is matching and recorded."
+    },
+    "BLIS-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the measurement of the seal strength with the tensile device at the approved number.",
+      "good_en": "The values are within the range and recorded."
+    },
+    "BLIS-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the recording of the seal strength values on the IPC sheet with the time and the batch number.",
+      "good_en": "Every value is recorded at its time."
+    },
+    "BLIS-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the burst test is performed if it is required and that its result is documented.",
+      "good_en": "The test is performed and the result is acceptable."
+    },
+    "BLIS-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the pocket integrity for a puncture or clear thinning.",
+      "good_en": "All the pockets are intact and without punctures."
+    },
+    "BLIS-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no wrinkling or delamination of the lid after sealing.",
+      "good_en": "The lid is sealed and flat and without delamination."
+    },
+    "BLIS-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a tablet is present in every pocket and that there is no empty pocket.",
+      "good_en": "All the pockets are filled and no pocket is empty."
+    },
+    "BLIS-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the empty pocket detector, if present, works and that it is tested with an empty sample.",
+      "good_en": "The detector works and the test is documented."
+    },
+    "BLIS-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the appearance of the tablet inside the pocket to verify that there is no scratching or chipping during feeding.",
+      "good_en": "The tablets are intact and without damage."
+    },
+    "BLIS-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the legibility of the Alu printing (product name, batch and expiry date).",
+      "good_en": "All the data is printed and clear."
+    },
+    "BLIS-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the code inspection on the first strip and the last strip in each shift.",
+      "good_en": "The inspection is performed and documented with the sample."
+    },
+    "BLIS-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the code is inspected at the defined intervals during operation and not only at the beginning.",
+      "good_en": "The inspection is repeated according to the approved frequency."
+    },
+    "BLIS-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the number of tablets in each strip or card and its conformity to the specification.",
+      "good_en": "The number is matching for every strip."
+    },
+    "BLIS-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Measure the dimensions of the blister card or strip and compare them with the specification.",
+      "good_en": "The dimensions are within the range and recorded."
+    },
+    "BLIS-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the quality of the cut edges and the absence of sharp or uneven edges.",
+      "good_en": "The edges are clean and flat."
+    },
+    "BLIS-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the rejection of strips that have lifted foil or an incomplete seal.",
+      "good_en": "There is no strip with a lifted lid edge."
+    },
+    "BLIS-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no slivers or thin residue of Alu inside the pockets.",
+      "good_en": "There is no metal residue at all inside the pocket."
+    },
+    "BLIS-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the pockets for PVC shavings or small pieces.",
+      "good_en": "There is no PVC at all inside the pockets."
+    },
+    "BLIS-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no tablet dust in the sealing area.",
+      "good_en": "The sealing area is clean and without dust."
+    },
+    "BLIS-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no dust or tablets adhere to the Alu because of static electricity.",
+      "good_en": "The Alu is clean and without adhesion."
+    },
+    "BLIS-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the frequency of the IPC checks and its conformity to the frequency approved in the BMR.",
+      "good_en": "The intervals are equal and no exceedance is permitted."
+    },
+    "BLIS-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the IPC results are entered in the BMR at the same time as the inspection.",
+      "good_en": "The recorded time matches the inspection time."
+    },
+    "BLIS-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a clear procedure exists when an IPC result goes out of limit and the line is stopped.",
+      "good_en": "The procedure is posted and actually applied."
+    },
+    "BLIS-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the retention of the IPC samples and their assignment with the batch number and the time.",
+      "good_en": "The samples are retained and labelled."
+    },
+    "BLIS-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the sealing temperature sensors and the validity of their label.",
+      "good_en": "The calibration is valid and the readings are matching."
+    },
+    "BLIS-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the calibration of the heating plate temperature sensors.",
+      "good_en": "The label is valid and the reading matches the recorded."
+    },
+    "BLIS-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the sealing roller pressure gauge.",
+      "good_en": "The calibration is valid and the reading is logical."
+    },
+    "BLIS-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the calibration of the vacuum gauge.",
+      "good_en": "The label is valid and the reading is matching."
+    },
+    "BLIS-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the depth gauge used in measuring the pockets.",
+      "good_en": "The calibration is valid and the reading is correct."
+    },
+    "BLIS-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the seal strength measuring device (tensiometer) and the daily check.",
+      "good_en": "The calibration is valid and the check is recorded."
+    },
+    "BLIS-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the calibration of the dye test timer or the use of a calibrated timer.",
+      "good_en": "The timer is calibrated and works."
+    },
+    "BLIS-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the test pieces of the metal detector are present and intact in their place.",
+      "good_en": "The three pieces are present and intact."
+    },
+    "BLIS-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the test pieces are passed at the start and the end of operation and that the result is recorded.",
+      "good_en": "The tests are rejected and recorded with signature."
+    },
+    "BLIS-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the reject gate actually opens during the metal detector test.",
+      "good_en": "The gate opens and the rejected strip goes to the box."
+    },
+    "BLIS-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the aperture of the metal detector is clean and free from strip residue inside it.",
+      "good_en": "The aperture is clean and without obstruction."
+    },
+    "BLIS-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the machine status label is posted with the product name and the batch number.",
+      "good_en": "The label is complete and matching."
+    },
+    "BLIS-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the cleaning label after the end of operation and its signature with the correct date.",
+      "good_en": "The label is valid and matches the record."
+    },
+    "BLIS-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that line clearance is performed before the start of the batch and signed by the operator and QA.",
+      "good_en": "The form is complete before the first strip."
+    },
+    "BLIS-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the machine and the path to verify that no strips or tablets from a previous batch remain.",
+      "good_en": "There is no strip or tablet at all from another batch."
+    },
+    "BLIS-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the edge trim waste container is emptied before the start of operation.",
+      "good_en": "The container is empty and labelled."
+    },
+    "BLIS-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the reject box is emptied, assigned and locked before the start of the batch.",
+      "good_en": "The box is empty, locked and labelled."
+    },
+    "BLIS-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the blistering pages of the BMR to verify that all the fields are complete.",
+      "good_en": "There is no empty field without explanation."
+    },
+    "BLIS-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOP copy posted on the line is the effective one and without manual amendment.",
+      "good_en": "The version number is matching and the record is clean."
+    },
+    "BLIS-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the printouts of the sealing and heating temperatures attached to the BMR and their signature.",
+      "good_en": "Every printout is attached and signed."
+    },
+    "BLIS-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that each operator logs in with their own account on the machine system.",
+      "good_en": "There is no shared account."
+    },
+    "BLIS-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the PVC roll label and confirm the material type, the thickness, the width and the batch number.",
+      "good_en": "The label is complete and matching the specification."
+    },
+    "BLIS-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the PVC rolls are stored upright and protected from bulging and from contact with the floor.",
+      "good_en": "The rolls are upright on clean supports."
+    },
+    "BLIS-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the PVC rolls are not exposed to heat or direct sunlight that changes their properties.",
+      "good_en": "The rolls are away from heat and sunlight."
+    },
+    "BLIS-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the storage conditions of the Alu rolls and verify that they are dry and not exposed to humidity.",
+      "good_en": "The rolls are dry and without condensation."
+    },
+    "BLIS-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the Alu roll remains closed in its wrapper until the moment of use.",
+      "good_en": "The roll is closed until installation."
+    },
+    "BLIS-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the return of partial rolls to the store with a label showing the remaining quantity.",
+      "good_en": "The label shows the remaining and the opening date."
+    },
+    "BLIS-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the partial roll is re-closed in a way that prevents contamination and humidity.",
+      "good_en": "The roll is tightly closed after use."
+    },
+    "BLIS-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that two different types of PVC are not used on the same line without documentation.",
+      "good_en": "One type only and matching the BMR."
+    },
+    "BLIS-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the printed Alu design with the approved specimen before the start of operation.",
+      "good_en": "The design matches the specimen and is signed as reviewed."
+    },
+    "BLIS-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the inventory of the printed Alu (used, damaged and remaining) at the end of the batch.",
+      "good_en": "The inventory is matching and the difference is documented."
+    },
+    "BLIS-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the destruction of damaged printed Alu in the presence of a witness and its documentation.",
+      "good_en": "The destruction is documented with a signature and a witness."
+    },
+    "BLIS-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the printed Alu rolls are kept in a locked place before use.",
+      "good_en": "The rolls are in a locked cabinet."
+    },
+    "BLIS-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that any obsolete roll or printed material is removed from the line area.",
+      "good_en": "There is no cancelled printed material in the area."
+    },
+    "BLIS-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the assignment of the tablet containers dedicated to packaging before loading.",
+      "good_en": "The label carries the product, the batch and the quantity."
+    },
+    "BLIS-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the tablet container is closed after each filling of the hopper.",
+      "good_en": "The container is always closed."
+    },
+    "BLIS-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the number or the weight of the tablets loaded and its comparison with the required.",
+      "good_en": "The number is recorded and matching."
+    },
+    "BLIS-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the feeder hopper is clean before loading.",
+      "good_en": "The hopper is clean and dry."
+    },
+    "BLIS-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the feed brushes to verify that they are intact and that no bristles are shed.",
+      "good_en": "The brushes are complete and clean and without missing bristles."
+    },
+    "BLIS-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the feed hoses and the absence of cracks or tablet residue inside them.",
+      "good_en": "The hoses are intact and clean from inside."
+    },
+    "BLIS-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the vibration setting of the feeder unit and its conformity to the required speed.",
+      "good_en": "The setting is matching and the tablets move regularly."
+    },
+    "BLIS-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the tablets are not broken or scratched during feeding into the pockets.",
+      "good_en": "The tablets are intact when they enter the pocket."
+    },
+    "BLIS-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of the return of the excess tablets from the hopper after the end of the batch.",
+      "good_en": "The return is documented with the quantity and the signature."
+    },
+    "BLIS-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the weighing of the rejected strips and the recording of the quantity in the reject record.",
+      "good_en": "The weight is recorded and matching."
+    },
+    "BLIS-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the Alu waste is separated from the PVC waste and that each of them is assigned.",
+      "good_en": "Each type is in a labelled container."
+    },
+    "BLIS-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the edge trim waste bags and their removal from the room before the end of the shift.",
+      "good_en": "The bags are labelled and outside the room."
+    },
+    "BLIS-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no waste is left in the packaging room after the end of the shift.",
+      "good_en": "The room is free from waste."
+    },
+    "BLIS-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no strips or tablets on the floor around the line.",
+      "good_en": "The floor is completely clear."
+    },
+    "BLIS-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect under the machine and the waste area for fallen strips.",
+      "good_en": "There is no strip at all under the machine."
+    },
+    "BLIS-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the line clearance form after the end of the batch and its signature.",
+      "good_en": "The form is complete and signed."
+    },
+    "BLIS-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the documents of the previous batch are removed from the room before the start of a new batch.",
+      "good_en": "There is no paper at all from another batch."
+    },
+    "BLIS-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the gowning matches the requirement of the blister line.",
+      "good_en": "The gowning matches the requirement and is approved."
+    },
+    "BLIS-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the sealing area for any hair or foreign body between the PVC and the Alu.",
+      "good_en": "There is no foreign body at all in the sealing area."
+    },
+    "BLIS-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the tablet dust extraction at the feeder unit works.",
+      "good_en": "The extraction works and no dust rises."
+    },
+    "BLIS-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the extraction filter and verify that it is not blocked and that the bag is not full.",
+      "good_en": "The filter is clean and the bag is not full."
+    },
+    "BLIS-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no intact tablets in the edge trim waste container.",
+      "good_en": "The waste contains no usable tablet."
+    },
+    "BLIS-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the room humidity and verify that it remains in the range suitable for the dimensional stability of the PVC.",
+      "good_en": "The humidity is within the range and recorded."
+    },
+    "BLIS-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the room temperature and its conformity to the approved range.",
+      "good_en": "The temperature is within the range and recorded."
+    },
+    "BLIS-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the preventive maintenance label of the blister machine and the due date.",
+      "good_en": "The maintenance is performed and the label is valid."
+    },
+    "BLIS-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a valid qualification or validation label for the machine and the product exists.",
+      "good_en": "The label is present and covers the product."
+    },
+    "BLIS-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the availability of approved spare cutting knives in the store.",
+      "good_en": "The knives are available and recorded."
+    },
+    "BLIS-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of the knife change and the count before and after the change.",
+      "good_en": "The number is matching and recorded."
+    },
+    "BLIS-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the knives are stored in their protective containers after removal.",
+      "good_en": "The knives are in their containers and without contact."
+    },
+    "BLIS-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the forming dies are cleaned before storage and that no PVC residue remains on them.",
+      "good_en": "The dies are clean and dry at storage."
+    },
+    "BLIS-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the counting of the dies and its documentation before installation and after removal.",
+      "good_en": "The number is matching and recorded."
+    },
+    "BLIS-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the machine cleaning is performed after the batch according to the approved procedure.",
+      "good_en": "The cleaning is performed, recorded and signed."
+    },
+    "BLIS-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the documentation of the changeover between two products and of the cleaning performed between them.",
+      "good_en": "The changeover is documented and the cleaning is performed."
+    },
+    "BLIS-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no water remains in the machine parts after wet cleaning.",
+      "good_en": "The machine is completely dry before operation."
+    },
+    "BLIS-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the strip path and the rollers are dry before the start of the batch.",
+      "good_en": "All the surfaces are dry and without trace of water."
+    },
+    "BLIS-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the validity of the HEPA filter test of the area and its result.",
+      "good_en": "The test is valid and the result is acceptable."
+    },
+    "BLIS-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the adequacy of the number of air changes or of the extraction in the room.",
+      "good_en": "The extraction is sufficient and without dust accumulation."
+    },
+    "BLIS-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the conveyor belts to verify that they are clean and intact.",
+      "good_en": "The belts are clean and intact and without residue."
+    },
+    "BLIS-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sensors are clean and that no dust or residue hinders their operation.",
+      "good_en": "All the sensors are clean and working."
+    },
+    "BLIS-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Wipe the photo-eye lens and verify that it works.",
+      "good_en": "The lens is clean and the sensor works."
+    },
+    "BLIS-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the camera lens is clean and that no dust causes false rejection.",
+      "good_en": "The lens is clean and the system works accurately."
+    },
+    "BLIS-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the reject box sensor works and the full-box alarm.",
+      "good_en": "The sensor works and the alarm appears."
+    },
+    "BLIS-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Clean the printer head and verify the correctness of the ink or the ribbon used.",
+      "good_en": "The printing is clean and the ink is matching."
+    },
+    "BLIS-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the recording of the batch number of the ink or the ribbon in the BMR.",
+      "good_en": "The number is recorded and matching."
+    },
+    "BLIS-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the coding verification records are kept with the batch.",
+      "good_en": "The records are kept and attached to the BMR."
+    },
+    "BLIS-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the calculation of the blistering yield and the comparison of the number of tablets loaded with those packaged and rejected.",
+      "good_en": "The calculation is matching and the difference is justified."
+    },
+    "BLIS-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the number of strips produced matches the number of tablets issued to the line.",
+      "good_en": "The numbers are matching and every difference is documented."
+    },
+    "BLIS-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of the supervisor at the start of operation and at the first IPC check.",
+      "good_en": "The attendance is documented in the shift record."
+    },
+    "BLIS-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a Room Status Label showing the room status is present.",
+      "good_en": "The label matches the status and is signed."
+    },
+    "BLIS-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the cleaning label on the machine, its date and its validity.",
+      "good_en": "The label is valid and matches the record."
+    },
+    "BLIS-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the start and end of operation in the equipment log book.",
+      "good_en": "The record is complete and signed."
+    },
+    "BLIS-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no maintenance tools or replaced parts are left on the line.",
+      "good_en": "There is no tool or spare part at all."
+    },
+    "BLIS-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the stainless steel surfaces for rust or corrosion spots.",
+      "good_en": "The surfaces are shiny and without rust."
+    },
+    "BLIS-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the upper surfaces and the top of the machine are clean from dust.",
+      "good_en": "There is no dust accumulation on the elevated surfaces."
+    },
+    "BLIS-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the record of the earth continuity test of the line and its validity.",
+      "good_en": "The test is performed and its result is acceptable."
+    },
+    "BLIS-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the room is not used to store materials or containers that do not belong to operation.",
+      "good_en": "The room is dedicated to operation only."
+    },
+    "BLIS-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a gowning procedure board is present at the room entrance.",
+      "good_en": "The board is posted and matches the procedure."
+    },
+    "BLIS-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the supervisor's observations on the room and verify that they are closed.",
+      "good_en": "All the observations are closed or have a plan."
+    },
+    "BLIS-201": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the forming dies and the plugs match the approved format file and the blister machine used.",
+      "good_en": "The dies match the formats and the machine."
+    },
+    "BLIS-202": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the forming air pressure or the vacuum in the CAM machine and its conformity to the recorded value.",
+      "good_en": "The value is matching and the pockets are uniform."
+    },
+    "BLIS-203": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the forming dies are fixed in their channels in the CAM machine and do not move during operation.",
+      "good_en": "The dies are fixed in their channels and do not move."
+    },
+    "BLIS-204": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the sealing roller pressure in the CAM machine and the regularity of the pattern across the strip width.",
+      "good_en": "The pressure is matching and the pattern is regular."
+    },
+    "BLIS-205": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the sealing pressure and the dwell time in the Uhlmann machine and their conformity to the BMR.",
+      "good_en": "The pressure and the time are matching and the seal is complete."
+    },
+    "BLIS-206": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the punch set is installed with the forming die that matches it in the same machine.",
+      "good_en": "The set matches the die and is recorded."
+    },
+    "BLIS-207": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the sharpness of the punch edge in the blister machine and the absence of burr or breakage.",
+      "good_en": "The edge is sharp and intact without a burr."
+    },
+    "BLIS-208": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the complete format set for the blister line (CAM or Uhlmann) is installed and that the format checklist is signed before the start.",
+      "good_en": "The checklist is complete and signed before the first strip."
+    },
+    "BLIS-209": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the counting of the installed format parts and their conformity to the format list in the BMR.",
+      "good_en": "The number is matching and the list is signed."
+    },
+    "BLIS-210": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no format part from another machine or another product remains on the blister line.",
+      "good_en": "All the parts belong to the current format."
+    },
+    "BLIS-211": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the position and legibility of the printed code at the coding station in the CAM machine on the first strip and the last strip.",
+      "good_en": "The code is clear and in the approved position on both strips."
+    },
+    "BLIS-212": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the position and legibility of the code on the Uhlmann machine and its conformity to the approved specimen.",
+      "good_en": "The code matches the specimen and is clear."
+    },
+    "BLIS-213": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the reject gate works on every blister machine and that it is tested with a defective pocket or strip before the start.",
+      "good_en": "The gate opens during the test and the strip reaches the reject box."
+    },
+    "BLIS-214": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the counting of the rejected strips from each machine and the conformity of the count to the reject record at the end of the batch.",
+      "good_en": "The count is matching and the record is signed."
+    },
+    "BLIS-215": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the blister line speed (blisters per minute) in the CAM machine matches the qualified speed recorded in the BMR.",
+      "good_en": "The speed is matching and does not exceed the qualified limit."
+    },
+    "BLIS-216": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the recipe loaded on the HMI of the Uhlmann machine belongs to the current product and matches the approved version.",
+      "good_en": "The product name and the version are matching and the recipe belongs to this machine."
+    },
+    "BLIS-217": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the equipment number and the status label match on each blister machine (CAM 1, CAM 2, CAM 3, CAM 4 and Uhlmann).",
+      "good_en": "The numbers are matching on every machine."
+    },
+    "BLIS-218": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the operating parameters are recorded on the page of the correct machine in the BMR.",
+      "good_en": "The page belongs to the machine in operation."
+    },
+    "BLIS-219": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cooling water temperature of the forming station in the CAM machine.",
+      "good_en": "The temperature is within the range and there is no leakage."
+    },
+    "BLIS-220": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the format parts are cleaned before storage and assigned with the machine and the product.",
+      "good_en": "The parts are clean and labelled before storage."
+    },
+    "BLIS-221": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the PVC film presence sensor by simulating film breakage and verify that the line stops or the strip is rejected, and record the result.",
+      "good_en": "The line stops or the strip is rejected and the result is recorded."
+    },
+    "BLIS-222": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the film splice detection sensor in the PVC film by passing a known splice and verify that the joined parts are excluded.",
+      "good_en": "The splice is detected and the joined parts are excluded."
+    },
+    "BLIS-223": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the strip presence sensor after forming by pulling a strip from the path and verify that the line stops, and record the result.",
+      "good_en": "The line stops when the strip is absent and the result is recorded."
+    },
+    "BLIS-224": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the punch and die station sensor (tool presence and station closure) by simulating the absence of a tool or the non-closure of the station and verify that operation is prevented.",
+      "good_en": "Operation is prevented in both cases."
+    },
+    "BLIS-225": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the response of the sealing temperature sensors by comparing them with a reference device at the start of the batch and record the difference.",
+      "good_en": "The difference is within the limit and recorded for each zone."
+    },
+    "BLIS-226": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the response of the sealing pressure sensor and the stability of its reading when the pressure starts, and record the result.",
+      "good_en": "The reading is stable and matches the set point."
+    },
+    "BLIS-227": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the cutting station sensor by passing an uncut strip and verify that the line stops or the operator is alerted.",
+      "good_en": "The line stops or the operator is alerted."
+    },
+    "BLIS-229": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the reject gate and the reject confirmation sensor together so that the exit of the rejected strip is confirmed and not only the issue of the reject command.",
+      "good_en": "The exit of the rejected strip is confirmed for every reject command."
+    },
+    "BLIS-230": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Open each guard interlock during machine rotation and verify that it stops immediately, and record the test for each door.",
+      "good_en": "All the doors stop the machine and the test is recorded."
+    },
+    "BLIS-231": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no sensor on the blister machine is bypassed, muted or covered, and that the bypass function is locked with a password.",
+      "good_en": "There is no bypassed sensor and the bypass function is locked."
+    },
+    "BLIS-232": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sensor lenses are clean and aligned at the distance defined in the machine instructions.",
+      "good_en": "The lenses are clean and the distance is matching."
+    },
+    "BLIS-233": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the machine response on the failure of any sensor (stop, reject or alarm) is the qualified behaviour and is recorded in the qualification report.",
+      "good_en": "The behaviour matches the qualified one in the report."
+    },
+    "BLIS-234": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the test of each sensor and its result in the BMR before the start of the batch.",
+      "good_en": "Every test is recorded and signed before the start."
+    }
+  }
+}

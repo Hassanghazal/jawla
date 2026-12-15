@@ -1,0 +1,961 @@
+{
+  "area_code": "PACK",
+  "area_sha256": "6ca2823e32e51732adc5dc9ca0ea2e70bad599f42a204aa0278ea8aff29622c5",
+  "items": {
+    "PACK-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the carton magazine is loaded with the correct cartons, in the correct orientation, without exceeding the limit or jamming",
+      "good_en": "The cartons are in the correct orientation, the loading is within the limit and there is no jam"
+    },
+    "PACK-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the carton design with the approved sample before starting operation",
+      "good_en": "The design matches the sample and is signed off by review"
+    },
+    "PACK-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the carton batch number and quantity are recorded in the BMR",
+      "good_en": "The number and the quantity are recorded before starting"
+    },
+    "PACK-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the glue nozzle to confirm that it is clean and not blocked",
+      "good_en": "The nozzle is clean and the glue comes out evenly"
+    },
+    "PACK-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the type of glue or hot melt used, its match to the approved type and the validity of its expiry",
+      "good_en": "The type matches and the expiry is valid"
+    },
+    "PACK-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the hot melt temperature setting and its match to the approved range",
+      "good_en": "The temperature is within the range and recorded"
+    },
+    "PACK-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the glue pattern is complete on the flaps in every carton",
+      "good_en": "The glue is complete on all the flaps with no opening"
+    },
+    "PACK-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the carton tuck-in flaps are closed correctly with no springing open",
+      "good_en": "Every carton is tightly closed"
+    },
+    "PACK-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the leaflet is present in every carton",
+      "good_en": "There is no carton without a leaflet"
+    },
+    "PACK-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the leaflet presence sensor works and test it with a position without a leaflet and a position with two leaflets, and that the carton is rejected in both cases",
+      "good_en": "The sensor works and the carton is rejected in both cases"
+    },
+    "PACK-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the leaflet version with the version approved for the batch",
+      "good_en": "The version matches and no old version is present"
+    },
+    "PACK-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the reconciliation of the printed materials (leaflets, labels and cartons) at the end of the batch: used, damaged and remaining",
+      "good_en": "The reconciliation matches for each type and the difference is documented"
+    },
+    "PACK-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the code on the carton is correct (product, batch and expiry date)",
+      "good_en": "The code is correct and fully legible"
+    },
+    "PACK-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the code is printed on the leaflet if required and that it is legible",
+      "good_en": "The code is printed and clear in its position"
+    },
+    "PACK-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the code does not fall on the edge or the fold of the carton",
+      "good_en": "The code is within the approved area"
+    },
+    "PACK-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the print head is clean with no missing lines or dots, and that the thermal transfer (TTO) ribbon is intact and not wrinkled or torn",
+      "good_en": "The printing is clean and the ribbon is intact"
+    },
+    "PACK-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the type of ink or ribbon, its match to the approved one and the recording of its batch number",
+      "good_en": "The type matches and the number is recorded"
+    },
+    "PACK-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the visual inspection system (vision or OCR) for the code works and test it with a wrong sample",
+      "good_en": "The system rejects the wrong code and the test is documented"
+    },
+    "PACK-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the cartons the system did not read are rejected and do not pass to the main stream",
+      "good_en": "Every unread carton is rejected"
+    },
+    "PACK-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the reject bin is locked and identified with the batch number",
+      "good_en": "The bin is locked and labelled"
+    },
+    "PACK-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the calibration of the automatic checkweigher and its verification with test weights at the start of every shift at three levels (below target, at target and above target) and the recording of the result",
+      "good_en": "The calibration is valid, the three levels are accepted and recorded, and the rejection works"
+    },
+    "PACK-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the metal detector at the end of the line works and pass the three test pieces (Fe, Non-Fe and SS) at the start and end of the shift with the reject gate actually opening every time",
+      "good_en": "The three pieces are detected, the gate opens and the tests are recorded"
+    },
+    "PACK-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the tamper evident seal is applied correctly on every pack",
+      "good_en": "The seal is intact and fully adhered"
+    },
+    "PACK-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the shrink wrap is tight and free of holes or openings",
+      "good_en": "The wrap is tight and fully closed"
+    },
+    "PACK-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the number of packs in each bundle and in each shipper carton and its match to the specification",
+      "good_en": "The number matches and is recorded in both cases"
+    },
+    "PACK-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the label on the pack is aligned, fully adhered and free of lifted edges",
+      "good_en": "The label is straight and fully adhered"
+    },
+    "PACK-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the label data with the carton data to confirm that they match",
+      "good_en": "All the data matches"
+    },
+    "PACK-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the serialization code is correct if it is applied and that it reads with the scanner",
+      "good_en": "The code reads and matches the record"
+    },
+    "PACK-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the first carton and last carton check of the batch and their documentation by signature",
+      "good_en": "Both checks are documented and signed before release"
+    },
+    "PACK-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the IPC checks are performed at the approved frequency during operation",
+      "good_en": "The frequency is respected and recorded"
+    },
+    "PACK-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the sample size and the acceptance criteria in each IPC check",
+      "good_en": "The sample matches the approved one and the criteria are applied"
+    },
+    "PACK-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the destructive carton opening test is performed at the defined frequency",
+      "good_en": "The test is performed and the result is acceptable"
+    },
+    "PACK-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Measure the dimensions of the folded carton and compare them with the specification",
+      "good_en": "The dimensions are within the range and recorded"
+    },
+    "PACK-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the weight of the final pack and its match to the approved range",
+      "good_en": "The weight is within the range and recorded"
+    },
+    "PACK-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the number of strips or tablets inside each pack and its match to the specification",
+      "good_en": "The number matches in every pack inspected"
+    },
+    "PACK-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect opened packs for the presence of two leaflets in one carton",
+      "good_en": "There is no carton with two leaflets"
+    },
+    "PACK-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no carton without its blister strip inside",
+      "good_en": "Every carton contains the strip"
+    },
+    "PACK-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no loose tablets or strips inside the carton",
+      "good_en": "There is no loose object in the carton"
+    },
+    "PACK-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no other product or pack from another batch on the line",
+      "good_en": "One product only on the line"
+    },
+    "PACK-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the segregation of rejected packs (including those rejected by the metal detector) and their identification with the batch number and the reason for rejection",
+      "good_en": "The packs are segregated and labelled"
+    },
+    "PACK-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that damaged cartons and leaflets are destroyed in the presence of a witness and that this is documented",
+      "good_en": "The destruction is documented with a signature and a witness"
+    },
+    "PACK-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that line clearance is performed before the batch starts for each station separately and is signed by the operator and QA",
+      "good_en": "The form is complete and signed for every station before the first pack"
+    },
+    "PACK-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the line clearance form after the end of the batch and the removal of all its materials",
+      "good_en": "The form is complete and signed"
+    },
+    "PACK-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the conveyors to confirm that they are clean and free of glue residues or dust",
+      "good_en": "The belts are clean and dry"
+    },
+    "PACK-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the reject path and its bin are free of obstructions before operation",
+      "good_en": "The path is open and the bin is empty"
+    },
+    "PACK-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the guards, the safety doors and the interlocks on the line and confirm that the line stops immediately when any of them is opened, and record the test",
+      "good_en": "The line stops immediately when any guard is opened and the test is recorded"
+    },
+    "PACK-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the emergency stop at more than one location on the line and record the test",
+      "good_en": "All the buttons work and the test is documented"
+    },
+    "PACK-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the line and all its units are earthed",
+      "good_en": "The earthing is connected and tested"
+    },
+    "PACK-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the suction pump filter and confirm that it is not blocked with carton dust",
+      "good_en": "The filter is clean and the suction is adequate"
+    },
+    "PACK-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that every operator logs in with their own account on the line system",
+      "good_en": "There is no shared account"
+    },
+    "PACK-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the time of the line system, the printers and the line clock match the actual time",
+      "good_en": "The times match without drift"
+    },
+    "PACK-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the start and end of operation are recorded in the equipment log book",
+      "good_en": "The log is complete and signed"
+    },
+    "PACK-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the line status label showing the product name and the batch number is posted",
+      "good_en": "The label is complete and matches"
+    },
+    "PACK-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the cleaning label on the line, its date and its validity",
+      "good_en": "The label is valid and matches the record"
+    },
+    "PACK-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the packaging pages of the BMR to confirm that all the fields are complete",
+      "good_en": "No field is left empty without an explanation"
+    },
+    "PACK-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the SOP version posted on the line is the current one",
+      "good_en": "The version number matches and the record is clean"
+    },
+    "PACK-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the cartons are kept closed and protected before loading them into the magazine",
+      "good_en": "The cartons are closed, clean and undamaged"
+    },
+    "PACK-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no cartons or leaflets are placed directly on the floor",
+      "good_en": "All the materials are on pallets or shelves"
+    },
+    "PACK-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the leaflet boxes are closed and identified with the product and the version",
+      "good_en": "The boxes are closed and their labels are complete"
+    },
+    "PACK-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the counting of the leaflets on issue to the line and its recording",
+      "good_en": "The count is recorded and signed on delivery"
+    },
+    "PACK-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the labels are issued against the BMR with an accurate count and a signature",
+      "good_en": "The count matches and is signed by both parties"
+    },
+    "PACK-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the unused labels are returned to the store with counting and documentation",
+      "good_en": "The return is documented with the count and the signature"
+    },
+    "PACK-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no label remains on the line after the end of the batch",
+      "good_en": "There is no label in the area"
+    },
+    "PACK-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the old (obsolete) cartons or leaflets are removed from the line area",
+      "good_en": "There is no obsolete printed material"
+    },
+    "PACK-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the unused printed materials are kept in a locked place during stoppages",
+      "good_en": "The printed materials are locked and recorded"
+    },
+    "PACK-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect a sample of cartons before loading for printing defects or stains",
+      "good_en": "All the cartons inspected are sound in printing"
+    },
+    "PACK-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the cartons with glue stains or contamination marks are rejected",
+      "good_en": "There is no contaminated carton in production"
+    },
+    "PACK-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the carton colour with the approved sample to confirm that there is no difference",
+      "good_en": "The colour matches the sample"
+    },
+    "PACK-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no cartons of another product in the same loading area",
+      "good_en": "One product only in the area"
+    },
+    "PACK-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the identification of the incoming strip containers to the line with the product, the batch and the quantity",
+      "good_en": "The label is complete and matches"
+    },
+    "PACK-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the number of strips received and issued to the line is recorded",
+      "good_en": "The number is recorded and matches"
+    },
+    "PACK-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that any broken or defective strip is set aside before packaging",
+      "good_en": "There is no defective strip inside the pack"
+    },
+    "PACK-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the strips with a lifted lid are rejected before they are inserted into the carton",
+      "good_en": "All the strips have an intact seal"
+    },
+    "PACK-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that two strips are not inserted into one carton by mistake",
+      "good_en": "One strip per pack"
+    },
+    "PACK-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect opened packs for loose tablets or fragments inside the carton",
+      "good_en": "The carton is clean and free of any loose object"
+    },
+    "PACK-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the hourly code check and its documentation with the signed sample",
+      "good_en": "Every check is documented with the time and the sample"
+    },
+    "PACK-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the code is re-verified after any change of the ink ribbon, the print head or the printer settings and that this is documented",
+      "good_en": "The verification is performed and documented before production is resumed"
+    },
+    "PACK-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the printed code with the batch number and the expiry date in the BMR",
+      "good_en": "The code matches the record exactly"
+    },
+    "PACK-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the calculation of the expiry date is reviewed by a second person",
+      "good_en": "The review is signed by two persons"
+    },
+    "PACK-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the laser code is clear or has sufficient contrast for machine reading",
+      "good_en": "The code is readable by the scanner and by eye"
+    },
+    "PACK-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the printer settings are locked and that the operator is prevented from changing the code",
+      "good_en": "The settings are locked and any change requires authorization"
+    },
+    "PACK-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the retention of the code visual inspection records with the batch",
+      "good_en": "The records are kept and attached"
+    },
+    "PACK-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the emptying of the reject bin at intervals and the documentation of the quantities",
+      "good_en": "Every emptying is documented with the time and the quantity"
+    },
+    "PACK-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bags or boxes for carton waste are labelled before they are taken out",
+      "good_en": "The waste is labelled and closed"
+    },
+    "PACK-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that carton waste or any waste is not stored inside the packaging room and is moved out of it",
+      "good_en": "The waste is moved out of the room and not stored inside it"
+    },
+    "PACK-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of the destruction of rejected packs or rejected product in the presence of a witness",
+      "good_en": "The destruction is documented and signed"
+    },
+    "PACK-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the shipper label is correct and matches the content",
+      "good_en": "The data matches the actual content"
+    },
+    "PACK-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the shipper cartons on each pallet are counted and recorded",
+      "good_en": "The count matches and is recorded"
+    },
+    "PACK-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the pallet label and confirm the product, the batch and the quantity",
+      "good_en": "The label is complete and matches"
+    },
+    "PACK-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the pallet is stable and that the stretch wrap is tight around it",
+      "good_en": "The pallet is stable and the wrap is tight"
+    },
+    "PACK-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the storage conditions of the finished product after packaging and their match to the approved ones",
+      "good_en": "The temperature and humidity are within the range"
+    },
+    "PACK-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the line clearance includes removal of the shipper cartons from the area",
+      "good_en": "There are no shipper cartons in the area after the clearance"
+    },
+    "PACK-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no product remains on the line at the end of the shift",
+      "good_en": "The line is empty and the product is handed over or segregated"
+    },
+    "PACK-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the full gowning specified for the final packaging room is worn and that it matches the requirement",
+      "good_en": "The gowning is complete, clean and matches the requirement"
+    },
+    "PACK-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the floor around the line is intact and free of cartons or leaflets",
+      "good_en": "The floor is intact and completely clear"
+    },
+    "PACK-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the supply air grilles for dust or carton fibres",
+      "good_en": "The grilles are clean without accumulation"
+    },
+    "PACK-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the temperature and humidity reading in the room and its recording",
+      "good_en": "The reading is within the range and recorded"
+    },
+    "PACK-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that carton dust does not accumulate on the upper surfaces and the shelves",
+      "good_en": "There is no accumulation of paper dust"
+    },
+    "PACK-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the cartons are stored in a dry place to prevent warping or change in dimensions",
+      "good_en": "The cartons are dry and flat"
+    },
+    "PACK-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no cartons or leaflets are stored under pipes or sources of moisture",
+      "good_en": "There are no materials under a water source"
+    },
+    "PACK-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the room is not used to store materials or equipment that do not belong to the operation",
+      "good_en": "The room is dedicated to packaging only"
+    },
+    "PACK-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a valid qualification or validation label exists for the line and the product",
+      "good_en": "The label is present and covers the product"
+    },
+    "PACK-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that critical spare parts (suction cups and glue nozzles) are available in the store",
+      "good_en": "The parts are available and recorded"
+    },
+    "PACK-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no maintenance tools or replaced parts remain on the line",
+      "good_en": "There is no tool or spare part"
+    },
+    "PACK-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the stainless steel surfaces for rust or corrosion spots",
+      "good_en": "The surfaces are shiny without rust"
+    },
+    "PACK-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the top of the line and the upper panels are clean of dust",
+      "good_en": "There is no dust accumulation on the raised surfaces"
+    },
+    "PACK-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the printer and checkweigher printouts are attached to the BMR and signed",
+      "good_en": "Every printout is attached and signed"
+    },
+    "PACK-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no pre-entries or entries written before the actual check occurs",
+      "good_en": "There is no advance recording in the record"
+    },
+    "PACK-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that every check is signed at its own time and not at the end of the shift",
+      "good_en": "The times match the time of the check"
+    },
+    "PACK-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a deviation is opened for any error in the code or difference in the count",
+      "good_en": "The deviation is opened, numbered and reported"
+    },
+    "PACK-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the supervisor is present at start-up and at the first carton check",
+      "good_en": "The attendance is documented in the shift record"
+    },
+    "PACK-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the self-inspection records of the packaging area and their results",
+      "good_en": "The inspection is performed and the observations are followed up"
+    },
+    "PACK-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the carton yield calculation and the comparison of the used with the packed and the rejected",
+      "good_en": "The calculation matches and the difference is justified"
+    },
+    "PACK-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the number of leaflets issued matches the number of packs produced",
+      "good_en": "The figures match and every difference is documented"
+    },
+    "PACK-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the number of strips issued with the number of packs produced",
+      "good_en": "The difference is within the allowed limit and justified"
+    },
+    "PACK-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the number of labels used matches the number of packs",
+      "good_en": "The number matches and the difference is documented"
+    },
+    "PACK-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a documented investigation exists when the allowed difference limit in the reconciliation is exceeded",
+      "good_en": "The investigation is opened and written before the batch is closed"
+    },
+    "PACK-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the packed product is identified with quarantine status until QC release, and that it is handed over to the store with a clear status label",
+      "good_en": "The label shows the quarantine, the product and the batch before handover"
+    },
+    "PACK-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the withdrawal of the QC samples from the packed batch and their identification",
+      "good_en": "The samples are withdrawn and labelled"
+    },
+    "PACK-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the retention samples are kept in their approved location",
+      "good_en": "The samples are retained in the required quantity"
+    },
+    "PACK-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the code and the batch data remain legible after the application of the tamper evident seal and the shrink wrap and after handling, without smudging or erasure",
+      "good_en": "The code and the data are visible, legible and not smudged"
+    },
+    "PACK-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the reject rate on the checkweigher and its comparison with the normal limit",
+      "good_en": "The rate is within the limit with no unjustified increase"
+    },
+    "PACK-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an investigation is opened when the reject rate rises repeatedly",
+      "good_en": "The investigation is opened and the cause is identified"
+    },
+    "PACK-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for the absence of glue strings on the carton or the pack",
+      "good_en": "There is no visible glue string"
+    },
+    "PACK-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the leaflet is folded correctly and that there are no torn edges",
+      "good_en": "The leaflet is folded, clean and without tears"
+    },
+    "PACK-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the leaflet does not protrude from the carton openings",
+      "good_en": "The leaflet is fully inside the carton"
+    },
+    "PACK-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the carton lid is closed at one level with no gap, and that it is not dented or bulging after closing",
+      "good_en": "The lid is flat and closed and the carton is intact without denting or bulging"
+    },
+    "PACK-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the bundle or pack label and confirm that it matches the content",
+      "good_en": "The label matches the content and the quantity"
+    },
+    "PACK-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the shipper carton is closed with full adhesive tape and identified",
+      "good_en": "The tape is complete and the label is clear"
+    },
+    "PACK-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the number of shipper cartons on the pallet matches the label",
+      "good_en": "The number matches the label"
+    },
+    "PACK-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the pallet wrap to confirm that it is not torn or loose",
+      "good_en": "The wrap is intact and tight"
+    },
+    "PACK-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the packed pallets are stored in the designated place and away from moisture",
+      "good_en": "The pallets are in their approved place and dry"
+    },
+    "PACK-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the product on the line is covered when the line stops for a whole night",
+      "good_en": "The product is covered or withdrawn to the store"
+    },
+    "PACK-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of the line cleaning after the batch and its signature",
+      "good_en": "The cleaning is performed, recorded and signed"
+    },
+    "PACK-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the line clearance form includes the reconciliation of the printed materials and not the materials only",
+      "good_en": "The form covers the printed materials and the tools"
+    },
+    "PACK-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the machine cavities after the end of the batch for trapped cartons or leaflets",
+      "good_en": "All the cavities are clean without printed materials"
+    },
+    "PACK-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the carton dust is wiped from the surfaces before the batch starts",
+      "good_en": "The surfaces are wiped and without dust"
+    },
+    "PACK-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that unauthorized persons cannot reach the reject bin",
+      "good_en": "The bin is locked and the key is with the responsible person"
+    },
+    "PACK-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the stored carton bundles for insects or their traces",
+      "good_en": "There is no insect activity among the cartons"
+    },
+    "PACK-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no damaged, dented, moisture-affected or mouldy cartons",
+      "good_en": "All the cartons are intact and dry"
+    },
+    "PACK-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of the self-inspection of the packaging line and its observations",
+      "good_en": "The inspection is documented and its observations are followed up"
+    },
+    "PACK-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the CAPA actions resulting from the last inspection or audit are closed",
+      "good_en": "Every action is closed or has a follow-up date"
+    },
+    "PACK-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the batch records are kept and archived according to the retention policy",
+      "good_en": "The records are archived and available for review"
+    },
+    "PACK-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the supervisor's observations on the line and confirm that they are closed before the end of the batch",
+      "good_en": "All the observations are closed or have a documented plan"
+    },
+    "PACK-201": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the complete format set for the cartoner and the leaflet unit is installed and that the format checklist is signed and matches the batch number before starting",
+      "good_en": "The checklist is complete, signed and specific to the batch"
+    },
+    "PACK-202": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no format part from another product or another machine remains on the packaging line",
+      "good_en": "All the parts belong to the current product"
+    },
+    "PACK-203": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the carton magazine dimensions and the feed pockets match the product format on the CAM line",
+      "good_en": "The dimensions match and the cartons pass regularly"
+    },
+    "PACK-204": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the carton separation suction at the opening and forming station on the Uhlmann line works",
+      "good_en": "The cartons are separated one carton at a time"
+    },
+    "PACK-205": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the position and legibility of the code on the first and last carton in every shift on the CAM line and the Uhlmann line and its match to the approved sample",
+      "good_en": "The code is clear and in its position on both lines and matches the sample"
+    },
+    "PACK-207": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the checkweigher reject gate is tested with a designated carton before starting and that it reaches the locked, labelled reject bin",
+      "good_en": "The designated carton reached the locked bin"
+    },
+    "PACK-208": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the reject gate works and that there is no attempt to hold it open or to bypass it",
+      "good_en": "The gate works and there is no bypass"
+    },
+    "PACK-209": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the leaflet folding unit on the CAM line and the match of its setting to the leaflet size and to the approved sample",
+      "good_en": "The fold matches the size and the sample"
+    },
+    "PACK-210": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the setting of the leaflet folding unit on the Uhlmann line and the match of the fold to the approved sample",
+      "good_en": "The fold matches the sample"
+    },
+    "PACK-211": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the suitability of the transfer parts between the blister line and the packaging line and that they do not cause the carton to turn over or to be crushed",
+      "good_en": "The parts are suitable and the cartons pass intact"
+    },
+    "PACK-212": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the operating parameters are recorded on the correct machine page in the BMR",
+      "good_en": "The page belongs to the machine in operation"
+    },
+    "PACK-213": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the equipment number and the status label match on each packaging line (CAM and Uhlmann)",
+      "good_en": "The numbers match on each line"
+    },
+    "PACK-215": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the format parts and the carton channels are cleaned before storage and identified",
+      "good_en": "The parts are clean and labelled"
+    },
+    "PACK-216": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no scratches or denting appear on the carton from the forming station on either of the two lines",
+      "good_en": "The cartons are intact without scratch or denting"
+    },
+    "PACK-217": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the suction cups and the air channels at the carton station for blockage or tears",
+      "good_en": "The cups are intact and the suction is adequate"
+    },
+    "PACK-218": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the damaged cartons are counted at a format change or line adjustment and documented",
+      "good_en": "The count is recorded and signed"
+    },
+    "PACK-219": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the blister output station from the blister line to the transfer is set so that the strips are not jammed or turned over before they enter the carton",
+      "good_en": "The strips pass regularly without jamming or turning over"
+    },
+    "PACK-220": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the format parts are installed at the blister infeed station and match the product format",
+      "good_en": "The parts match the format and the strips enter in their position"
+    },
+    "PACK-223": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the leaflet folding unit is free of any previous version after the changeover and that only the approved version is installed",
+      "good_en": "The unit is free of the previous version and the approved version is the one installed"
+    },
+    "PACK-224": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the line balance between the blister infeed, the cartoner, the coding station and the checkweigher and that the cartons do not accumulate",
+      "good_en": "There is no accumulation at any point and the line is balanced"
+    },
+    "PACK-226": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that every carton passes over the checkweigher and that no bypass path is open around it",
+      "good_en": "There is no bypass path and the carton passes over the weighing conveyor"
+    },
+    "PACK-228": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the checkweigher belt is clean and free of cartons or residues that affect the weighing accuracy",
+      "good_en": "The belt is clean and free of any residues"
+    },
+    "PACK-229": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sample weight readings on the checkweigher are recorded on the weighing station page in the BMR",
+      "good_en": "The readings are recorded on their correct page and signed"
+    },
+    "PACK-230": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the setting of the carton closing station matches the product format after every format change",
+      "good_en": "The setting matches the format and the cartons are closed tightly"
+    },
+    "PACK-231": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no open or unclosed cartons in the output of the closing station during operation",
+      "good_en": "All the cartons are tightly closed"
+    },
+    "PACK-232": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the closing station and the glue nozzles are cleaned after the end of the batch and before the format change",
+      "good_en": "The station and the nozzles are clean before the change"
+    },
+    "PACK-233": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the number of cartons delivered to the store matches those produced and rejected, and that the handover is documented with the time, the signature and the batch number",
+      "good_en": "The numbers match and the handover is documented and signed"
+    },
+    "PACK-234": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the area for accumulating the finished product before transfer is dry, designated and not used to store other materials",
+      "good_en": "The area is dry, designated and free of other materials"
+    },
+    "PACK-237": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an independent equipment number and status label exist on every station of the line (blister output, cartoner, coding station, checkweigher, closing)",
+      "good_en": "Every station carries its number and its status label"
+    },
+    "PACK-239": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that each station is cleaned separately after the batch and that the cleaning is documented under the station name",
+      "good_en": "Every station is documented with its cleaning"
+    },
+    "PACK-240": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the counting and weighing of the rejects from every station that has a reject and their match to the batch record",
+      "good_en": "The count and the weight match and are recorded for each station"
+    },
+    "PACK-241": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the leaflet version and its code match the product, the batch and the pack, and that the previous version is removed from the line area",
+      "good_en": "The version and the code match and no previous version is in the area"
+    },
+    "PACK-247": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the blister insertion and presence sensor by pulling a strip from the path before the batch starts and confirm that the corresponding carton is rejected",
+      "good_en": "The corresponding carton is rejected when the strip is pulled"
+    },
+    "PACK-248": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the carton present sensor: leave an empty position in the cartoner magazine and confirm that the feeding stops",
+      "good_en": "The feeding stops at the empty position"
+    },
+    "PACK-249": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the jam sensor at the transfer station by simulating a real jam and confirm that the line stops, and record the result",
+      "good_en": "The line stops on the jam and the result is recorded"
+    },
+    "PACK-250": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the reject confirmation sensor together with the reject gate so that the exit of the rejected carton is confirmed and not only the issue of the reject command",
+      "good_en": "The exit of the rejected carton is confirmed for every reject command"
+    },
+    "PACK-252": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the carton magazine low level sensor by simulating a low level and confirm that the alarm appears before depletion",
+      "good_en": "The alarm appears sufficiently before depletion"
+    },
+    "PACK-253": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no sensor is bypassed, muted or covered, and that the bypass function itself is locked with a password",
+      "good_en": "No sensor is bypassed and the bypass function is locked"
+    },
+    "PACK-254": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the lenses of all the sensors are clean by visual inspection and wiped at the start of the shift, and record this in the start-up checklist",
+      "good_en": "The lenses are clean and the inspection is recorded"
+    },
+    "PACK-255": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the distance and the alignment of every sensor according to the machine instructions after any adjustment to the station",
+      "good_en": "The distances and the alignment match the instructions"
+    },
+    "PACK-256": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the line response on failure of any sensor (stop, reject or alarm) is the qualified behaviour and is recorded in the qualification report",
+      "good_en": "The behaviour matches what is qualified in the report"
+    },
+    "PACK-257": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sensor alarms are recorded in the line log and are not cancelled without documentation",
+      "good_en": "Every alarm is recorded and closed with documentation"
+    },
+    "PACK-258": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the sensor brackets and the surfaces around them are cleaned of dust and glue residues",
+      "good_en": "The brackets and the surfaces are clean"
+    },
+    "PACK-259": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the test of every sensor and its result are recorded on the line page of the BMR before the batch starts",
+      "good_en": "Every test is recorded and signed before starting"
+    },
+    "PACK-260": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an approved periodic verification exists for every sensor on the line (including the checkweigher and the metal detector) and that its date is valid",
+      "good_en": "The periodic verification is valid for all the sensors"
+    },
+    "PACK-262": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the carton entry sensor at the checkweigher does not allow two cartons to pass together and that every carton is weighed individually",
+      "good_en": "Every carton is weighed individually and double passage is rejected"
+    },
+    "PACK-264": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the coding station sensor with a carton without a code and a carton with an incomplete code and confirm that the carton is rejected in both cases",
+      "good_en": "The carton is rejected in both cases"
+    }
+  }
+}

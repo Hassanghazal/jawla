@@ -1,0 +1,956 @@
+{
+  "area_code": "WASTE",
+  "area_sha256": "49a4fa7bf9519ac0b5e45290663c54f4fc5dc76a954704a71cd7a353316bdd39",
+  "items": {
+    "WASTE-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a dedicated waste bin for each type of waste",
+      "good_en": "Separate bins according to type"
+    },
+    "WASTE-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the colour of the bin matches the approved colour code",
+      "good_en": "The colour matches the guide"
+    },
+    "WASTE-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the clear labelling of each bin",
+      "good_en": "A label showing the type of waste"
+    },
+    "WASTE-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bin is closed with a tight lid",
+      "good_en": "The lid is always closed"
+    },
+    "WASTE-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of a suitable inner liner",
+      "good_en": "The liner is intact and not torn"
+    },
+    "WASTE-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bin is not filled above the limit",
+      "good_en": "Less than the limit approved in the policy"
+    },
+    "WASTE-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the condition of the bin itself",
+      "good_en": "Intact without cracks or rust"
+    },
+    "WASTE-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the bin from the outside",
+      "good_en": "Clean without any trace of product"
+    },
+    "WASTE-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bin is placed in its designated place",
+      "good_en": "It does not obstruct movement or the emergency exits"
+    },
+    "WASTE-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a bin for rejects separate from the general waste",
+      "good_en": "Two separate bins"
+    },
+    "WASTE-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rejects bin is not used for other purposes",
+      "good_en": "Dedicated to waste only"
+    },
+    "WASTE-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a container for sharps specifically",
+      "good_en": "A solid puncture-resistant container"
+    },
+    "WASTE-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of waste bags left on the floor",
+      "good_en": "No open bags"
+    },
+    "WASTE-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the liner is changed when full and tied",
+      "good_en": "Closed and tied before transfer"
+    },
+    "WASTE-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of mixed waste in the bin",
+      "good_en": "Each bin holds one type"
+    },
+    "WASTE-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the dedication of a bin for printed packaging waste",
+      "good_en": "A separate and labelled bin"
+    },
+    "WASTE-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that documents are not thrown into the production waste bin",
+      "good_en": "A separate bin for documents"
+    },
+    "WASTE-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bins can be cleaned",
+      "good_en": "Cleanable bins"
+    },
+    "WASTE-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a sufficient number of bins in the area",
+      "good_en": "A number suitable for the quantity of waste"
+    },
+    "WASTE-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that patched or temporary bins are not used",
+      "good_en": "Approved bins only"
+    },
+    "WASTE-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the bin with the area or the line it serves",
+      "good_en": "A label showing the area and the line"
+    },
+    "WASTE-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bag changes are recorded in the area log",
+      "good_en": "Recorded when needed"
+    },
+    "WASTE-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bin is not left open during the operation",
+      "good_en": "Opened momentarily only"
+    },
+    "WASTE-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a suitable bin for powder and dust",
+      "good_en": "A closed and labelled bin"
+    },
+    "WASTE-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a metal container for flammable materials when needed",
+      "good_en": "A metal container with a lid"
+    },
+    "WASTE-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the permitted bag weight is not exceeded",
+      "good_en": "Within the manual handling limit"
+    },
+    "WASTE-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the route for taking out the bags without contaminating the area",
+      "good_en": "A defined and known route"
+    },
+    "WASTE-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a rejects bin near the compression machine",
+      "good_en": "Near and labelled"
+    },
+    "WASTE-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the weight of each rejects container before transfer",
+      "good_en": "The weight is recorded"
+    },
+    "WASTE-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the quantity of rejects matches the expected",
+      "good_en": "Within the approved limits"
+    },
+    "WASTE-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calculation of the actual yield after deducting the rejects",
+      "good_en": "Calculated and recorded"
+    },
+    "WASTE-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an explanation for any large difference in the reconciliation",
+      "good_en": "Documented justification"
+    },
+    "WASTE-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rejects quantities are recorded in the Batch Record",
+      "good_en": "Recorded"
+    },
+    "WASTE-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the batch numbers on the rejects containers match",
+      "good_en": "Matching"
+    },
+    "WASTE-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that rejects from different batches are not mixed",
+      "good_en": "One container per batch"
+    },
+    "WASTE-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the performance of reconciliation for the rejected tablets",
+      "good_en": "The count and the weight match"
+    },
+    "WASTE-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the performance of reconciliation for the packaging materials",
+      "good_en": "The quantities match"
+    },
+    "WASTE-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the handling of the difference in the printed packaging materials",
+      "good_en": "A documented investigation"
+    },
+    "WASTE-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of a calibrated balance to weigh the rejects",
+      "good_en": "Valid calibration"
+    },
+    "WASTE-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rejects weights are recorded in a separate log when needed",
+      "good_en": "An organised log"
+    },
+    "WASTE-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rejects are not returned to the process without approval",
+      "good_en": "Prohibited without approval"
+    },
+    "WASTE-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a written approval for any rework or recovery",
+      "good_en": "Approved by QA"
+    },
+    "WASTE-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the quantities of reused materials are recorded",
+      "good_en": "Recorded in the Batch Record"
+    },
+    "WASTE-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the review of the reconciliation by a second person",
+      "good_en": "A signed review"
+    },
+    "WASTE-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that estimated numbers are not used in the reconciliation",
+      "good_en": "Actual weighed numbers"
+    },
+    "WASTE-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the start and end time of the rejects collection is recorded",
+      "good_en": "Recorded"
+    },
+    "WASTE-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a maximum limit of permitted rejects before stopping",
+      "good_en": "An approved and declared limit"
+    },
+    "WASTE-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the procedure when the rejects limit is exceeded",
+      "good_en": "Stopping and a documented investigation"
+    },
+    "WASTE-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the weight of the rejected tablets matches their number",
+      "good_en": "The weight and the number are consistent"
+    },
+    "WASTE-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the reason for the rejection of each quantity is recorded",
+      "good_en": "A clear reason for each quantity"
+    },
+    "WASTE-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of unlabelled rejects in the area",
+      "good_en": "Every quantity is labelled"
+    },
+    "WASTE-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rejects log is updated daily",
+      "good_en": "Updated"
+    },
+    "WASTE-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the comparison of the rejects quantities between shifts",
+      "good_en": "A documented comparison"
+    },
+    "WASTE-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the notification of QA of any unusual increase",
+      "good_en": "Documented notification"
+    },
+    "WASTE-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the performance of reconciliation for the remaining liquids",
+      "good_en": "Recorded"
+    },
+    "WASTE-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that rejects are not thrown into a general bin without recording",
+      "good_en": "Recorded and labelled"
+    },
+    "WASTE-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rejects log matches the destruction log",
+      "good_en": "The two match"
+    },
+    "WASTE-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the rejects containers with the word REJECTED",
+      "good_en": "A clear label in the approved colour"
+    },
+    "WASTE-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the correct labelling of the quarantine containers",
+      "good_en": "The word QUARANTINE is clear"
+    },
+    "WASTE-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the separation of the rejects from the approved materials",
+      "good_en": "A separate area"
+    },
+    "WASTE-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no rejects remain in the production area after the shift",
+      "good_en": "They are transferred to a designated area"
+    },
+    "WASTE-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of containers dedicated to the rejects",
+      "good_en": "Approved and labelled containers"
+    },
+    "WASTE-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the closure of the rejects containers",
+      "good_en": "Closed and tight"
+    },
+    "WASTE-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rejects containers are not refilled into product containers",
+      "good_en": "Absolutely prohibited"
+    },
+    "WASTE-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the separation between the tablet rejects and the powder rejects",
+      "good_en": "Separate containers"
+    },
+    "WASTE-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the packaging material rejects with the product and the batch",
+      "good_en": "A complete label"
+    },
+    "WASTE-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rejects are kept in a place that does not obstruct the materials path",
+      "good_en": "A designated place"
+    },
+    "WASTE-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of rejects inside the weighing area",
+      "good_en": "Prohibited inside the area"
+    },
+    "WASTE-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the separation of the rejects from the retention samples",
+      "good_en": "Completely separate"
+    },
+    "WASTE-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a defined and labelled area for the rejects in the store",
+      "good_en": "An approved area"
+    },
+    "WASTE-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rejects do not accumulate beyond the time limit",
+      "good_en": "Transferred at the defined time"
+    },
+    "WASTE-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rejects are recorded in the store log on receipt",
+      "good_en": "Recorded"
+    },
+    "WASTE-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the label on the container matches its content",
+      "good_en": "Matching"
+    },
+    "WASTE-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rejects containers are not used to store intact materials",
+      "good_en": "Prohibited"
+    },
+    "WASTE-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a tight lid on the powder rejects containers",
+      "good_en": "Closed to prevent dispersion"
+    },
+    "WASTE-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of leakage from the rejects containers",
+      "good_en": "Intact and closed"
+    },
+    "WASTE-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the separation of the rejects that need investigation from those approved for destruction",
+      "good_en": "A clear separation"
+    },
+    "WASTE-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the placement of a HOLD label on the rejects under investigation",
+      "good_en": "A clear HOLD label"
+    },
+    "WASTE-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that rejects are not moved from one area to another without documentation",
+      "good_en": "Documented transfer"
+    },
+    "WASTE-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the rejects storage area",
+      "good_en": "Clean and dry"
+    },
+    "WASTE-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the ventilation of the rejects area",
+      "good_en": "Sufficient ventilation"
+    },
+    "WASTE-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the lighting of the rejects area",
+      "good_en": "Sufficient lighting for inspection"
+    },
+    "WASTE-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of chemicals with the rejects",
+      "good_en": "Complete separation"
+    },
+    "WASTE-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the separation of the rejects of each product",
+      "good_en": "Separate by product"
+    },
+    "WASTE-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an identification card on each rejects container",
+      "good_en": "A complete card"
+    },
+    "WASTE-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rejects containers are not opened without authorisation",
+      "good_en": "Locked or protected"
+    },
+    "WASTE-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that any opening of a rejects container is recorded",
+      "good_en": "Recorded"
+    },
+    "WASTE-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the separation of the solid rejects from the liquid rejects",
+      "good_en": "Separate containers"
+    },
+    "WASTE-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rejects area is not used for the passage of people",
+      "good_en": "A separate path"
+    },
+    "WASTE-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the disposal of the rejects on the same day where possible",
+      "good_en": "No long storage"
+    },
+    "WASTE-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of sufficient space for the rejects containers",
+      "good_en": "No piling up"
+    },
+    "WASTE-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a dedicated sharps container in the area",
+      "good_en": "A solid container with a small opening"
+    },
+    "WASTE-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sharps container is not filled above the limit",
+      "good_en": "Less than three quarters"
+    },
+    "WASTE-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the closure of the sharps container after use",
+      "good_en": "Always closed"
+    },
+    "WASTE-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the correct labelling of the sharps container",
+      "good_en": "A clear label"
+    },
+    "WASTE-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of blades or broken glass in an ordinary bin",
+      "good_en": "In the designated container only"
+    },
+    "WASTE-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the disposal of the used blades immediately",
+      "good_en": "No blades left on the surfaces"
+    },
+    "WASTE-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a safe tool to pick up broken glass",
+      "good_en": "A dedicated brush and dustpan"
+    },
+    "WASTE-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a documented procedure when glass breaks in the area",
+      "good_en": "A known and applied procedure"
+    },
+    "WASTE-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the disposal of the glass ampoules in a solid container",
+      "good_en": "A dedicated container"
+    },
+    "WASTE-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sharps containers are not reused",
+      "good_en": "Used once"
+    },
+    "WASTE-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the final closure of the sharps container before transfer",
+      "good_en": "Locked and labelled"
+    },
+    "WASTE-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the handover of the sharps container to a licensed party",
+      "good_en": "A handover record"
+    },
+    "WASTE-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a sharps container near the point of use",
+      "good_en": "Near and easy to reach"
+    },
+    "WASTE-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that liquids are not placed in the sharps container",
+      "good_en": "Prohibited"
+    },
+    "WASTE-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the expiry dates of the raw materials in the area",
+      "good_en": "No expired materials"
+    },
+    "WASTE-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the expiry dates of the packaging materials",
+      "good_en": "No expired materials"
+    },
+    "WASTE-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the separation of the expired materials and their labelling",
+      "good_en": "Isolated and labelled"
+    },
+    "WASTE-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the expiry dates of the reagents at the station",
+      "good_en": "Valid"
+    },
+    "WASTE-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the expiry dates of the cleaning media",
+      "good_en": "Valid"
+    },
+    "WASTE-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an alert system for the expiry dates",
+      "good_en": "An effective follow-up system"
+    },
+    "WASTE-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the periodic review of the expiry dates",
+      "good_en": "Documented review"
+    },
+    "WASTE-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an expired material is not refilled into a new container",
+      "good_en": "Prohibited"
+    },
+    "WASTE-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the destruction of the expired materials through an approved route",
+      "good_en": "Documented destruction"
+    },
+    "WASTE-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the destruction of the expired materials is recorded",
+      "good_en": "A complete log"
+    },
+    "WASTE-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that expired materials are not stored with intact materials",
+      "good_en": "Complete separation"
+    },
+    "WASTE-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the expired materials with the word EXPIRED",
+      "good_en": "A clear label"
+    },
+    "WASTE-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that materials close to expiry are not used without assessment",
+      "good_en": "Documented assessment"
+    },
+    "WASTE-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a list of the materials close to expiry",
+      "good_en": "An updated list"
+    },
+    "WASTE-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of materials with an unknown date in the area",
+      "good_en": "Every material has a clear date"
+    },
+    "WASTE-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the disposal of the expired rejects",
+      "good_en": "Documented destruction"
+    },
+    "WASTE-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that expired materials are not recycled into a new product",
+      "good_en": "Absolutely prohibited"
+    },
+    "WASTE-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the expired materials are recorded in the store log",
+      "good_en": "Recorded"
+    },
+    "WASTE-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a defined route for the transfer of waste",
+      "good_en": "An approved and documented route"
+    },
+    "WASTE-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the waste does not pass through the clean production areas",
+      "good_en": "A separate route"
+    },
+    "WASTE-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the timing of the waste transfer",
+      "good_en": "Outside the sensitive production times"
+    },
+    "WASTE-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of a trolley dedicated to the waste",
+      "good_en": "A dedicated and labelled trolley"
+    },
+    "WASTE-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the waste trolley is not used for the intact materials",
+      "good_en": "Prohibited"
+    },
+    "WASTE-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the waste trolley after each use",
+      "good_en": "Documented cleaning"
+    },
+    "WASTE-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the waste does not pass along the raw materials path",
+      "good_en": "Separate routes"
+    },
+    "WASTE-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the closure of the bags during the transfer",
+      "good_en": "Completely closed"
+    },
+    "WASTE-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of waste falling during the transfer",
+      "good_en": "A clean route"
+    },
+    "WASTE-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a procedure for handling spilled waste",
+      "good_en": "A known and applied procedure"
+    },
+    "WASTE-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the time of the waste leaving the area is recorded",
+      "good_en": "Recorded"
+    },
+    "WASTE-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the time separation when the same lift is used for the materials and the waste",
+      "good_en": "Documented time separation"
+    },
+    "WASTE-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no waste is stored in the corridors",
+      "good_en": "The corridors are clear"
+    },
+    "WASTE-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the waste route matches the materials flow plan",
+      "good_en": "Matching"
+    },
+    "WASTE-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of labelled intermediate collection points",
+      "good_en": "Defined and labelled points"
+    },
+    "WASTE-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the waste bags are not opened at the collection points",
+      "good_en": "Closed"
+    },
+    "WASTE-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the intermediate collection points",
+      "good_en": "Clean"
+    },
+    "WASTE-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of guidance boards for the waste route",
+      "good_en": "Clear boards"
+    },
+    "WASTE-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the separation of the packaging waste route from the product route",
+      "good_en": "A clear separation"
+    },
+    "WASTE-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the waste is not moved through the weighing room",
+      "good_en": "Prohibited"
+    },
+    "WASTE-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the disposal of the changeover waste before the start of a new product",
+      "good_en": "Documented"
+    },
+    "WASTE-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of waste left in the area after the shift",
+      "good_en": "The area is clear"
+    },
+    "WASTE-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of closed baskets for manual transfer",
+      "good_en": "Closed"
+    },
+    "WASTE-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the corridor is not contaminated by traces of waste",
+      "good_en": "A clean floor"
+    },
+    "WASTE-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that any incident of spillage or contamination is recorded",
+      "good_en": "Recorded and investigated"
+    },
+    "WASTE-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a designated space to store the rejects before destruction",
+      "good_en": "An approved space"
+    },
+    "WASTE-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the locking of the rejects storage space",
+      "good_en": "Locked"
+    },
+    "WASTE-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the clear labelling of the storage space",
+      "good_en": "A clear board"
+    },
+    "WASTE-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the permitted storage duration is not exceeded",
+      "good_en": "Within the limit"
+    },
+    "WASTE-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a log for the waste entering and leaving",
+      "good_en": "An updated log"
+    },
+    "WASTE-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the storage conditions of temperature and humidity",
+      "good_en": "Suitable"
+    },
+    "WASTE-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of foodstuffs or household waste",
+      "good_en": "Prohibited"
+    },
+    "WASTE-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the separation of the flammable materials",
+      "good_en": "Separate cabinets"
+    },
+    "WASTE-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the separation of the toxic materials",
+      "good_en": "Locked cabinets"
+    },
+    "WASTE-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the containers in the storage area",
+      "good_en": "Intact and closed"
+    },
+    "WASTE-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of accumulated water or liquids",
+      "good_en": "A dry area"
+    },
+    "WASTE-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of sufficient ventilation in the storage area",
+      "good_en": "Suitable ventilation"
+    },
+    "WASTE-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no waste is stored directly on the floor",
+      "good_en": "On pallets"
+    },
+    "WASTE-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of each container with the product name, the quantity and the date",
+      "good_en": "A complete label"
+    },
+    "WASTE-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that waste from different products is not mixed",
+      "good_en": "A clear separation"
+    },
+    "WASTE-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the containers can be reached safely",
+      "good_en": "Sufficient space"
+    },
+    "WASTE-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of sufficient lighting in the storage area",
+      "good_en": "Sufficient lighting"
+    },
+    "WASTE-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of waste in the intact materials storage area",
+      "good_en": "Complete separation"
+    },
+    "WASTE-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that any difference between the stored quantity and the quantity handed over for destruction is recorded",
+      "good_en": "Matching"
+    },
+    "WASTE-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a destruction log for each quantity of waste",
+      "good_en": "A log with a reference number"
+    },
+    "WASTE-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the signature of the person who carried out the destruction",
+      "good_en": "A clear signature"
+    },
+    "WASTE-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the signature of a witness on the destruction",
+      "good_en": "witness signature"
+    },
+    "WASTE-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the quantity in the destruction log matches the quantity handed over",
+      "good_en": "Matching"
+    },
+    "WASTE-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a valid licence for the waste disposal party",
+      "good_en": "A valid licence"
+    },
+    "WASTE-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a valid contract with the disposal party",
+      "good_en": "A valid contract"
+    },
+    "WASTE-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the data of the waste carrier are recorded",
+      "good_en": "Name and vehicle number"
+    },
+    "WASTE-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a manifest or a transport permit for the hazardous waste",
+      "good_en": "A complete document"
+    },
+    "WASTE-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the archiving of the waste records",
+      "good_en": "Archived and available"
+    },
+    "WASTE-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the waste quantities are recorded monthly",
+      "good_en": "A monthly report"
+    },
+    "WASTE-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the review of the waste reports by the management",
+      "good_en": "Documented review"
+    },
+    "WASTE-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the type of waste is recorded accurately in the log",
+      "good_en": "Correct classification"
+    },
+    "WASTE-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of pre-signed destruction records",
+      "good_en": "No signature before execution"
+    },
+    "WASTE-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the destruction log matches the store log",
+      "good_en": "The two match"
+    },
+    "WASTE-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the retention of the destruction certificates from the external party",
+      "good_en": "Retained"
+    },
+    "WASTE-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the printed packaging waste is recorded specifically",
+      "good_en": "A separate log"
+    },
+    "WASTE-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the disposal of the old samples is recorded",
+      "good_en": "Recorded"
+    },
+    "WASTE-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a log for the waste returned from production",
+      "good_en": "Recorded"
+    },
+    "WASTE-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the inclusion of the waste data in the Product Quality Review",
+      "good_en": "Mentioned in the PQR"
+    },
+    "WASTE-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the waste is recorded in the electronic system where it exists",
+      "good_en": "Recorded and reviewed"
+    },
+    "WASTE-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of undocumented changes in the waste records",
+      "good_en": "Documented corrections"
+    },
+    "WASTE-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a procedure to assess the impact of waste on the environment",
+      "good_en": "An approved procedure"
+    },
+    "WASTE-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the notification of EHS of any unusual waste",
+      "good_en": "Documented notification"
+    }
+  }
+}

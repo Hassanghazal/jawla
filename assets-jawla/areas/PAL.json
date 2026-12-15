@@ -1,0 +1,870 @@
+{
+ "area_code": "PAL",
+ "area_name_ar": "الـPersonnel Airlock (PAL): دخول الأفراد",
+ "items": [
+  {
+   "id": "PAL-001",
+   "text": "افحص باب الـairlock من الداخل: لا خدوش ولا تلف في السطح يمنع التنظيف",
+   "good": "السطح أملس وسليم وقابل للتطهير بالكامل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-002",
+   "text": "تأكد أن باب الـairlock يغلق ذاتيا بالكامل بعد كل دخول",
+   "good": "الباب مغلق تماما ولا يبقى مواربا",
+   "sev": "Critical",
+   "ref": "21 CFR 211.42",
+   "tags": [
+    "equipment",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-003",
+   "text": "افحص gasket الباب: لا تشققات ولا انفصال ولا اسوداد في الزوايا",
+   "good": "الـgasket سليم وملتصق بإحكام على كل المحيط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.9",
+   "tags": [
+    "equipment",
+    "surfaces"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-004",
+   "text": "تحقق أن الـgasket يمنع فجوة الهواء عند الإغلاق",
+   "good": "لا يظهر ضوء أو تدفق هواء من بين الباب والإطار",
+   "sev": "Major",
+   "ref": "21 CFR 211.42",
+   "tags": [
+    "equipment",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-005",
+   "text": "افحص door closer: يعمل بسلاسة ولا يصفق الباب بعنف",
+   "good": "الإغلاق منتظم وهادئ في كل مرة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-006",
+   "text": "تأكد أن مقبض الباب نظيف وقابل للتطهير وغير مفكوك",
+   "good": "المقبض مثبت ونظيف وخالٍ من البودرة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-007",
+   "text": "افحص زجاج الباب: لا شروخ ولا ملصقات غير معتمدة عليه",
+   "good": "الزجاج سليم وشفاف وبدون ملصقات عشوائية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "equipment",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-008",
+   "text": "تأكد أن الباب لا يفتح إلا ببطاقة مصرح لها",
+   "good": "الدخول مقصور على الأشخاص المؤهلين فقط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "people",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-009",
+   "text": "تحقق من عمل قارئ البطاقة وعدم وجود تجاوز للدخول",
+   "good": "القارئ يعمل وكل دخول مسجل باسم صاحبه",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "equipment",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-010",
+   "text": "افحص عتبة الباب والأرضية تحتها: لا تجاويف ولا تراكم بودرة",
+   "good": "العتبة سليمة ونظيفة بدون جيوب تجمع البودرة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "surfaces",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-011",
+   "text": "تأكد أن اتجاه فتح الباب يسمح بالحركة من الأنظف إلى الأقل نظافة",
+   "good": "الفتح يتبع اتجاه تدفق الأفراد المعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-012",
+   "text": "افحص لافتة تصنيف الـairlock والمنطقة على الباب",
+   "good": "اللافتة مطابقة لخطة التصنيف وواضحة القراءة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-013",
+   "text": "تأكد أن العدد المسموح من الأشخاص داخل الـairlock مكتوب وملتزم به",
+   "good": "العدد الفعلي لا يتجاوز الحد المعلن",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2",
+   "tags": [
+    "people",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-014",
+   "text": "تحقق أن الباب لا يبقى مفتوحا أثناء حديث أو نقل معدات",
+   "good": "لا فتح مطول ولا تثبيت للباب بأي طريقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "people",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-015",
+   "text": "افحص حواف الباب والإطار: لا تقشير طلاء ولا صدأ",
+   "good": "الحواف سليمة وملساء بدون صدأ",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "surfaces",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PAL-016",
+   "text": "تحقق أن الـinterlock يمنع فتح البابين معا",
+   "good": "محاولة الفتح المتزامن تفشل دائما",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-017",
+   "text": "اختبر الـinterlock عمليا وسجل نتيجة الاختبار",
+   "good": "الاختبار موثق بتاريخ ونتيجة وتوقيع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "equipment",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-018",
+   "text": "تأكد أن إنذار الـinterlock مسموع ومرئي عند الفتح الخاطئ",
+   "good": "الإنذار يعمل بالصوت والضوء معا",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.6",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-019",
+   "text": "تحقق أن زمن تأخير فتح الباب الثاني مطابق للتصميم",
+   "good": "التأخير كافٍ لمنع التلوين المتبادل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-020",
+   "text": "افحص لوحة الـinterlock: لا أعطال مسجلة وغير مصححة",
+   "good": "كل عطل مسجل ومغلق بإصلاح موثق",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "equipment",
+    "maintenance"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "PAL-021",
+   "text": "تأكد أن أي تجاوز للـinterlock يحتاج تصريحا وموافقة QA",
+   "good": "لا تجاوز بدون ورقة معتمدة ومبرر",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.15",
+   "tags": [
+    "documentation",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-022",
+   "text": "تحقق من سجل تجاوزات الـinterlock وهل كل تجاوز مبرر",
+   "good": "السجل مكتمل وكل حالة لها سبب وتوقيع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-023",
+   "text": "افحص زر الفتح في الطوارئ ومطابقته للإجراء المكتوب",
+   "good": "الزر موجود ويعمل حسب الإجراء",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-024",
+   "text": "تأكد أن زر الطوارئ محمي بغطاء يمنع الاستخدام العرضي",
+   "good": "الغطاء سليم ولا يفتح بدون قصد",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PAL-025",
+   "text": "تحقق من وجود ملصق يشرح استخدام زر الطوارئ وما بعده",
+   "good": "الملصق واضح ومقروء بالعربية والإنجليزية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-026",
+   "text": "افحص مؤشر حالة الباب على لوحة التحكم ومطابقته للوضع الفعلي",
+   "good": "المؤشر يعكس الحالة الحقيقية للباب",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "equipment",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-027",
+   "text": "تأكد أن الـinterlock مربوط بالإنذار المركزي ولا يعمل معزولا",
+   "good": "الإنذار يظهر في النظام المركزي",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "equipment",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-028",
+   "text": "تحقق من تسجيل إنذارات الـinterlock في النظام ومراجعتها دوريا",
+   "good": "المراجعة موثقة باسم وتاريخ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-029",
+   "text": "افحص كابلات وتوصيلات الـinterlock الظاهرة",
+   "good": "الكابلات مثبتة وسليمة وغير مكشوفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "equipment",
+    "maintenance"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-030",
+   "text": "تأكد أن الباب لا يمكن تثبيته مفتوحا بأي أداة أو حبل",
+   "good": "لا يوجد أي وسيلة تثبيت قريبة من الباب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.6",
+   "tags": [
+    "people",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-031",
+   "text": "افحص gauge الـdifferential pressure عند الـairlock",
+   "good": "القراءة داخل المدى المعتمد للمنطقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-032",
+   "text": "افحص مخطط الـairlock المعلق: حديث ومطابق للوضع الفعلي",
+   "good": "المخطط ساري ومعتمد ومطابق للموقع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "documentation",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-033",
+   "text": "تحقق من أن شبكات الهواء مفتوحة وغير مسدودة أو مغطاة بالبودرة",
+   "good": "الشبكات نظيفة والهواء يمر بحرية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "utilities",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-034",
+   "text": "افحص شبكات الهواء: نظيفة وخالية من الصدأ أو التقشر",
+   "good": "الشبكات سليمة ومطهرة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "utilities",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PAL-035",
+   "text": "افحص أرضية الـairlock: لا تشققات ولا أجزاء مكسورة",
+   "good": "الأرضية سليمة ومستمرة بدون شروخ",
+   "sev": "Major",
+   "ref": "21 CFR 211.42",
+   "tags": [
+    "surfaces"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-036",
+   "text": "افحص زوايا الأرضية والحوائط: منحنية وسليمة",
+   "good": "الزوايا coved بدون فتحات أو تقشر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-037",
+   "text": "تحقق من سلامة الطلاء أو الكسوة على الحوائط",
+   "good": "لا تقشر ولا انتفاخ ولا أماكن مكشوفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "surfaces",
+    "maintenance"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-038",
+   "text": "تحقق من أن لوحات الـairlock من مادة قابلة للتنظيف",
+   "good": "المواد ملساء ومقاومة للمطهرات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "surfaces",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-039",
+   "text": "تحقق من نظافة أعلى الأبواب وأعلى الـairlock",
+   "good": "لا تراكم بودرة في الأماكن العالية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-040",
+   "text": "افحص حامل الملابس أو الخطاف داخل الـairlock إن وجد",
+   "good": "نظيف ومثبت ولا يحمل ملابس شخصية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-041",
+   "text": "تحقق من وجود مرآة أو مؤشر بصري للتأكد من إغلاق الملابس",
+   "good": "المرآة نظيفة وسليمة إن وجدت",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-042",
+   "text": "افحص سجل الأعطال المتعلقة بأبواب الـairlock",
+   "good": "الأعطال مسجلة ومغلقة",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "maintenance",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "PAL-043",
+   "text": "افحص سلوك الأبواب عند انقطاع الكهرباء",
+   "good": "الأبواب تبقى مغلقة والإنذار يعمل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.6",
+   "tags": [
+    "safety",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-044",
+   "text": "تحقق من وجود كهرباء احتياطية لأنظمة الـairlock الحرجة",
+   "good": "المصدر البديل مختبر ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 8",
+   "tags": [
+    "utilities",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-045",
+   "text": "افحص توقيع الصيانة على آخر فحص للـairlock",
+   "good": "الفحص موثق بتاريخ وتوقيع",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "maintenance",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "PAL-046",
+   "text": "تحقق من أن الـairlock مدرج في خطة المراقبة البيئية",
+   "good": "نقاط المراقبة محددة ومعلومة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-047",
+   "text": "افحص نتائج المراقبة الميكروبية للأسطح داخل الـairlock",
+   "good": "النتائج داخل الحدود وبدون اتجاه صاعد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-048",
+   "text": "افحص ملصق حالة النظافة على الـairlock: مؤرخ وموقّع",
+   "good": "الملصق مكتمل ويطابق الحالة الفعلية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-049",
+   "text": "تحقق من مطابقة ملصق النظافة لحالة المكان الفعلية",
+   "good": "المكان نظيف فعلا عند وسمه نظيفا",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-050",
+   "text": "افحص وجود spill kit قريب ومكتمل المحتويات",
+   "good": "الـkit كامل وغير منتهي الصلاحية",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-051",
+   "text": "تحقق من عدم وجود حشرات أو آثارها عند الأبواب والشبكات",
+   "good": "لا حشرات حية أو ميتة أو فضلات",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-052",
+   "text": "افحص الباب الخارجي للمنطقة: مغلق دائما",
+   "good": "لا باب مثبت مفتوحا ولا فتح دائم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "people",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-053",
+   "text": "تحقق من تشغيل الستارة الهوائية إن كانت مطلوبة",
+   "good": "الستارة تعمل ومؤشر التشغيل مضيء",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-054",
+   "text": "افحص الحصيرة اللاصقة عند المدخل واستبدالها",
+   "good": "الحصيرة نظيفة وطبقاتها سليمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-055",
+   "text": "تحقق من توقيت استبدال الحصيرة وعدد الطبقات",
+   "good": "الاستبدال مسجل حسب الجدول",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-056",
+   "text": "افحص عدم استخدام حصيرة مبللة أو متسخة",
+   "good": "الحصيرة جافة وملتصقة جيدا",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.6",
+   "tags": [
+    "cleaning",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-057",
+   "text": "تحقق من أن كل ما داخل الـairlock له سبب واضح ومسجل",
+   "good": "لا أشياء مجهولة المصدر أو الغرض",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-058",
+   "text": "تحقق من عدم استخدام الـairlock كممر تخزين مؤقت",
+   "good": "لا تخزين دائم أو مؤقت غير معتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PAL-059",
+   "text": "تحقق من توفر SOP استخدام الـairlock والـpass box عند النقطة",
+   "good": "النسخة متاحة وقابلة للقراءة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-060",
+   "text": "افحص معرفة العامل بحدود الـDP المسموحة لمنطقته",
+   "good": "العامل يذكر الحدود بدقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-061",
+   "text": "تحقق من معرفة العامل بما يجب فعله عند إنذار الـinterlock",
+   "good": "العامل يشرح التصرف الصحيح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-062",
+   "text": "افحص سجل دخول وخروج الأفراد ومطابقته للعدد الفعلي",
+   "good": "السجل مطابق للحاضرين فعلا",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PAL-063",
+   "text": "افحص حالة الـairlock بعد انتهاء الصيانة",
+   "good": "تنظيف وإعادة تأهيل موثقان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "cleaning",
+    "maintenance"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  }
+ ]
+}

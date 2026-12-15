@@ -1,0 +1,861 @@
+{
+  "area_code": "FAC",
+  "area_sha256": "4fa24ec57473dd939a65ac98d1e01c1898452daac4cdecadcb722f50928f5ed1",
+  "items": {
+    "FAC-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the external walls for cracks that allow water or insects to enter",
+      "good_en": "No open cracks and all the openings are sealed"
+    },
+    "FAC-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the render or the plaster and that it has not peeled",
+      "good_en": "The surface is sound and free of peeling"
+    },
+    "FAC-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for damp patches or efflorescence on the internal walls",
+      "good_en": "No traces of damp or salts on the internal surfaces"
+    },
+    "FAC-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no climbing plants on the walls",
+      "good_en": "The walls are free of plants and algae"
+    },
+    "FAC-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the entries of the pipes and cables in the external walls",
+      "good_en": "Every opening is sealed tightly with a suitable material"
+    },
+    "FAC-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the stability of the cladding panels and the absence of openings between them",
+      "good_en": "The panels are fixed and adjoining without gaps"
+    },
+    "FAC-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the base of the external wall for burrows or voids",
+      "good_en": "The base is sound and sealed at the floor"
+    },
+    "FAC-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for traces of water under the windows and the roof edges",
+      "good_en": "No water lines or peeling paint"
+    },
+    "FAC-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the external doors meet the walls tightly",
+      "good_en": "No openings around the door frame"
+    },
+    "FAC-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no temporary patches with cement or foam left unsealed",
+      "good_en": "Every repair is complete and with a suitable material"
+    },
+    "FAC-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the expansion joints and that they are sealed",
+      "good_en": "The joints are sealed and the sealing material is sound"
+    },
+    "FAC-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no materials or equipment are stored against the external walls",
+      "good_en": "A clear space around the building"
+    },
+    "FAC-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no boxes or debris in the corners of the building",
+      "good_en": "The corners are clean and clear"
+    },
+    "FAC-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for traces of burrows or rodent tracks near the walls",
+      "good_en": "No traces of rodent activity"
+    },
+    "FAC-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the paint of the walls towards the clean area has not peeled",
+      "good_en": "The paint is sound and does not flake"
+    },
+    "FAC-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the junction of the wall with the floor (the coving) in the corridors and the operating areas: sound and adjoining without openings",
+      "good_en": "The coving is sound and adjoining"
+    },
+    "FAC-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for traces of water leakage on the internal ceilings",
+      "good_en": "No patches or dripping or panel damage"
+    },
+    "FAC-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the structural cracks are recorded and monitored",
+      "good_en": "The cracks are monitored with measuring devices and recorded"
+    },
+    "FAC-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the flashing at the junction of the roof with the wall",
+      "good_en": "Sound and fixed and does not allow leakage"
+    },
+    "FAC-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no damp in the electrical rooms or the service rooms",
+      "good_en": "The rooms are dry and free of leakage"
+    },
+    "FAC-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the birds are not nesting on the edges and the cornices and the edges of the windows",
+      "good_en": "No nests or bird droppings"
+    },
+    "FAC-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the water drainage channel along the external wall",
+      "good_en": "Free of dust and drains quickly"
+    },
+    "FAC-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the roof membrane for damage or patching or water accumulation",
+      "good_en": "The membrane is sound and there are no ponds"
+    },
+    "FAC-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the roof surface is clean of leaves and debris",
+      "good_en": "The surface is clean and tidy"
+    },
+    "FAC-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the roof drains are open and that the mesh on them is sound",
+      "good_en": "The drains are open and covered with sound mesh"
+    },
+    "FAC-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the roof door or hatch is closed and that its keys are controlled",
+      "good_en": "The door is locked and the key is recorded in the name of its holder"
+    },
+    "FAC-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the ladder or the stairway up to the roof",
+      "good_en": "Sound and fixed and with fall protection"
+    },
+    "FAC-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the tightness of the seal of the roof door and its self-closing",
+      "good_en": "The door closes automatically and there are no openings"
+    },
+    "FAC-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no standing water on the roof",
+      "good_en": "No ponds or blockages"
+    },
+    "FAC-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the ventilation openings and the chimneys in the walls and the roof: covered with sound mesh and without openings",
+      "good_en": "Every opening is protected with sound and untorn mesh"
+    },
+    "FAC-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for nests or bird droppings at the air-conditioning units",
+      "good_en": "No nests and no droppings"
+    },
+    "FAC-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that all the openings around the pipes and the cables on the roof are sealed",
+      "good_en": "No open openings"
+    },
+    "FAC-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the roof hatch is sealed tightly from the inside",
+      "good_en": "The hatch is closed and no light or air enters"
+    },
+    "FAC-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the parapet and the coping for cracking and stability",
+      "good_en": "Sound and fixed and no open cracks"
+    },
+    "FAC-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the condensate trays drain and that there is no standing water",
+      "good_en": "The trays are dry and the drains work"
+    },
+    "FAC-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the records of the inspection of the roof and the surroundings and the corridors and the ceiling void and the openings, and their frequency",
+      "good_en": "All the inspections are recorded and signed and at a defined frequency"
+    },
+    "FAC-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no equipment or materials are left on the roof",
+      "good_en": "The roof is free of storage"
+    },
+    "FAC-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the contractors entering the roof",
+      "good_en": "The record is complete and linked to a work permit"
+    },
+    "FAC-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the gutters are free of leaves and dust",
+      "good_en": "The water passes freely and does not overflow"
+    },
+    "FAC-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the downpipes: connected and sound and not disconnected",
+      "good_en": "Every pipe is connected up to the discharge point"
+    },
+    "FAC-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rainwater is drained away from the foundation of the building",
+      "good_en": "The water does not collect next to the walls"
+    },
+    "FAC-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is mesh on the drains of the yard",
+      "good_en": "The mesh is sound and fixed"
+    },
+    "FAC-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the drainage of the external drains and the speed of the water draw-off",
+      "good_en": "No blockage and no standing water"
+    },
+    "FAC-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no water ponds at the discharge points",
+      "good_en": "The ground is level and the water drains"
+    },
+    "FAC-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Note any odour from the external drains",
+      "good_en": "No sewer odours"
+    },
+    "FAC-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the drain covers are fixed and that the risk of tripping is prevented",
+      "good_en": "The covers are fixed and level"
+    },
+    "FAC-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the rainwater does not enter the production areas",
+      "good_en": "No traces of water at the doors and the internal drains"
+    },
+    "FAC-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the paving of the yard near the building",
+      "good_en": "No wide cracks or subsidence"
+    },
+    "FAC-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the drainage drawings are available and up to date",
+      "good_en": "The drawings are available and match the actual condition"
+    },
+    "FAC-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the windows are closed and the latches fixed",
+      "good_en": "Every window is closed and tight"
+    },
+    "FAC-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the gaskets around the window glass",
+      "good_en": "Sound and adjoining without gaps"
+    },
+    "FAC-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no cracked or broken glass",
+      "good_en": "All the glass is sound"
+    },
+    "FAC-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no windows opening onto the production areas without mesh",
+      "good_en": "Every window that can be opened is protected"
+    },
+    "FAC-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the tightness of the mesh on the frame and the absence of gaps",
+      "good_en": "The mesh is fixed over the whole frame"
+    },
+    "FAC-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the edges of the windows from the inside: dead insects or dust",
+      "good_en": "The edges are clean"
+    },
+    "FAC-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no condensation or mould around the window frames",
+      "good_en": "The frames are dry and clean"
+    },
+    "FAC-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the cleanliness and the integrity of the curtains or the blinds",
+      "good_en": "Clean and not torn"
+    },
+    "FAC-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that nothing is stored on the edges of the windows",
+      "good_en": "The edges are clear"
+    },
+    "FAC-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is an opening limiter on the windows that can be opened",
+      "good_en": "The opening is limited and does not allow entry"
+    },
+    "FAC-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the window frames for rust or rot",
+      "good_en": "The frames are sound"
+    },
+    "FAC-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the sealant around the windows that are always closed",
+      "good_en": "The sealant is continuous and not cracked"
+    },
+    "FAC-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no light is visible around a closed window",
+      "good_en": "No openings of light indicating a gap"
+    },
+    "FAC-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the skylights for tightness and the absence of leakage",
+      "good_en": "Closed and no traces of water under them"
+    },
+    "FAC-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the condition of the internal windows between the areas",
+      "good_en": "Sound and closed and no gaps"
+    },
+    "FAC-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the window cleaning programme and its record",
+      "good_en": "The cleaning is performed at a defined frequency and recorded"
+    },
+    "FAC-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the emergency windows work and that the instruction signs are present",
+      "good_en": "They open easily and the signs are clear"
+    },
+    "FAC-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the perimeter fence: sound and without openings",
+      "good_en": "The fence is continuous over the whole perimeter"
+    },
+    "FAC-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the gates are closed and locked outside the working hours",
+      "good_en": "The gates are closed and locked"
+    },
+    "FAC-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the means of access control at the gate",
+      "good_en": "The entry is recorded and authorized"
+    },
+    "FAC-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the external lighting of the perimeter works at night and covers all directions",
+      "good_en": "The lighting works and covers the perimeter"
+    },
+    "FAC-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no dense plants against the building",
+      "good_en": "A clear space and trimmed plants"
+    },
+    "FAC-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the grass and the weeds are cut",
+      "good_en": "The ground is tidy and there are no hiding places"
+    },
+    "FAC-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for standing water in the yard of the site",
+      "good_en": "No ponds or swamps"
+    },
+    "FAC-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the yard is clean of debris and that there are no spills or patches of oil or chemical materials",
+      "good_en": "The yard is clean without waste or spills"
+    },
+    "FAC-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are numbered and current bait stations",
+      "good_en": "Every station is numbered and documented on the layout"
+    },
+    "FAC-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the inspection records of the bait stations",
+      "good_en": "The records are complete and signed"
+    },
+    "FAC-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the external waste containers are closed",
+      "good_en": "The lids are closed and there is no leakage"
+    },
+    "FAC-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the pallets or the materials are not stacked next to the building",
+      "good_en": "The area is clear around the building"
+    },
+    "FAC-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the movement of the cars is separated from the production areas",
+      "good_en": "A clear and separate route"
+    },
+    "FAC-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no unauthorized buildings or stores",
+      "good_en": "All the structures are approved and drawn"
+    },
+    "FAC-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the external doors close automatically",
+      "good_en": "The door closes completely after passing"
+    },
+    "FAC-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the seals around the external doors",
+      "good_en": "Sound and adjoining without gaps"
+    },
+    "FAC-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no gap under the door",
+      "good_en": "The gap is zero or within the permitted limit"
+    },
+    "FAC-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the doors stay closed when not in use",
+      "good_en": "No doors open to the outside"
+    },
+    "FAC-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the air curtain works where it exists",
+      "good_en": "It works and covers the width of the door"
+    },
+    "FAC-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the strip curtains and their integrity and cleanliness",
+      "good_en": "Complete and not torn and clean"
+    },
+    "FAC-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the adjustment of the door closers",
+      "good_en": "The door does not close violently and does not stay open"
+    },
+    "FAC-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no external door is fixed open",
+      "good_en": "No use of holding devices"
+    },
+    "FAC-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the handles and the hinges of the external doors",
+      "good_en": "They work smoothly and without defect"
+    },
+    "FAC-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the vision panels in the doors",
+      "good_en": "The glass is sound and fixed"
+    },
+    "FAC-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the interlocks between the doors work where they exist",
+      "good_en": "Two doors do not open together"
+    },
+    "FAC-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are instruction signs on the doors: do not open",
+      "good_en": "The signs are present and clear"
+    },
+    "FAC-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the threshold and the kick plate at the bottom of the door",
+      "good_en": "Sound and fixed and no gaps"
+    },
+    "FAC-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the tightness of the junction of the door frame with the wall",
+      "good_en": "No gaps or exposed filling material"
+    },
+    "FAC-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the open door alarm works where it exists",
+      "good_en": "The alarm works and has been tested"
+    },
+    "FAC-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no gap above the external door",
+      "good_en": "The upper edge is tight"
+    },
+    "FAC-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the tightness of the loading dock doors when they are closed",
+      "good_en": "No gaps that allow the entry of air or insects"
+    },
+    "FAC-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the two doors of the air lock are not opened at the same time",
+      "good_en": "The order is respected by the workers"
+    },
+    "FAC-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the status record of the doors under control",
+      "good_en": "The record is up to date and reflects the actual condition"
+    },
+    "FAC-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the utilities room is locked and that it is defined who holds the key",
+      "good_en": "The entry is limited to the authorized persons and recorded"
+    },
+    "FAC-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the cleanliness of the utilities room and that it is not used for storage",
+      "good_en": "The floor and the spaces are free of debris"
+    },
+    "FAC-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no leakage from the pumps or the pipes",
+      "good_en": "No standing water or traces of leakage"
+    },
+    "FAC-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the insulation of the pipes and that there is no exposed or damaged lagging",
+      "good_en": "The insulation is closed and sound"
+    },
+    "FAC-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the marking of the pipes with the content and the direction",
+      "good_en": "Every pipe is marked and clear"
+    },
+    "FAC-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no standing water in the trays or the tanks",
+      "good_en": "The trays are dry and the drainage works"
+    },
+    "FAC-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the drums of the water treatment and that they are closed",
+      "good_en": "The drums are labelled and closed"
+    },
+    "FAC-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the electrical panels are closed and that there are no doors left open",
+      "good_en": "All the panels are closed and labelled"
+    },
+    "FAC-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no flammable materials are stored in the utilities room",
+      "good_en": "No flammable materials or debris"
+    },
+    "FAC-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the ventilation of the utilities room is adequate",
+      "good_en": "No damp or condensation on the surfaces"
+    },
+    "FAC-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the floor drains of the utilities room",
+      "good_en": "Present and working and covered"
+    },
+    "FAC-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the record of the visits and the readings in the utilities room",
+      "good_en": "The record is complete and signed"
+    },
+    "FAC-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Note any abnormal noise or vibration in the pumps",
+      "good_en": "The sounds are normal and there is no leakage"
+    },
+    "FAC-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the steam or condensate lines and that they do not leak",
+      "good_en": "The lines are insulated and sound"
+    },
+    "FAC-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the condition of the temperature and humidity sensors in the utilities room",
+      "good_en": "Fixed and calibrated"
+    },
+    "FAC-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the maintenance corridors and the stairs and the external passages are clean of dust and debris and standing water",
+      "good_en": "All the corridors are clean without dust or debris or standing water"
+    },
+    "FAC-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no spare parts or materials are stored in the corridor or in the ceiling void",
+      "good_en": "The corridor and the ceiling void are free of storage"
+    },
+    "FAC-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the containers of the oils and the greases: labelled and closed",
+      "good_en": "Every container is labelled and in a designated place"
+    },
+    "FAC-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a designated place for the tools",
+      "good_en": "The tools are arranged and recorded"
+    },
+    "FAC-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no product or components in the maintenance corridor",
+      "good_en": "No production materials in the corridor"
+    },
+    "FAC-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the lighting in the corridor is adequate",
+      "good_en": "The lighting is adequate and fully working"
+    },
+    "FAC-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no cables laid on the floor or resting on the ceiling panels, and that they are in their routes",
+      "good_en": "The cables are in their routes and there are no cables on the floor or the ceiling"
+    },
+    "FAC-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the doors of the corridor are closed and not obstructed",
+      "good_en": "The doors are closed and not obstructed"
+    },
+    "FAC-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the route of the fire-fighting equipment is clear",
+      "good_en": "The route is clear and unobstructed"
+    },
+    "FAC-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no temporary repairs are left open",
+      "good_en": "All the repairs are complete and recorded"
+    },
+    "FAC-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the maintenance debris is removed immediately",
+      "good_en": "No remains of wires or metals"
+    },
+    "FAC-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the inspection hatches of the ceiling exist and are closed",
+      "good_en": "The hatches are closed and fixed"
+    },
+    "FAC-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the cleanliness of the ceiling void from accumulated dust",
+      "good_en": "No dust accumulation on the panels"
+    },
+    "FAC-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no leakage or water patches above the ceilings",
+      "good_en": "No patches or traces of leakage"
+    },
+    "FAC-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the ceiling panels: sound and without gaps",
+      "good_en": "All the panels are fixed and sound"
+    },
+    "FAC-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the insulation in the ceiling void",
+      "good_en": "The insulation is complete and not torn"
+    },
+    "FAC-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the ceiling void is separated from other areas where required",
+      "good_en": "No open connection between the areas"
+    },
+    "FAC-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the marking of the locations of the inspection hatches on the drawing",
+      "good_en": "The locations are drawn and matching"
+    },
+    "FAC-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no gaps between the ceiling and the walls",
+      "good_en": "The junction is tight over the whole perimeter"
+    },
+    "FAC-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the tightness of the lighting units in the ceiling",
+      "good_en": "The units are tight and there are no gaps around them"
+    },
+    "FAC-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that all the cable openings between the areas are closed",
+      "good_en": "Every opening is plugged with a suitable material"
+    },
+    "FAC-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the sealing material: sound and not cracked or shrunk",
+      "good_en": "The seal is continuous and without cracks"
+    },
+    "FAC-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are rubber grommets around the cables",
+      "good_en": "The grommets are present and sound"
+    },
+    "FAC-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no unused openings left open",
+      "good_en": "Every old opening is closed"
+    },
+    "FAC-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the cable routes are covered in the production areas",
+      "good_en": "The routes are covered and do not collect dust"
+    },
+    "FAC-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the junction boxes: closed and labelled",
+      "good_en": "Tightly closed and with clear marking"
+    },
+    "FAC-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no cables passing through the walls of the clean area without sealing",
+      "good_en": "Every crossing is closed"
+    },
+    "FAC-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that fire stopping is present where required",
+      "good_en": "Present and sound and marked"
+    },
+    "FAC-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the sealing of the openings of the pipes and the air and the steam",
+      "good_en": "Every opening is closed around the pipe"
+    },
+    "FAC-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a drawing of the service openings is available",
+      "good_en": "The drawing is available and up to date"
+    },
+    "FAC-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the floor tiles of the corridors for cracks and breakage",
+      "good_en": "The floor is sound without lifted pieces"
+    },
+    "FAC-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the tightness of the joints between the tiles",
+      "good_en": "The joints are closed and level"
+    },
+    "FAC-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no water or damp on the floor in the corridors and the operating areas",
+      "good_en": "The floor is dry in all the locations"
+    },
+    "FAC-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the floor is clean of dust and remains",
+      "good_en": "The floor is clean"
+    },
+    "FAC-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the area demarcation lines and the arrows on the floor",
+      "good_en": "Clear and not erased"
+    },
+    "FAC-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no blistering or detachment in the vinyl floors",
+      "good_en": "The surface is level and fully adhered"
+    },
+    "FAC-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the covering and the cleanliness of the drains of the corridors",
+      "good_en": "Covered and clean"
+    },
+    "FAC-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the slip resistance and the absence of a dangerously glossy surface",
+      "good_en": "The surface is safe for walking"
+    },
+    "FAC-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the pallets are not dragged in a way that damages the floor",
+      "good_en": "No scratches or breakage due to transport"
+    },
+    "FAC-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review any floor repair: approved material and documented",
+      "good_en": "The repair is approved and matches the previous materials"
+    },
+    "FAC-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the record of the inspection of the condition of the floors",
+      "good_en": "The inspection is recorded and reflects the actual condition"
+    },
+    "FAC-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the dock leveller works and is sound",
+      "good_en": "It works smoothly and without openings"
+    },
+    "FAC-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the dock shelter or the seal around the truck",
+      "good_en": "Sound and closes the gap completely"
+    },
+    "FAC-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the dock doors are closed and tight",
+      "good_en": "Closed and no gaps when not in use"
+    },
+    "FAC-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no gaps around the dock door when it is closed",
+      "good_en": "The door is tight against the frame and the floor"
+    },
+    "FAC-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the dock area is clean of debris",
+      "good_en": "No dust or packaging remains"
+    },
+    "FAC-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the incoming pallets: clean and not broken",
+      "good_en": "No cracked or contaminated wood"
+    },
+    "FAC-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the incoming inspection area is separated from production",
+      "good_en": "A designated and marked area"
+    },
+    "FAC-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no spills from the trucks",
+      "good_en": "No patches or liquids on the floor"
+    },
+    "FAC-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the control of the entry of the drivers and the contractors",
+      "good_en": "Entry in a defined area and with an escort"
+    },
+    "FAC-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the segregation of the types of waste in the holding area",
+      "good_en": "Every type in a designated and labelled container"
+    },
+    "FAC-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the waste containers are closed and labelled",
+      "good_en": "Closed and labelled with the type of waste"
+    },
+    "FAC-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the frequency of the disposal of waste and its record",
+      "good_en": "Matching the programme and recorded"
+    },
+    "FAC-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the area and the absence of odours",
+      "good_en": "Clean and no bad odour"
+    },
+    "FAC-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no openings from the waste area to production",
+      "good_en": "Completely separated and no shared doors"
+    },
+    "FAC-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the drain of the waste area: clean and covered",
+      "good_en": "Covered and working and no odour"
+    },
+    "FAC-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the restriction of entry to the waste area",
+      "good_en": "The entry is limited to the authorized persons"
+    }
+  }
+}

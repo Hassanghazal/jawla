@@ -1,0 +1,2426 @@
+{
+ "area_code": "CLEAN",
+ "area_name_ar": "التنظيف والتطهير",
+ "items": [
+  {
+   "id": "CLEAN-001",
+   "text": "افحص الـmop: نظيف وغير مهترئ",
+   "good": "الرأس متماسك بلا ألياف مفكوكة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-002",
+   "text": "تأكد من أن رأس الـmop قابل للفصل والتنظيف",
+   "good": "الفصل ممكن بدون تلف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-003",
+   "text": "افحص لون الـmop ومطابقته لنظام الترميز اللوني",
+   "good": "اللون مطابق لمنطقة الاستخدام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-004",
+   "text": "تحقق من أن الـmop مخصص للمنطقة ولا ينتقل بينها",
+   "good": "كل منطقة أدواتها الخاصة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-005",
+   "text": "افحص تخزين الـmop معلقا وجافا",
+   "good": "الرأس مرفوع ولا يلامس الأرض",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-006",
+   "text": "تأكد من عدم ترك الـmop مبللا في الدلو",
+   "good": "التجفيف قبل التخزين",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-007",
+   "text": "افحص الـbucket: نظيف وغير متشقق",
+   "good": "الدلو سليم وبدون شقوق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-008",
+   "text": "تحقق من وجود دلوين منفصلين للماء النظيف والمستعمل",
+   "good": "الفصل واضح ومطبق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-009",
+   "text": "افحص وجود عصر الـmop وأنه يعمل",
+   "good": "الـwringer سليم ويضغط بفاعلية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-010",
+   "text": "تأكد من عدم استخدام دلو واحد لأكثر من منطقة",
+   "good": "كل منطقة لها دلوها المخصص",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-011",
+   "text": "افحص ملصق الدلو واسم المنطقة",
+   "good": "الملصق واضح ومقروء",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-012",
+   "text": "تحقق من تجفيف الأدوات قبل التخزين",
+   "good": "لا تخزين لأدوات مبللة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-013",
+   "text": "افحص مكان تخزين أدوات التنظيف وفصله عن الإنتاج",
+   "good": "المخزن خارج المنطقة المصنفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-014",
+   "text": "تأكد من أن مكان التخزين جاف ومهوى",
+   "good": "لا رطوبة أو روائح",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "cleaning",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-015",
+   "text": "افحص الـcloths: نظيفة وغير ممزقة",
+   "good": "القطع سليمة ونظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-016",
+   "text": "تحقق من استخدام مناديل لمرة واحدة حيث يلزم",
+   "good": "الاستخدام الأحادي مطبق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-017",
+   "text": "افحص عدم استخدام نفس المنديل لأكثر من سطح",
+   "good": "تغيير المنديل بين الأسطح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-018",
+   "text": "تأكد من طي المنديل لاستخدام أوجه متعددة حسب الإجراء",
+   "good": "الطي مطبق كما في الـSOP",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-019",
+   "text": "افحص عدم ترك مناديل مبللة في المنطقة",
+   "good": "لا مناديل متروكة على الأسطح",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-020",
+   "text": "تحقق من غسل المناديل القماشية أو التخلص منها بعد الاستخدام",
+   "good": "المسار موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-021",
+   "text": "افحص الـsqueegee وحالته",
+   "good": "الحافة سليمة وتزيل الماء بفاعلية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-022",
+   "text": "افحص فرشاة التنظيف ونظافتها",
+   "good": "الشعيرات سليمة وخالية من البقايا",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-023",
+   "text": "تأكد من عدم استخدام فرشاة معدنية على الأسطح المطلية",
+   "good": "الفرشاة مناسبة للسطح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-024",
+   "text": "افحص المكنسة الكهربائية: نظيفة وتعمل",
+   "good": "التشغيل سليم وبدون تسريب غبار",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-025",
+   "text": "تحقق من وجود فلتر HEPA في المكنسة إن كانت مطلوبة",
+   "good": "الفلتر موجود وساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-026",
+   "text": "افحص كيس المكنسة وعدم امتلائه",
+   "good": "المستوى أقل من الحد",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-027",
+   "text": "تأكد من تنظيف المكنسة بعد كل استخدام",
+   "good": "التنظيف موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-028",
+   "text": "افحص عدم استخدام مكنسة مشتركة بين مناطق مختلفة",
+   "good": "كل منطقة مكنستها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-029",
+   "text": "تحقق من ملصق المكنسة والمنطقة المخصصة",
+   "good": "الملصق واضح",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-030",
+   "text": "افحص عربة التنظيف ونظافتها",
+   "good": "العربة نظيفة ومرتبة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-031",
+   "text": "تأكد من ترتيب العربة وعدم وجود أدوات غير مخصصة",
+   "good": "فقط أدوات التنظيف المعتمدة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-032",
+   "text": "افحص عدم استخدام العربة لنقل المواد أو المخلفات",
+   "good": "الاستخدام مقصور على التنظيف",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-033",
+   "text": "تحقق من سجل صيانة أدوات التنظيف",
+   "good": "الصيانة موثقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "maintenance",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-034",
+   "text": "افحص استبدال رؤوس الـmops حسب الجدول",
+   "good": "الاستبدال في موعده",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-035",
+   "text": "تأكد من تسجيل استبدال الأدوات",
+   "good": "السجل مكتمل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-036",
+   "text": "افحص عدم وجود ألياف متساقطة من الأدوات",
+   "good": "لا وبر ظاهر على الأسطح بعد المسح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-037",
+   "text": "تحقق من عدم استخدام أدوات مخصصة لمنطقة أخرى",
+   "good": "الالتزام بالترميز",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-038",
+   "text": "افحص أدوات التنظيف في غرفة تغيير الملابس ومطابقتها",
+   "good": "مخصصة ولونها مطابق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-040",
+   "text": "افحص عدم تخزين الأدوات داخل المنطقة المصنفة",
+   "good": "التخزين في المكان المخصص خارجها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-041",
+   "text": "تحقق من وجود ملصق نظيف على الأدوات الجاهزة",
+   "good": "الملصق يميزها عن المستعملة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-042",
+   "text": "افحص فصل الأدوات النظيفة عن المستعملة",
+   "good": "مناطق تخزين منفصلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-043",
+   "text": "تأكد من عدم استخدام الأدوات المستعملة قبل تنظيفها",
+   "good": "لا استخدام عشوائي",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-044",
+   "text": "افحص وجود سجل استلام أدوات جديدة",
+   "good": "السجل موثق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-045",
+   "text": "تحقق من أن الأدوات لا تخدش الأسطح",
+   "good": "الأدوات ناعمة ومناسبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "surfaces",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-047",
+   "text": "تأكد من تعقيم الأدوات قبل دخولها المنطقة",
+   "good": "التعقيم منفذ وموثق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-048",
+   "text": "افحص عدم وجود أدوات مكسورة أو غير صالحة",
+   "good": "كل الأدوات سليمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-049",
+   "text": "تحقق من التخلص من الأدوات التالفة فورا",
+   "good": "لا أدوات تالفة في المخزن",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-050",
+   "text": "افحص سجل تنظيف الأدوات نفسها",
+   "good": "التنظيف مسجل حسب الجدول",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-051",
+   "text": "تأكد من أن كل مطهر مستخدم معتمد ومسجل",
+   "good": "العبوة تحمل كود الاعتماد",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-052",
+   "text": "افحص ملصق عبوة المطهر: الاسم والتركيز وتاريخ التحضير",
+   "good": "كل البيانات موجودة وواضحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-053",
+   "text": "تحقق من تاريخ انتهاء صلاحية المطهر قبل الاستخدام",
+   "good": "الصلاحية سارية",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-054",
+   "text": "افحص تاريخ تحضير المحلول المخفف ومدى صلاحيته",
+   "good": "الاستخدام داخل المدة المسموحة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-055",
+   "text": "تأكد من تسجيل تحضير المحلول (dilution record)",
+   "good": "السجل يذكر الكمية والتركيز والتوقيع",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-056",
+   "text": "افحص دقة قياس التركيز باستخدام أسطوانة معتمدة",
+   "good": "القياس بالمخبار المخصص",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-057",
+   "text": "تحقق من مطابقة التركيز للتعليمات على العبوة",
+   "good": "النسبة مطابقة للـSOP",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-058",
+   "text": "افحص عدم خلط مطهرين معا دون اعتماد",
+   "good": "لا خلط عشوائي للمواد الكيميائية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-059",
+   "text": "تأكد من التناوب بين المطهرات (rotation) حسب الخطة",
+   "good": "الجدول مطبق ومسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-060",
+   "text": "افحص استخدام الـsporicide في الأوقات المحددة",
+   "good": "التطبيق مطابق للخطة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-061",
+   "text": "تحقق من احترام زمن التلامس (contact time) لكل مطهر",
+   "good": "الزمن الفعلي مطابق للتعليمات",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-062",
+   "text": "افحص عدم مسح المطهر مباشرة بعد تطبيقه",
+   "good": "التجفيف الطبيعي أو حسب الـSOP",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-063",
+   "text": "تأكد من أن السطح يبقى مبللا طوال زمن التلامس",
+   "good": "لا جفاف مبكر يقلل الفاعلية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-064",
+   "text": "افحص وجود MSDS لكل مادة كيميائية بالمنطقة",
+   "good": "النسخة متاحة وقريبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "safety",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-065",
+   "text": "تحقق من تحديث الـMSDS لآخر إصدار",
+   "good": "التاريخ حديث",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "documentation",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-066",
+   "text": "افحص تخزين المواد الكيميائية في مكان مقفل ومخصص",
+   "good": "خزانة مقفلة ومعلمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "safety",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-067",
+   "text": "تأكد من عدم تخزين مواد كيميائية داخل المنطقة المصنفة",
+   "good": "التخزين خارجها في مكان معتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "cleaning",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-068",
+   "text": "افحص فصل المواد المتوافقة عن غير المتوافقة",
+   "good": "الفصل حسب جدول التوافق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "safety",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-070",
+   "text": "افحص عدم استخدام عبوات مياه أو مشروبات لتخزين الكيماويات",
+   "good": "كل عبوة مخصصة وملصقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "safety",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-071",
+   "text": "تحقق من عدم إعادة تعبئة المطهر في عبوات رش بدون ملصق",
+   "good": "كل عبوة رش تحمل اسم المادة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-072",
+   "text": "افحص نظافة عبوات الرش وحالة فوهاتها",
+   "good": "الرش يعمل ومنتظم",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-073",
+   "text": "تأكد من وجود مخبار أو مكيال مخصص لكل مادة",
+   "good": "لا استخدام مشترك دون تنظيف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.37",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-074",
+   "text": "افحص تنظيف أدوات القياس بعد الاستخدام",
+   "good": "التنظيف موثق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-075",
+   "text": "تحقق من التخلص من المحاليل المستعملة بالطريقة المعتمدة",
+   "good": "لا صب في مصرف غير مخصص",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-077",
+   "text": "تأكد من أن ماء التنظيف نظيف ويُستبدل بانتظام",
+   "good": "الماء لا يبقى عكرا أو متسخا",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-078",
+   "text": "افحص نوعية المياه المستخدمة في التحضير",
+   "good": "مطابقة للمعتمد في الـSOP",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "cleaning",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-079",
+   "text": "تحقق من عدم استخدام مطهر منتهي الصلاحية حتى لو بدا سليما",
+   "good": "الصلاحية هي الحكم",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-080",
+   "text": "افحص وجود قائمة المطهرات المعتمدة في المنطقة",
+   "good": "القائمة معلقة ومحدثة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-081",
+   "text": "تأكد من أن كل مطهر مصرح باستخدامه على الأسطح الملامسة للمنتج",
+   "good": "الاعتماد موجود",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-082",
+   "text": "افحص عدم وجود بقايا مطهر على الأسطح بعد التنظيف",
+   "good": "لا أثر لزج أو خطوط بيضاء",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-083",
+   "text": "تحقق من استخدام ماء للشطف عند الحاجة لإزالة البقايا",
+   "good": "الشطف منفذ حسب الـSOP",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-084",
+   "text": "افحص سجل استهلاك المطهرات ومطابقته للاستخدام الفعلي",
+   "good": "الاستهلاك متوازن",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-085",
+   "text": "تأكد من أن الكميات المحضرة تتناسب مع حجم العمل",
+   "good": "لا تحضير زائد يبقى دون استخدام",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-086",
+   "text": "افحص عدم استخدام مواد معطرة أو منظفات منزلية",
+   "good": "المواد مخصصة للاستخدام الدوائي",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-087",
+   "text": "تحقق من عدم وجود مواد كيميائية في سلال المخلفات العامة",
+   "good": "التخلص بالمسار المعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "waste",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-088",
+   "text": "افحص حالة الملصقات على عبوات الرش من الرطوبة",
+   "good": "الملصق مقروء وغير تالف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-089",
+   "text": "تأكد من عدم تخزين المطهرات قرب مصادر الحرارة",
+   "good": "التخزين في مكان مناسب",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-090",
+   "text": "افحص وجود تهوية كافية في مخزن الكيماويات",
+   "good": "لا روائح متراكمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "safety",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-091",
+   "text": "تحقق من عدم وجود انسكاب كيميائي قديم في المخزن",
+   "good": "الأرضية والرفوف نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-093",
+   "text": "تأكد من معرفة العامل بكيفية التعامل مع انسكاب مطهر",
+   "good": "يشرح الخطوات",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "training",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-095",
+   "text": "تحقق من عدم استخدام عبوات تالفة أو مشروخة",
+   "good": "كل العبوات سليمة",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-096",
+   "text": "افحص سجل تدريب العاملين على تحضير المطهرات",
+   "good": "التدريب موثق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "training",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-097",
+   "text": "تأكد من أن العامل يعرف زمن التلامس لكل مادة",
+   "good": "يذكر الأزمنة بدقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "training",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-098",
+   "text": "افحص مطابقة المطهر المستخدم للجدول المعتمد للمنطقة",
+   "good": "لا استخدام مطهر غير مخصص",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-099",
+   "text": "تحقق من عدم استخدام مطهر واحد لفترة طويلة دون تناوب",
+   "good": "التناوب مطبق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-100",
+   "text": "افحص وجود سجل لتقييم فاعلية المطهرات",
+   "good": "التقييم موثق ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 10",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-101",
+   "text": "تحقق من توفر SOP التنظيف للمنطقة عند نقطة الاستخدام",
+   "good": "النسخة متاحة وسارية",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-102",
+   "text": "افحص رقم إصدار الـSOP ومطابقته للمعتمد",
+   "good": "أحدث إصدار هو المستخدم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.3",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-103",
+   "text": "تأكد من أن الـSOP يذكر الأدوات والمطهرات وزمن التلامس",
+   "good": "كل التفاصيل موجودة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-104",
+   "text": "افحص جدول التنظيف (frequency) لكل سطح ومطابقته للـSOP",
+   "good": "الجدول مطبق فعليا",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-105",
+   "text": "تحقق من وجود سجل تنظيف مخصص لكل منطقة",
+   "good": "السجل معتمد ومرقم",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-106",
+   "text": "افحص اكتمال سجل التنظيف: التاريخ والوقت والمنفذ",
+   "good": "كل خانة مكتملة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-107",
+   "text": "تأكد من توقيع المنفذ والمراجع على السجل",
+   "good": "توقيعان موجودان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-108",
+   "text": "افحص مطابقة التوقيت المسجل للوردية الفعلية",
+   "good": "لا تسجيل لوقت لم يعمل فيه أحد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-110",
+   "text": "افحص عدم وجود صفحات مفقودة أو ممزقة في السجل",
+   "good": "السجل كامل ومتسلسل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-111",
+   "text": "تأكد من مراجعة المشرف للسجل بعد كل وردية",
+   "good": "المراجعة موقعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-112",
+   "text": "افحص وجود ملصق حالة النظافة على كل معدة ومنطقة",
+   "good": "الملصق موجود في مكان ظاهر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-114",
+   "text": "تأكد من مطابقة الملصق لحالة النظافة الفعلية",
+   "good": "لا ملصق نظيف على مكان متسخ",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-115",
+   "text": "افحص وجود ملصق \"قيد التنظيف\" أثناء العمل",
+   "good": "الملصق معلق طوال التنظيف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-116",
+   "text": "تحقق من إزالة الملصق القديم قبل وضع الجديد",
+   "good": "لا تراكم ملصقات",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-119",
+   "text": "افحص وجود تقرير تحقق من صحة التنظيف (cleaning validation)",
+   "good": "التقرير معتمد ويغطي المنتج والمنطقة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 10",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-120",
+   "text": "تحقق من أن التقرير يغطي أصعب المواد تنظيفا",
+   "good": "أصعب حالة مذكورة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 10",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-121",
+   "text": "افحص وجود حدود مقبولة للبقايا (acceptance criteria)",
+   "good": "الحدود محددة ومبررة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 10",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-122",
+   "text": "تأكد من أن التحقق أُعيد بعد أي تغيير في المطهر أو الأداة",
+   "good": "إعادة التحقق موثقة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 10",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [
+    "first_batch"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-123",
+   "text": "افحص وجود سجل التحقق البصري بعد التنظيف",
+   "good": "الفحص البصري موثق",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 10",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-124",
+   "text": "تحقق من أن التحقق البصري يتم بإضاءة مناسبة",
+   "good": "الإضاءة كافية للكشف عن البقايا",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.16",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-125",
+   "text": "افحص وجود سجلات المسح (swab) أو الغسيل (rinse) إن كانت مطلوبة",
+   "good": "النتائج داخل الحدود",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 10",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-126",
+   "text": "تأكد من أن نتائج المراقبة الميكروبية للأسطح داخل الحدود",
+   "good": "لا اتجاه صاعد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "ipc",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-127",
+   "text": "افحص وجود خطة مراقبة بيئية تشمل أسطح المنطقة",
+   "good": "الخطة معتمدة ومحدثة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-128",
+   "text": "تحقق من أن نقاط المراقبة تغطي الأماكن صعبة التنظيف",
+   "good": "النقاط محددة على المخطط",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-129",
+   "text": "افحص سجل تنظيف الأرضيات ومطابقته للتكرار المعتمد",
+   "good": "لا فجوات في التكرار",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-130",
+   "text": "تأكد من أن التنظيف يتم بعد نهاية كل تشغيلة",
+   "good": "السجل يثبت ذلك",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-131",
+   "text": "افحص تنظيف المنطقة قبل بدء التشغيلة (line clearance)",
+   "good": "موثق ومعتمد",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-133",
+   "text": "افحص عدم وجود بقايا التشغيلة السابقة في المنطقة",
+   "good": "لا مواد أو ملصقات قديمة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-134",
+   "text": "تأكد من إزالة كل ملصقات التشغيلة السابقة",
+   "good": "لا ملصق قديم على المعدات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-135",
+   "text": "تحقق من تنظيف الأسطح الملامسة للمنتج قبل كل تشغيلة",
+   "good": "التنظيف موثق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-136",
+   "text": "افحص وجود سجل للتنظيف بين المنتجات (changeover)",
+   "good": "السجل مكتمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-137",
+   "text": "تأكد من وجود تقييم لمخاطر الانتقال بين المنتجات",
+   "good": "التقييم معتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-138",
+   "text": "افحص سجل تنظيف المعدات الثابتة داخل الغرفة",
+   "good": "كل معدة مسجلة",
+   "sev": "Major",
+   "ref": "21 CFR 211.182",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-139",
+   "text": "تحقق من أن السجلات تحفظ بالمدة المطلوبة",
+   "good": "الحفظ مطابق للسياسة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-140",
+   "text": "افحص وجود مسؤول محدد لكل مهمة تنظيف",
+   "good": "التوزيع مكتوب",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "people",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-141",
+   "text": "تأكد من أن العامل يعرف السطح الذي ينظفه والترتيب",
+   "good": "يشرح الترتيب من الأعلى للأسفل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "training",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-142",
+   "text": "افحص الترتيب الفعلي للتنظيف: من الأعلى إلى الأسفل",
+   "good": "الترتيب مطبق",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-143",
+   "text": "تحقق من أن التنظيف يبدأ من الأنظف إلى الأكثر تلوثا",
+   "good": "الاتجاه صحيح",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-144",
+   "text": "افحص عدم إعادة تلويث سطح نظيف أثناء التنظيف",
+   "good": "لا مسح لسطح نظيف بأداة مستعملة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-145",
+   "text": "تأكد من تغيير المحلول عند تلوثه",
+   "good": "لا استخدام ماء عكر",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-146",
+   "text": "افحص سجل الملاحظات السابقة على التنظيف",
+   "good": "الملاحظات مغلقة وبدون تكرار",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-147",
+   "text": "تحقق من أن الانحرافات المتعلقة بالتنظيف حققت فيها QA",
+   "good": "التحقيق مغلق ومقيّم",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-148",
+   "text": "افحص وجود إجراء عند فشل نتيجة التحقق من التنظيف",
+   "good": "الإجراء يشمل إعادة التنظيف والتقييم",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-150",
+   "text": "افحص سجل استلام واعتماد مطهر جديد",
+   "good": "الاعتماد موثق قبل الاستخدام",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 10",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-151",
+   "text": "افحص نظافة الأرضية في الزوايا وتحت المعدات",
+   "good": "لا تراكم بودرة في الزوايا",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-153",
+   "text": "افحص نظافة السقف وعدم وجود بقع أو تقشر",
+   "good": "السقف سليم ونظيف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-154",
+   "text": "تحقق من تنظيف الأماكن العالية (high level) حسب الجدول",
+   "good": "التنظيف مسجل وحديث",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-156",
+   "text": "تحقق من نظافة شبكات الهواء وعدم انسدادها",
+   "good": "الشبكات نظيفة والهواء يمر",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "cleaning",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-157",
+   "text": "افحص نظافة الأبواب من الجانبين ومقابضها",
+   "good": "لا أثر أيدي أو بودرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-158",
+   "text": "تحقق من نظافة gaskets الأبواب وخلوها من البودرة",
+   "good": "الـgasket نظيف وسليم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-159",
+   "text": "افحص نظافة المصارف (drains) وعدم وجود روائح",
+   "good": "المصرف نظيف ومطهر",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-163",
+   "text": "افحص نظافة الأرضية تحت الـpallets والرفوف",
+   "good": "لا تراكم في المناطق المخفية",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-164",
+   "text": "تحقق من رفع المعدات أو تحريكها للتنظيف تحتها",
+   "good": "التنظيف تحت المعدات موثق",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-165",
+   "text": "افحص نظافة أسطح المعدات الخارجية من البودرة",
+   "good": "لا طبقة بودرة على الأسطح",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-166",
+   "text": "تأكد من تنظيف لوحات التحكم والشاشات",
+   "good": "نظيفة وبدون أتربة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-168",
+   "text": "تحقق من استخدام أقماع أو أغلفة حماية عند التنظيف الرطب",
+   "good": "الحماية موضوعة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-169",
+   "text": "افحص نظافة الحاويات والصواني المستخدمة في الغرفة",
+   "good": "خالية من البقايا",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-170",
+   "text": "تأكد من تنظيف الأدوات اليدوية بعد كل استخدام",
+   "good": "التنظيف موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-171",
+   "text": "افحص نظافة الميزان والطاولات والأرفف",
+   "good": "لا بقايا بودرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-172",
+   "text": "تحقق من تنظيف الحواجز والأسوار الواقية",
+   "good": "نظيفة من الجانبين",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-173",
+   "text": "افحص نظافة سلال المخلفات من الخارج",
+   "good": "لا أثر بودرة أو سوائل",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-174",
+   "text": "تأكد من تنظيف السلال بعد كل تفريغ",
+   "good": "التنظيف مسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-176",
+   "text": "تحقق من تنظيف الأرضية أسفل السلال",
+   "good": "لا بقايا تحت السلة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-177",
+   "text": "افحص وجود بقع على الأرضية يصعب إزالتها",
+   "good": "لا بقع قديمة متراكمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-178",
+   "text": "تأكد من استخدام منظف مناسب لكل نوع سطح",
+   "good": "المنظف مطابق للمادة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-179",
+   "text": "افحص عدم تلف الأسطح بسبب المطهرات (تغير لون أو تقشر)",
+   "good": "الأسطح سليمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.9",
+   "tags": [
+    "surfaces",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-180",
+   "text": "تحقق من وجود تقرير حالة الأسطح (surface condition)",
+   "good": "التقرير حديث",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "documentation",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-181",
+   "text": "افحص حالة السيليكون عند الزوايا وعدم اسوداده",
+   "good": "السيليكون سليم ونظيف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.9",
+   "tags": [
+    "surfaces",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-183",
+   "text": "افحص تنظيف فتحات التصريف حول الأرضية",
+   "good": "نظيفة وغير مسدودة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-184",
+   "text": "تحقق من عدم وجود ماء راكد في أي نقطة",
+   "good": "الأرضية جافة بعد التنظيف",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-185",
+   "text": "افحص تنظيف منطقة ما حول المعدات الثابتة",
+   "good": "الفجوات نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-186",
+   "text": "تأكد من وجود جدول لتنظيف المناطق المخفية",
+   "good": "الجدول معتمد ومنفذ",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-187",
+   "text": "افحص نظافة الرفوف العلوية والخزائن",
+   "good": "لا أتربة على الأسطح العلوية",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-188",
+   "text": "تحقق من تنظيف الكابلات والمواسير الظاهرة",
+   "good": "نظيفة وبدون تراكم",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-190",
+   "text": "تأكد من استخدام المكنسة بدلا من الكنس الجاف",
+   "good": "الطريقة مطابقة للـSOP",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-191",
+   "text": "افحص نظافة الأرضية بعد انتهاء أعمال الصيانة",
+   "good": "التنظيف موثق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "maintenance"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "CLEAN-192",
+   "text": "تحقق من عدم وجود بقايا شحم أو زيوت على الأسطح",
+   "good": "لا بقع زيتية",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-193",
+   "text": "افحص تنظيف الأدوات المستخدمة في الصيانة قبل إخراجها",
+   "good": "التنظيف موثق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-194",
+   "text": "تأكد من أن الأسطح الملامسة للمنتج تُنظف قبل كل تشغيلة",
+   "good": "التنظيف موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-195",
+   "text": "افحص نظافة القواديس والأغطية بعد الاستخدام",
+   "good": "لا بقايا بودرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-196",
+   "text": "تحقق من عدم وجود بودرة متراكمة في الأركان العمياء للمعدات",
+   "good": "لا مناطق ميتة غير منظفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-197",
+   "text": "افحص وجود خطة لتنظيف المناطق التي يصعب الوصول إليها",
+   "good": "الخطة معتمدة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "CLEAN-198",
+   "text": "تأكد من أن العامل يعرف الأسطح التي لا يصلها إلا بأدوات خاصة",
+   "good": "يشرح الطريقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "training",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-199",
+   "text": "افحص وجود سجل تنظيف أسبوعي وشهري للمنطقة",
+   "good": "السجلات مكتملة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "CLEAN-200",
+   "text": "تحقق من مطابقة حالة المنطقة للملصق عند بدء الوردية",
+   "good": "الفحص البصري موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "cleaning",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

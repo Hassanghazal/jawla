@@ -1,0 +1,2299 @@
+{
+ "area_code": "DOC",
+ "area_name_ar": "التوثيق وسلامة البيانات",
+ "items": [
+  {
+   "id": "DOC-001",
+   "text": "تحقق أن الـBatch Record الموجود على الماكينة هو النسخة المعتمدة السارية",
+   "good": "نسخة واحدة سارية ومختومة ومطابقة للـmaster",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.3",
+   "tags": [
+    "batch record",
+    "version"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-002",
+   "text": "راجع الـeffective date على غلاف الـBatch Record قبل بدء التشغيل",
+   "good": "التاريخ ساري ولم يصدر إصدار أحدث",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.3",
+   "tags": [
+    "batch record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-003",
+   "text": "طابق رقم الـbatch على الـBatch Record مع الـlogbook والـlabels",
+   "good": "الرقم واحد في كل الأماكن",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "batch record",
+    "traceability"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-004",
+   "text": "افحص تسلسل صفحات الـBatch Record",
+   "good": "كل الصفحات موجودة ومرقمة ولا صفحات مكررة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "batch record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-005",
+   "text": "ابحث عن أي بيانات مكتوبة قبل بدء العملية",
+   "good": "لا entries مسبقة ولا أرقام مكتوبة يدوياً قبل التنفيذ",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "batch record",
+    "gdp"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-006",
+   "text": "تحقق أن كل entry عليها أحرف أولى وتاريخ",
+   "good": "كل سطر مكتمل بالتوقيع والتاريخ",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "gdp",
+    "signature"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-007",
+   "text": "افحص لون القلم المستخدم في الـBatch Record",
+   "good": "قلم أزرق أو أسود ثابت فقط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.7",
+   "tags": [
+    "gdp",
+    "ink"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-008",
+   "text": "ارفض أي كتابة بالقلم الرصاص في الـarea",
+   "good": "لا أثر رصاص على أي ورقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.7",
+   "tags": [
+    "gdp",
+    "pencil"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-009",
+   "text": "تحقق من عدم وجود correction fluid أو شريط تصحيح أو زجاجة منه في الـ area",
+   "good": "لا توجد أدوات تصحيح في الـ area",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.9",
+   "tags": [
+    "correction",
+    "gdp"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-010",
+   "text": "راجع أي تصحيح في الـBatch Record",
+   "good": "خط واحد والأصل مقروء والأحرف الأولى والتاريخ والسبب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.9",
+   "tags": [
+    "gdp",
+    "correction"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-011",
+   "text": "تحقق أن التصحيح لا يخفي النص الأصلي",
+   "good": "النص الأصلي ظاهر تحت الخط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.9",
+   "tags": [
+    "gdp"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-012",
+   "text": "طابق الأوقات المسجلة مع ساعة الـarea",
+   "good": "نفس التوقيت بصيغة 24 ساعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "batch record",
+    "time"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-013",
+   "text": "قارن توقيت الـentries مع توقيت الـequipment logbook",
+   "good": "التوقيتات متسقة بين السجلين",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook",
+    "time"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-014",
+   "text": "ابحث عن أي back-dating في الـentries",
+   "good": "لا تاريخ سابق لتاريخ التنفيذ الفعلي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "gdp",
+    "backdating"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-015",
+   "text": "تحقق من شطب الفراغات غير المستخدمة",
+   "good": "خط أو N/A على كل فراغ",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.6",
+   "tags": [
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-016",
+   "text": "تحقق من تسجيل الـyield الفعلي مقابل الـtheoretical",
+   "good": "النسبة محسوبة ومسجلة وموقعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "yield"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-017",
+   "text": "راجع أي deviation مسجل في الـBatch Record",
+   "good": "التفاصيل والسبب وتوقيع الاعتماد موجودة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "deviation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-018",
+   "text": "تحقق من توقيع المشرف على الـin-process checks الحرجة",
+   "good": "توقيع شخص ثانٍ على كل خطوة حرجة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "verification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-019",
+   "text": "طابق بيانات الـdispensing مع الـweighing tickets",
+   "good": "نفس الأوزان وأرقام الـmaterial batches",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "dispensing"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-020",
+   "text": "تحقق من تسجيل أرقام الـmaterial batches كما على الـcontainers",
+   "good": "الرقم مطابق حرفياً للعبوة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "traceability"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-021",
+   "text": "ابحث عن ملاحظات ورقية منفصلة ملتصقة بالـBatch Record",
+   "good": "لا sticky notes ولا ورق حر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "gdp"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-022",
+   "text": "تحقق من مكان حفظ الـBatch Record أثناء العملية",
+   "good": "مكان مخصص بعيد عن الماء والزيت والغبار",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.10",
+   "tags": [
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-023",
+   "text": "تحقق من وجود سجل لخروج الـBatch Record من الـarea",
+   "good": "أي خروج مسجل ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.10",
+   "tags": [
+    "traceability"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-024",
+   "text": "تحقق من إغلاق الـBatch Record وتسليمه في نفس اليوم",
+   "good": "سجل التسليم موقّع من المشرف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "batch record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-025",
+   "text": "تحقق من وجود مراجعة ثانية للـ Batch Record قبل تسليمه، تشمل مراجعة الحسابات",
+   "good": "مراجعة موقعة من شخص مؤهل وتشمل الحسابات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "calculation",
+    "verification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-026",
+   "text": "تحقق أن بيانات الـIPC مسجلة داخل الـBatch Record",
+   "good": "لا بيانات IPC على ورق منفصل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "ipc",
+    "batch record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-027",
+   "text": "طابق الـBatch Packaging Record مع تعليمات التعبئة السارية",
+   "good": "نفس الخطوات والكميات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.21",
+   "tags": [
+    "packaging",
+    "batch record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-028",
+   "text": "تحقق من تسجيل الـline clearance قبل بدء التعبئة",
+   "good": "سجل موقّع قبل أول عبوة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.21",
+   "tags": [
+    "packaging",
+    "line clearance"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-029",
+   "text": "تحقق من الـreconciliation للـprinted packaging materials",
+   "good": "الكميات المصروفة والمستخدمة والمتلفة متطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.21",
+   "tags": [
+    "reconciliation",
+    "packaging"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-030",
+   "text": "تحقق من توقيع الـQA على الـBatch Record النهائي",
+   "good": "توقيع ومراجعة قبل الإفراج",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.27",
+   "tags": [
+    "qa",
+    "release"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-031",
+   "text": "افحص أي رقم مشطوب بدون تفسير في الـBatch Record",
+   "good": "كل شطب له سبب واضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.9",
+   "tags": [
+    "gdp"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-032",
+   "text": "تحقق من تسجيل رقم الـequipment المستخدم في كل خطوة",
+   "good": "Equipment ID مكتوب لكل خطوة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-033",
+   "text": "تحقق من بيانات رأس الصفحة من حيث المنتج والتركيز وحجم الدفعة",
+   "good": "مطابقة لأمر التشغيل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "batch record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-034",
+   "text": "تحقق من تسجيل الـtemperature والـRH إذا كانت مطلوبة",
+   "good": "قراءات مسجلة وموقعة بالتوقيت",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "environment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-035",
+   "text": "تحقق من تخزين نسخ الـBatch Record الفارغة",
+   "good": "محفوظة ومقفلة ولا تُترك في الـarea",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "batch record",
+    "control"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-036",
+   "text": "تحقق من وجود الـequipment logbook على الماكينة",
+   "good": "سجل حالي ومرقّم من الـdocument control",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-037",
+   "text": "طابق آخر entry في الـlogbook مع آخر تشغيل فعلي",
+   "good": "السجل يعكس آخر استخدام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-038",
+   "text": "افحص الـlogbook بحثاً عن صفحات ممزقة أو ملغاة",
+   "good": "لا صفحات ناقصة أو ملغاة بدون سبب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-039",
+   "text": "تحقق من تسلسل أرقام الـentries في الـlogbook",
+   "good": "متسلسل بدون فجوات",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-040",
+   "text": "تحقق من تسجيل الـcleaning في الـlogbook",
+   "good": "تاريخ ووقت وتوقيع من نفذ التنظيف",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-041",
+   "text": "تحقق من تسجيل الـcalibration في سجل المعدة",
+   "good": "كل معايرة مسجلة بتاريخها وشهادتها",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "logbook"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DOC-042",
+   "text": "تحقق من تسجيل الأعطال والـmaintenance",
+   "good": "كل عطل وتصليح مسجل وموقع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "DOC-043",
+   "text": "تحقق من تسجيل اسم الـproduct والـbatch في كل استخدام",
+   "good": "كل سطر يحمل المنتج والدفعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook",
+    "traceability"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-044",
+   "text": "راجع سجل الـarea للدخول والخروج",
+   "good": "كل دخول مسجل بالاسم والوقت",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-045",
+   "text": "راجع سجل الـbalance اليومي",
+   "good": "Check يومي مسجل قبل الاستخدام",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "balance",
+    "logbook"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-046",
+   "text": "راجع سجل الـhardness tester",
+   "good": "Check يومي ونتائج مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-047",
+   "text": "راجع سجل غرفة الـweighing",
+   "good": "كل وزن مسجل بالمنتج والدفعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook",
+    "weighing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-048",
+   "text": "راجع سجل الـsampling",
+   "good": "كل عينة مسجلة بوقتها ومن أخذها",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.37",
+   "tags": [
+    "sampling",
+    "logbook"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-049",
+   "text": "راجع سجل الـprinter أو الـlabelling",
+   "good": "كل طباعة مسجلة بالكمية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-050",
+   "text": "افحص الـlogbook بحثاً عن توقيعات مسبقة",
+   "good": "لا صفحات موقعة قبل التنفيذ",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "gdp",
+    "signature"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-051",
+   "text": "افحص تناسق الخط في الـlogbook",
+   "good": "كل entry بخط من نفذها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.7",
+   "tags": [
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-052",
+   "text": "تحقق من ترتيب الـentries زمنياً",
+   "good": "تسلسل زمني بلا قفزات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-053",
+   "text": "تحقق من رقم الإصدار على غلاف الـlogbook",
+   "good": "نسخة سارية ومرقمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.3",
+   "tags": [
+    "logbook",
+    "version"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-054",
+   "text": "تحقق من تسجيل الـhold time في السجل",
+   "good": "بداية ونهاية الـhold مسجلتان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "hold time"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-055",
+   "text": "راجع سجل استخدام الـmoisture analyser",
+   "good": "كل تحليل مسجل بالعينة والنتيجة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-056",
+   "text": "راجع سجل الـcompression machine",
+   "good": "كل تشغيل وسرعة وضغط مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook",
+    "compression"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-057",
+   "text": "راجع سجل الـtooling والـpunch set",
+   "good": "تغيير الـtooling مسجل ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "tooling",
+    "logbook"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-058",
+   "text": "راجع سجل فحص الـmetal detector",
+   "good": "Check في بداية ونهاية التشغيل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "metal detector",
+    "logbook"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-060",
+   "text": "راجع سجل تغيير الـfilters",
+   "good": "تاريخ التغيير ونوع الفلتر مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "filter",
+    "logbook"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "DOC-061",
+   "text": "تحقق من وجود سجل للـenvironmental readings في الغرفة",
+   "good": "قراءات يومية موقعة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "environment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-062",
+   "text": "تحقق من الـlogbook الخاص بالـweighing booth",
+   "good": "سرعة الهواء والـpressure مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "weighing",
+    "logbook"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-063",
+   "text": "افحص وجود سجلات مكررة لنفس المعدة",
+   "good": "سجل واحد معتمد لكل معدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "logbook",
+    "control"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-064",
+   "text": "تحقق من نقل بيانات الـlogbook للـarchive بعد الامتلاء",
+   "good": "سجل أرشيف وتسليم موقّع",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.11",
+   "tags": [
+    "archive"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-065",
+   "text": "تحقق أن الـlogbook مخصص للتشغيل فقط",
+   "good": "entries تشغيلية فقط بلا ملاحظات عامة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "logbook"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-066",
+   "text": "افحص وضوح الكتابة اليدوية في كل السجلات",
+   "good": "حروف مقروءة وقابلة للقراءة من شخص آخر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.7",
+   "tags": [
+    "gdp",
+    "legibility"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-067",
+   "text": "تحقق من استخدام قلم ثابت لا يزول",
+   "good": "حبر ثابت على كل السجلات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.7",
+   "tags": [
+    "gdp",
+    "ink"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-070",
+   "text": "تحقق من طريقة تصحيح الأرقام",
+   "good": "خط واحد فقط على الرقم الخاطئ",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.9",
+   "tags": [
+    "gdp",
+    "correction"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-071",
+   "text": "تحقق من كتابة السبب عند تصحيح بيانات حرجة",
+   "good": "سبب التصحيح مكتوب بجانب التصحيح",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.9",
+   "tags": [
+    "gdp",
+    "correction"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-072",
+   "text": "تحقق من توقيع المصحح بالأحرف الأولى والتاريخ",
+   "good": "الأحرف الأولى والتاريخ على كل تصحيح",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.9",
+   "tags": [
+    "gdp",
+    "signature"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-073",
+   "text": "ابحث عن أي توقيع بالنيابة عن شخص آخر",
+   "good": "كل توقيع لصاحبه فقط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "gdp",
+    "signature"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-074",
+   "text": "تحقق من عدم وجود توقيعات على سجلات فارغة",
+   "good": "لا توقيع قبل تنفيذ العمل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "gdp",
+    "signature"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-075",
+   "text": "تحقق من كتابة الوحدات بجانب كل رقم",
+   "good": "الوحدة واضحة مثل mg أو kg أو % أو °C",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.7",
+   "tags": [
+    "gdp",
+    "units"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-076",
+   "text": "تحقق من كتابة الفاصلة العشرية بشكل واضح",
+   "good": "نقطة عشرية واضحة لا تلتبس",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.7",
+   "tags": [
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-077",
+   "text": "ابحث عن استخدام علامات التنصيص أو ditto في البيانات",
+   "good": "كل قيمة مكتوبة كاملة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.7",
+   "tags": [
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-078",
+   "text": "تحقق من عدم الكتابة فوق حروف مطبوعة",
+   "good": "لا كتابة فوق النص المطبوع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.7",
+   "tags": [
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-079",
+   "text": "تحقق من عدم استخدام علامات أو رموز غير مفهومة",
+   "good": "كل رمز معرّف في الـSOP",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.4",
+   "tags": [
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-080",
+   "text": "تحقق من كتابة التاريخ بصيغة موحدة",
+   "good": "يوم/شهر/سنة حسب سياسة الموقع",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.4",
+   "tags": [
+    "gdp",
+    "date"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-081",
+   "text": "تحقق من تسجيل الوقت الفعلي لا الوقت المتوقع",
+   "good": "الوقت مطابق للساعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "gdp",
+    "time"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-082",
+   "text": "ابحث عن أي بيانات مسجلة بأثر رجعي في نهاية الـshift",
+   "good": "البيانات مسجلة لحظة الحدث",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "gdp",
+    "backdating"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-083",
+   "text": "تحقق من عدم ترك فراغات يمكن ملؤها لاحقاً",
+   "good": "الفراغات مشطوبة مباشرة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.6",
+   "tags": [
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-084",
+   "text": "تحقق من كتابة اسم المنفذ لا مجرد رقم غير معرّف",
+   "good": "الاسم أو الكود المعتمد واضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "gdp",
+    "signature"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-085",
+   "text": "افحص الكتابة على الـgloves أو الـforearms",
+   "good": "لا بيانات على اليد أو القفاز",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "gdp",
+    "data integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-087",
+   "text": "تحقق من عدم الكتابة على الـbatch record أثناء الوقوف على ماكينة متحركة",
+   "good": "entries في مكان ثابت ونظيف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.7",
+   "tags": [
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-088",
+   "text": "تحقق من وجود تدريب ساري على GDP للمشغلين",
+   "good": "شهادات تدريب حديثة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "training",
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-089",
+   "text": "تحقق من معرفة المشغل لقواعد التصحيح",
+   "good": "إجابة صحيحة عند السؤال المباشر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "training",
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-090",
+   "text": "تحقق من عدم استخدام الحبر القابل للمسح",
+   "good": "لا أقلام قابلة للمسح في الـarea",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.7",
+   "tags": [
+    "gdp",
+    "ink"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-091",
+   "text": "تحقق من عدم وجود أوراق مطبوعة بأرقام دفعات مسبقة",
+   "good": "لا أرقام batch مطبوعة مسبقاً",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "gdp",
+    "data integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-092",
+   "text": "تحقق من أن الأرقام المكتوبة تطابق الأرقام المطبوعة على الـcontainer",
+   "good": "مطابقة حرفية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "traceability"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-093",
+   "text": "تحقق من التوقيع على كل صفحة من الـrecord",
+   "good": "توقيع على كل صفحة لا في النهاية فقط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "gdp",
+    "signature"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-094",
+   "text": "تحقق من عدم استخدام شرائط لاصقة لتثبيت تصحيح",
+   "good": "التصحيح مكتوب على السجل نفسه",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.9",
+   "tags": [
+    "gdp",
+    "correction"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-095",
+   "text": "تحقق من عدم إعادة كتابة صفحة كاملة بدل التصحيح",
+   "good": "التصحيح على نفس الصفحة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.9",
+   "tags": [
+    "gdp",
+    "correction"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-096",
+   "text": "تحقق من مراجعة الـGDP من قبل المشرف أثناء الـshift",
+   "good": "مراجعة موقعة على مدار الوردية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "supervision"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-097",
+   "text": "تحقق من عدم استخدام أسماء أو أكواد مختصرة غير معتمدة",
+   "good": "الأسماء والأكواد من القائمة المعتمدة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.4",
+   "tags": [
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-098",
+   "text": "تحقق من تسجيل أي حدث غير معتاد في نفس اللحظة",
+   "good": "الحدث مسجل قبل نهاية الـshift",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "gdp",
+    "deviation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-099",
+   "text": "تحقق من أن الـSOPs تُكتب بصيغة أمرية واضحة",
+   "good": "تعليمات مباشرة لا وصف عام",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.4",
+   "tags": [
+    "sop"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-100",
+   "text": "تحقق من عدم وجود ملاحظات شخصية داخل السجلات الرسمية",
+   "good": "السجلات نظيفة من الملاحظات الشخصية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-101",
+   "text": "تحقق من وجود نسخة الـSOP السارية عند نقطة الاستخدام",
+   "good": "نسخة ورقية أو إلكترونية متاحة فوراً",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.3",
+   "tags": [
+    "sop",
+    "point of use"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-102",
+   "text": "تحقق من تاريخ الإصدار والـeffective date على الـSOP",
+   "good": "الإصدار ساري ولم يُستبدل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.3",
+   "tags": [
+    "sop",
+    "version"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-103",
+   "text": "تحقق من سحب النسخة القديمة من الـarea",
+   "good": "لا نسخ قديمة على الرف",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "sop",
+    "obsolete"
+   ],
+   "core": true,
+   "triggers": [
+    "first_batch"
+   ]
+  },
+  {
+   "id": "DOC-104",
+   "text": "تحقق من ختم الـSOP كـcontrolled copy",
+   "good": "ختم واضح ورقم توزيع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.2",
+   "tags": [
+    "sop",
+    "control"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-105",
+   "text": "ابحث عن نسخ غير مسيطر عليها داخل الـarea",
+   "good": "لا photocopies بدون ختم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.2",
+   "tags": [
+    "sop",
+    "control"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-106",
+   "text": "تحقق من سهولة الوصول للـSOP في الـarea",
+   "good": "متاح بدون مغادرة الـarea",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.3",
+   "tags": [
+    "sop",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-107",
+   "text": "تحقق من نظافة الـSOP وحالته",
+   "good": "غير ممزق ولا مكتوب عليه",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "sop",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-108",
+   "text": "تحقق من مطابقة خطوات الـSOP للـBatch Record",
+   "good": "لا تعارض بين الوثيقتين",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.2",
+   "tags": [
+    "sop",
+    "batch record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-109",
+   "text": "تحقق من وجود SOP التشغيل والتنظيف للماكينة ومعتمديتهما",
+   "good": "الـ SOPان موجودان ومعتمدان وساريان",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.30",
+   "tags": [
+    "cleaning",
+    "equipment",
+    "sop"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-111",
+   "text": "تحقق من وجود SOP المعايرة",
+   "good": "SOP calibration موجود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "sop",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DOC-112",
+   "text": "تحقق من وجود SOP للـline clearance",
+   "good": "معتمد ومستخدم فعلياً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.21",
+   "tags": [
+    "sop",
+    "line clearance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-113",
+   "text": "تحقق من وجود SOP للـsampling في الـarea",
+   "good": "يحدد من يأخذ العينة وكيف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sop",
+    "sampling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-114",
+   "text": "تحقق من وجود SOP للـIPC",
+   "good": "الحدود وعدد العينات محددان",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "sop",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-115",
+   "text": "تحقق من وجود SOP للتعامل مع الـrejects",
+   "good": "يحدد الفصل والوسم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "sop",
+    "rejects"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-116",
+   "text": "تحقق من وجود SOP للـdeviation والـOOS",
+   "good": "متاح للمشرف في الـarea",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "sop",
+    "deviation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-117",
+   "text": "تحقق من وجود SOP لسلامة البيانات",
+   "good": "معتمد ومطبق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "sop",
+    "data integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-118",
+   "text": "تحقق من مراجعة الـSOP الدورية",
+   "good": "تاريخ المراجعة القادم لم يتجاوز",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "sop",
+    "review"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-119",
+   "text": "تحقق من لغة الـSOP ومستوى التفصيل",
+   "good": "مفهومة للمشغل وتفصيلية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.4",
+   "tags": [
+    "sop",
+    "clarity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-120",
+   "text": "تحقق من وجود الـacceptance criteria في الـSOP",
+   "good": "أرقام وحدود واضحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.4",
+   "tags": [
+    "sop",
+    "specification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-121",
+   "text": "تحقق من وجود فهرس الوثائق في الـarea",
+   "good": "قائمة محدثة بالوثائق السارية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.32",
+   "tags": [
+    "documents",
+    "index"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-122",
+   "text": "تحقق من سجل استلام وتوزيع الـSOPs",
+   "good": "توقيع المستلم وتاريخ الاستلام",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.2",
+   "tags": [
+    "sop",
+    "distribution"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-123",
+   "text": "تحقق من وجود الـSOPs بلغة المشغل أو ترجمة معتمدة",
+   "good": "ترجمة معتمدة ومطابقة للأصل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.4",
+   "tags": [
+    "sop",
+    "language"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-124",
+   "text": "تحقق من طريقة تعليق أو حفظ الـSOPs",
+   "good": "محمية من التلوث والرطوبة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "sop",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-125",
+   "text": "تحقق من أن الـSOPs مطبوعة وليست مكتوبة بخط اليد",
+   "good": "نصوص مطبوعة معتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.6",
+   "tags": [
+    "sop",
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-126",
+   "text": "ابحث عن أوراق بيضاء في الـarea",
+   "good": "لا ورق أبيض غير مسيطر عليه",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "loose paper",
+    "control"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-127",
+   "text": "ابحث عن ملاحظات ملصقة على الماكينة",
+   "good": "لا ملاحظات ورقية على المعدات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "loose paper"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-128",
+   "text": "تحقق من عدم وجود أوراق سائبة في الـ area: الأدراج، وأسفل الميزان، والأرض وتحت الرفوف، وأسفل طاولة الوزن",
+   "good": "لا أوراق سائبة في أي من هذه المواضع",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "balance",
+    "housekeeping",
+    "loose paper",
+    "weighing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-129",
+   "text": "ابحث عن نسخ إضافية من الـBatch Record",
+   "good": "نسخة واحدة فقط في الاستخدام",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "batch record",
+    "control"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-130",
+   "text": "ابحث عن worksheets مطبوعة غير مسيطر عليها",
+   "good": "كل نموذج له رقم إصدار",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "forms",
+    "control"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-131",
+   "text": "ابحث عن دفاتر شخصية أو notebooks",
+   "good": "لا دفاتر شخصية في الـarea",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "loose paper",
+    "data integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-133",
+   "text": "تحقق من عدم كتابة بيانات على الـgloves",
+   "good": "البيانات في السجل فقط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "data integrity",
+    "gdp"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-134",
+   "text": "تحقق من عدم وجود أوراق في جيوب الـoverall",
+   "good": "لا ورق في الملابس",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "loose paper"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-135",
+   "text": "تحقق من وسم العينات بأوراق معتمدة وموقعة",
+   "good": "label معتمد وموقع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "sampling",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-136",
+   "text": "تحقق من تصنيف الـprintouts غير المستخدمة",
+   "good": "تُعدم أو تُؤرشف بشكل مسيطر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "printout",
+    "control"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-137",
+   "text": "تحقق من وجود سلة waste ورقية مخصصة للوثائق",
+   "good": "سلة security waste مغلقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "waste",
+    "documents"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-139",
+   "text": "تحقق من حفظ الوثائق في ملفات بلاستيكية نظيفة",
+   "good": "محمية من التلوث والماء",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documents",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-140",
+   "text": "ابحث عن photocopies بدون ختم controlled",
+   "good": "كل نسخة مختومة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.2",
+   "tags": [
+    "documents",
+    "control"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-141",
+   "text": "تحقق من تطبيق clean desk policy",
+   "good": "لا وثائق متروكة بعد الوردية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "housekeeping",
+    "documents"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-142",
+   "text": "ابحث عن تقويم أو ملاحظات داخل الـBatch Record",
+   "good": "لا إضافات خارج النموذج",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "batch record",
+    "gdp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-144",
+   "text": "تحقق من إتلاف الـprintouts القديمة وتسجيله",
+   "good": "سجل إتلاف موقّع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "printout",
+    "destruction"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-145",
+   "text": "تحقق من توفر الـshredder أو خدمة الإتلاف الآمن",
+   "good": "متاحة ومستخدمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documents",
+    "destruction"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-146",
+   "text": "تحقق من توقيع وتاريخ كل printout",
+   "good": "توقيع وتاريخ على كل صفحة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 8.1",
+   "tags": [
+    "printout",
+    "signature"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-147",
+   "text": "تحقق من وجود اسم المعدة والـbatch على الـprintout",
+   "good": "معرّف كامل للبيانات",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 8.1",
+   "tags": [
+    "printout",
+    "traceability"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-148",
+   "text": "تحقق من وجود التاريخ والوقت على الـprintout",
+   "good": "date/time من النظام نفسه",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 8.1",
+   "tags": [
+    "printout",
+    "time"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-149",
+   "text": "تحقق من وضوح الـprintout وعدم بهتانه",
+   "good": "نص مقروء بالكامل",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 8.1",
+   "tags": [
+    "printout",
+    "legibility"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-150",
+   "text": "تحقق من تثبيت الـprintouts في الـBatch Record",
+   "good": "مثبتة ومرقمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "printout",
+    "batch record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-151",
+   "text": "ابحث عن printouts مكدسة بدون توقيع",
+   "good": "لا أوراق غير موقعة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 8.1",
+   "tags": [
+    "printout",
+    "gdp"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-154",
+   "text": "راجع الـweighing tickets من الـbalance",
+   "good": "مطبوعة وموقعة وملصقة بالسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 8.1",
+   "tags": [
+    "balance",
+    "printout"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-155",
+   "text": "راجع printout الـmetal detector",
+   "good": "نتائج الاختبار مطبوعة وموقعة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 8.1",
+   "tags": [
+    "metal detector",
+    "printout"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-156",
+   "text": "راجع printout بيانات الـcompression",
+   "good": "القوة والوزن مسجلان",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 8.1",
+   "tags": [
+    "compression",
+    "printout"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-158",
+   "text": "تحقق من وضوح الـthermal printouts بعد التخزين",
+   "good": "غير باهتة وقابلة للقراءة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 8.1",
+   "tags": [
+    "printout",
+    "legibility"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-159",
+   "text": "تحقق من وجود رقم مرجعي لكل printout",
+   "good": "مرقّم ويمكن تتبعه",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11, 8.1",
+   "tags": [
+    "printout",
+    "traceability"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-160",
+   "text": "تحقق من وجود نسخة إلكترونية من البيانات المطبوعة",
+   "good": "البيانات محفوظة في النظام",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 7.1",
+   "tags": [
+    "data storage",
+    "printout"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-163",
+   "text": "تحقق من تسجيل سبب التغيير أو الحذف",
+   "good": "reason for change مطلوب",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit trail",
+    "data integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-167",
+   "text": "تحقق من فردية الـuser accounts",
+   "good": "كل مستخدم بحساب خاص",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "access",
+    "data integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-168",
+   "text": "ابحث عن أي shared login في الـarea",
+   "good": "لا حساب مشترك",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "access",
+    "data integrity"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-169",
+   "text": "ابحث عن كلمات مرور مكتوبة على ورق أو ملصقات",
+   "good": "لا كلمات مرور مكتوبة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "access",
+    "password"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-171",
+   "text": "تحقق من قفل الـsession عند الخمول",
+   "good": "auto lockout مفعّل",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-172",
+   "text": "تحقق من مطابقة صلاحيات الوصول للمهام",
+   "good": "least privilege مطبق",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "access",
+    "roles"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-173",
+   "text": "تحقق من إلغاء حسابات من انتهت خدمتهم",
+   "good": "الحسابات معطلة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 12.3",
+   "tags": [
+    "access",
+    "offboarding"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-174",
+   "text": "تحقق من تسجيل إنشاء وتغيير وإلغاء الصلاحيات",
+   "good": "سجل access authorization موجود",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.3",
+   "tags": [
+    "access",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-175",
+   "text": "تحقق من عدم استخدام حساب الـadministrator في العمل اليومي",
+   "good": "حساب منفصل للصيانة فقط",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "access",
+    "admin"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-177",
+   "text": "تحقق من تسجيل هوية من يدخل أو يعدل البيانات مع التاريخ والوقت",
+   "good": "النظام يسجل هوية المشغل والوقت",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 12.4",
+   "tags": [
+    "audit trail",
+    "data integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-178",
+   "text": "تحقق من عدم حذف البيانات بدون أثر",
+   "good": "لا deletion بدون سبب وموافقة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "data integrity",
+    "deletion"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "DOC-179",
+   "text": "تحقق من تنفيذ الـbackup بشكل دوري",
+   "good": "جدول backup مطبق",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 7.2",
+   "tags": [
+    "backup"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-180",
+   "text": "تحقق من اختبار الـrestore",
+   "good": "اختبار موثق ونتيجة ناجحة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 7.2",
+   "tags": [
+    "backup",
+    "restore"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-181",
+   "text": "تحقق من تطبيق الـelectronic signature على الخطوات الحرجة",
+   "good": "e-sig على الاعتماد",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 14",
+   "tags": [
+    "electronic signature"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-185",
+   "text": "تحقق من حفظ الـraw data بدون استبدال",
+   "good": "البيانات الأصلية محفوظة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 7.1",
+   "tags": [
+    "raw data"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-186",
+   "text": "تحقق من مبدأ ALCOA في سجلات الـarea",
+   "good": "attributable وlegible وcontemporaneous وoriginal وaccurate",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.9",
+   "tags": [
+    "data integrity",
+    "alcoa"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-187",
+   "text": "تحقق من حماية البيانات بعد الاعتماد",
+   "good": "غير قابلة للتعديل",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "data integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-188",
+   "text": "تحقق من تسجيل تغييرات الـrecipe في الـPLC أو الـHMI",
+   "good": "كل تغيير مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 10",
+   "tags": [
+    "plc",
+    "change control"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-189",
+   "text": "تحقق من حماية حدود الـparameters في النظام",
+   "good": "limits محمية بكلمة مرور",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 10",
+   "tags": [
+    "plc",
+    "parameters"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-190",
+   "text": "تحقق من وجود كلمة مرور للـHMI أو الـPLC",
+   "good": "access مقيد للمصرح لهم",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "plc",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-192",
+   "text": "تحقق من وجود تقييم مخاطر لسلامة البيانات",
+   "good": "risk assessment موثق",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 11",
+   "tags": [
+    "data integrity",
+    "risk"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-193",
+   "text": "تحقق من التحقق من الـspreadsheets المستخدمة في الحسابات",
+   "good": "validated ومحمية من التعديل",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 11",
+   "tags": [
+    "spreadsheet",
+    "validation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-195",
+   "text": "تحقق من إدخال بيانات الـIPC في وقتها",
+   "good": "contemporaneous entry",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.9",
+   "tags": [
+    "ipc",
+    "data integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-196",
+   "text": "تحقق من إزالة الوثائق الـobsolete من الـarea",
+   "good": "لا وثائق ملغاة في الـarea",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "documents",
+    "obsolete"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DOC-197",
+   "text": "تحقق من تطبيق فترة الـretention على الوثائق",
+   "good": "مطابقة للسياسة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.11",
+   "tags": [
+    "retention"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-198",
+   "text": "تحقق من تأمين الـarchive",
+   "good": "مقفل ومحمي من الماء والحريق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.10",
+   "tags": [
+    "archive"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-199",
+   "text": "تحقق من وجود سجل استعارة من الـarchive",
+   "good": "كل استعارة مسجلة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.10",
+   "tags": [
+    "archive"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DOC-200",
+   "text": "تحقق من تحديث فهرس الوثائق في نظام الجودة",
+   "good": "inventory محدث",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.32",
+   "tags": [
+    "documents",
+    "index"
+   ],
+   "core": false,
+   "triggers": []
+  }
+ ]
+}

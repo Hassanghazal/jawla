@@ -1,0 +1,3018 @@
+{
+ "area_code": "WG",
+ "area_name_ar": "غرفة التحبيب الرطب - Moritz high-shear granulator (Wet Granulation)",
+ "items": [
+  {
+   "id": "WG-001",
+   "text": "تأكد من إحكام تركيب impeller في high shear mixer وعدم وجود تآكل أو انحناء في الشفرات",
+   "good": "impeller مركب بإحكام وشفراته سليمة بلا تآكل أو انحناء",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Confirm the impeller is properly fitted in the high shear mixer and that the blades show no wear or bending",
+   "good_en": "Impeller properly fitted, blades sound with no wear or bending",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-002",
+   "text": "افحص chopper blades من الكسر أو الالتواء أو فقدان الحدّة",
+   "good": "chopper blades سليمة وحادّة ومركبة في اتجاهها الصحيح",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Inspect the chopper blades for breakage, distortion or loss of sharpness",
+   "good_en": "Chopper blades sound, sharp and fitted in the correct direction",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-003",
+   "text": "تأكد من نظافة bowl الداخلي وخلوه من الخدوش العميقة أو مناطق التآكل",
+   "good": "bowl نظيف من الداخل وسطحه سليم بلا خدوش عميقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": true,
+   "text_en": "Confirm the bowl interior is clean and free from deep scratches or areas of wear",
+   "good_en": "Bowl clean inside, surface sound with no deep scratches",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-004",
+   "text": "افحص gasket غطاء bowl من التمزق أو الانضغاط الزائد",
+   "good": "gasket سليم ومرن ويحقق إغلاق محكم دون تهريب بودرة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Inspect the bowl lid gasket for tearing or over-compression",
+   "good_en": "Gasket sound and flexible, giving a tight seal with no powder leakage",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-005",
+   "text": "تأكد من سلامة seal في discharge valve وعدم وجود تسريب بودرة أو محلول",
+   "good": "seal سليم وvalve محكم ولا يوجد تسريب",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Confirm the seal in the discharge valve is sound and that there is no powder or solution leakage",
+   "good_en": "Seal sound and valve tight, no leakage",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-006",
+   "text": "افحص shaft seal للـ chopper من تسريب محلول الـ binder أو دخول بودرة",
+   "good": "shaft seal سليم ولا يوجد أثر تسريب",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Inspect the chopper shaft seal for leakage of binder solution or ingress of powder",
+   "good_en": "Shaft seal sound with no sign of leakage",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-007",
+   "text": "افحص seal حول shaft الـ impeller من التلف أو تجمع بودرة متحجرة",
+   "good": "seal سليم ومحيطه نظيف بلا بودرة متحجرة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Inspect the seal around the impeller shaft for damage or hardened powder build-up",
+   "good_en": "Seal sound and the area around it clean, no hardened powder",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-008",
+   "text": "افحص spray nozzle من الانسداد وتأكد من انتظام نمط الرش",
+   "good": "spray nozzle نظيف ونمط الرش منتظم على كامل عرض الـ bowl",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Inspect the spray nozzle for blockage and confirm the spray pattern is uniform",
+   "good_en": "Spray nozzle clean and spray pattern uniform across the full width of the bowl",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-009",
+   "text": "تأكد من وجود O-rings سليمة في spray nozzle وعدم جفافها أو تشققها",
+   "good": "O-rings سليمة ومرنة وموضوعة في مكانها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Confirm the O-rings in the spray nozzle are sound, not dried out or cracked",
+   "good_en": "O-rings sound, flexible and correctly seated",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-010",
+   "text": "افحص tubing خط الـ binder من التصلب أو التشقق أو بقايا محلول قديم",
+   "good": "tubing نظيف وشفاف بلا تشقق أو بقايا",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": true,
+   "text_en": "Inspect the binder line tubing for hardening, cracking or residues of old solution",
+   "good_en": "Tubing clean and clear, no cracking or residues",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-011",
+   "text": "تأكد من تغيير tube الـ peristaltic pump حسب الجدول وخلوه من التمدد",
+   "good": "tube مطابق لجدول التغيير وغير متمدد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Confirm the peristaltic pump tube has been changed to schedule and shows no stretching",
+   "good_en": "Tube matches the change schedule and is not stretched",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-012",
+   "text": "افحص pump head من تراكم البودرة أو بقايا الـ binder",
+   "good": "pump head نظيف ويعمل دون انسداد",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "text_en": "Inspect the pump head for powder build-up or binder residues",
+   "good_en": "Pump head clean and running without blockage",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-014",
+   "text": "افحص strainer محلول الـ binder من الانسداد أو وجود أجسام غريبة",
+   "good": "strainer نظيف ومثبت ويسمح بمرور المحلول دون عوائق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Inspect the binder solution strainer for blockage or foreign bodies",
+   "good_en": "Strainer clean and secured, allowing the solution to pass without obstruction",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-015",
+   "text": "تأكد من تركيب air filter في غطاء الـ mixer وتسجيل تاريخ تغييره",
+   "good": "air filter مركب ونظيف وتاريخ تغييره مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Confirm the air filter is fitted in the mixer lid and that its change date is recorded",
+   "good_en": "Air filter fitted, clean and change date recorded",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-016",
+   "text": "تأكد من أن قراءة jacket temperature probe منطقية ومطابقة للـ set point",
+   "good": "القراءة ثابتة وقريبة من set point المسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "text_en": "Confirm the jacket temperature probe reading is sensible and matches the set point",
+   "good_en": "Reading stable and close to the recorded set point",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-017",
+   "text": "افحص product temperature probe من التلف وتأكد من ثبات القراءة أثناء التشغيل",
+   "good": "probe سليم والقراءة مستقرة ومطابقة للـ batch record",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "text_en": "Inspect the product temperature probe for damage and confirm the reading is stable during operation",
+   "good_en": "Probe sound, reading stable and matching the batch record",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-018",
+   "text": "افحص خط compressed air من التسريب ووجود filter regulator يعمل",
+   "good": "الخط محكم وfilter regulator مركب ويعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "text_en": "Inspect the compressed air line for leaks and confirm a working filter regulator is fitted",
+   "good_en": "Line tight, filter regulator fitted and working",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-019",
+   "text": "تأكد من أن pressure gauge غير مكسور والقراءة على الصفر عند التوقف",
+   "good": "الزجاج سليم والمؤشر على صفر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "equipment",
+    "calibration"
+   ],
+   "core": true,
+   "text_en": "Confirm the pressure gauge is not broken and reads zero at standstill",
+   "good_en": "Glass intact and pointer at zero",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-021",
+   "text": "افحص hoist الخاص برفع bowl من عمل الفرامل وسلامة السلسلة",
+   "good": "الفرامل تعمل والسلسلة سليمة وبلا تمدد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "text_en": "Inspect the bowl hoist for brake function and chain condition",
+   "good_en": "Brake works, chain sound and not elongated",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-022",
+   "text": "تأكد من نظافة IBC المستخدم في تصريف الـ granules ووجود label الحالة",
+   "good": "IBC نظيف وعليه label الحالة الصحيحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": true,
+   "text_en": "Confirm the IBC used for granule discharge is clean and carries the correct status label",
+   "good_en": "IBC clean with the correct status label",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-023",
+   "text": "افحص butterfly valve في قاع الـ IBC من الإحكام عند الغلق",
+   "good": "الـ valve يغلق بإحكام دون تسريب بودرة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Inspect the butterfly valve at the IBC outlet for tightness when closed",
+   "good_en": "Valve closes tightly with no powder leakage",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-024",
+   "text": "تأكد من عمل dust extraction فوق الـ mixer وقوة السحب",
+   "good": "السحب محسوس والهواء يتحرك باتجاه الفتحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "text_en": "Confirm the dust extraction above the mixer works and has adequate suction",
+   "good_en": "Suction is felt and air moves towards the opening",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-025",
+   "text": "افحص قاعدة الماكينة والإطار من الصدأ أو تراكم البودرة في الزوايا",
+   "good": "الإطار سليم ونظيف من الصدأ والبودرة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Inspect the machine base and frame for rust or powder build-up in the corners",
+   "good_en": "Frame sound and clean, free from rust and powder",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-026",
+   "text": "تأكد من ثبات أرجل الماكينة وعدم وجود اهتزاز واضح أثناء التشغيل",
+   "good": "الماكينة ثابتة ولا تهتز",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the machine feet are stable with no obvious vibration during operation",
+   "good_en": "Machine stable, no vibration",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-027",
+   "text": "تأكد من عمل safety interlock على الغطاء وعدم إمكانية التشغيل والغطاء مفتوح",
+   "good": "الـ interlock يمنع التشغيل عند فتح الغطاء",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "text_en": "Confirm the safety interlock on the lid works and that the machine cannot be run with the lid open",
+   "good_en": "Interlock prevents operation when the lid is open",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-028",
+   "text": "افحص emergency stop من عمله وخلوه من الأتربة",
+   "good": "الزر يعمل ويوقف الماكينة فوراً",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "text_en": "Inspect the emergency stop for function and freedom from dust",
+   "good_en": "Button works and stops the machine immediately",
+   "triggers": []
+  },
+  {
+   "id": "WG-029",
+   "text": "تأكد من نظافة زعانف تبريد الموتور من تراكم البودرة",
+   "good": "زعانف التبريد مكشوفة ونظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the motor cooling fins are clean of powder build-up",
+   "good_en": "Cooling fins exposed and clean",
+   "triggers": []
+  },
+  {
+   "id": "WG-030",
+   "text": "تأكد من تركيب belt cover وعدم وجود صوت غير طبيعي من الـ drive",
+   "good": "الغطاء مركب والصوت طبيعي",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "text_en": "Confirm the belt cover is fitted and that the drive makes no abnormal noise",
+   "good_en": "Cover fitted and noise normal",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-031",
+   "text": "افحص مستوى الزيت في gearbox وخلوه من التسريب",
+   "good": "مستوى الزيت بين الحدين ولا يوجد تسريب",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Inspect the gearbox oil level and check for leakage",
+   "good_en": "Oil level between the marks with no leakage",
+   "triggers": []
+  },
+  {
+   "id": "WG-032",
+   "text": "تأكد من عدم وجود بقايا granule رطبة في زوايا bowl بعد التنظيف",
+   "good": "الزوايا جافة ونظيفة تماماً",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "text_en": "Confirm no damp granule residues remain in the bowl corners after cleaning",
+   "good_en": "Corners dry and completely clean",
+   "triggers": []
+  },
+  {
+   "id": "WG-033",
+   "text": "افحص shaft من بقايا بودرة متحجرة حوله",
+   "good": "الـ shaft نظيف ومحيطه خالٍ من البودرة المتحجرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "text_en": "Inspect the shaft for hardened powder residues around it",
+   "good_en": "Shaft clean with no hardened powder around it",
+   "triggers": []
+  },
+  {
+   "id": "WG-034",
+   "text": "تأكد من حفظ spare impeller في مكان مخصص ونظيف ومغلق",
+   "good": "القطعة محفوظة في مكانها المخصص ونظيفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the spare impeller is stored in its dedicated, clean, closed location",
+   "good_en": "Spare stored in its designated place and clean",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-035",
+   "text": "تأكد من وجود tool الخاص بفك وتركيب bowl في مكانه المخصص",
+   "good": "الأداة موجودة ونظيفة وجاهزة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the tool for removing and fitting the bowl is in its designated place",
+   "good_en": "Tool present, clean and ready for use",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-036",
+   "text": "افحص speed sensor للـ impeller وعدم وجود قراءة متذبذبة",
+   "good": "القراءة مستقرة ومطابقة للـ set point",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "text_en": "Inspect the impeller speed sensor and confirm the reading does not fluctuate",
+   "good_en": "Reading stable and matching the set point",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-037",
+   "text": "تأكد من تسجيل ammeter reading للـ impeller في الـ batch record",
+   "good": "القراءة مسجلة وموقعة في وقتها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "text_en": "Confirm the impeller ammeter reading is recorded in the batch record",
+   "good_en": "Reading recorded and signed at the time",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-038",
+   "text": "تأكد من مطابقة سرعة الـ impeller والـ chopper للـ recipe المعتمد",
+   "good": "السرعات مطابقة لما في الـ recipe",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "text_en": "Confirm the impeller and chopper speeds match the approved recipe",
+   "good_en": "Speeds match the recipe",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-039",
+   "text": "تأكد من أن أوقات الخلط والـ kneading المبرمجة تطابق الـ batch record",
+   "good": "الأوقات مطابقة ومسجلة بالدقائق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "text_en": "Confirm the programmed mixing and kneading times match the batch record",
+   "good_en": "Times match and are recorded in minutes",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-040",
+   "text": "تأكد من عدم وجود تغيير في الـ recipe دون موافقة QA",
+   "good": "الـ recipe الحالي مطابق للنسخة المعتمدة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "text_en": "Confirm the recipe has not been changed without QA approval",
+   "good_en": "Current recipe matches the approved version",
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WG-041",
+   "text": "افحص alarm history للماكينة بحثاً عن إنذارات لم يتم التعامل معها",
+   "good": "الإنذارات مغلقة وموثقة بإجراء",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "text_en": "Inspect the machine alarm history for alarms that were not actioned",
+   "good_en": "Alarms closed out and documented with an action",
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WG-042",
+   "text": "تأكد من تسجيل الدخول والخروج من الـ HMI باسم المستخدم الشخصي",
+   "good": "لا يوجد استخدام لحساب مشترك",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "text_en": "Confirm HMI log-in and log-out is under the individual user name",
+   "good_en": "No shared account in use",
+   "triggers": []
+  },
+  {
+   "id": "WG-044",
+   "text": "تأكد من ضبط ساعة الماكينة على الوقت الصحيح",
+   "good": "الوقت مطابق لوقت الغرفة الفعلي",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "text_en": "Confirm the machine clock is set to the correct time",
+   "good_en": "Time matches the actual room time",
+   "triggers": []
+  },
+  {
+   "id": "WG-045",
+   "text": "افحص calibration sticker على شاشة السرعة من صلاحيتها",
+   "good": "الملصق ساري ويحمل تاريخ الانتهاء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "text_en": "Inspect the calibration sticker on the speed display for validity",
+   "good_en": "Sticker valid and carries an expiry date",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-046",
+   "text": "افحص calibration sticker على product temperature probe من صلاحيتها",
+   "good": "الملصق ساري ومطابق لسجل المعايرة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "text_en": "Inspect the calibration sticker on the product temperature probe for validity",
+   "good_en": "Sticker valid and matching the calibration record",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-047",
+   "text": "افحص calibration sticker على pressure gauge من صلاحيتها",
+   "good": "الملصق ساري وغير ممزق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "text_en": "Inspect the calibration sticker on the pressure gauge for validity",
+   "good_en": "Sticker valid and not torn",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-048",
+   "text": "تأكد من عمل daily check للميزان المستخدم في وزن عينات الـ IPC",
+   "good": "الفحص اليومي مسجل ونتيجته مقبولة",
+   "sev": "Major",
+   "ref": "21 CFR 211.160",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "text_en": "Confirm the daily check of the balance used to weigh IPC samples has been performed",
+   "good_en": "Daily check recorded with an acceptable result",
+   "triggers": []
+  },
+  {
+   "id": "WG-050",
+   "text": "تأكد من وجود label To Be Cleaned عند توقف الماكينة دون تنظيف",
+   "good": "الملصق واضح ومثبت على الماكينة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "text_en": "Confirm a To Be Cleaned label is in place when the machine is stopped without cleaning",
+   "good_en": "Label clear and attached to the machine",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-051",
+   "text": "تأكد من مطابقة equipment ID على الماكينة مع السجل",
+   "good": "الرقم مطابق في الماكينة والسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the equipment ID on the machine matches the record",
+   "good_en": "Number matches on the machine and in the record",
+   "triggers": []
+  },
+  {
+   "id": "WG-052",
+   "text": "تأكد من تسجيل تاريخ وساعة آخر تنظيف باسم المنفذ",
+   "good": "السجل مكتمل وموقع",
+   "sev": "Major",
+   "ref": "21 CFR 211.182",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm the date and time of the last cleaning are recorded with the name of the person who performed it",
+   "good_en": "Record complete and signed",
+   "triggers": []
+  },
+  {
+   "id": "WG-053",
+   "text": "تأكد من تنفيذ line clearance قبل بدء الـ batch وتوثيقه",
+   "good": "قائمة الـ line clearance موقعة قبل البدء",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "text_en": "Confirm line clearance is performed and documented before the batch starts",
+   "good_en": "Line clearance checklist signed before start",
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-054",
+   "text": "تأكد من عدم وجود بقايا من batch سابق في السلال أو الحاويات",
+   "good": "الغرفة خالية من أي بقايا سابقة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "text_en": "Confirm no residues from a previous batch remain in the sieves or containers",
+   "good_en": "Room free from any previous residues",
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-055",
+   "text": "تأكد من أن سلة waste مغلقة ومعنونة في مكانها",
+   "good": "السلة مغلقة وبها كيس سليم",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "text_en": "Confirm the waste bin is closed, labelled and in its place",
+   "good_en": "Bin closed with an intact liner",
+   "triggers": []
+  },
+  {
+   "id": "WG-056",
+   "text": "تأكد من وضع الـ rejects في حاوية معنونة ومنفصلة",
+   "good": "الحاوية مغلقة ومكتوب عليها rejects",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "waste",
+    "labels"
+   ],
+   "core": false,
+   "text_en": "Confirm rejects are placed in a labelled, separate container",
+   "good_en": "Container closed and marked rejects",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-057",
+   "text": "تأكد من عدم وجود تراكم بودرة على السطح العلوي للماكينة",
+   "good": "الأسطح العلوية نظيفة تماماً",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "dust"
+   ],
+   "core": false,
+   "text_en": "Confirm there is no powder build-up on the top surfaces of the machine",
+   "good_en": "Top surfaces completely clean",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-058",
+   "text": "تأكد من نظافة الأنابيب والكابلات من الغبار",
+   "good": "الكابلات نظيفة وخالية من البودرة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "dust"
+   ],
+   "core": false,
+   "text_en": "Confirm pipework and cables are free from dust",
+   "good_en": "Cables clean and free from powder",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-059",
+   "text": "تأكد من عدم وجود spillage بودرة أو محلول على الأرض",
+   "good": "الأرض نظيفة وجافة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "dust",
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm there is no spilled powder or solution on the floor",
+   "good_en": "Floor clean and dry",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-062",
+   "text": "افحص الحيطان من تقشير الدهان أو البقع أو الثقوب",
+   "good": "الحيطان سليمة ونظيفة وقابلة للتنظيف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.9",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "text_en": "Inspect the walls for peeling paint, stains or holes",
+   "good_en": "Walls sound, clean and cleanable",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-066",
+   "text": "تأكد من إغلاق أبواب الـ airlock بإحكام وعدم تعليقها مفتوحة",
+   "good": "الأبواب مغلقة وتغلق ذاتياً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "text_en": "Confirm the airlock doors close tightly and are not propped open",
+   "good_en": "Doors closed and self-closing",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-068",
+   "text": "تأكد من تسجيل درجة الحرارة والرطوبة في الغرفة في وقتها",
+   "good": "السجل مكتمل والقراءات داخل الحدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "utilities",
+    "documentation"
+   ],
+   "core": false,
+   "text_en": "Confirm room temperature and humidity are recorded at the scheduled times",
+   "good_en": "Record complete and readings within limits",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-070",
+   "text": "تأكد من أن حاويات المواد الخام مغلقة بعد الاستخدام",
+   "good": "الحاويات مغلقة ومحكمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.10",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "text_en": "Confirm raw material containers are closed after use",
+   "good_en": "Containers closed and tight",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-071",
+   "text": "تأكد من وجود label المادة ورقم الـ batch على كل حاوية في الغرفة",
+   "good": "كل حاوية عليها label واضح ومطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "text_en": "Confirm every container in the room carries a material label and batch number",
+   "good_en": "Every container has a clear, matching label",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-072",
+   "text": "تأكد من عدم وجود حاويات بدون هوية أو label في الغرفة",
+   "good": "لا توجد حاوية مجهولة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "text_en": "Confirm there are no containers in the room without identification or a label",
+   "good_en": "No unidentified container present",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-073",
+   "text": "تأكد من أن الـ granules المتوسطة محفوظة في حاوية مغلقة معنونة",
+   "good": "الحاوية مغلقة وعليها رقم الـ batch والمرحلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "text_en": "Confirm intermediate granules are held in a closed, labelled container",
+   "good_en": "Container closed and marked with batch number and stage",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-074",
+   "text": "تأكد من نظافة السكوب والأدوات الملامسة للمنتج ووضعها في مكانها",
+   "good": "الأدوات نظيفة ومخصصة ولا تلامس الأرض",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm scoops and product-contact tools are clean and returned to their place",
+   "good_en": "Tools clean, dedicated and not touching the floor",
+   "triggers": []
+  },
+  {
+   "id": "WG-075",
+   "text": "تأكد من عدم وجود أدوات أو مفاتيح متروكة على الماكينة",
+   "good": "سطح الماكينة خالٍ من الأدوات",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm no tools or spanners are left on the machine",
+   "good_en": "Machine surface free from tools",
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-076",
+   "text": "تأكد من حفظ spare parts الصغيرة في صندوق مخصص خارج منطقة المنتج",
+   "good": "القطع محفوظة ومصنفة في مكانها",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm small spare parts are kept in a dedicated box outside the product area",
+   "good_en": "Parts stored and segregated in their place",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-077",
+   "text": "تأكد من مطابقة الزي (gowning) لمتطلب غرفة التحبيب الرطب",
+   "good": "الزي مطابق للمتطلب ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": false,
+   "text_en": "Confirm gowning meets the requirement for the wet granulation room",
+   "good_en": "Gowning matches the requirement and is approved",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-078",
+   "text": "تأكد من عدم وجود عدد زائد من الأشخاص داخل الغرفة",
+   "good": "العدد داخل الحد المسموح",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "text_en": "Confirm there are no excess people in the room",
+   "good_en": "Number within the permitted limit",
+   "triggers": []
+  },
+  {
+   "id": "WG-080",
+   "text": "تأكد من نظافة أيدي وأظافر العاملين قبل التعامل مع الـ granules",
+   "good": "الأيدي نظيفة والأظافر قصيرة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "text_en": "Confirm operators hands and nails are clean before handling granules",
+   "good_en": "Hands clean and nails short",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-081",
+   "text": "تأكد من وجود الـ batch record في الغرفة وكتابته بشكل متزامن",
+   "good": "السجل مكتوب في الوقت الفعلي بالحبر",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "text_en": "Confirm the batch record is in the room and completed contemporaneously",
+   "good_en": "Record completed in real time in ink",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-083",
+   "text": "تأكد من تسجيل وزن المادة الفعالة والـ binder بالطريقة المعتمدة",
+   "good": "الأوزان مسجلة بالقيمة والوحدة والتوقيع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "text_en": "Confirm the weights of active substance and binder are recorded in the approved manner",
+   "good_en": "Weights recorded with value, unit and signature",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-084",
+   "text": "تأكد من مطابقة وزن الـ binder المحضر للنسبة المطلوبة",
+   "good": "الوزن داخل الحدود المحسوبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "text_en": "Confirm the weight of binder solution prepared matches the required proportion",
+   "good_en": "Weight within the calculated limits",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-085",
+   "text": "تأكد من تسجيل LOD للـ wet mass في الـ IPC record",
+   "good": "النتيجة مسجلة داخل الحدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "text_en": "Confirm the LOD of the wet mass is recorded in the IPC record",
+   "good_en": "Result recorded and within limits",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-086",
+   "text": "تأكد من أخذ عينة wet mass من ثلاث نقاط على الأقل",
+   "good": "العينات ممثلة وموثقة المواقع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "text_en": "Confirm the wet mass sample is taken from at least three points",
+   "good_en": "Samples representative with locations documented",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-087",
+   "text": "تأكد من تسجيل مظهر الـ granules بعد التحبيب وعدم وجود كتل كبيرة",
+   "good": "المظهر مطابق للوصف المعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "text_en": "Confirm the appearance of the granules after granulation is recorded and that no large lumps are present",
+   "good_en": "Appearance matches the approved description",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-088",
+   "text": "تأكد من تسجيل زمن الـ mixing الكلي من بداية إضافة الـ binder",
+   "good": "الزمن مسجل بالدقائق ومطابق للـ recipe",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "text_en": "Confirm the total mixing time from the start of binder addition is recorded",
+   "good_en": "Time recorded in minutes and matching the recipe",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-089",
+   "text": "تأكد من عدم تجاوز الحد الأقصى لزمن التشغيل قبل التصريف",
+   "good": "الزمن داخل الحد المعتمد",
+   "sev": "Major",
+   "ref": "21 CFR 211.111",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "text_en": "Confirm the maximum operating time before discharge is not exceeded",
+   "good_en": "Time within the approved limit",
+   "triggers": []
+  },
+  {
+   "id": "WG-090",
+   "text": "تأكد من وجود label على عينات الـ IPC باسم المنتج ورقم الـ batch",
+   "good": "كل عينة معنونة بالكامل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "text_en": "Confirm IPC samples carry a label with the product name and batch number",
+   "good_en": "Every sample fully labelled",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-091",
+   "text": "تأكد من أن عينات الـ IPC محفوظة في مكان مخصص ونظيف",
+   "good": "العينات في رف مخصص داخل الغرفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 6, 6.13",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "text_en": "Confirm IPC samples are kept in a dedicated, clean place",
+   "good_en": "Samples on a dedicated shelf in the room",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-092",
+   "text": "تأكد من توثيق أي انحراف في عملية التحبيب قبل الاستمرار",
+   "good": "الانحراف مسجل وتم إبلاغ QA",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "text_en": "Confirm any deviation in the granulation process is documented before continuing",
+   "good_en": "Deviation recorded and QA informed",
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-093",
+   "text": "تأكد من أن درجة حرارة محلول الـ binder داخل الحد المعتمد",
+   "good": "القراءة مسجلة داخل الحدود",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "text_en": "Confirm the binder solution temperature is within the approved limit",
+   "good_en": "Reading recorded and within limits",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-094",
+   "text": "تأكد من عدم وجود تكتلات غير مبللة dry powder في الـ bowl بعد التحبيب",
+   "good": "الكتلة متجانسة بلا بودرة جافة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "text_en": "Confirm there are no unwetted dry powder lumps in the bowl after granulation",
+   "good_en": "Mass homogeneous with no dry powder",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-095",
+   "text": "تأكد من تنظيف الـ chopper من الخلف حيث تتجمع البودرة",
+   "good": "المنطقة الخلفية نظيفة تماماً",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm the chopper is cleaned from the rear where powder collects",
+   "good_en": "Rear area completely clean",
+   "triggers": []
+  },
+  {
+   "id": "WG-096",
+   "text": "تأكد من رفع الـ bowl وتنظيف الجزء السفلي منه ومن حلقة الـ seal",
+   "good": "الجزء السفلي وحلقة الـ seal نظيفان",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm the bowl is raised and the underside and seal ring are cleaned",
+   "good_en": "Underside and seal ring clean",
+   "triggers": []
+  },
+  {
+   "id": "WG-097",
+   "text": "تأكد من عدم استخدام أدوات معدنية تكشط سطح الـ bowl",
+   "good": "الأدوات المستخدمة غير كاشطة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm no metal tools that scratch the bowl surface are used",
+   "good_en": "Tools in use are non-abrasive",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-099",
+   "text": "تأكد من مطابقة المحلول المستخدم في التنظيف للـ SOP المعتمد",
+   "good": "المحلول بالتركيز الصحيح ومسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm the cleaning solution used matches the approved SOP",
+   "good_en": "Solution at the correct concentration and recorded",
+   "triggers": []
+  },
+  {
+   "id": "WG-100",
+   "text": "تأكد من ترك الـ bowl مفتوحاً للتجفيف الكامل بعد التنظيف",
+   "good": "الـ bowl جاف تماماً قبل الإغلاق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm the bowl is left open to dry fully after cleaning",
+   "good_en": "Bowl completely dry before closing",
+   "triggers": []
+  },
+  {
+   "id": "WG-101",
+   "text": "تأكد من عدم وجود ماء راكد داخل الـ bowl أو حول الـ seals",
+   "good": "لا يوجد ماء راكد في أي جزء",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm no standing water remains inside the bowl or around the seals",
+   "good_en": "No standing water in any part",
+   "triggers": []
+  },
+  {
+   "id": "WG-102",
+   "text": "تأكد من وجود بطاقة الحالة على الـ IBC الفارغ بعد التصريف",
+   "good": "البطاقة تحدد الحالة بوضوح",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "text_en": "Confirm the empty IBC carries a status card after discharge",
+   "good_en": "Card clearly states the status",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-103",
+   "text": "تأكد من عدم وضع الـ IBC الفارغ داخل منطقة الإنتاج دون داعٍ",
+   "good": "المنطقة خالية من الحاويات غير الضرورية",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "text_en": "Confirm empty IBCs are not left in the production area without need",
+   "good_en": "Area free from unnecessary containers",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-104",
+   "text": "تأكد من نظافة الممر حول الماكينة وعدم وجود عوائق",
+   "good": "الممر خالٍ وآمن للحركة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "text_en": "Confirm the walkway around the machine is clean and unobstructed",
+   "good_en": "Walkway clear and safe to move through",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-105",
+   "text": "تأكد من عدم وجود أسلاك مكشوفة أو توصيلات مؤقتة",
+   "good": "كل التوصيلات معزولة وثابتة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "text_en": "Confirm there are no exposed wires or temporary connections",
+   "good_en": "All connections insulated and secured",
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-106",
+   "text": "تأكد من أن لوحة الكهرباء مغلقة وبها label واضح",
+   "good": "اللوحة مغلقة ومعنونة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "safety",
+    "labels"
+   ],
+   "core": false,
+   "text_en": "Confirm the electrical panel is closed and clearly labelled",
+   "good_en": "Panel closed and labelled",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-107",
+   "text": "تأكد من عدم تخزين مواد قابلة للاشتعال في الغرفة",
+   "good": "لا توجد مواد خطرة مخزنة داخل الغرفة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "text_en": "Confirm no flammable materials are stored in the room",
+   "good_en": "No hazardous materials stored in the room",
+   "triggers": []
+  },
+  {
+   "id": "WG-108",
+   "text": "تأكد من مطابقة الـ binder المحضر للـ batch record من حيث الكمية والتركيز",
+   "good": "المحلول مطابق تماماً لما هو مسجل",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "text_en": "Confirm the binder solution prepared matches the batch record in quantity and concentration",
+   "good_en": "Solution exactly matches what is recorded",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-109",
+   "text": "تأكد من عدم استخدام محلول binder محضر من يوم سابق",
+   "good": "المحلول محضر في نفس اليوم ومسجل الوقت",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "text_en": "Confirm no binder solution prepared on a previous day is used",
+   "good_en": "Solution prepared the same day with the time recorded",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-110",
+   "text": "تأكد من نظافة ميزان الـ binder وخلوه من بقايا المحلول الجاف",
+   "good": "الميزان نظيف تماماً",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm the binder balance is clean and free from dried solution residues",
+   "good_en": "Balance completely clean",
+   "triggers": []
+  },
+  {
+   "id": "WG-111",
+   "text": "تأكد من أن label المحلول يحمل وقت الانتهاء المسموح للاستخدام",
+   "good": "الوقت مكتوب وواضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "text_en": "Confirm the solution label carries the permitted end of use time",
+   "good_en": "Time written and legible",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-112",
+   "text": "تأكد من عدم وجود ملصقات قديمة متراكبة على الماكينة",
+   "good": "كل label ساري وواحد فقط للحالة الحالية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "text_en": "Confirm there are no old labels layered on the machine",
+   "good_en": "Every label current and only one per status",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-113",
+   "text": "تأكد من أن label التنظيف يحمل اسم المنفذ والتاريخ",
+   "good": "البيانات كاملة وواضحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": false,
+   "text_en": "Confirm the cleaning label carries the name of the person and the date",
+   "good_en": "Details complete and legible",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-120",
+   "text": "تأكد من أن فتحة الصرف لا تحتوي على بقايا منتج",
+   "good": "الصرف نظيف وخالٍ من البقايا",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "text_en": "Confirm the drain outlet holds no product residues",
+   "good_en": "Drain clean and free from residues",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-121",
+   "text": "تأكد من أن الأدوات المستخدمة في التصريف مخصصة ومعنونة",
+   "good": "الأداة مخصصة للماكينة ومعنونة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm the tools used for discharge are dedicated and labelled",
+   "good_en": "Tool dedicated to the machine and labelled",
+   "triggers": []
+  },
+  {
+   "id": "WG-122",
+   "text": "تأكد من عدم وجود بودرة في الفلاتر الخارجية لشفط الهواء",
+   "good": "الفلاتر نظيفة أو مستبدلة حسب الجدول",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "text_en": "Confirm there is no powder in the external filters of the air extraction",
+   "good_en": "Filters clean or replaced to schedule",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-123",
+   "text": "تأكد من عدم وجود تسريب زيت أو شحم تحت الماكينة",
+   "good": "الأرضية أسفل الماكينة نظيفة وجافة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm there is no oil or grease leakage under the machine",
+   "good_en": "Floor under the machine clean and dry",
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "WG-124",
+   "text": "تأكد من عمل جهاز قياس الوزن المرتبط بالـ IBC إن وجد",
+   "good": "القراءة مطابقة والجهاز معاير",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "text_en": "Confirm the weight measuring device linked to the IBC works if fitted",
+   "good_en": "Reading matches and the device is calibrated",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-125",
+   "text": "تأكد من عدم وجود أي تعديل مؤقت في الماكينة بشريط أو سلك",
+   "good": "لا توجد إصلاحات مؤقتة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm there is no temporary repair to the machine made with tape or wire",
+   "good_en": "No temporary repairs present",
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "WG-127",
+   "text": "تأكد من أن الـ filter bag في فتحة الشفط غير ممزق",
+   "good": "الكيس سليم ومركب بإحكام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the filter bag at the extraction opening is not torn",
+   "good_en": "Bag sound and tightly fitted",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-128",
+   "text": "تأكد من مطابقة اسم المنتج على الماكينة مع الـ batch الحالي",
+   "good": "الاسم مطابق ولا يوجد منتج آخر",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "text_en": "Confirm the product name on the machine matches the current batch",
+   "good_en": "Name matches and no other product present",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-129",
+   "text": "تأكد من عدم وجود بقايا منتج سابق في نظام الشفط",
+   "good": "النظام نظيف تماماً",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm there are no residues of a previous product in the extraction system",
+   "good_en": "System completely clean",
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "WG-130",
+   "text": "تأكد من تسجيل عدد مرات استخدام الـ gaskets وموعد استبدالها",
+   "good": "العداد مسجل والاستبدال في وقته",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the number of uses of the gaskets and their replacement date are recorded",
+   "good_en": "Counter recorded and replacement on time",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-131",
+   "text": "تأكد من فحص الـ bowl من الداخل بضوء قوي لكشف البقايا",
+   "good": "لا توجد بقايا مرئية تحت الضوء",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm the bowl is inspected from inside under a strong light to reveal residues",
+   "good_en": "No residues visible under the light",
+   "triggers": []
+  },
+  {
+   "id": "WG-132",
+   "text": "تأكد من نظافة حواف الـ bowl من البودرة المتصلبة",
+   "good": "الحواف نظيفة تماماً",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm the bowl edges are clean of hardened powder",
+   "good_en": "Edges completely clean",
+   "triggers": []
+  },
+  {
+   "id": "WG-133",
+   "text": "تأكد من أن الـ impeller موضوع في مكانه الصحيح بعد التنظيف",
+   "good": "القطعة مركبة أو محفوظة بشكل صحيح",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the impeller is in its correct place after cleaning",
+   "good_en": "Part fitted or stored correctly",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-134",
+   "text": "تأكد من عدم وجود ملحقات مفكوكة أو مسامير غير محكمة",
+   "good": "كل المسامير محكمة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm there are no loose fittings or untightened bolts",
+   "good_en": "All bolts tight",
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "WG-135",
+   "text": "تأكد من مطابقة رقم الـ batch على الماكينة وعلى الـ batch record",
+   "good": "الأرقام متطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "text_en": "Confirm the batch number on the machine matches the batch record",
+   "good_en": "Numbers identical",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-136",
+   "text": "تأكد من أن منفذ التصريف نظيف من الخارج أيضاً",
+   "good": "السطح الخارجي نظيف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm the discharge outlet is clean on the outside as well",
+   "good_en": "Outer surface clean",
+   "triggers": []
+  },
+  {
+   "id": "WG-137",
+   "text": "تأكد من أن عينات الـ IPC لا تترك مكشوفة على الماكينة",
+   "good": "العينات مغطاة أو محفوظة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "text_en": "Confirm IPC samples are not left uncovered on the machine",
+   "good_en": "Samples covered or stored away",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-138",
+   "text": "تأكد من تسجيل نتيجة اختبار توزيع حجم الحبيبات إن كان مطلوباً",
+   "good": "النتيجة مسجلة داخل الحدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "text_en": "Confirm the particle size distribution test result is recorded where required",
+   "good_en": "Result recorded and within limits",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-139",
+   "text": "تأكد من عدم استخدام مواد من batch آخر في نفس الغرفة دون فصل",
+   "good": "لا يوجد خلط بين الـ batches",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.9",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "text_en": "Confirm no material from another batch is used in the same room without segregation",
+   "good_en": "No mixing between batches",
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-140",
+   "text": "تأكد من وجود label يحمل رقم الـ batch على كل حاوية granules خارجة",
+   "good": "كل حاوية معنونة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "text_en": "Confirm every outgoing granules container carries a label with the batch number",
+   "good_en": "Every container labelled",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-141",
+   "text": "تأكد من أن الـ granules الخارجة موزونة ومسجلة الكمية",
+   "good": "الوزن مسجل ومطابق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.8",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "text_en": "Confirm outgoing granules are weighed and the quantity recorded",
+   "good_en": "Weight recorded and matching",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-142",
+   "text": "تأكد من تسجيل الـ yield المتوقع والفعلي للعملية",
+   "good": "النسبة محسوبة ومسجلة",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "text_en": "Confirm the expected and actual yield of the process is recorded",
+   "good_en": "Percentage calculated and recorded",
+   "triggers": []
+  },
+  {
+   "id": "WG-143",
+   "text": "تأكد من توثيق أي فقد غير مبرر في الكمية",
+   "good": "الفقد مبرر ومسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "text_en": "Confirm any unexplained loss in quantity is documented",
+   "good_en": "Loss justified and recorded",
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WG-144",
+   "text": "تأكد من أن الـ rejects معزولة ولا تختلط بالمنتج الجيد",
+   "good": "الفصل واضح ومعنون",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.66",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "text_en": "Confirm rejects are segregated and not mixed with good product",
+   "good_en": "Separation clear and labelled",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-145",
+   "text": "تأكد من عدم وجود أثر منتج على مقابض الأبواب والمفاتيح",
+   "good": "المقابض نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm there is no product residue on door handles and switches",
+   "good_en": "Handles clean",
+   "triggers": []
+  },
+  {
+   "id": "WG-146",
+   "text": "تأكد من نظافة سطح طاولة العمل المستخدمة لتجهيز الـ binder",
+   "good": "السطح نظيف ومطهر",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm the work bench used to prepare the binder is clean",
+   "good_en": "Surface clean and disinfected",
+   "triggers": []
+  },
+  {
+   "id": "WG-147",
+   "text": "تأكد من أن الأدوات الزجاجية المستخدمة سليمة وغير مشروخة",
+   "good": "الزجاج سليم بلا شروخ",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the glassware in use is sound and free from cracks",
+   "good_en": "Glass sound with no cracks",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-148",
+   "text": "تأكد من عدم وجود ماصة أو أداة قياس مكسورة في الغرفة",
+   "good": "لا توجد أدوات مكسورة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.44",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm there is no broken pipette or measuring device in the room",
+   "good_en": "No broken items present",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-149",
+   "text": "تأكد من وجود label على أي سائل غير معروف في الغرفة",
+   "good": "لا يوجد سائل بدون تعريف",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "text_en": "Confirm any unidentified liquid in the room carries a label",
+   "good_en": "No liquid without identification",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-150",
+   "text": "تأكد من أن مياه التنظيف مصحوبة بسجل تغيير إن كانت معالجة",
+   "good": "السجل موجود وساري",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "text_en": "Confirm cleaning water is supported by a change record where it is treated",
+   "good_en": "Record present and current",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-151",
+   "text": "تأكد من عدم وجود تجمع مياه في أرضية الغرفة",
+   "good": "الأرضية جافة تماماً",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "text_en": "Confirm there is no water pooling on the room floor",
+   "good_en": "Floor completely dry",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-152",
+   "text": "تأكد من أن الـ SOP الخاص بالتحبيب متاح في الغرفة أو إلكترونياً",
+   "good": "الـ SOP متاح بالنسخة السارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "text_en": "Confirm the granulation SOP is available in the room or electronically",
+   "good_en": "SOP available in the current version",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-153",
+   "text": "تأكد من أن النسخ الورقية في الغرفة سارية وليست ملغاة",
+   "good": "لا توجد نسخة ملغاة متداولة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "text_en": "Confirm the paper copies in the room are current and not withdrawn",
+   "good_en": "No withdrawn copy in circulation",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-154",
+   "text": "تأكد من تسجيل أي توقف للماكينة وسببه",
+   "good": "التوقف مسجل مع السبب والمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "text_en": "Confirm any machine stoppage and its cause are recorded",
+   "good_en": "Stoppage recorded with cause and duration",
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-156",
+   "text": "تأكد من أن الـ HMI لا يسمح بتعديل الـ set points دون صلاحية",
+   "good": "الصلاحيات محددة بالمستوى الوظيفي",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "text_en": "Confirm the HMI does not allow set points to be changed without authorisation",
+   "good_en": "Authorisations defined by job role",
+   "triggers": []
+  },
+  {
+   "id": "WG-158",
+   "text": "تأكد من أن أبواب الغرفة تغلق تماماً ولا تبقى مفتوحة",
+   "good": "الأبواب مغلقة دائماً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "text_en": "Confirm the room doors close fully and are not left open",
+   "good_en": "Doors always closed",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-159",
+   "text": "تأكد من أن حركة الأشخاص لا تعبر من منطقة أنظف إلى أقل نظافة دون إجراء",
+   "good": "الحركة مطابقة لمخطط التدفق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "text_en": "Confirm personnel movement does not cross from a cleaner to a less clean area without procedure",
+   "good_en": "Movement follows the flow diagram",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-161",
+   "text": "تأكد من أن العاملين يعرفون حد الـ batch الحالي وسرعاته",
+   "good": "الإجابات مطابقة للسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.10",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "text_en": "Confirm operators know the current batch size and speeds",
+   "good_en": "Answers match the record",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-162",
+   "text": "تأكد من أن التدريب على ماكينة التحبيب ساري للعاملين",
+   "good": "سجل التدريب ساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "text_en": "Confirm training on the granulation machine is current for operators",
+   "good_en": "Training record current",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-164",
+   "text": "تأكد من عدم استخدام gasket مقصوص يدوياً",
+   "good": "كل الـ gaskets أصلية ومطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Confirm no hand-cut gasket is used",
+   "good_en": "All gaskets original and matching",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-165",
+   "text": "تأكد من أن الـ sieve أو الشبكة في مسار التصريف سليمة",
+   "good": "الشبكة سليمة وبلا ثقوب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the sieve or mesh in the discharge path is sound",
+   "good_en": "Mesh sound with no holes",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-166",
+   "text": "تأكد من عدم وجود تكتلات صلبة تسد مسار التصريف",
+   "good": "المسار مفتوح تماماً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm no hard lumps block the discharge path",
+   "good_en": "Path fully open",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-167",
+   "text": "تأكد من تنظيف الـ discharge chute بعد كل batch",
+   "good": "الـ chute نظيف من الداخل والخارج",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm the discharge chute is cleaned after every batch",
+   "good_en": "Chute clean inside and out",
+   "triggers": []
+  },
+  {
+   "id": "WG-168",
+   "text": "تأكد من أن الـ vacuum transfer system نظيف ومحكم",
+   "good": "النظام محكم ولا يوجد تسريب",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the vacuum transfer system is clean and tight",
+   "good_en": "System tight with no leakage",
+   "triggers": []
+  },
+  {
+   "id": "WG-169",
+   "text": "تأكد من عدم وجود بقايا في فلتر نظام النقل بالهواء",
+   "good": "الفلتر نظيف أو مستبدل",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm there are no residues in the filter of the air transfer system",
+   "good_en": "Filter clean or replaced",
+   "triggers": []
+  },
+  {
+   "id": "WG-170",
+   "text": "تأكد من وجود بطاقة حالة على نظام النقل بعد التنظيف",
+   "good": "البطاقة موجودة وسارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "text_en": "Confirm a status card is in place on the transfer system after cleaning",
+   "good_en": "Card present and current",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-171",
+   "text": "تأكد من عدم استخدام خرطوم متهالك في نقل الحبيبات",
+   "good": "الخرطوم سليم ومرن",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm no worn hose is used to transfer granules",
+   "good_en": "Hose sound and flexible",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-172",
+   "text": "تأكد من إحكام clamps على كل الوصلات",
+   "good": "كل الـ clamps محكمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Confirm the clamps on all connections are tight",
+   "good_en": "All clamps tight",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-173",
+   "text": "تأكد من أن أرضية منطقة رفع الـ bowl خالية من العوائق",
+   "good": "المنطقة خالية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "text_en": "Confirm the floor of the bowl lifting area is free from obstructions",
+   "good_en": "Area clear",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-174",
+   "text": "تأكد من مطابقة توقيع منفذ الـ IPC مع قائمة الصلاحيات",
+   "good": "التوقيع من شخص مصرح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "text_en": "Confirm the signature of the person performing the IPC matches the authorised signatory list",
+   "good_en": "Signature from an authorised person",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-175",
+   "text": "تأكد من أن نتائج الـ IPC لم تسجل مسبقاً قبل التنفيذ",
+   "good": "التسجيل متزامن مع التنفيذ",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "text_en": "Confirm IPC results were not recorded in advance of the test",
+   "good_en": "Recording contemporaneous with performance",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-177",
+   "text": "تأكد من أن الـ granules لا تبقى مكشوفة أثناء التوقف",
+   "good": "الحاوية مغلقة أثناء التوقف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "text_en": "Confirm granules are not left exposed during stoppages",
+   "good_en": "Container closed during the stoppage",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-178",
+   "text": "تأكد من عدم وجود رطوبة ظاهرة على جدار الـ bowl",
+   "good": "الجدار جاف تماماً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "text_en": "Confirm there is no visible moisture on the bowl wall",
+   "good_en": "Wall completely dry",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-179",
+   "text": "تأكد من أن محلول الـ binder لا يحتوي على كتل غير مذابة",
+   "good": "المحلول صافٍ بلا كتل",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "text_en": "Confirm the binder solution contains no undissolved lumps",
+   "good_en": "Solution clear with no lumps",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-180",
+   "text": "تأكد من أن نظام الشفط لا يعيد الهواء للغرفة دون فلترة",
+   "good": "الفلترة مركبة وفعالة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "text_en": "Confirm the extraction system does not return air to the room unfiltered",
+   "good_en": "Filtration fitted and effective",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-181",
+   "text": "تأكد من عدم وجود شحوم غير مصرح بها على الأجزاء الملامسة",
+   "good": "لا يوجد تشحيم في مناطق التلامس",
+   "sev": "Major",
+   "ref": "21 CFR 211.65",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm no unauthorised lubricants are present on contact parts",
+   "good_en": "No lubrication in contact areas",
+   "triggers": []
+  },
+  {
+   "id": "WG-182",
+   "text": "تأكد من أن الـ impeller لا يلامس قاع الـ bowl ويسبب تآكل",
+   "good": "المسافة صحيحة ولا يوجد تلامس",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the impeller does not touch the bowl bottom and cause wear",
+   "good_en": "Clearance correct with no contact",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-183",
+   "text": "تأكد من عدم وجود صوت احتكاك معدني أثناء التشغيل",
+   "good": "التشغيل هادئ بلا احتكاك",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm there is no metallic friction noise during operation",
+   "good_en": "Running quiet with no friction",
+   "triggers": []
+  },
+  {
+   "id": "WG-184",
+   "text": "تأكد من عدم وجود تسريب بودرة من فتحة العينة أثناء الخلط",
+   "good": "الفتحة محكمة الإغلاق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "dust"
+   ],
+   "core": false,
+   "text_en": "Confirm there is no powder leakage from the sample port during mixing",
+   "good_en": "Port tightly closed",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-185",
+   "text": "تأكد من إغلاق فتحة العينة بغطائها بعد كل سحب",
+   "good": "الغطاء مغلق دائماً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the sample port is closed with its cover after every withdrawal",
+   "good_en": "Cover always closed",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-187",
+   "text": "تأكد من عدم لمس الأسطح الملامسة للمنتج باليد المجردة",
+   "good": "التعامل بأدوات أو قفازات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "text_en": "Confirm product-contact surfaces are not touched with bare hands",
+   "good_en": "Handling with tools or gloves",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-189",
+   "text": "تأكد من عدم وجود انسكاب سائل على لوحة المفاتيح أو الـ HMI",
+   "good": "اللوحة نظيفة وجافة",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm there is no liquid spill on the keyboard or the HMI",
+   "good_en": "Panel clean and dry",
+   "triggers": []
+  },
+  {
+   "id": "WG-190",
+   "text": "تأكد من أن الغرفة خالية من أي منتج منتهي الصلاحية",
+   "good": "لا يوجد منتج منتهي في الغرفة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "text_en": "Confirm the room is free from any expired product",
+   "good_en": "No expired product in the room",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-191",
+   "text": "تأكد من مطابقة كميات المواد المصروفة مع المسجلة في الـ record",
+   "good": "الكميات متطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.38",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "text_en": "Confirm the quantities of materials dispensed match those recorded",
+   "good_en": "Quantities identical",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-192",
+   "text": "تأكد من وجود label على المتبقي من المواد يعطي الوزن والتاريخ",
+   "good": "الملصق كامل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "text_en": "Confirm the remainder of materials carries a label giving weight and date",
+   "good_en": "Label complete",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-193",
+   "text": "تأكد من عدم وجود صدأ نقطي على أي سطح ملامس",
+   "good": "لا يوجد صدأ نقطي",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm there is no spot rust on any contact surface",
+   "good_en": "No spot rust present",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-195",
+   "text": "تأكد من أن الـ maintenance log يحتوي تاريخ الإصلاح والقطعة المستبدلة",
+   "good": "السجل مكتمل",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "text_en": "Confirm the maintenance log contains the repair date and the part replaced",
+   "good_en": "Log complete",
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "WG-196",
+   "text": "تأكد من عدم تشغيل الماكينة بعد إصلاح دون تأهيل مناسب",
+   "good": "التأهيل أو الفحص موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 11",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "text_en": "Confirm the machine is not run after a repair without proper qualification",
+   "good_en": "Qualification or check documented",
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-198",
+   "text": "تأكد من وجود قائمة تحقق للفحص اليومي قبل التشغيل",
+   "good": "القائمة موقعة قبل البدء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "text_en": "Confirm a daily pre-start check checklist is available",
+   "good_en": "Checklist signed before start",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-199",
+   "text": "تأكد من أن الفحص اليومي يشمل الـ interlock والـ e-stop",
+   "good": "البنود مفحوصة وموقعة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "text_en": "Confirm the daily check covers the interlock and the e-stop",
+   "good_en": "Items checked and signed",
+   "triggers": []
+  },
+  {
+   "id": "WG-200",
+   "text": "تأكد من عدم وجود أي استثناءات غير معتمدة في الـ record",
+   "good": "كل استثناء معتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "text_en": "Confirm there are no unapproved exceptions in the record",
+   "good_en": "Every exception approved",
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-201",
+   "text": "تأكد من أن bowl المركب على ماكينة Moritz هو الـbowl المخصص لسعة الدفعة الحالية ومطابق لرقم المعدة المسجل",
+   "good": "الـbowl المركب مطابق للسعة المطلوبة ورقم المعدة مكتوب عليه ومطابق للسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Confirm the bowl fitted to the Moritz is the one designated for the current batch size and matches the recorded equipment number",
+   "good_en": "Bowl fitted matches the required capacity, its equipment number is marked and matches the record",
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-202",
+   "text": "افحص impeller shaft في Moritz من اللعب الجانبي أو الاهتزاز الذي يجعل الشفرات تقترب من قاع الـbowl",
+   "good": "الـshaft ثابت بلا لعب والدوران منتظم دون اهتزاز",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Inspect the impeller shaft on the Moritz for lateral play or vibration that brings the blades close to the bowl bottom",
+   "good_en": "Shaft firm with no play and running evenly without vibration",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-203",
+   "text": "تأكد من عمل air purge على seal الـimpeller shaft في Moritz من بداية الخلط حتى التصريف",
+   "good": "الـair purge يعمل طوال العملية ولا يوجد تسريب بودرة عند الـseal",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Confirm the air purge on the impeller shaft seal on the Moritz works from the start of mixing through to discharge",
+   "good_en": "Air purge runs throughout the process with no powder leakage at the seal",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-204",
+   "text": "تحقق من ضغط air purge على gauge ماكينة Moritz ومطابقته للقيمة المكتوبة في تعليمات التشغيل",
+   "good": "الضغط مطابق للقيمة المعتمدة والقراءة مستقرة على الـgauge",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Verify the air purge pressure on the Moritz gauge against the value stated in the operating instructions",
+   "good_en": "Pressure matches the approved value and the gauge reading is stable",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-205",
+   "text": "تأكد من عمل air purge على seal الـchopper في Moritz وعدم انسداده ببقايا البودرة",
+   "good": "الـpurge يعمل والـseal نظيف بلا بودرة متحجرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Confirm the air purge on the chopper seal on the Moritz works and is not blocked by powder residues",
+   "good_en": "Purge works and the seal is clean with no hardened powder",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-206",
+   "text": "افحص الخلوص بين chopper blades وجدار الـbowl في Moritz وتأكد من مطابقته لتعليمات الماكينة",
+   "good": "الخلوص مطابق للقيمة المكتوبة في تعليمات الماكينة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "text_en": "Inspect the clearance between the chopper blades and the bowl wall on the Moritz and confirm it matches the machine instructions",
+   "good_en": "Clearance matches the value stated in the machine instructions",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-207",
+   "text": "افحص bowl insert أو بطانة الـbowl في Moritz من التآكل الذي يغيّر الخلوص بين الـimpeller والقاع",
+   "good": "البطانة سليمة وسماكتها داخل الحد ولا يوجد تآكل موضعي",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Inspect the bowl insert or bowl liner on the Moritz for wear that changes the clearance between the impeller and the bottom",
+   "good_en": "Liner sound with thickness within limit and no localised wear",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-208",
+   "text": "تأكد من أن discharge valve في Moritz يُفتح بالكامل عند التصريف ولا يحبس granules عند المقعد",
+   "good": "الـvalve مفتوح بالكامل والمسار خالٍ من الـgranules المحتجزة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "text_en": "Confirm the discharge valve on the Moritz opens fully on discharge and does not trap granules at the seat",
+   "good_en": "Valve fully open and the path free from trapped granules",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-209",
+   "text": "تأكد من إحكام غطاء فتحة الشحن (charging port) في Moritz أثناء الخلط",
+   "good": "الغطاء مغلق ومحكم ولا تخرج بودرة من الفتحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the charging port cover on the Moritz is tight during mixing",
+   "good_en": "Cover closed and tight with no powder escaping from the port",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-210",
+   "text": "افحص آلية رفع وخفض bowl في Moritz من ثبات أقفال الـbowl (locking pins) وعمل الـlimit switch",
+   "good": "الأقفال مثبتة والـlimit switch يمنع التشغيل والـbowl غير مقفل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "text_en": "Inspect the bowl raise and lower mechanism on the Moritz for secure bowl locking pins and limit switch function",
+   "good_en": "Pins engaged and the limit switch prevents operation with the bowl not locked",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-211",
+   "text": "تحقق من وضع spray lance في غطاء Moritz بحيث يرش على كتلة البودرة وليس على جدار الـbowl",
+   "good": "الـlance في وضعه الصحيح والرش موجه إلى الكتلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "text_en": "Verify the position of the spray lance in the Moritz lid so that it sprays onto the powder mass and not the bowl wall",
+   "good_en": "Lance correctly positioned and spray directed at the mass",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-212",
+   "text": "تأكد من ضبط jacket temperature في Moritz ومطابقته للقيمة المسجلة في الـrecipe",
+   "good": "القراءة مطابقة والـvalve يعمل دون تسريب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "text_en": "Confirm the jacket temperature on the Moritz is set to the value recorded in the recipe",
+   "good_en": "Reading matches and the valve works without leakage",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-213",
+   "text": "تأكد من تركيب vent filter على غطاء Moritz ونظافته وعدم انسداده ببقايا البودرة",
+   "good": "الفلتر مركب ونظيف والهواء يمر منه",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "text_en": "Confirm the vent filter is fitted to the Moritz lid, clean and not blocked by powder residues",
+   "good_en": "Filter fitted, clean and air passes through it",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-214",
+   "text": "تأكد من فك الـbowl في Moritz وتنظيف مقعد الـbowl ومجرى الـgasket من البودرة المتصلبة",
+   "good": "المقعد والمجرى نظيفان تماماً قبل إعادة التركيب",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "text_en": "Confirm the bowl is removed on the Moritz and the bowl seat and gasket groove are cleaned of hardened powder",
+   "good_en": "Seat and groove completely clean before refitting",
+   "triggers": []
+  },
+  {
+   "id": "WG-215",
+   "text": "تحقق من أن الـrecipe المحمل على HMI ماكينة Moritz يخص هذه الماكينة والمنتج الحالي ومطابق للنسخة المعتمدة",
+   "good": "اسم المنتج والنسخة مطابقان والـrecipe خاص بهذه الماكينة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "text_en": "Verify the recipe loaded on the Moritz HMI belongs to this machine and the current product and matches the approved version",
+   "good_en": "Product name and version match and the recipe is specific to this machine",
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "WG-216",
+   "text": "اختبر حساس سرعة الـimpeller (impeller speed) بمحاكاة توقف الدوران وتأكد من إيقاف الخلط والتنبيه وتسجيل النتيجة",
+   "good": "الخلط يتوقف والتنبيه يظهر والنتيجة مسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "text_en": "Test the impeller speed sensor by simulating a stop in rotation and confirm mixing stops and an alarm is raised, with the result recorded",
+   "good_en": "Mixing stops, alarm shows and result recorded",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-217",
+   "text": "اختبر حساس سرعة الـchopper (chopper speed) بمحاكاة توقفه وتأكد من التنبيه ومنع استكمال الخلط بسرعة غير معروفة",
+   "good": "التنبيه يظهر ولا يستمر الخلط بسرعة مجهولة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "text_en": "Test the chopper speed sensor by simulating a stop and confirm an alarm is raised and mixing cannot continue at an unknown speed",
+   "good_en": "Alarm shows and mixing does not continue at an unknown speed",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-218",
+   "text": "تحقق من استجابة حساس حرارة الـjacket (jacket temperature) بمقارنته بجهاز مرجعي وتسجيل الفرق",
+   "good": "الفرق داخل الحد ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": false,
+   "text_en": "Verify the response of the jacket temperature sensor against a reference instrument and record the difference",
+   "good_en": "Difference within limit and recorded",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-219",
+   "text": "اختبر حساس ضغط air purge على seal الـimpeller (air purge pressure) بقطع الهواء قبل بدء الخلط وتأكد من منع البدء",
+   "good": "البدء ممنوع والإنذار ظاهر",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "text_en": "Test the air purge pressure sensor on the impeller seal by cutting the air before mixing starts and confirm start is prevented",
+   "good_en": "Start prevented and alarm visible",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-220",
+   "text": "اختبر حساس ضغط air purge على seal الـchopper (air purge pressure) بقطع الهواء أثناء الخلط وتأكد من إيقاف الـchopper والتنبيه",
+   "good": "الـchopper يتوقف والتنبيه يظهر",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "text_en": "Test the air purge pressure sensor on the chopper seal by cutting the air during mixing and confirm the chopper stops and an alarm is raised",
+   "good_en": "Chopper stops and alarm shows",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-221",
+   "text": "اختبر حساس موضع discharge valve (valve position) وتأكد من منع الخلط عند فتح الصمام أثناء التشغيل",
+   "good": "الخلط ممنوع والصمام مفتوح",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "text_en": "Test the discharge valve position sensor and confirm mixing is prevented when the valve is opened during operation",
+   "good_en": "Mixing prevented with the valve open",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-222",
+   "text": "اختبر حساس إغلاق غطاء الـbowl (bowl lid closed) وتأكد من منع التشغيل والغطاء مفتوح أو غير محكم",
+   "good": "التشغيل ممنوع والغطاء مفتوح",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "text_en": "Test the bowl lid closed sensor and confirm operation is prevented with the lid open or not tight",
+   "good_en": "Operation prevented with the lid open",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-223",
+   "text": "اختبر حساس نهاية مشوار رفع الـbowl (bowl lift limit) وتأكد من إيقاف الرفع عند الوضع الأعلى",
+   "good": "الرفع يتوقف عند الحد الأعلى",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "text_en": "Test the bowl lift limit sensor and confirm lifting stops at the top position",
+   "good_en": "Lifting stops at the upper limit",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-224",
+   "text": "تحقق من مطابقة قراءة حساس معدل الرش (spray rate) للوزن المجمع في الدقيقة وتسجيل الفرق",
+   "good": "القراءة مطابقة والفرق مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "text_en": "Verify the spray rate sensor reading against the weight collected per minute and record the difference",
+   "good_en": "Reading matches and difference recorded",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-225",
+   "text": "تحقق من قراءة حساس حمل الموتور (motor load) وثباتها داخل المدى المسجل، وأن ارتفاعها المفاجئ ينبه المشغل",
+   "good": "القراءة مستقرة والتنبيه يعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "text_en": "Verify the motor load sensor reading is stable within the recorded range and that a sudden rise alarms the operator",
+   "good_en": "Reading stable and alarm works",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-226",
+   "text": "تأكد من عدم تجاوز أي حساس في الماكينة أو كتمه أو تغطيته، ومن أن وظيفة التجاوز (bypass) مقفلة بكلمة مرور",
+   "good": "لا يوجد حساس متجاوز ووظيفة التجاوز مقفلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "data_integrity"
+   ],
+   "core": true,
+   "text_en": "Confirm no sensor on the machine is bypassed, muted or covered, and that the bypass function itself is locked by password",
+   "good_en": "No sensor bypassed and the bypass function locked",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-227",
+   "text": "تأكد من نظافة عدسات الحساسات ومحاذاتها للمسافة المحددة في تعليمات الماكينة",
+   "good": "العدسات نظيفة والمسافة مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "text_en": "Confirm the sensor lenses are clean and aligned at the distance stated in the machine instructions",
+   "good_en": "Lenses clean and distance correct",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-228",
+   "text": "تأكد من أن استجابة الماكينة عند فشل أي حساس (توقف أو رفض أو إنذار) هي السلوك المؤهل ومسجلة في تقرير التأهيل",
+   "good": "السلوك مطابق للمؤهل في التقرير",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "text_en": "Confirm the machine response to any sensor failure (stop, reject or alarm) is the qualified behaviour and is recorded in the qualification report",
+   "good_en": "Behaviour matches the qualification report",
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WG-229",
+   "text": "تحقق من تسجيل اختبار كل حساس ونتيجته في الـBMR قبل بدء الدفعة",
+   "good": "كل اختبار مسجل وموقع قبل البدء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "text_en": "Verify every sensor test and its result are recorded on the BMR before the batch starts",
+   "good_en": "Every test recorded and signed before start",
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

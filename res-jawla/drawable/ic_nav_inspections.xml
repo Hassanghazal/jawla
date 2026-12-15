@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One icon set: 24dp grid, 2dp stroke, round caps and joins, no decoration. Every icon here replaces a word. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M6,5.5 h12 v14 h-12 z M9,3.5 h6 v4 h-6 z M9,12.5 l2.2,2.2 l4,-4"
+        android:strokeColor="#FF000000" android:strokeWidth="2"
+        android:strokeLineJoin="round" android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"/>
+</vector>

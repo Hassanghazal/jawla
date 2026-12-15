@@ -1,0 +1,896 @@
+{
+  "area_code": "PRESS",
+  "area_sha256": "2cc3603c290aeca3de0e7c1c9e4c1b1c0ca89e1a7f28b00ccc4155121537ae71",
+  "items": {
+    "PRESS-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the presence of a tag number on every DP gauge and its correspondence with the room data sheet and the P&ID.",
+      "good_en": "Every gauge has a unique tag that matches the RDS and the layout."
+    },
+    "PRESS-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that every gauge is installed at the door at a height readable from eye level.",
+      "good_en": "The reading is clear from a standing position without bending or glasses."
+    },
+    "PRESS-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the presence of a gauge for every critical room in the cascade (weighing, granulation, FBD, compression, coating, corridor).",
+      "good_en": "No critical room without a gauge or a measuring point."
+    },
+    "PRESS-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a gauge exists for every airlock stage on the appropriate door.",
+      "good_en": "Every airlock stage has an approved reading."
+    },
+    "PRESS-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the range of the gauge is appropriate to the location (for example 0-250 Pa for the room and 0-60 Pa for the airlock).",
+      "good_en": "The pointer reads approximately in the middle of the scale."
+    },
+    "PRESS-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the clarity of the gauge scale: not faded and not covered with tape or a label.",
+      "good_en": "The numbers and the units are clearly readable."
+    },
+    "PRESS-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Carry out a zero check on the gauge with the door open and confirm that the pointer returns to zero.",
+      "good_en": "The pointer returns to zero within a defined time."
+    },
+    "PRESS-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the calibration was performed against a traceable reference and with an approved certificate.",
+      "good_en": "A traceable and acceptable calibration certificate."
+    },
+    "PRESS-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the length of the tubing is appropriate and that there is no loop in which condensation collects.",
+      "good_en": "A short and straight path without condensation accumulation."
+    },
+    "PRESS-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the tightness of the connections on the gauge and on the port in the wall.",
+      "good_en": "No air leakage from the connections."
+    },
+    "PRESS-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the colour of the tubing on the positive and the negative side is distinct and documented.",
+      "good_en": "An approved colour code written in the RDS."
+    },
+    "PRESS-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the presence of a high and low mark or an arrow on the gauge.",
+      "good_en": "The direction marks are clear on the device."
+    },
+    "PRESS-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the tubing path in full and confirm that there is no tee, no bypass and no closed valve.",
+      "good_en": "A single continuous path without branches."
+    },
+    "PRESS-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the port in the wall is clean and not blocked with dirt or paint.",
+      "good_en": "The port is open and clean."
+    },
+    "PRESS-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the gauge is not exposed to a direct air current from the diffuser.",
+      "good_en": "The reading is stable and not fluctuating."
+    },
+    "PRESS-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the gauge is installed in the correct place, outside the airlock if the design is so.",
+      "good_en": "The installation location matches the RDS."
+    },
+    "PRESS-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the gauge is protected by a cover or a locked box if the location is exposed to movement.",
+      "good_en": "The protection is present and its key is with the responsible person."
+    },
+    "PRESS-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Look for broken gauges or gauges whose pointer stands at a fixed number without changing.",
+      "good_en": "Every gauge works and changes when the door is opened."
+    },
+    "PRESS-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the map of the rooms and the cascade and confirm that it is up to date and matches reality.",
+      "good_en": "An approved map with a valid revision."
+    },
+    "PRESS-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the arrow or the sign on the door shows the direction of the pressure difference.",
+      "good_en": "The direction is clear and matches the reading."
+    },
+    "PRESS-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Read every gauge in order from the highest grade to the lowest and compare with the defined cascade.",
+      "good_en": "Every reading is within its written limit."
+    },
+    "PRESS-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the direction of the cascade is positive from the cleanest to the less clean without reversal.",
+      "good_en": "No room with a pressure difference opposite to the design."
+    },
+    "PRESS-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the reading of every room with the minimum and the maximum limit in the RDS.",
+      "good_en": "The readings are within the limits and written in the log."
+    },
+    "PRESS-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the dust-generating rooms (weighing, dispensing, granulation) are negative relative to the corridor.",
+      "good_en": "The difference is negative and defined numerically in the RDS."
+    },
+    "PRESS-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the highly active material rooms and confirm that the negativity is higher and defined.",
+      "good_en": "The difference matches the limit calculated in the RDS."
+    },
+    "PRESS-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the mode of the compression room (negative or positive) matches the approved design.",
+      "good_en": "The mode matches the RDS without interpretation."
+    },
+    "PRESS-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the pressure difference between the corridor and the first stage of the airlock.",
+      "good_en": "The difference matches the cascade and is written."
+    },
+    "PRESS-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the pressure difference between the two airlock stages and confirm that it matches the design.",
+      "good_en": "Every stage has its independent limit."
+    },
+    "PRESS-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Take the airlock and room readings at the same moment so that the difference is calculated correctly.",
+      "good_en": "Simultaneous readings recorded at the same time."
+    },
+    "PRESS-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the readings are taken with the door closed and that it is recorded that the door was closed.",
+      "good_en": "The log has a column for the door status."
+    },
+    "PRESS-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recovery time after closing the door and its correspondence with the qualification result.",
+      "good_en": "The time is within the documented limit."
+    },
+    "PRESS-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Read the DP during operation (equipment running and persons inside), not only at rest.",
+      "good_en": "An in operation reading is recorded and accepted."
+    },
+    "PRESS-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the reading is taken at the start of the shift and before manufacturing begins.",
+      "good_en": "The pre-operation reading is recorded."
+    },
+    "PRESS-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the reading at maximum occupancy of the room with the permitted limit.",
+      "good_en": "The occupancy is within the limit and the reading is accepted."
+    },
+    "PRESS-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the effect of running the dust extraction on the pressure difference.",
+      "good_en": "The difference maintains its value with operation."
+    },
+    "PRESS-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the reading after a filter change or AHU maintenance is recorded and compared with the before.",
+      "good_en": "A documented before and after comparison."
+    },
+    "PRESS-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the weekend and holiday (non-production) readings and confirm that they are within the limit.",
+      "good_en": "Monitoring is continuous even without manufacturing."
+    },
+    "PRESS-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the evening and night shift readings with the daytime readings.",
+      "good_en": "The variation is limited and justified."
+    },
+    "PRESS-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the assessment of the seasonal variation (summer and winter) in the readings.",
+      "good_en": "A documented assessment with acceptable results."
+    },
+    "PRESS-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the pressure difference is not so high as to cause turbulence or difficulty in opening the door.",
+      "good_en": "The difference is reasonable and matches the design."
+    },
+    "PRESS-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the total of the cascade is logical from the corridor to the room to the airlock.",
+      "good_en": "A logical gradation without jumps."
+    },
+    "PRESS-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review any room with a zero pressure difference (neutral) and confirm that this is justified and documented.",
+      "good_en": "The justification is written in the RDS."
+    },
+    "PRESS-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the rooms connected to each other protect each other in the correct direction.",
+      "good_en": "No room pushes air into a cleaner room."
+    },
+    "PRESS-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the gauge reading with the BMS reading at the same moment.",
+      "good_en": "The difference is within the permitted limit."
+    },
+    "PRESS-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of any difference between the gauge reading and the BMS.",
+      "good_en": "The difference is documented, justified and corrected."
+    },
+    "PRESS-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the gauge reading with a calibrated portable device during the periodic verification.",
+      "good_en": "The two readings agree within the tolerance."
+    },
+    "PRESS-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the ACH measurement for every room and its comparison with the RDS.",
+      "good_en": "The ACH is within the limit defined for the room."
+    },
+    "PRESS-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the calculation of the ACH from the supply air volume and the room volume is documented.",
+      "good_en": "The calculation is written and traceable."
+    },
+    "PRESS-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the air distribution over the diffusers and confirm that it is balanced.",
+      "good_en": "No diffuser blocked or partially blocked."
+    },
+    "PRESS-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the face velocity of the weighing booth or the LF hood and its correspondence with the limit.",
+      "good_en": "The velocity is within the permitted limit."
+    },
+    "PRESS-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the latest smoke test or airflow visualization for the critical room.",
+      "good_en": "The test is valid and its result is acceptable."
+    },
+    "PRESS-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the DP was measured after the installation of any new equipment in the room.",
+      "good_en": "The re-measurement is documented before operation."
+    },
+    "PRESS-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the pressure difference in the coating room during operation with the high exhaust.",
+      "good_en": "The difference maintains its value and the exhaust is adjusted."
+    },
+    "PRESS-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the pressure difference in the FBD room during operation.",
+      "good_en": "The difference is within the limit with the exhaust running."
+    },
+    "PRESS-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the pressure difference in the blender room during operation.",
+      "good_en": "The difference is within the limit without fluctuation."
+    },
+    "PRESS-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the pressure difference in the weighing room during actual weighing.",
+      "good_en": "The difference is negative and maintains its value."
+    },
+    "PRESS-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the pressure difference in the exposed staging area.",
+      "good_en": "The difference matches the RDS and is protected from contamination."
+    },
+    "PRESS-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the pressure difference in the sampling room.",
+      "good_en": "The difference is negative or matches the design."
+    },
+    "PRESS-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that all the critical rooms were read in the round and that no room was overlooked.",
+      "good_en": "The list of rooms in the form is complete."
+    },
+    "PRESS-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the presence of the logbook in the same place and up to date.",
+      "good_en": "The log is present at the measuring point."
+    },
+    "PRESS-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording frequency and its correspondence with the SOP.",
+      "good_en": "The frequency matches without gaps."
+    },
+    "PRESS-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the accuracy of the time and the date in the recording.",
+      "good_en": "The time is the actual time, not estimated."
+    },
+    "PRESS-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the signature carries a clear name and a function or an employee number.",
+      "good_en": "Every entry is identifiable to its owner."
+    },
+    "PRESS-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the training of the person who records the readings and their authorisation.",
+      "good_en": "The training is valid and they are authorised to record."
+    },
+    "PRESS-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the daily review by the supervisor with a signature.",
+      "good_en": "The review is signed and dated."
+    },
+    "PRESS-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the QA review of the log at a defined frequency.",
+      "good_en": "The review is documented and complete."
+    },
+    "PRESS-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that there are no pre-recorded pages or locked numbers.",
+      "good_en": "The pages are sequential and are written at their time."
+    },
+    "PRESS-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no signature on behalf of another without a documented delegation.",
+      "good_en": "Any delegation has a written authorisation."
+    },
+    "PRESS-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the clarity of the written numbers and that they cannot be read in more than one way.",
+      "good_en": "The numbers are readable without ambiguity."
+    },
+    "PRESS-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Match the gauge ID in the log with the tag on the device.",
+      "good_en": "The same identifier in both."
+    },
+    "PRESS-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the log covers all the shifts without gaps.",
+      "good_en": "Every shift has a recording."
+    },
+    "PRESS-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review any gap in the recording and confirm that it is justified and that its reason is written.",
+      "good_en": "No gap without an explanation."
+    },
+    "PRESS-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the abnormal readings are recorded together with the action taken.",
+      "good_en": "Every abnormal reading has a written action."
+    },
+    "PRESS-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the log is kept with the batch record if the room was operating on the batch.",
+      "good_en": "The log is available for review with the batch."
+    },
+    "PRESS-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the BMS trend is available for the monthly review.",
+      "good_en": "The trend is available for a sufficient period."
+    },
+    "PRESS-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the trend to confirm that it shows the direction, not only the instantaneous values.",
+      "good_en": "A gradual drift is visible in the trend."
+    },
+    "PRESS-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the monthly DP report and its approval.",
+      "good_en": "An approved report submitted to management."
+    },
+    "PRESS-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the alarm acknowledgement is recorded in the log.",
+      "good_en": "The acknowledgement of the alarm is documented with its time."
+    },
+    "PRESS-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the revision of the form in use is the approved valid revision.",
+      "good_en": "The revision number matches the approved one."
+    },
+    "PRESS-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no direct change to the BMS history or renaming of the points.",
+      "good_en": "The history of the measurements is preserved as it is."
+    },
+    "PRESS-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no draft forms or duplicate copies are in circulation in the room.",
+      "good_en": "What is in the room is a single valid copy."
+    },
+    "PRESS-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the presence of a defined and documented alarm set point for every room in the RDS and the BMS.",
+      "good_en": "The set point is written and approved."
+    },
+    "PRESS-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Match the set point with the approved cascade of the room.",
+      "good_en": "The number is not arbitrary and matches the design."
+    },
+    "PRESS-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the low DP alarm is present and set for every critical room.",
+      "good_en": "The low alarm works and is tested."
+    },
+    "PRESS-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the high alarm for excess difference and confirm that it is set as well.",
+      "good_en": "The upper limit is defined and set."
+    },
+    "PRESS-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the time delay of the alarm and confirm that it is defined and justified.",
+      "good_en": "The delay is documented and accepted."
+    },
+    "PRESS-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the alarm reaches the control room 24 hours.",
+      "good_en": "The signal is received around the clock."
+    },
+    "PRESS-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the escalation list and the numbers of the different shifts.",
+      "good_en": "The list is up to date with actual names and numbers."
+    },
+    "PRESS-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an SOP exists for response to the DP alarm.",
+      "good_en": "The SOP is available in the place and up to date."
+    },
+    "PRESS-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the response includes stopping manufacturing when the difference reverses.",
+      "good_en": "The instructions are clear and binding."
+    },
+    "PRESS-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the response includes closing the door and preventing entry to the room.",
+      "good_en": "The procedure is written and understood by the workers."
+    },
+    "PRESS-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of the batch decision after every alarm (hold or continuation).",
+      "good_en": "The decision is documented and justified."
+    },
+    "PRESS-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the effect of the excursion on the batch was assessed in writing.",
+      "good_en": "A written assessment approved by QA."
+    },
+    "PRESS-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the alarm history log for a sufficient period and who reviewed it.",
+      "good_en": "The review is signed and dated."
+    },
+    "PRESS-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Calculate the number of repeated alarms in the month and review their causes.",
+      "good_en": "The causes are known and followed up."
+    },
+    "PRESS-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a repeated alarm has a corrective action, not merely an acknowledgement.",
+      "good_en": "A CAPA is open and followed up."
+    },
+    "PRESS-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Match the set point in the BMS with what is written in the RDS.",
+      "good_en": "The two numbers are identical."
+    },
+    "PRESS-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review any disabled or overridden alarm and confirm the authorisation and the duration.",
+      "good_en": "The disabling is authorised, defined in duration and recorded."
+    },
+    "PRESS-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no alarm is silenced permanently (permanent bypass).",
+      "good_en": "All the alarms are active."
+    },
+    "PRESS-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the frequency of the alarm tests and confirm that it matches the SOP.",
+      "good_en": "A periodic test is recorded."
+    },
+    "PRESS-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the alarm test is performed by entering a test value and that it returns to the normal state.",
+      "good_en": "The test result is documented with the date."
+    },
+    "PRESS-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the alarm test form and that it contains the date, the result and the person who performed it.",
+      "good_en": "The form is complete and signed."
+    },
+    "PRESS-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the alarm time in the BMS is the actual time.",
+      "good_en": "The timing matches the approved system clock."
+    },
+    "PRESS-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the presence of an alarm for AHU failure and confirm that it is tested.",
+      "good_en": "The alarm is present and tested."
+    },
+    "PRESS-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the presence of an alarm for filter blockage (pressure drop) and its setting.",
+      "good_en": "The alarm is set at the appropriate limit."
+    },
+    "PRESS-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the presence of an alarm for supply fan failure or power interruption.",
+      "good_en": "The alarm is tested and linked to the response."
+    },
+    "PRESS-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the power interruption scenario and the safe position of the dampers.",
+      "good_en": "The fail safe is documented and verified."
+    },
+    "PRESS-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no negative room without any alarm at all.",
+      "good_en": "Every critical room has an alarm."
+    },
+    "PRESS-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the system distinguishes between the door open alarm and the DP alarm.",
+      "good_en": "The two alarms are separate and understood."
+    },
+    "PRESS-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the timer of the door open alarm and confirm that it is defined in seconds.",
+      "good_en": "The timer is set and justified."
+    },
+    "PRESS-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ask a random worker about the meaning of the alarm and the action required of them.",
+      "good_en": "The answer matches the SOP."
+    },
+    "PRESS-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the last alarm that actually occurred and compare the response with the SOP.",
+      "good_en": "The response matches and is documented."
+    },
+    "PRESS-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the alarm log is retained for the required period.",
+      "good_en": "The retention matches the retention policy."
+    },
+    "PRESS-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the doors are always closed and that nothing is propping them.",
+      "good_en": "All the doors are closed during the round."
+    },
+    "PRESS-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the self-closing mechanism and confirm that it closes fully.",
+      "good_en": "The door closes completely without assistance."
+    },
+    "PRESS-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the adjustment of the door closer: it does not slam and does not leave an opening.",
+      "good_en": "The closure is quiet and complete."
+    },
+    "PRESS-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the drop seal or the sweep seal touches the floor.",
+      "good_en": "No air opening under the door."
+    },
+    "PRESS-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the interlock in the airlock and confirm that the two doors do not open together.",
+      "good_en": "The interlock works and the test is recorded."
+    },
+    "PRESS-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the interlock test record and confirm its frequency.",
+      "good_en": "A documented periodic test."
+    },
+    "PRESS-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Observe a material transfer operation and confirm that the door is not left open behind it.",
+      "good_en": "The door closes after every passage."
+    },
+    "PRESS-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no wire, hose or cable keeps the door open.",
+      "good_en": "No obstructions in the door opening."
+    },
+    "PRESS-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the status of the doors on the BMS and its correspondence with reality.",
+      "good_en": "The displayed status matches."
+    },
+    "PRESS-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the keep closed sign is clear on every critical door.",
+      "good_en": "The sign is present and readable."
+    },
+    "PRESS-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review any opening in the door for tubing or cables and confirm that it is tight.",
+      "good_en": "The port is tight and closed."
+    },
+    "PRESS-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the doors are closed before the start of operation and after its end.",
+      "good_en": "The opening and closing procedure is documented."
+    },
+    "PRESS-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Observe the airlock and confirm that the second door does not open before the first closes.",
+      "good_en": "The passage sequence is correct."
+    },
+    "PRESS-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no direct passage between two rooms with a large pressure difference without an airlock.",
+      "good_en": "Every passage is through an approved airlock."
+    },
+    "PRESS-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the use of the emergency doors and confirm that they are not a daily route.",
+      "good_en": "The emergency doors are for emergencies only."
+    },
+    "PRESS-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the filter change record and confirm that it contains the date and the filter number.",
+      "good_en": "The record is complete and matches what is installed."
+    },
+    "PRESS-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that every HEPA terminal filter is defined by its number and its location on a map.",
+      "good_en": "The map matches what is present."
+    },
+    "PRESS-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the change criterion for the pre-filters: by pressure drop, not by time only.",
+      "good_en": "The criterion is written and applied."
+    },
+    "PRESS-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the pressure drop reading of the filter and the extent to which it is monitored.",
+      "good_en": "The readings are recorded and within the limit."
+    },
+    "PRESS-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the efficiency certificate of the HEPA filter and confirm that it matches the specification.",
+      "good_en": "A certificate is available and approved."
+    },
+    "PRESS-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the filter is installed correctly: gasket intact and air direction correct.",
+      "good_en": "The installation matches the manufacturer's instructions."
+    },
+    "PRESS-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the latest HEPA integrity test and its result.",
+      "good_en": "The test is valid and the result is acceptable."
+    },
+    "PRESS-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the HEPA test frequency matches the SOP.",
+      "good_en": "The frequency is met without delay."
+    },
+    "PRESS-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the HEPA test was performed after any change or maintenance.",
+      "good_en": "The retest is documented."
+    },
+    "PRESS-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the filter test report and that it contains the location, the result and the acceptance limit.",
+      "good_en": "The report is complete and approved."
+    },
+    "PRESS-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the filter change is carried out under controlled conditions and after stopping manufacturing.",
+      "good_en": "No change during a batch."
+    },
+    "PRESS-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the re-measurement of the DP and the particle count after the filter change.",
+      "good_en": "The measurements after the change are documented."
+    },
+    "PRESS-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the diffuser is clean and not blocked or soiled from outside.",
+      "good_en": "The openings are open and clean."
+    },
+    "PRESS-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the tightness of the diffuser in the ceiling and confirm that there are no openings around it.",
+      "good_en": "The diffuser is tight in its place."
+    },
+    "PRESS-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the cleanliness of the return air grilles and confirm that they are not blocked with carton.",
+      "good_en": "The returns are open and clean."
+    },
+    "PRESS-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the monitoring of the dust extraction filters and their change.",
+      "good_en": "The monitoring is documented."
+    },
+    "PRESS-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no dust accumulation on the return grille or the ceiling.",
+      "good_en": "The surfaces are clean."
+    },
+    "PRESS-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the AHU room and confirm that it is locked, clean and with no storage in it.",
+      "good_en": "The room is for the AHU only."
+    },
+    "PRESS-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the presence of the RDS with a valid approved revision available in the room.",
+      "good_en": "The approved revision is available."
+    },
+    "PRESS-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the RDS defines the DP, the ACH, the T/RH and the classification.",
+      "good_en": "All the parameters are stated."
+    },
+    "PRESS-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the actual room with the RDS (layout, equipment, openings).",
+      "good_en": "Complete correspondence or a documented difference."
+    },
+    "PRESS-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the qualification status DQ/IQ/OQ/PQ for every room.",
+      "good_en": "The qualification is valid and complete."
+    },
+    "PRESS-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the periodic requalification is not overdue.",
+      "good_en": "The date is within the defined cycle."
+    },
+    "PRESS-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the requalification after any change in the HVAC or the layout.",
+      "good_en": "The requalification was carried out."
+    },
+    "PRESS-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the HVAC qualification report and that it contains the results against the limits.",
+      "good_en": "The report is complete and approved."
+    },
+    "PRESS-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the recovery time from the qualification is used as a reference for operation.",
+      "good_en": "The reference is available and applied."
+    },
+    "PRESS-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the room classification (Grade D) and confirm that it is met after a valid particle count.",
+      "good_en": "The classification is met and documented."
+    },
+    "PRESS-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the results of the particle count at rest and in operation.",
+      "good_en": "The results are within the limit for the classification."
+    },
+    "PRESS-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the T/RH is within the RDS limits and matches product stability.",
+      "good_en": "The readings are within the limit."
+    },
+    "PRESS-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the location of the T/RH sensor and confirm that it is representative of the room and calibrated.",
+      "good_en": "The location is correct and the calibration is valid."
+    },
+    "PRESS-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the T/RH is recorded and monitored with an alarm.",
+      "good_en": "The recording is continuous and the alarm works."
+    },
+    "PRESS-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review any excursion in the T/RH and confirm its assessment and its effect on the batch.",
+      "good_en": "The assessment is documented and approved."
+    },
+    "PRESS-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the RDS limits are up to date according to the product handled in the room.",
+      "good_en": "The limits are product-specific."
+    },
+    "PRESS-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the air balance report for every room and compare the supply with the return and the exhaust.",
+      "good_en": "The balance matches the design and is documented."
+    },
+    "PRESS-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the RH limits in the granulation room and their suitability for the product.",
+      "good_en": "The limits are justified and met."
+    },
+    "PRESS-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the RH limits in the coating room and their suitability for the type of film.",
+      "good_en": "The limits are justified and met."
+    },
+    "PRESS-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the RH and T limits in the blister and packing room.",
+      "good_en": "The limits match product stability."
+    },
+    "PRESS-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the temperature mapping report of the room and its coverage of the critical points.",
+      "good_en": "The map covers the room in full."
+    },
+    "PRESS-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the demonstration of the dehumidification capability under maximum summer conditions.",
+      "good_en": "A documented test in the worst case."
+    },
+    "PRESS-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the baseline of the filter pressure drop after installation as a reference for change.",
+      "good_en": "The baseline is recorded and used."
+    },
+    "PRESS-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the approval of any reduction in the ACH outside production times.",
+      "good_en": "The reduction is approved, justified and defined."
+    },
+    "PRESS-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the physical round report on the gauge and the tubing and that the observations are recorded in it.",
+      "good_en": "The report is complete and signed."
+    },
+    "PRESS-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that any faulty gauge is marked out of service and disconnected from the line.",
+      "good_en": "The marking is clear and the disconnection is actual."
+    },
+    "PRESS-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the seals of the tubing entry in the wall and confirm that they are intact.",
+      "good_en": "The seals are tight and clean."
+    },
+    "PRESS-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the silicone or sealant in the wall and confirm that it is not cracked or loose.",
+      "good_en": "The surfaces are tight and clean."
+    },
+    "PRESS-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the cable and pipe penetrations and confirm that they are sealed with sealant.",
+      "good_en": "All the penetrations are closed."
+    },
+    "PRESS-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the exceptions recorded in the last six months and their closure rate.",
+      "good_en": "The observations are closed on time."
+    },
+    "PRESS-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the CAPA for the repeated exceptions is effective and its result verified.",
+      "good_en": "The effectiveness is verified and documented."
+    },
+    "PRESS-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review any old open exception and confirm that it has a justification and a defined duration.",
+      "good_en": "No open observation without a plan."
+    },
+    "PRESS-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Assess the overall performance: is the cascade maintained in all the recorded rounds.",
+      "good_en": "A stable trend without repeated deviations."
+    }
+  }
+}

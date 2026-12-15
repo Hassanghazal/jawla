@@ -1,0 +1,2448 @@
+{
+ "area_code": "UTIL",
+ "area_name_ar": "المرافق",
+ "items": [
+  {
+   "id": "UTIL-001",
+   "text": "تحقق من وجود نقطة compressed air في الـarea",
+   "good": "نقطة معتمدة وموسومة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "compressed air",
+    "point"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-002",
+   "text": "تحقق من وسم نقطة الهواء بالضغط والاستخدام",
+   "good": "ملصق واضح",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.4",
+   "tags": [
+    "compressed air",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-003",
+   "text": "تحقق من وجود filter على نقطة الهواء",
+   "good": "filter مركب وفعال",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 13.4",
+   "tags": [
+    "compressed air",
+    "filter"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-004",
+   "text": "تحقق من تاريخ تغيير الـfilter",
+   "good": "داخل الفترة المعتمدة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "filter",
+    "change"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "UTIL-005",
+   "text": "تحقق من وجود سجل تغيير الـfilters",
+   "good": "سجل محدث",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "filter",
+    "record"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "UTIL-008",
+   "text": "تحقق من نتائج اختبار الـoil في الهواء",
+   "good": "خالٍ من الزيت حسب الـspecification",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "compressed air",
+    "oil"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-009",
+   "text": "تحقق من نتائج اختبار الـparticles",
+   "good": "داخل الحد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "compressed air",
+    "particles"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-010",
+   "text": "تحقق من نتائج اختبار الـmicrobiology عند الحاجة",
+   "good": "داخل الحد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "compressed air",
+    "micro"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-011",
+   "text": "تحقق من قياس الـdew point",
+   "good": "داخل الحد المعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "compressed air",
+    "dew point"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-012",
+   "text": "تحقق من قراءة ضغط الشبكة",
+   "good": "مطابق للمعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "compressed air",
+    "pressure"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-013",
+   "text": "تحقق من وجود pressure gauge على كل نقطة حرجة",
+   "good": "gauge سليم ومعاير",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.4",
+   "tags": [
+    "gauge",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-014",
+   "text": "تحقق من معايرة الـpressure gauges",
+   "good": "شهادة سارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "gauge",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-015",
+   "text": "تحقق من عدم وجود تسريب في وصلات الهواء",
+   "good": "لا صوت تسريب",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "leak",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "UTIL-016",
+   "text": "تحقق من استخدام quick coupling مناسب",
+   "good": "موصل مطابق ومعتمد",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.4",
+   "tags": [
+    "compressed air",
+    "connection"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-017",
+   "text": "تحقق من عدم استخدام خراطيم تالفة",
+   "good": "خراطيم سليمة",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "hose",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-018",
+   "text": "تحقق من تخزين الخراطيم بشكل يمنع التلوث",
+   "good": "معلقة ومغلقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "hose",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-019",
+   "text": "تحقق من توجيه فوهة الهواء بعيداً عن المنتج",
+   "good": "لا نفخ مباشر على المنتج",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 16.12",
+   "tags": [
+    "compressed air",
+    "cross contamination"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-020",
+   "text": "تحقق من وجود صمام إغلاق لكل نقطة",
+   "good": "صمام يعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "compressed air",
+    "valve"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-021",
+   "text": "تحقق من وسم الصمامات بالاتجاه والوظيفة",
+   "good": "وسم واضح",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 13.3",
+   "tags": [
+    "valve",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-023",
+   "text": "تحقق من وجود drain للـcondensate في الشبكة",
+   "good": "drain يعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "compressed air",
+    "condensate"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-024",
+   "text": "تحقق من تفريغ الـcondensate دورياً",
+   "good": "سجل تفريغ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "compressed air",
+    "condensate"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-025",
+   "text": "تحقق من وجود air dryer يعمل",
+   "good": "dryer فعال",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "compressed air",
+    "dryer"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-026",
+   "text": "تحقق من تسجيل حالة الـdryer في السجل",
+   "good": "مسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "compressed air",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-027",
+   "text": "تحقق من عدم وجود صدأ في مواسير الهواء",
+   "good": "مواسير سليمة",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "corrosion"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-028",
+   "text": "تحقق من وسم اتجاه سريان الهواء",
+   "good": "سهم واضح",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 13.3",
+   "tags": [
+    "labelling",
+    "flow"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-029",
+   "text": "تحقق من عدم وجود توصيلات مؤقتة",
+   "good": "لا توصيلات غير معتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "compressed air",
+    "temporary"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-030",
+   "text": "تحقق من إجراء فحص بصري لنقاط الهواء دورياً",
+   "good": "فحص موثق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "compressed air",
+    "inspection"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-031",
+   "text": "تحقق من وجود نقطة هواء بعيدة عن مناطق الغبار",
+   "good": "موقع مناسب",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "compressed air",
+    "placement"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-032",
+   "text": "تحقق من نظافة فوهة نقطة الهواء",
+   "good": "نظيفة ومحمية بغطاء",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-033",
+   "text": "تحقق من استخدام الهواء في التطبيقات المعتمدة فقط",
+   "good": "مطابق للاستخدام المصرح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "compressed air",
+    "use"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-034",
+   "text": "تحقق من وجود سجل أعطال شبكة الهواء",
+   "good": "مسجل",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "compressed air",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "UTIL-035",
+   "text": "تحقق من تقييم أثر انقطاع الهواء على المنتج",
+   "good": "تقييم موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "impact",
+    "utility"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "UTIL-036",
+   "text": "تحقق من وجود إجراء طوارئ عند انقطاع الهواء",
+   "good": "إجراء موثق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "compressed air",
+    "contingency"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-037",
+   "text": "تحقق من عدم وجود ماء متجمع في الـfilter housing",
+   "good": "housing جاف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "filter",
+    "condensate"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-038",
+   "text": "تحقق من مطابقة الهواء لمتطلبات المنتج عند التلامس المباشر",
+   "good": "specification معتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "compressed air",
+    "product contact"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-039",
+   "text": "تحقق من وجود بطاقة تعريف لكل نقطة هواء",
+   "good": "بطاقة برقم النقطة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "compressed air",
+    "identification"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-040",
+   "text": "تحقق من مراجعة تقارير اختبار الهواء من الـQA",
+   "good": "مراجعة موثقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "compressed air",
+    "review"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-041",
+   "text": "تحقق من وجود نقطة vacuum في الـarea",
+   "good": "نقطة معتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "vacuum",
+    "point"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-042",
+   "text": "تحقق من وسم نقطة الـvacuum",
+   "good": "ملصق واضح",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 13.4",
+   "tags": [
+    "vacuum",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-043",
+   "text": "تحقق من وجود filter على خط الـvacuum",
+   "good": "filter فعال",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 13.4",
+   "tags": [
+    "vacuum",
+    "filter"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-044",
+   "text": "تحقق من حالة الـfilter وعدم انسداده",
+   "good": "filter نظيف",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "vacuum",
+    "filter"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-045",
+   "text": "تحقق من قراءة الـvacuum gauge",
+   "good": "داخل المدى",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "vacuum",
+    "gauge"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-046",
+   "text": "تحقق من عدم وجود تسريب في خط الـvacuum",
+   "good": "لا تسريب",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "vacuum",
+    "leak"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "UTIL-047",
+   "text": "تحقق من وجود فاصل للمواد الصلبة",
+   "good": "trap موجود ونظيف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "vacuum",
+    "trap"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-048",
+   "text": "تحقق من تنظيف الـtrap دورياً",
+   "good": "سجل تنظيف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "vacuum",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-049",
+   "text": "تحقق من عدم استخدام الـvacuum لشفط مواد سامة بدون فلترة",
+   "good": "فلترة مناسبة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "vacuum",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-050",
+   "text": "تحقق من وسم اتجاه الهواء في خط الـvacuum",
+   "good": "سهم واضح",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 13.3",
+   "tags": [
+    "vacuum",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-051",
+   "text": "تحقق من عدم وجود بودرة متراكمة حول نقطة الشفط",
+   "good": "نظيفة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-052",
+   "text": "تحقق من حالة خرطوم الـvacuum",
+   "good": "سليم بلا تشققات",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "vacuum",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-053",
+   "text": "تحقق من إغلاق نقطة الـvacuum عند عدم الاستخدام",
+   "good": "مغلقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "vacuum"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-054",
+   "text": "تحقق من وجود سجل صيانة لنظام الـvacuum",
+   "good": "مسجل",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "vacuum",
+    "maintenance"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-055",
+   "text": "تحقق من تقييم أثر ضعف الـvacuum على العملية",
+   "good": "تقييم موثق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "impact",
+    "utility"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "UTIL-056",
+   "text": "تحقق من وجود dust extraction عند نقاط توليد الغبار",
+   "good": "نقاط شفط في كل موقع",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 16.10",
+   "tags": [
+    "dust extraction"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-057",
+   "text": "تحقق من عمل الـhood بشكل فعال",
+   "good": "شفط محسوس",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 16.10",
+   "tags": [
+    "dust extraction",
+    "hood"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-058",
+   "text": "تحقق من قرب الـhood من مصدر الغبار",
+   "good": "مسافة مناسبة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 16.10",
+   "tags": [
+    "dust extraction",
+    "hood"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-060",
+   "text": "تحقق من تسجيل قراءات الـDP يومياً",
+   "good": "مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "dust extraction",
+    "record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-061",
+   "text": "تحقق من وجود alarm عند انسداد filter الـdust extraction",
+   "good": "alarm فعال",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 16.17",
+   "tags": [
+    "dust extraction",
+    "alarm"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-062",
+   "text": "تحقق من تاريخ آخر تغيير لأكياس الفلترة في نظام الشفط",
+   "good": "داخل الفترة المعتمدة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "filter",
+    "change"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "UTIL-063",
+   "text": "تحقق من وجود سجل تغيير filter bags الـdust extraction",
+   "good": "سجل محدث",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "filter",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-064",
+   "text": "تحقق من سلامة الـfilter bags من الثقوب",
+   "good": "سليمة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "filter",
+    "condition"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-065",
+   "text": "تحقق من عدم وجود تسريب غبار من الـducts",
+   "good": "لا آثار غبار",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "duct",
+    "leak"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "UTIL-067",
+   "text": "تحقق من تنظيف الـducts حسب الخطة",
+   "good": "تنظيف موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "duct",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-068",
+   "text": "تحقق من وجود access points لتنظيف الـducts",
+   "good": "نقاط وصول مناسبة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "duct",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-069",
+   "text": "تحقق من تجميع الغبار في حاوية مغلقة",
+   "good": "حاوية مغلقة وموسومة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "dust",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-070",
+   "text": "تحقق من التخلص من الغبار المجمع بشكل موثق",
+   "good": "إتلاف موثق",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "dust",
+    "disposal"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-071",
+   "text": "تحقق من معالجة الهواء المعاد تدويره قبل ضخه في الـarea",
+   "good": "حسب التصميم",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.30",
+   "tags": [
+    "air",
+    "recirculation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-072",
+   "text": "تحقق من توازن الضغط في الغرفة عند التشغيل",
+   "good": "ضغط سالب أو حسب التصميم",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.30",
+   "tags": [
+    "pressure",
+    "room"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-073",
+   "text": "تحقق من قياس سرعة الهواء عند الـhood",
+   "good": "داخل الحد المعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dust extraction",
+    "airflow"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-074",
+   "text": "تحقق من تسجيل سرعة الهواء في سجل الـarea",
+   "good": "مسجلة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "dust extraction",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-075",
+   "text": "تحقق من وجود مؤشر تشغيل للمروحة",
+   "good": "مؤشر يعمل",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 16.17",
+   "tags": [
+    "fan",
+    "status"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-076",
+   "text": "تحقق من حالة المروحة والاهتزاز",
+   "good": "تعمل بسلاسة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "fan",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-077",
+   "text": "تحقق من عدم استخدام الـdust extraction لشفط مواد غير معتمدة",
+   "good": "مطابق للاستخدام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dust extraction",
+    "use"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-078",
+   "text": "تحقق من وجود إجراء عند تعطل الـdust extraction",
+   "good": "إيقاف العملية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "dust extraction",
+    "contingency"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-079",
+   "text": "تحقق من عدم وجود تراكم غبار على الأسطح العلوية",
+   "good": "الأسطح نظيفة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "cleaning",
+    "dust"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-080",
+   "text": "تحقق من عدم وجود تراكم غبار على الأرضيات",
+   "good": "الأرضية نظيفة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-081",
+   "text": "تحقق من مراجعة نتائج مراقبة الغبار",
+   "good": "مراجعة موثقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "dust",
+    "monitoring"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-082",
+   "text": "تحقق من وجود filter backup متاح",
+   "good": "متوفر",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "filter",
+    "spare"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-083",
+   "text": "تحقق من مطابقة نظام الشفط لمتطلبات التصميم",
+   "good": "مطابق",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.30",
+   "tags": [
+    "dust extraction",
+    "design"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-084",
+   "text": "تحقق من وجود بطاقة تعريف لنظام الشفط",
+   "good": "بطاقة برقم النظام",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dust extraction",
+    "identification"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-086",
+   "text": "تحقق من وجود نقطة مياه معتمدة في الـarea",
+   "good": "نقطة معتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "water",
+    "point"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-087",
+   "text": "تحقق من وسم نوع المياه على النقطة",
+   "good": "potable أو purified حسب النوع",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 13.3",
+   "tags": [
+    "water",
+    "labelling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-088",
+   "text": "تحقق من وجود filter على نقطة المياه عند الحاجة",
+   "good": "filter فعال",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.4",
+   "tags": [
+    "water",
+    "filter"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-089",
+   "text": "تحقق من لون المياه وعدم وجود عكارة",
+   "good": "ماء صافٍ",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.6",
+   "tags": [
+    "water",
+    "quality"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-090",
+   "text": "تحقق من عدم وجود تسريب في النقطة",
+   "good": "لا تسريب",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "water",
+    "leak"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-091",
+   "text": "تحقق من وجود فاصل هوائي لمنع الرجوع",
+   "good": "air break موجود",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 12.29",
+   "tags": [
+    "water",
+    "backflow"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-092",
+   "text": "تحقق من عدم وجود خرطوم مغمور في الماء",
+   "good": "ممنوع",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 12.29",
+   "tags": [
+    "water",
+    "backflow"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-093",
+   "text": "تحقق من تفريغ المياه الراكدة دورياً",
+   "good": "سجل تفريغ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "water",
+    "stagnation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-094",
+   "text": "تحقق من عدم وجود dead legs في خط المياه",
+   "good": "لا أجزاء ميتة",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "water",
+    "dead leg"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-095",
+   "text": "تحقق من وجود صمام sampling على نقطة المياه",
+   "good": "صمام مناسب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.25",
+   "tags": [
+    "water",
+    "sampling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-096",
+   "text": "تحقق من إجراء اختبار مياه دوري",
+   "good": "نتائج موثقة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.6",
+   "tags": [
+    "water",
+    "testing"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-097",
+   "text": "تحقق من مطابقة نتائج الاختبار للـspecification",
+   "good": "مطابقة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.6",
+   "tags": [
+    "water",
+    "specification"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-098",
+   "text": "تحقق من وجود سجل استخدام نقطة المياه",
+   "good": "مسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "water",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-099",
+   "text": "تحقق من نظافة الحنفية والمنطقة حولها",
+   "good": "نظيفة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-100",
+   "text": "تحقق من وجود مصفاة على الحنفية",
+   "good": "مصفاة نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "water",
+    "filter"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-101",
+   "text": "تحقق من عدم استخدام مياه غير مخصصة للتنظيف",
+   "good": "استخدام مطابق للنوع",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.6",
+   "tags": [
+    "water",
+    "use"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-102",
+   "text": "تحقق من وسم الخراطيم المستخدمة للمياه",
+   "good": "مخصصة وموسومة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "hose",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-103",
+   "text": "تحقق من تخزين الخراطيم بشكل صحي",
+   "good": "معلقة وجافة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "hose",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-104",
+   "text": "تحقق من وجود drain أرضي يعمل قرب النقطة",
+   "good": "drain فعال",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 12.29",
+   "tags": [
+    "drain"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-105",
+   "text": "تحقق من عدم وجود رائحة أو تغير في طعم المياه",
+   "good": "طبيعية",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.6",
+   "tags": [
+    "water",
+    "quality"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-107",
+   "text": "تحقق من وجود إجراء عند نتيجة مياه غير مطابقة",
+   "good": "إجراء موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "water",
+    "deviation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "UTIL-109",
+   "text": "تحقق من عدم استخدام نقطة مياه للإنتاج في التنظيف العام",
+   "good": "فصل الاستخدامات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "water",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-110",
+   "text": "تحقق من إدراج نقاط المياه في خطة المراقبة",
+   "good": "مدرجة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "water",
+    "monitoring"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-111",
+   "text": "تحقق من وسم كل electrical panel برقمه",
+   "good": "ملصق واضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "electrical",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-112",
+   "text": "تحقق من إغلاق أبواب الـpanels",
+   "good": "مغلقة",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "electrical",
+    "closing"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-113",
+   "text": "تحقق من وجود قفل على الـpanels",
+   "good": "مقفلة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "electrical",
+    "security"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-114",
+   "text": "تحقق من عدم تخزين أي مواد أمام الـpanel",
+   "good": "مساحة فاضية أمامه",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "electrical",
+    "clearance"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-115",
+   "text": "تحقق من وجود مخطط محدث للـbreakers",
+   "good": "مخطط محدث",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "electrical",
+    "diagram"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-116",
+   "text": "تحقق من وسم كل breaker بالدائرة التي يغذيها",
+   "good": "وسم واضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "electrical",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-117",
+   "text": "تحقق من عدم وجود أسلاك مكشوفة",
+   "good": "لا أسلاك عارية",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "electrical",
+    "wiring"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "UTIL-118",
+   "text": "تحقق من سلامة الكابلات وعدم وجود تلف",
+   "good": "كابلات سليمة",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "electrical",
+    "cable"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-119",
+   "text": "تحقق من وجود earthing واضح للمعدات",
+   "good": "نقطة أرضي موصولة",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "electrical",
+    "earthing"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-120",
+   "text": "تحقق من اختبار الـearth دورياً",
+   "good": "نتائج موثقة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "electrical",
+    "earthing test"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-121",
+   "text": "تحقق من عدم وجود آثار حرارة أو احتراق",
+   "good": "لا آثار",
+   "sev": "Critical",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "electrical",
+    "overheating"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "UTIL-122",
+   "text": "تحقق من عدم وجود رطوبة داخل الـpanel",
+   "good": "جاف",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "electrical",
+    "moisture"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "UTIL-123",
+   "text": "تحقق من وجود قواطع تفاضلية",
+   "good": "RCD أو ELCB موجود وفعال",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "electrical",
+    "protection"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-124",
+   "text": "تحقق من اختبار الـRCD دورياً",
+   "good": "نتائج موثقة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "electrical",
+    "test"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-125",
+   "text": "تحقق من عدم استخدام الـpanel لتخزين أدوات",
+   "good": "ممنوع",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "electrical",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-126",
+   "text": "تحقق من وسم الجهد العالي",
+   "good": "ملصق تحذير",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "electrical",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-128",
+   "text": "تحقق من وجود بطاقة صيانة على الـpanel",
+   "good": "محدثة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "electrical",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-129",
+   "text": "تحقق من إدراج الـpanels في خطة الصيانة",
+   "good": "مدرجة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "maintenance",
+    "schedule"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-130",
+   "text": "تحقق من إغلاق الفتحات غير المستخدمة في الـpanel",
+   "good": "مغلقة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "electrical",
+    "closing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-131",
+   "text": "تحقق من إحكام دخول الكابلات للـpanel",
+   "good": "محكم",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "electrical",
+    "gland"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-132",
+   "text": "تحقق من وجود إنارة طوارئ داخل غرفة الـpanels",
+   "good": "موجودة",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "electrical",
+    "lighting"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-133",
+   "text": "تحقق من إمكانية الوصول للـpanel دون عوائق",
+   "good": "وصول آمن",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "electrical",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-134",
+   "text": "تحقق من عدم وجود ماء أو مواسير فوق الـpanels",
+   "good": "لا تسريب",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "electrical",
+    "water"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-135",
+   "text": "تحقق من وجود تقرير فحص كهربائي ساري للموقع",
+   "good": "تقرير ساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "electrical",
+    "inspection"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-136",
+   "text": "تحقق من وجود UPS للمعدات الحرجة",
+   "good": "موجود ويعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "ups"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-137",
+   "text": "تحقق من مؤشرات حالة الـUPS",
+   "good": "طبيعية بلا إنذار",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 16.17",
+   "tags": [
+    "ups",
+    "status"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-138",
+   "text": "تحقق من تسجيل اختبار الـUPS دورياً",
+   "good": "سجل اختبار",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "ups",
+    "test"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-139",
+   "text": "تحقق من عمر بطاريات الـUPS",
+   "good": "داخل العمر الافتراضي",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "ups",
+    "battery"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-140",
+   "text": "تحقق من وجود سجل تغيير البطاريات",
+   "good": "مسجل",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "ups",
+    "battery"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-141",
+   "text": "تحقق من زمن التحمل الفعلي للـUPS",
+   "good": "مطابق للتصميم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "ups",
+    "performance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-142",
+   "text": "تحقق من وجود إنارة طوارئ في الـarea",
+   "good": "موجودة وتعمل",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "emergency lighting"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-143",
+   "text": "تحقق من اختبار إنارة الطوارئ دورياً",
+   "good": "اختبار موثق",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "emergency lighting",
+    "test"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-144",
+   "text": "تحقق من وجود لوحات مخرج مضيئة",
+   "good": "تعمل",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "exit sign"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-145",
+   "text": "تحقق من وضوح مسار الهروب",
+   "good": "خالٍ من العوائق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "escape route"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-146",
+   "text": "تحقق من وجود إنارة كافية على مسار الهروب",
+   "good": "كافية",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.32",
+   "tags": [
+    "lighting",
+    "escape"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-147",
+   "text": "تحقق من وجود إجراء عند انقطاع الكهرباء",
+   "good": "إجراء موثق ومطبق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "power",
+    "contingency"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-149",
+   "text": "تحقق من وجود مولد احتياطي يعمل",
+   "good": "يعمل ومختبر",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "generator"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-150",
+   "text": "تحقق من تسجيل اختبار المولد",
+   "good": "سجل اختبار",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "generator",
+    "test"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-151",
+   "text": "تحقق من وجود وقود كافٍ للمولد",
+   "good": "كمية كافية",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "generator",
+    "fuel"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-152",
+   "text": "تحقق من عدم وجود أحمال غير مصرح بها على الـUPS",
+   "good": "أحمال معتمدة فقط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "ups",
+    "load"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-153",
+   "text": "تحقق من وجود ملصق على الـUPS يوضح المعدات المتصلة",
+   "good": "ملصق محدث",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "ups",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-154",
+   "text": "تحقق من شحن بطارية إنارة الطوارئ",
+   "good": "مشحونة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "emergency lighting",
+    "battery"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-155",
+   "text": "تحقق من تسجيل أي عطل في الـUPS أو الإنارة",
+   "good": "مسجل ومحقق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ups",
+    "fault"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "UTIL-156",
+   "text": "تحقق من عزل خطوط الـsteam",
+   "good": "معزولة بالكامل",
+   "sev": "Critical",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "steam",
+    "insulation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-157",
+   "text": "تحقق من سلامة العزل وعدم وجود تلف",
+   "good": "سليم",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "insulation",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-158",
+   "text": "تحقق من وسم خطوط الـsteam",
+   "good": "ملصق واضح",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.3",
+   "tags": [
+    "steam",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-159",
+   "text": "تحقق من وجود صمامات إغلاق تعمل",
+   "good": "تعمل بسهولة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "steam",
+    "valve"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-160",
+   "text": "تحقق من عدم وجود تسريب بخار",
+   "good": "لا تسريب",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "steam",
+    "leak"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "UTIL-161",
+   "text": "تحقق من قراءة pressure gauge على خط البخار",
+   "good": "داخل المدى",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "steam",
+    "pressure"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-162",
+   "text": "تحقق من معايرة الـgauge",
+   "good": "شهادة سارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "gauge",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-163",
+   "text": "تحقق من عمل steam trap بشكل صحيح",
+   "good": "يعمل",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "steam trap"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-164",
+   "text": "تحقق من تسجيل فحص الـsteam traps",
+   "good": "سجل فحص",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "steam trap",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-165",
+   "text": "تحقق من جودة البخار المستخدم عند التلامس مع المنتج",
+   "good": "مطابق للـspecification",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.6",
+   "tags": [
+    "steam",
+    "quality"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-166",
+   "text": "تحقق من وجود filter على خط البخار عند الحاجة",
+   "good": "filter فعال",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.4",
+   "tags": [
+    "steam",
+    "filter"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-167",
+   "text": "تحقق من عدم استخدام البخار في التنظيف بدون اعتماد",
+   "good": "استخدام معتمد",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "steam",
+    "use"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-168",
+   "text": "تحقق من وجود حماية من الحرارة للمشغلين",
+   "good": "عزل وحواجز",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "steam",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-169",
+   "text": "تحقق من عدم وجود تكثف ماء في الخطوط",
+   "good": "مصارف تعمل",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "steam",
+    "condensate"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-170",
+   "text": "تحقق من سلامة أنابيب التكثف",
+   "good": "سليمة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "steam",
+    "condensate"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-171",
+   "text": "تحقق من وجود بطاقة تعريف لخط البخار",
+   "good": "بطاقة واضحة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "steam",
+    "identification"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-172",
+   "text": "تحقق من إدراج شبكة البخار في الصيانة الوقائية",
+   "good": "مدرجة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.46",
+   "tags": [
+    "maintenance",
+    "schedule"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-173",
+   "text": "تحقق من عدم وجود تلامس بين خطوط البخار والمواد",
+   "good": "فصل مناسب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "steam",
+    "clearance"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-174",
+   "text": "تحقق من وجود تقييم أثر انقطاع البخار",
+   "good": "تقييم موثق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "impact",
+    "utility"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-175",
+   "text": "تحقق من تسجيل أعطال شبكة البخار",
+   "good": "مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "steam",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "UTIL-176",
+   "text": "تحقق من عدم وجود تسريبات في أي مرفق بالـarea",
+   "good": "لا تسريب",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "leak",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "UTIL-177",
+   "text": "تحقق من عدم وجود صدأ على الأسطح المعدنية للمرافق",
+   "good": "لا صدأ",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "corrosion"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-178",
+   "text": "تحقق من سلامة العزل على كل الخطوط الساخنة والباردة",
+   "good": "سليم",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "insulation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-181",
+   "text": "تحقق من دعم المواسير بشكل سليم",
+   "good": "مثبتة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "pipe",
+    "support"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-182",
+   "text": "تحقق من وسم جميع خطوط الخدمات",
+   "good": "وسم واضح",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.3",
+   "tags": [
+    "labelling",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-183",
+   "text": "تحقق من وسم اتجاه السريان على الخطوط",
+   "good": "أسهم واضحة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 13.3",
+   "tags": [
+    "labelling",
+    "flow"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-184",
+   "text": "تحقق من إغلاق الخطوط غير المستخدمة ووسمها",
+   "good": "مغلقة وموسومة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "pipe",
+    "dead leg"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-185",
+   "text": "تحقق من عدم وجود dead legs في خطوط الخدمات",
+   "good": "لا أجزاء ميتة",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "dead leg"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-186",
+   "text": "تحقق من سلامة الـsight glasses على الخطوط",
+   "good": "سليمة ونظيفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "sight glass"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "UTIL-189",
+   "text": "تحقق من نظافة الـHVAC grilles وعدم انسدادها",
+   "good": "نظيفة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.30",
+   "tags": [
+    "hvac",
+    "grille"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-192",
+   "text": "تحقق من سلامة الـdrains وعدم وجود روائح",
+   "good": "تعمل بشكل صحيح",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.29",
+   "tags": [
+    "drain"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-193",
+   "text": "تحقق من تغطية الـdrains عند عدم الاستخدام",
+   "good": "مغطاة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 12.29",
+   "tags": [
+    "drain",
+    "cover"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-194",
+   "text": "تحقق من عدم وجود مواسير تمر فوق مناطق المنتج المكشوف",
+   "good": "لا تمر",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 12.28",
+   "tags": [
+    "pipe",
+    "product contact"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-195",
+   "text": "تحقق من وجود فتحات تهوية نظيفة وغير مسدودة",
+   "good": "نظيفة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.30",
+   "tags": [
+    "ventilation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-196",
+   "text": "تحقق من حالة أبواب الـarea وإغلاقها",
+   "good": "مغلقة وسليمة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.28",
+   "tags": [
+    "door",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-198",
+   "text": "تحقق من عدم وجود أي تعديل غير معتمد على المرافق",
+   "good": "تعديلات معتمدة فقط",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 10",
+   "tags": [
+    "change control",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "UTIL-199",
+   "text": "تحقق من وجود مخطط محدث للمرافق في الـarea",
+   "good": "مخطط محدث",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 13.13",
+   "tags": [
+    "drawing",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "UTIL-200",
+   "text": "تحقق من وجود سجل جولات تفتيش للمرافق",
+   "good": "جولات مسجلة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "inspection",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  }
+ ]
+}

@@ -1,0 +1,2664 @@
+{
+ "area_code": "BLIS",
+ "area_name_ar": "التعبئة بالبليستر - CAM 1 و CAM 2 و CAM 3 و CAM 4 و Uhlmann (Blistering)",
+ "items": [
+  {
+   "id": "BLIS-001",
+   "text": "افحص قوالب التشكيل (forming dies) للتأكد من نظافتها من بقايا الـPVC ومن عدم وجود خدوش",
+   "good": "القوالب نظيفة ولامعة وبدون خدوش",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-002",
+   "text": "تحقق من سلامة تجاويف التشكيل وعدم اتساعها بما يغيّر حجم الجيب",
+   "good": "كل تجويف مطابق للمقاس المعتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-003",
+   "text": "افحص سدادات التشكيل (forming plugs) للتأكد من عدم تآكلها أو كسرها",
+   "good": "السدادات سليمة وبدون تآكل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-004",
+   "text": "تأكد من نظافة واستواء سطح لوح التسخين وعدم وجود بقايا PVC محترق",
+   "good": "السطح مستوٍ ونظيف وبدون أثر احتراق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-005",
+   "text": "راجع ضبط حرارة لوح التسخين العلوي والسفلي وتسجيلها في الفترات المحددة",
+   "good": "الحرارة مطابقة للمعتمد ومسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-006",
+   "text": "تحقق من حرارة ألواح التبريد ومطابقتها للمدى المعتمد",
+   "good": "الحرارة داخل المدى ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-007",
+   "text": "تأكد من ضغط هواء التشكيل (forming air) على القيمة المحددة في الـrecipe",
+   "good": "الضغط مطابق وثابت",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-008",
+   "text": "تحقق من مستوى التفريغ (vacuum) اللازم لسحب الـPVC داخل التجاويف",
+   "good": "التفريغ كافٍ والجيب مكتمل الشكل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-009",
+   "text": "قِس عمق الجيب بمقياس العمق وقارنه بالمواصفة",
+   "good": "العمق داخل المدى ومسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-010",
+   "text": "تحقق من تجانس شكل الجيوب على عرض الشريط بالكامل",
+   "good": "كل الجيوب بنفس الشكل والعمق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-011",
+   "text": "افحص سماكة جدار الجيب عند الزوايا بحثاً عن ترقيق مفرط (thinning)",
+   "good": "لا يوجد ترقيق يهدد سلامة الجيب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-012",
+   "text": "تأكد من مطابقة رول الـPVC للمواصفة (النوع والسمك والعرض) ورقم التشغيلة",
+   "good": "المواصفة مطابقة ورقم التشغيلة مسجل",
+   "sev": "Critical",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-013",
+   "text": "راجع تسجيل رقم تشغيلة الـPVC والـAlu في الـBMR عند كل تغيير رول",
+   "good": "كل تغيير رول مسجل بالرقم والوقت",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-014",
+   "text": "تحقق من مطابقة رول الـAlu للمواصفة والعرض والطباعة المطلوبة",
+   "good": "الرول مطابق والطباعة معتمدة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-015",
+   "text": "تأكد من تركيب الرولات في مكانها بشكل صحيح واستقامتها مع مسار الشريط",
+   "good": "الرولات مستقيمة والمسار منتظم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-016",
+   "text": "تحقق من شد فرامل الرول (brake tension) وعدم ترهل الشريط أو شده الزائد",
+   "good": "الشد متزن والشريط مشدود بانتظام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-017",
+   "text": "تأكد من كشف الوصلات (splice) في الرول ورفض الأجزاء الملتصقة",
+   "good": "كاشف الوصلة يعمل والأجزاء مرفوضة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-018",
+   "text": "تحقق من عمل إنذار نهاية الرول ومنع مرور شريط بدون Alu",
+   "good": "الإنذار يعمل والماكينة تتوقف",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-019",
+   "text": "افحص بكرة اللحام (sealing roller) بحثاً عن تآكل أو انسداد في النقشة",
+   "good": "النقشة كاملة والبكرة غير متآكلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-020",
+   "text": "تحقق من ضغط بكرة اللحام ومطابقته للقيمة المعتمدة",
+   "good": "الضغط مطابق وثابت أثناء التشغيل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-021",
+   "text": "راجع حرارة اللحام لكل منطقة (zone) ومطابقتها للمعتمد وتسجيلها",
+   "good": "كل المناطق داخل المدى ومسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-022",
+   "text": "تأكد من ضبط زمن اللحام (dwell time) حسب سرعة الخط",
+   "good": "الزمن مطابق للمعتمد عند السرعة الحالية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-023",
+   "text": "افحص انتظام شكل اللحام (seal pattern) على طول الشريط وعرضه",
+   "good": "اللحام منتظم وبدون مناطق غير ملتحمة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-024",
+   "text": "تأكد من نظافة لوح أو بكرة اللحام من بقايا الـAlu الملتصقة",
+   "good": "السطح نظيف وبدون تراكم",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-025",
+   "text": "تحقق من انسياب شريط الـAlu بدون تجاعيد أو التواء قبل اللحام",
+   "good": "الشريط مستوٍ وبدون تجاعيد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-026",
+   "text": "تأكد من عدم وجود ثنية أو خدش في الـAlu يسبب ثقباً في الغطاء",
+   "good": "الغطاء سليم وبدون خدوش",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.52",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-027",
+   "text": "افحص سكاكين القطع (cutting knives) للتأكد من حدتها وعدم وجود ثلم",
+   "good": "السكاكين حادة وبدون ثلم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-028",
+   "text": "تحقق من دقة موضع القطع (registration) ومطابقة الشريط للعلامة",
+   "good": "القطع في موضعه والعلامة مطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-029",
+   "text": "افحص جودة القطع أو الثقب (perforation) وسهولة فصل الشريط بدون تمزق",
+   "good": "الفصل نظيف وبدون تمزق أو بقايا",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-030",
+   "text": "تأكد من استقامة مسار الشريط (web tracking) وعدم انحرافه لليمين أو اليسار",
+   "good": "المسار مستقيم على طول التشغيل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-031",
+   "text": "تحقق من إزالة فضلات الحواف (trim) باستمرار وعدم تراكمها على الماكينة",
+   "good": "الفضلات تُسحب باستمرار وبدون تراكم",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-032",
+   "text": "تأكد من عمل ملف سحب الفضلات وعدم انقطاع الشريط المتراكم",
+   "good": "الملف يعمل والفضلات لا تتكوم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "waste",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-033",
+   "text": "افحص فلتر مضخة التفريغ للتأكد من نظافته وعدم انسداده بغبار الأقراص",
+   "good": "الفلتر نظيف والتفريغ قوي",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "utilities",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-034",
+   "text": "تحقق من تدفق ماء التبريد وحرارته وعدم وجود تسريب حول الوصلات",
+   "good": "التدفق منتظم والحرارة داخل المدى وبدون تسريب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "utilities",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-036",
+   "text": "تأكد من توصيل أرضي الماكينة لمنع الكهرباء الساكنة من الـPVC والـAlu",
+   "good": "التأريض موصول ومختبر",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-037",
+   "text": "اختبر الحواجز والـinterlocks وتأكد من إيقاف الماكينة عند فتحها",
+   "good": "الماكينة تتوقف فوراً عند فتح الحاجز",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "safety",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-038",
+   "text": "اختبر زر الطوارئ وسجل الاختبار",
+   "good": "الزر يعمل والاختبار موثق",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-039",
+   "text": "تأكد من عمل حساس كشف القرص المفقود (missing tablet) واختباره بعينة ناقصة",
+   "good": "الحساس يكتشف النقص ويرفض الشريط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-040",
+   "text": "تحقق من عمل نظام الفحص بالكاميرا (vision) واختباره بعينات عيوب معروفة",
+   "good": "النظام يرفض كل العينات المعيبة ومسجل الاختبار",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-041",
+   "text": "تأكد من عمل بوابة الرفض أو نفخ الهواء (blow-off) ووصول الشريط المرفوض لصندوق الرفض",
+   "good": "الرفض يعمل ولا يصل شريط مرفوض للتيار الرئيسي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-042",
+   "text": "تحقق من قفل صندوق الرفض وتعيينه برقم الدفعة",
+   "good": "الصندوق مقفول وملصقه كامل",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "waste",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-043",
+   "text": "تأكد من عمل طابعة الكود (coding) ووضوح الطباعة على الـAlu",
+   "good": "الطباعة واضحة ومقروءة بالكامل",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-044",
+   "text": "تحقق من موضع الكود على الشريط وعدم وقوعه على منطقة اللحام",
+   "good": "الكود في موضعه المعتمد وواضح",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc",
+    "labels"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-046",
+   "text": "تأكد من تنفيذ اختبار التسريب (leak test) بمحلول الصبغة بالعدد والتكرار المعتمد",
+   "good": "العدد منفذ والنتيجة مسجلة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-047",
+   "text": "راجع نتيجة اختبار التسريب وتأكد من عدم دخول الصبغة لأي جيب",
+   "good": "لا يوجد أي جيب مصبوغ من الداخل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-048",
+   "text": "تحقق من تحضير محلول الصبغة بالتركيز الصحيح وتعيينه بتاريخ التحضير",
+   "good": "التركيز مطابق والملصق كامل",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-049",
+   "text": "تحقق من زمن غمر العينة في الصبغة ومطابقته للإجراء",
+   "good": "الزمن مطابق ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-050",
+   "text": "تأكد من قياس قوة اللحام (seal strength) بجهاز الشد بالعدد المعتمد",
+   "good": "القيم داخل المدى ومسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "ipc",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-051",
+   "text": "راجع تسجيل قيم قوة اللحام في ورقة الـIPC مع الوقت ورقم الدفعة",
+   "good": "كل قيمة مسجلة في وقتها",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-052",
+   "text": "تحقق من تنفيذ اختبار الانفجار (burst test) إن كان مطلوباً وتوثيق نتيجته",
+   "good": "الاختبار منفذ والنتيجة مقبولة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-053",
+   "text": "افحص سلامة الجيب (pocket integrity) بحثاً عن ثقب أو ترقيق واضح",
+   "good": "كل الجيوب سليمة وبدون ثقوب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-054",
+   "text": "تحقق من عدم وجود تجعد أو انفصال في الغطاء (delamination) بعد اللحام",
+   "good": "الغطاء ملتحم ومستوٍ وبدون انفصال",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-055",
+   "text": "تأكد من وجود قرص في كل جيب وعدم وجود جيب فارغ",
+   "good": "كل الجيوب مملوءة ولا جيب فارغ",
+   "sev": "Critical",
+   "ref": "21 CFR 211.110",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-056",
+   "text": "تحقق من عمل كاشف الجيب الفارغ إن وجد واختباره بعينة فارغة",
+   "good": "الكاشف يعمل والاختبار موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-058",
+   "text": "افحص مظهر القرص داخل الجيب للتأكد من عدم وجود خدش أو تفتت أثناء التغذية",
+   "good": "الأقراص سليمة وبدون تلف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-059",
+   "text": "تحقق من وضوح طباعة الـAlu (اسم المنتج والدفعة وتاريخ الانتهاء)",
+   "good": "كل البيانات مطبوعة وواضحة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "labels",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-060",
+   "text": "راجع فحص الكود على أول شريط وآخر شريط في كل وردية",
+   "good": "الفحص منفذ وموثق بالعينة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-061",
+   "text": "تأكد من فحص الكود في الفترات المحددة أثناء التشغيل وليس في البداية فقط",
+   "good": "الفحص متكرر حسب التكرار المعتمد",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-062",
+   "text": "تحقق من عدد الأقراص في كل شريط أو كارت ومطابقته للمواصفة",
+   "good": "العدد مطابق لكل شريط",
+   "sev": "Critical",
+   "ref": "21 CFR 211.110",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-063",
+   "text": "قِس أبعاد كارت أو شريط الـblister ومقارنتها بالمواصفة",
+   "good": "الأبعاد داخل المدى ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "ipc",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-064",
+   "text": "افحص جودة حواف القطع وعدم وجود أطراف حادة أو غير مستوية",
+   "good": "الحواف نظيفة ومستوية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-065",
+   "text": "تأكد من رفض الأشرطة التي بها رفع للغطاء (lifted foil) أو لحام ناقص",
+   "good": "لا يوجد شريط بحافة غطاء مرفوعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-066",
+   "text": "تحقق من عدم وجود شرائح أو بقايا رقيقة من الـAlu داخل الجيوب",
+   "good": "لا يوجد أي بقايا معدن داخل الجيب",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "ipc",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-067",
+   "text": "افحص الجيوب بحثاً عن نشارة أو قطع صغيرة من الـPVC",
+   "good": "لا يوجد أي PVC داخل الجيوب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-068",
+   "text": "تأكد من عدم وجود غبار أقراص في منطقة اللحام",
+   "good": "منطقة اللحام نظيفة وبدون غبار",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-069",
+   "text": "تحقق من عدم التصاق غبار أو أقراص بالـAlu بسبب الكهرباء الساكنة",
+   "good": "الـAlu نظيف وبدون التصاق",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-070",
+   "text": "راجع تكرار فحوصات الـIPC ومطابقته للتكرار المعتمد في الـBMR",
+   "good": "الفترات متساوية ولا تجاوز مسموح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-071",
+   "text": "تأكد من تدوين نتائج الـIPC في الـBMR في نفس وقت الفحص",
+   "good": "الوقت المسجل يطابق وقت الفحص",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-072",
+   "text": "تحقق من وجود إجراء واضح عند خروج نتيجة IPC عن الحد وإيقاف الخط",
+   "good": "الإجراء معلق ومطبق فعلياً",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-073",
+   "text": "راجع حفظ عينات الـIPC وتعيينها برقم الدفعة والوقت",
+   "good": "العينات محفوظة ومعنونة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 6, 6.13",
+   "tags": [
+    "ipc",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-074",
+   "text": "تأكد من معايرة حساسات حرارة اللحام وسريان ملصقها",
+   "good": "المعايرة سارية والقراءات مطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-075",
+   "text": "راجع معايرة حساسات حرارة ألواح التسخين",
+   "good": "الملصق ساري والقراءة مطابقة للمسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-076",
+   "text": "تحقق من معايرة مقياس ضغط بكرة اللحام",
+   "good": "المعايرة سارية والقراءة منطقية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-077",
+   "text": "راجع معايرة مقياس التفريغ (vacuum gauge)",
+   "good": "الملصق ساري والقراءة مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-078",
+   "text": "تأكد من معايرة مقياس العمق المستخدم في قياس الجيوب",
+   "good": "المعايرة سارية والقراءة صحيحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-079",
+   "text": "تحقق من معايرة جهاز قياس قوة اللحام (tensiometer) والفحص اليومي",
+   "good": "المعايرة سارية والفحص مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-080",
+   "text": "راجع معايرة مؤقت اختبار الصبغة أو استخدام مؤقت معاير",
+   "good": "المؤقت معاير ويعمل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-081",
+   "text": "تأكد من وجود test pieces الخاصة بالـmetal detector وسلامتها في مكانها",
+   "good": "القطع الثلاثة موجودة وسليمة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-082",
+   "text": "تحقق من تمرير test pieces في بداية التشغيل ونهايته وتسجيل النتيجة",
+   "good": "الاختبارات مرفوضة ومسجلة بالتوقيع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "ipc",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-083",
+   "text": "تأكد من فتح بوابة الرفض فعلياً عند اختبار الـmetal detector",
+   "good": "البوابة تفتح والشريط المرفوض يذهب للصندوق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-084",
+   "text": "تحقق من نظافة فتحة الـmetal detector وعدم وجود بقايا أشرطة داخلها",
+   "good": "الفتحة نظيفة وبدون عوائق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-085",
+   "text": "تأكد من تعليق ملصق حالة الماكينة باسم المنتج ورقم الدفعة",
+   "good": "الملصق كامل ومطابق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-086",
+   "text": "راجع ملصق التنظيف بعد نهاية التشغيل وتوقيعه بتاريخ صحيح",
+   "good": "الملصق ساري ومطابق للسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "cleaning",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-087",
+   "text": "تأكد من تنفيذ line clearance قبل بدء الدفعة وتوقيعه من المشغل وQA",
+   "good": "النموذج مكتمل قبل أول شريط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-088",
+   "text": "افحص الماكينة والمسار للتأكد من عدم بقاء أشرطة أو أقراص من دفعة سابقة",
+   "good": "لا يوجد أي شريط أو قرص من دفعة أخرى",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-089",
+   "text": "تحقق من إفراغ حاوية فضلات الحواف قبل بدء التشغيل",
+   "good": "الحاوية فارغة ومعنونة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-090",
+   "text": "تأكد من إفراغ صندوق الرفض وتعيينه وقفله قبل بدء الدفعة",
+   "good": "الصندوق فارغ ومقفول ومعنون",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "waste",
+    "labels"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-091",
+   "text": "راجع صفحات الـBMR الخاصة بالـblistering للتأكد من اكتمال كل الحقول",
+   "good": "لا يوجد حقل فارغ بدون تفسير",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-092",
+   "text": "تأكد من أن نسخة SOP المعلقة على الخط هي السارية وبدون تعديل يدوي",
+   "good": "رقم الإصدار مطابق والسجل نظيف",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-095",
+   "text": "راجع مطبوعات درجات حرارة اللحام والتسخين المرفقة بالـBMR وتوقيعها",
+   "good": "كل مطبوع مرفق وموقّع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-097",
+   "text": "تأكد من دخول كل مشغل بحسابه الخاص على نظام الماكينة",
+   "good": "لا يوجد حساب مشترك",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity",
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-102",
+   "text": "تحقق من ملصق رول الـPVC وتأكد من نوع المادة والسمك والعرض ورقم التشغيلة",
+   "good": "الملصق كامل ومطابق للمواصفة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-103",
+   "text": "تأكد من تخزين رولات الـPVC واقفة ومحمية من الانبعاج والتلامس مع الأرض",
+   "good": "الرولات واقفة على حوامل نظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-104",
+   "text": "تحقق من عدم تعرض رولات الـPVC لحرارة أو شمس مباشرة تغير خصائصها",
+   "good": "الرولات بعيدة عن الحرارة والشمس",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-105",
+   "text": "راجع ظروف تخزين رولات الـAlu وتأكد من جفافها وعدم تعرضها للرطوبة",
+   "good": "الرولات جافة وبدون تكاثف",
+   "sev": "Critical",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "materials",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-106",
+   "text": "تأكد من بقاء رول الـAlu مغلقاً في غلافه حتى لحظة الاستخدام",
+   "good": "الرول مغلق حتى التركيب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-107",
+   "text": "تحقق من إعادة الرولات الجزئية للمخزن بملصق يوضح الكمية المتبقية",
+   "good": "الملصق يوضح المتبقي وتاريخ الفتح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-108",
+   "text": "تأكد من إعادة إغلاق الرول الجزئي بشكل يمنع التلوث والرطوبة",
+   "good": "الرول مغلق بإحكام بعد الاستخدام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-109",
+   "text": "تحقق من عدم استخدام نوعين مختلفين من الـPVC على نفس الخط بدون توثيق",
+   "good": "نوع واحد فقط ومطابق للـBMR",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-110",
+   "text": "قارن تصميم الـAlu المطبوع بالعينة المعتمدة (specimen) قبل بدء التشغيل",
+   "good": "التصميم مطابق للعينة وموقّع بالمراجعة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "labels",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-111",
+   "text": "راجع جرد الـAlu المطبوع (مستخدم وتالف ومتبقي) في نهاية الدفعة",
+   "good": "الجرد متطابق والفرق موثق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-112",
+   "text": "تحقق من إتلاف الـAlu المطبوع التالف بحضور شاهد وتوثيقه",
+   "good": "الإتلاف موثق بموقّع وشاهد",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "waste",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-113",
+   "text": "تأكد من حفظ رولات الـAlu المطبوع في مكان مقفول قبل الاستخدام",
+   "good": "الرولات في خزانة مقفولة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-114",
+   "text": "تحقق من إزالة أي رول أو مطبوع قديم (obsolete) من منطقة الخط",
+   "good": "لا يوجد مطبوع ملغى في المنطقة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "BLIS-115",
+   "text": "راجع تعيين حاويات الأقراص المخصصة للتغليف قبل التحميل",
+   "good": "الملصق يحمل المنتج والدفعة والكمية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-116",
+   "text": "تأكد من إغلاق حاوية الأقراص بعد كل تعبئة للقادوس",
+   "good": "الحاوية مغلقة دائماً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.10",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-117",
+   "text": "تحقق من تسجيل عدد أو وزن الأقراص المحملة ومقارنته بالمطلوب",
+   "good": "العدد مسجل ومطابق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.101",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-118",
+   "text": "تأكد من نظافة قادوس التغذية (feeder hopper) قبل التحميل",
+   "good": "القادوس نظيف وجاف",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-119",
+   "text": "افحص فرش التغذية (brushes) للتأكد من سلامتها وعدم تساقط الشعر",
+   "good": "الفرش كاملة ونظيفة وبدون شعر مفقود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-120",
+   "text": "تحقق من سلامة خراطيم التغذية وعدم وجود تشقق أو بقايا أقراص داخلها",
+   "good": "الخراطيم سليمة ونظيفة من الداخل",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-121",
+   "text": "راجع ضبط اهتزاز وحدة التغذية ومطابقته للسرعة المطلوبة",
+   "good": "الضبط مطابق والأقراص تتحرك بانتظام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-122",
+   "text": "تأكد من عدم تكسر الأقراص أو خدشها أثناء التغذية إلى الجيوب",
+   "good": "الأقراص سليمة عند دخولها الجيب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-123",
+   "text": "راجع توثيق إرجاع الأقراص الزائدة من القادوس بعد نهاية الدفعة",
+   "good": "الإرجاع موثق بالكمية والتوقيع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-124",
+   "text": "تحقق من وزن الأشرطة المرفوضة وتسجيل الكمية في سجل الرفض",
+   "good": "الوزن مسجل ومطابق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "waste",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-125",
+   "text": "تأكد من فصل فضلات الـAlu عن فضلات الـPVC وتعيين كل منهما",
+   "good": "كل نوع في حاوية معنونة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-126",
+   "text": "تحقق من تعيين أكياس فضلات الحواف وخروجها من الغرفة قبل نهاية الوردية",
+   "good": "الأكياس معنونة وخارج الغرفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-127",
+   "text": "تأكد من عدم ترك أي مخلفات في غرفة التغليف بعد نهاية الوردية",
+   "good": "الغرفة خالية من المخلفات",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-128",
+   "text": "تحقق من عدم وجود أشرطة أو أقراص على الأرض حول الخط",
+   "good": "الأرضية خالية تماماً",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "cleaning",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-129",
+   "text": "افحص أسفل الماكينة ومنطقة الفضلات بحثاً عن أشرطة متساقطة",
+   "good": "لا يوجد أي شريط أسفل الماكينة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "cleaning",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-130",
+   "text": "راجع نموذج الـline clearance بعد نهاية الدفعة وتوقيعه",
+   "good": "النموذج مكتمل وموقّع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-131",
+   "text": "تأكد من رفع وثائق الدفعة السابقة من الغرفة قبل بدء دفعة جديدة",
+   "good": "لا توجد أي ورقة لدفعة أخرى",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-133",
+   "text": "تأكد من مطابقة الزي (gowning) لمتطلب خط البليستر",
+   "good": "الزي مطابق للمتطلب ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-136",
+   "text": "افحص منطقة اللحام بحثاً عن أي شعر أو جسم غريب بين الـPVC والـAlu",
+   "good": "لا يوجد أي جسم غريب في منطقة اللحام",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "ipc",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-139",
+   "text": "تحقق من عمل شفط غبار الأقراص عند وحدة التغذية",
+   "good": "الشفط يعمل ولا يتصاعد غبار",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-140",
+   "text": "افحص فلتر الشفط وتأكد من عدم انسداده وعدم امتلاء الكيس",
+   "good": "الفلتر نظيف والكيس غير ممتلئ",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "utilities",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-141",
+   "text": "تأكد من عدم وجود أقراص سليمة في حاوية فضلات الحواف",
+   "good": "الفضلات لا تحتوي أي قرص قابل للاستخدام",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-143",
+   "text": "راجع رطوبة الغرفة وتأكد من بقائها في المدى المناسب لثبات أبعاد الـPVC",
+   "good": "الرطوبة داخل المدى ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "utilities",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-144",
+   "text": "تحقق من حرارة الغرفة ومطابقتها للمدى المعتمد",
+   "good": "الحرارة داخل المدى ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-159",
+   "text": "راجع ملصق الصيانة الوقائية لماكينة الـblister وتاريخ الاستحقاق",
+   "good": "الصيانة منفذة والملصق ساري",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "BLIS-160",
+   "text": "تأكد من وجود ملصق تأهيل أو تحقق ساري للماكينة والمنتج",
+   "good": "الملصق موجود ويشمل المنتج",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 3",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "first_batch"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-161",
+   "text": "تحقق من توفر سكاكين قطع احتياطية معتمدة في المخزن",
+   "good": "السكاكين متوفرة ومسجلة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-162",
+   "text": "راجع توثيق تغيير السكاكين وعدّها قبل وبعد التغيير",
+   "good": "العدد مطابق ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-163",
+   "text": "تأكد من تخزين السكاكين في حاوياتها الواقية بعد الفك",
+   "good": "السكاكين في حاوياتها وبدون تلامس",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-164",
+   "text": "تحقق من تنظيف قوالب التشكيل قبل تخزينها وعدم بقاء بقايا PVC عليها",
+   "good": "القوالب نظيفة وجافة عند التخزين",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-165",
+   "text": "راجع عدّ القوالب وتوثيقها قبل التركيب وبعد الفك",
+   "good": "العدد مطابق ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-166",
+   "text": "تأكد من تنفيذ تنظيف الماكينة بعد الدفعة حسب الإجراء المعتمد",
+   "good": "التنظيف منفذ ومسجل وموقّع",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-168",
+   "text": "تحقق من توثيق التغيير بين منتجين وإجراء التنظيف بينهما",
+   "good": "التغيير موثق والتنظيف منفذ",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-169",
+   "text": "تأكد من عدم بقاء ماء في أجزاء الماكينة بعد التنظيف الرطب",
+   "good": "الماكينة جافة تماماً قبل التشغيل",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-170",
+   "text": "تحقق من جفاف مسار الشريط والأسطوانات قبل بدء الدفعة",
+   "good": "كل الأسطح جافة وبدون أثر ماء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-171",
+   "text": "راجع سريان اختبار فلتر الـHEPA للمنطقة ونتيجته",
+   "good": "الاختبار ساري والنتيجة مقبولة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-172",
+   "text": "تأكد من كفاية عدد تغييرات الهواء أو الشفط في الغرفة",
+   "good": "الشفط كافٍ وبدون تراكم غبار",
+   "sev": "Minor",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-173",
+   "text": "افحص سيور النقل (conveyor belts) للتأكد من نظافتها وسلامتها",
+   "good": "السيور نظيفة وسليمة وبدون بقايا",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-174",
+   "text": "تأكد من نظافة الحساسات وعدم وجود غبار أو بقايا تعيق عملها",
+   "good": "كل الحساسات نظيفة وتعمل",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-175",
+   "text": "امسح عدسة الحساس الضوئي (photo-eye) وتأكد من عمله",
+   "good": "العدسة نظيفة والحساس يعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-176",
+   "text": "تأكد من نظافة عدسة الكاميرا وعدم وجود غبار يسبب رفضاً خاطئاً",
+   "good": "العدسة نظيفة والنظام يعمل بدقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-177",
+   "text": "تحقق من عمل حساس صندوق الرفض وإنذار امتلائه",
+   "good": "الحساس يعمل والإنذار يظهر",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-178",
+   "text": "نظّف رأس الطابعة وتأكد من صحة الحبر أو الشريط (ribbon) المستخدم",
+   "good": "الطباعة نظيفة والحبر مطابق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-179",
+   "text": "راجع تسجيل رقم تشغيلة الحبر أو الشريط في الـBMR",
+   "good": "الرقم مسجل ومطابق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-180",
+   "text": "تأكد من حفظ سجلات التحقق من الكود (coding verification) مع الدفعة",
+   "good": "السجلات محفوظة ومرفقة بالـBMR",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "documentation",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-181",
+   "text": "راجع حساب الـyield للـblistering ومقارنة عدد الأقراص المحملة بالمغلفة والمرفوضة",
+   "good": "الحساب متطابق والفرق مبرر",
+   "sev": "Critical",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-182",
+   "text": "تحقق من مطابقة عدد الأشرطة المنتجة مع عدد الأقراص المصروفة للخط",
+   "good": "الأرقام متطابقة وكل فرق موثق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "ipc",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-186",
+   "text": "تأكد من حضور المشرف عند بدء التشغيل وأول فحص IPC",
+   "good": "الحضور موثق في سجل الوردية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "people",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-189",
+   "text": "تأكد من وجود Room Status Label يوضح حالة الغرفة",
+   "good": "الملصق مطابق للحالة وموقّع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-190",
+   "text": "راجع ملصق التنظيف على الماكينة وتاريخه وسريانه",
+   "good": "الملصق ساري ومطابق للسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "cleaning",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-191",
+   "text": "تحقق من تسجيل بداية ونهاية التشغيل في equipment log book",
+   "good": "السجل مكتمل وموقّع",
+   "sev": "Major",
+   "ref": "21 CFR 211.182",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-192",
+   "text": "تأكد من عدم بقاء أدوات صيانة أو قطع مستبدلة على الخط",
+   "good": "لا يوجد أي أداة أو قطعة غيار",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-194",
+   "text": "افحص الأسطح الاستانلس بحثاً عن صدأ أو بقع تآكل",
+   "good": "الأسطح لامعة وبدون صدأ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-195",
+   "text": "تأكد من نظافة الأسطح العلوية وأعلى الماكينة من الغبار",
+   "good": "لا يوجد تراكم غبار في الأسطح المرتفعة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-197",
+   "text": "راجع سجل اختبار استمرارية الأرضي للخط وسريانه",
+   "good": "الاختبار منفذ ونتيجته مقبولة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "safety",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-198",
+   "text": "تأكد من عدم استخدام الغرفة لتخزين مواد أو حاويات لا تخص التشغيل",
+   "good": "الغرفة مخصصة للتشغيل فقط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-199",
+   "text": "تحقق من وجود لوحة إجراء ارتداء الزي عند مدخل الغرفة",
+   "good": "اللوحة معلقة ومطابقة للإجراء",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "gowning",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-200",
+   "text": "راجع ملاحظات المشرف على الغرفة وتأكد من إغلاقها",
+   "good": "كل الملاحظات مغلقة أو لها خطة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-201",
+   "text": "تأكد من مطابقة قوالب التشكيل (forming dies) والـplugs لملف الفورمات المعتمد ولماكينة البليستر المستخدمة",
+   "good": "القوالب مطابقة للفورمات والماكينة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-202",
+   "text": "تحقق من ضغط هواء التشكيل أو الـvacuum في ماكينة CAM ومطابقته للقيمة المسجلة",
+   "good": "القيمة مطابقة والجيوب متجانسة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-203",
+   "text": "تأكد من تثبيت قوالب التشكيل (forming dies) في مجاريها في ماكينة CAM وعدم تحركها أثناء التشغيل",
+   "good": "القوالب مثبتة في مجاريها ولا تتحرك",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-204",
+   "text": "تحقق من ضغط بكرة اللحام في ماكينة CAM وانتظام النقشة على عرض الشريط",
+   "good": "الضغط مطابق والنقشة منتظمة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-205",
+   "text": "تحقق من ضغط اللحام وزمن البقاء (dwell) في ماكينة Uhlmann ومطابقتهما للـBMR",
+   "good": "الضغط والزمن مطابقان واللحام كامل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-206",
+   "text": "تأكد من أن طقم الـpunches مركب مع قالب التشكيل المطابق له في نفس الماكينة",
+   "good": "الطقم مطابق للقالب ومسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-207",
+   "text": "افحص حدّة حرف الـpunch في البليستر وعدم وجود burr أو كسر",
+   "good": "الحرف حاد وسليم بلا نتوء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-208",
+   "text": "تأكد من تركيب طقم الفورمات الكامل لخط البليستر (CAM أو Uhlmann) وتوقيع قائمة الفورمات قبل البدء",
+   "good": "القائمة مكتملة وموقعة قبل أول شريط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-209",
+   "text": "تحقق من عدّ قطع الفورمات المركبة ومطابقتها لقائمة الفورمات في الـBMR",
+   "good": "العدد مطابق والقائمة موقعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-210",
+   "text": "تأكد من عدم بقاء أي قطعة فورمات من ماكينة أو منتج آخر على خط البليستر",
+   "good": "كل القطع تخص الفورمات الحالي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-211",
+   "text": "تحقق من موضع ووضوح الكود المطبوع عند محطة الكود في ماكينة CAM على أول شريط وآخر شريط",
+   "good": "الكود واضح وفي الموضع المعتمد على الشريطين",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-212",
+   "text": "تحقق من موضع الكود ووضوحه على ماكينة Uhlmann ومطابقته للعينة المعتمدة",
+   "good": "الكود مطابق للعينة وواضح",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-213",
+   "text": "تأكد من عمل بوابة الرفض في كل ماكينة بليستر واختبارها بجيب أو شريط معيب قبل البدء",
+   "good": "البوابة تفتح عند الاختبار والشريط يصل لصندوق الرفض",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-214",
+   "text": "تحقق من عدّ الأشرطة المرفوضة من كل ماكينة ومطابقة العدّ لسجل الرفض في نهاية الدفعة",
+   "good": "العدّ مطابق والسجل موقّع",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "waste",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-215",
+   "text": "تحقق من مطابقة سرعة خط البليستر (blisters في الدقيقة) في ماكينة CAM للسرعة المؤهلة والمسجلة في الـBMR",
+   "good": "السرعة مطابقة وغير متجاوزة للحد المؤهل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-216",
+   "text": "تحقق من أن الـrecipe المحمل على HMI ماكينة Uhlmann يخص المنتج الحالي ومطابق للنسخة المعتمدة",
+   "good": "اسم المنتج والنسخة مطابقان والـrecipe خاص بهذه الماكينة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-217",
+   "text": "تأكد من مطابقة رقم المعدة وملصق الحالة على كل ماكينة بليستر (CAM 1 وCAM 2 وCAM 3 وCAM 4 وUhlmann)",
+   "good": "الأرقام مطابقة على كل ماكينة",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-218",
+   "text": "تأكد من تسجيل بارامترات التشغيل على صفحة الماكينة الصحيحة في الـBMR",
+   "good": "الصفحة تخص الماكينة العاملة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-219",
+   "text": "تحقق من حرارة ماء تبريد محطة التشكيل في ماكينة CAM",
+   "good": "الحرارة داخل المدى ولا يوجد تسريب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-220",
+   "text": "تأكد من تنظيف قطع الفورمات قبل تخزينها وتعيينها بالماكينة والمنتج",
+   "good": "القطع نظيفة ومعنونة قبل التخزين",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "BLIS-221",
+   "text": "اختبر حساس وجود فيلم الـPVC (film presence) بمحاكاة انقطاع الفيلم وتأكد من إيقاف الخط أو رفض الشريط وتسجيل النتيجة",
+   "good": "الخط يتوقف أو الشريط يُرفض والنتيجة مسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-222",
+   "text": "اختبر حساس كشف الوصلات في فيلم الـPVC (film splice) بتمرير وصلة معروفة وتأكد من استبعاد الأجزاء الملتصقة",
+   "good": "الوصلة تُكتشف والأجزاء الملتصقة تُستبعد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-223",
+   "text": "اختبر حساس وجود الشريط بعد التشكيل (strip presence) بسحب شريط من المسار وتأكد من توقف الخط وتسجيل النتيجة",
+   "good": "الخط يتوقف عند غياب الشريط والنتيجة مسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-224",
+   "text": "اختبر حساس محطة الـpunch والـdie (وجود الأداة وإغلاق المحطة) بمحاكاة غياب أداة أو عدم إغلاق المحطة وتأكد من منع التشغيل",
+   "good": "التشغيل ممنوع في الحالتين",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-225",
+   "text": "تحقق من استجابة حساسات حرارة اللحام (sealing temperature) بمقارنتها بجهاز مرجعي في بداية الدفعة وتسجيل الفرق",
+   "good": "الفرق داخل الحد ومسجل لكل منطقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-226",
+   "text": "تحقق من استجابة حساس ضغط اللحام (sealing pressure) وثبات قراءته عند بدء الضغط وتسجيل النتيجة",
+   "good": "القراءة ثابتة ومطابقة للـset point",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-227",
+   "text": "اختبر حساس محطة القطع (cutting station) بتمرير شريط غير مقطوع وتأكد من توقف الخط أو تنبيه المشغل",
+   "good": "الخط يتوقف أو ينبه المشغل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-228",
+   "text": "اختبر كاشف الجيب الفارغ (empty pocket) بجيب فارغ معروف في أول الشريط وآخره وتأكد من رفض الشريط وتسجيل النتيجة",
+   "good": "الشريط يُرفض في الحالتين والنتيجة مسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-229",
+   "text": "اختبر بوابة الرفض وحساس تأكيد الرفض (reject confirmation) معاً بحيث يُتأكد من خروج الشريط المرفوض وليس إصدار أمر الرفض فقط",
+   "good": "الشريط المرفوض مؤكد خروجه لكل أمر رفض",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "BLIS-230",
+   "text": "افتح كل باب حماية (guard interlock) أثناء دوران الماكينة وتأكد من إيقافها الفوري وتسجيل الاختبار لكل باب",
+   "good": "كل الأبواب توقف الماكينة والاختبار مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-231",
+   "text": "تأكد من عدم تجاوز أي حساس في ماكينة البليستر أو كتمه أو تغطيته، ومن أن وظيفة التجاوز (bypass) مقفلة بكلمة مرور",
+   "good": "لا يوجد حساس متجاوز ووظيفة التجاوز مقفلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-232",
+   "text": "تأكد من نظافة عدسات الحساسات ومحاذاتها للمسافة المحددة في تعليمات الماكينة",
+   "good": "العدسات نظيفة والمسافة مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-233",
+   "text": "تأكد من أن استجابة الماكينة عند فشل أي حساس (توقف أو رفض أو إنذار) هي السلوك المؤهل ومسجلة في تقرير التأهيل",
+   "good": "السلوك مطابق للمؤهل في التقرير",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "BLIS-234",
+   "text": "تحقق من تسجيل اختبار كل حساس ونتيجته في الـBMR قبل بدء الدفعة",
+   "good": "كل اختبار مسجل وموقع قبل البدء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

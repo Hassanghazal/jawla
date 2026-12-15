@@ -1,0 +1,2464 @@
+{
+ "area_code": "GOWN",
+ "area_name_ar": "الجاوننج وغرف تغيير الملابس",
+ "items": [
+  {
+   "id": "GOWN-001",
+   "text": "افحص غرفة تغيير الملابس: نظيفة وخالية من التغليف والملابس الشخصية",
+   "good": "الغرفة نظيفة ولا يوجد فيها إلا ما يخص الجاوننج",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "gowning",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-002",
+   "text": "تأكد من وجود فصل واضح بين الجانب النظيف والجانب غير النظيف",
+   "good": "الفصل مادي وواضح بالعين",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-003",
+   "text": "افحص علامات الفصل على الأرض بين الجانبين",
+   "good": "الخطوط واضحة وغير مهترئة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-004",
+   "text": "تأكد من أن الـbench مزدوج ومثبت جيدا",
+   "good": "المقعد ثابت ولا يتأرجح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "equipment",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-006",
+   "text": "تحقق من أن الـbench يستخدم للفصل بين الحذاء النظيف وغير النظيف",
+   "good": "الجلوس عليه أثناء تغيير الحذاء فعلي",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-007",
+   "text": "افحص نظافة الـbench من الأتربة",
+   "good": "السطح نظيف من الأعلى والأسفل",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-008",
+   "text": "تأكد من عدم استخدام الـbench لتخزين الملابس أو الأشياء",
+   "good": "المقعد خالٍ تماما",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-009",
+   "text": "افحص الخطافات وعددها وتوزيعها",
+   "good": "العدد كافٍ ومثبت بإحكام",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.31",
+   "tags": [
+    "equipment",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-010",
+   "text": "تحقق من أن كل خطاف يحمل garment واحدا فقط",
+   "good": "لا ملابس متراكبة على خطاف واحد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-012",
+   "text": "تأكد من وجود مسافة بين الملابس المعلقة لمنع التلامس",
+   "good": "لا تلامس بين الملابس النظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-013",
+   "text": "افحص لافتة تسلسل الجاوننج المعلقة",
+   "good": "اللافتة واضحة ومقروءة عند نقطة الاستخدام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "gowning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-014",
+   "text": "تحقق من مطابقة اللافتة لتصميم الغرفة وعدد المراحل",
+   "good": "عدد الخطوات مطابق للواقع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "gowning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-015",
+   "text": "افحص عدد مراحل الجاوننج الفعلية ومطابقتها للإجراء",
+   "good": "لا خطوة مختصرة أو متجاوزة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-016",
+   "text": "تأكد من أن الحركة داخل الغرفة باتجاه واحد",
+   "good": "لا رجوع للخلف بعد التقدم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-017",
+   "text": "افحص عدم رجوع الأشخاص من الجانب النظيف إلى غير النظيف",
+   "good": "لا عبور عكسي أثناء العمل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-018",
+   "text": "تحقق من وجود باب أو فاصل بين المراحل إن وجد",
+   "good": "الفاصل يعمل ويغلق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-019",
+   "text": "افحص أبواب الغرفة: تغلق ذاتيا ومحكمة",
+   "good": "الإغلاق تلقائي وكامل",
+   "sev": "Major",
+   "ref": "21 CFR 211.42",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-020",
+   "text": "تأكد من عدم تثبيت أبواب الغرفة مفتوحة",
+   "good": "لا وسيلة تثبيت على أي باب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "people",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-021",
+   "text": "افحص حالة الـlockers وسلامتها",
+   "good": "الأبواب والمفصلات سليمة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-022",
+   "text": "تحقق من أن الـlockers مخصصة لكل شخص وليست مشتركة",
+   "good": "لكل شخص locker معروف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.31",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-023",
+   "text": "افحص نظافة داخل الـlockers",
+   "good": "لا أتربة أو بقايا في الأسفل",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-025",
+   "text": "افحص وجود مكان مخصص للأحذية الخارجية",
+   "good": "مكان محدد ومعلّم",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-026",
+   "text": "تحقق من فصل الأحذية الخارجية عن أحذية المنطقة",
+   "good": "لا تلامس ولا خلط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-027",
+   "text": "افحص حالة رفوف الأحذية ونظافتها",
+   "good": "الرفوف نظيفة وغير صدئة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-028",
+   "text": "تأكد من أن الأحذية الخاصة بالمنطقة نظيفة ومخصصة",
+   "good": "لكل منطقة حذاؤها الخاص",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-029",
+   "text": "افحص لافتة توضح الأحذية المسموحة في كل مرحلة",
+   "good": "اللافتة موجودة ومطابقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "labels",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-030",
+   "text": "تحقق من وجود مرآة كاملة الطول لفحص الملابس",
+   "good": "المرآة موجودة وسليمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-031",
+   "text": "افحص نظافة المرآة وسلامتها",
+   "good": "لا شروخ ولا أتربة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-032",
+   "text": "تأكد من وجود إضاءة كافية عند المرآة",
+   "good": "الرؤية واضحة للتفاصيل",
+   "sev": "Minor",
+   "ref": "21 CFR 211.44",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-033",
+   "text": "افحص وجود سلة الملابس الملوثة في المكان الصحيح",
+   "good": "السلة في نهاية المسار لا في بدايته",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-034",
+   "text": "تحقق من وجود مصدر للملابس النظيفة داخل الغرفة",
+   "good": "مخزن أو كابينة ملابس نظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-035",
+   "text": "تأكد من أن سلال الملابس مغطاة",
+   "good": "الغطاء موجود ومغلق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "waste",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-036",
+   "text": "افحص حالة السلال من الداخل والخارج",
+   "good": "نظيفة وغير ممزقة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "waste",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-037",
+   "text": "تحقق من عدم امتلاء السلال فوق الحد",
+   "good": "المستوى أقل من الحد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-038",
+   "text": "افحص علامات السلال ووضوحها",
+   "good": "ملصق نظيف وملابس مستعملة واضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-039",
+   "text": "تأكد من عدم وضع ملابس مستعملة على الأرض",
+   "good": "كل الملابس المستعملة في السلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-040",
+   "text": "افحص الأرضية: جافة ونظيفة وغير زلقة",
+   "good": "لا ماء أو بقايا على الأرض",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-041",
+   "text": "تحقق من وجود سجادة لاصقة أو حصيرة عند المدخل",
+   "good": "الحصيرة موجودة وموضوعة صحيحا",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-042",
+   "text": "افحص نظافة الحصيرة واستبدالها",
+   "good": "الحصيرة نظيفة وطبقاتها سليمة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-046",
+   "text": "افحص DP الغرفة ومطابقته للمعتمد",
+   "good": "القراءة داخل المدى",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-047",
+   "text": "تأكد من تسجيل قراءة الـDP يوميا",
+   "good": "السجل مكتمل وموقع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-048",
+   "text": "افحص إضاءة الغرفة: كافية وبدون وميض",
+   "good": "الإضاءة مستقرة وواضحة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.44",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-049",
+   "text": "تحقق من وجود لافتة تحدد الحد الأقصى للأشخاص بالغرفة",
+   "good": "الرقم مكتوب وواضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-050",
+   "text": "تأكد من الالتزام بالعدد الأقصى فعليا",
+   "good": "عدد الحاضرين لا يتجاوز الحد",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-051",
+   "text": "افحص الـcoverall قبل الارتداء: لا تمزق ولا ثقوب",
+   "good": "كل الخياطة سليمة بدون فتحات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-052",
+   "text": "تحقق من سلامة السوستة أو الـzip وعدم وجود أسنان مفقودة",
+   "good": "السوستة تعمل وتغلق بالكامل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-053",
+   "text": "افحص الأزرار أو الـsnaps وثباتها",
+   "good": "كل الأزرار موجودة ومغلقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-054",
+   "text": "افحص الـvelcro وحالته إن وجد",
+   "good": "يلتصق جيدا ولا يحتوي شعيرات",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-055",
+   "text": "تحقق من سلامة الأكمام والكفوف المطاطية (cuffs)",
+   "good": "الكفوف مرنة وغير متمزقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-056",
+   "text": "افحص طول الـcoverall ومطابقته لمقاس الشخص",
+   "good": "لا انكشاف للكاحل أو المعصم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-057",
+   "text": "تأكد من أن المقاس مناسب ولا يسبب شد أو تمزق",
+   "good": "الحركة مريحة بدون شد",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-058",
+   "text": "تحقق من أن الـcoverall لا يلامس الأرض عند الوقوف",
+   "good": "الحاشية مرتفعة عن الأرض",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-059",
+   "text": "افحص خلو الـcoverall من البقع أو التلوث الظاهر",
+   "good": "لا بقع أو آثار بودرة أو زيوت",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-060",
+   "text": "تأكد من أن الـgarment مخصص للمنطقة الصحيحة",
+   "good": "نوع الملابس مطابق لتصنيف المنطقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-061",
+   "text": "افحص وجود ملصق أو ترميز للـgarment يوضح منطقة استخدامه",
+   "good": "الترميز واضح ومطابق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-062",
+   "text": "تحقق من تاريخ آخر غسيل أو تعقيم للـgarment",
+   "good": "التاريخ مسجل وضمن الحد",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-063",
+   "text": "افحص عدد مرات الاستخدام المسموح للـgarment",
+   "good": "لا تجاوز لعدد الاستخدامات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-064",
+   "text": "تأكد من أن الـgarment مكوي أو معالج بشكل يمنع تساقط الألياف",
+   "good": "الملمس ناعم وبدون تجعد حاد",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-065",
+   "text": "افحص خلو الـgarment من الوبر (lint) الظاهر",
+   "good": "لا ألياف على السطح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-066",
+   "text": "تحقق من سلامة الـhood وغطاء الرأس",
+   "good": "الغطاء كامل ولا فتحات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-067",
+   "text": "افحص مطابقة لون الـgarment للمنطقة (code colour)",
+   "good": "اللون مطابق لدليل المناطق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-068",
+   "text": "تأكد من أن الـgarments النظيفة محفوظة في كابينة أو كيس محكم",
+   "good": "محفوظة بعيدا عن التلوث",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-069",
+   "text": "افحص حالة كابينة حفظ الملابس ونظافتها",
+   "good": "الداخل نظيف ومغلق",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-070",
+   "text": "تحقق من إغلاق الكابينة أو الكيس بعد أخذ الـgarment",
+   "good": "الإغلاق فوري بعد الاستخدام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-071",
+   "text": "افحص سجل استلام الملابس النظيفة من المغسلة",
+   "good": "التاريخ والكمية والمنطقة مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-072",
+   "text": "تأكد من وجود عقد أو اتفاقية مع مغسلة الملابس",
+   "good": "العقد ساري ويشمل المتطلبات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "documentation",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-073",
+   "text": "تحقق من وجود تقييم لمغسلة الملابس (qualification)",
+   "good": "التقييم موثق ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "documentation",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-074",
+   "text": "افحص وجود شهادة أو تقرير لغسيل الملابس لكل دفعة",
+   "good": "الشهادة متاحة ومطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "documentation",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-075",
+   "text": "تحقق من طريقة نقل الملابس النظيفة للمنطقة",
+   "good": "النقل في حاويات مغلقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-076",
+   "text": "افحص حاويات نقل الملابس ونظافتها",
+   "good": "الحاويات مخصصة ونظيفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-077",
+   "text": "تأكد من فصل مسار الملابس النظيفة عن المستعملة",
+   "good": "مساران مختلفان",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-078",
+   "text": "افحص سلة الملابس المستعملة: مغلقة ومبطنة بكيس",
+   "good": "الكيس موجود وسليم",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "waste",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-079",
+   "text": "تحقق من عدم الضغط على الملابس المستعملة لتوفير مساحة",
+   "good": "لا رص أو ضغط داخل السلة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.31",
+   "tags": [
+    "waste",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-080",
+   "text": "افحص التخلص من الملابس المستعملة يوميا",
+   "good": "لا تراكم لملابس مستعملة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-081",
+   "text": "تأكد من أن الملابس المستعملة لا تعود للكابينة",
+   "good": "لا خلط بين النظيف والمستعمل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-082",
+   "text": "افحص طريقة خلع الـgarment (doffing) ومطابقتها للتسلسل",
+   "good": "الخلع من الداخل للخارج بدون ملامسة السطح الخارجي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-083",
+   "text": "تحقق من عدم ملامسة الـgarment المستعمل للحوائط أو الأبواب",
+   "good": "الخلع يتم بعيدا عن الأسطح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-084",
+   "text": "افحص غسل اليدين بعد خلع الـgarment",
+   "good": "الغسل منفذ قبل الخروج",
+   "sev": "Major",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-085",
+   "text": "تأكد من أن الـgarment المستعمل يوضع في السلة مباشرة",
+   "good": "لا تعليق أو ترك على الخطافات",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "gowning",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-086",
+   "text": "افحص حالة الـboots أو غطاء الأحذية وسلامته",
+   "good": "الغطاء سليم ومثبت حول الساق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-087",
+   "text": "تحقق من أن الـboot covers لا تنزلق أو تنفتح أثناء الحركة",
+   "good": "الغطاء ثابت في مكانه",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-088",
+   "text": "افحص نظافة نعل الحذاء عند الدخول",
+   "good": "لا أتربة أو بودرة على النعل",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-089",
+   "text": "تأكد من وجود جهاز تنظيف الأحذية (shoe cleaner) إن وجد",
+   "good": "يعمل ويستخدم فعليا",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "equipment",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-090",
+   "text": "افحص سجل تغيير الملابس عند التلوث أو التمزق",
+   "good": "كل حالة تغيير مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-091",
+   "text": "تحقق من إجراء واضح عند تمزق الـgarment أثناء العمل",
+   "good": "الإجراء معروف ويشمل الخروج والتغيير",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-092",
+   "text": "افحص وجود ملابس احتياطية بمقاسات مختلفة",
+   "good": "المقاسات متوفرة داخل المنطقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-093",
+   "text": "تأكد من أن الملابس الاحتياطية محفوظة بشكل نظيف",
+   "good": "في أكياس أو كابينة مغلقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-094",
+   "text": "افحص عدم استخدام ملابس مخصصة لمنطقة أخرى",
+   "good": "لا خلط بين ملابس المناطق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-095",
+   "text": "تحقق من وجود نظام تتبع لكل garment (رقم أو باركود)",
+   "good": "التتبع يسمح بمعرفة تاريخ الغسيل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "documentation",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-096",
+   "text": "افحص حالة الـaprons أو الـsleeves الإضافية إن استخدمت",
+   "good": "سليمة ونظيفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-097",
+   "text": "تأكد من عدم استخدام ملابس ذات جيوب داخل المنطقة",
+   "good": "لا جيوب أو فتحات تجمع البودرة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-098",
+   "text": "افحص عدم ارتداء ساعات أو أساور فوق الـgarment",
+   "good": "لا شيء ظاهر فوق الكم",
+   "sev": "Critical",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-099",
+   "text": "تحقق من أن الـgarment يغطي الرقبة والصدر بالكامل",
+   "good": "لا جلد مكشوف عند فتحة الرقبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-100",
+   "text": "افحص حوض غسل اليدين داخل غرفة التغيير",
+   "good": "الحوض موجود وسليم وغير مسدود",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "utilities",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-101",
+   "text": "تأكد من أن صنابير المياه تعمل بدون لمس",
+   "good": "الصنبور يعمل بالحساس أو بالقدم",
+   "sev": "Major",
+   "ref": "21 CFR 211.52",
+   "tags": [
+    "utilities",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-102",
+   "text": "افحص عدم وجود أجزاء مكسورة أو تقشر في الحوض",
+   "good": "السطح أملس وخالٍ من الشروخ",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-104",
+   "text": "افحص ملصق الصابون وتاريخ الفتح",
+   "good": "البيانات موجودة والصلاحية سارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-105",
+   "text": "تأكد من أن موزع الصابون يعمل ولا ينسد",
+   "good": "الموزع يعطي كمية كافية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.31",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-110",
+   "text": "افحص وجود مناديل ورقية أو مناشف هوائية لليدين",
+   "good": "الوسيلة معتمدة ومتوفرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.52",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-111",
+   "text": "تأكد من عدم استخدام مناشف قماشية مشتركة",
+   "good": "لا مناشف قماش داخل المنطقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.19",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-112",
+   "text": "افحص وجود سلة للمناديل المستعملة وقربها من الحوض",
+   "good": "السلة موجودة ومغطاة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-113",
+   "text": "تحقق من نظافة الحوض والمنطقة حوله",
+   "good": "لا ماء راكد أو صابون جاف",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-114",
+   "text": "افحص مصرف الحوض ونظافته",
+   "good": "المصرف نظيف ولا رائحة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-115",
+   "text": "تأكد من عدم استخدام الحوض لأغراض غير غسل اليدين",
+   "good": "لا أدوات أو حاويات في الحوض",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-116",
+   "text": "افحص لافتة توضح طريقة غسل اليدين",
+   "good": "اللافتة موجودة وواضحة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "labels",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-117",
+   "text": "تحقق من أن مدة غسل اليدين المتبعة مطابقة للإجراء",
+   "good": "المدة الفعلية كافية",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-118",
+   "text": "افحص تسلسل الارتداء خطوة بخطوة",
+   "good": "التسلسل مطابق للـSOP المعلق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-119",
+   "text": "تأكد من أن غطاء الرأس يوضع أولا",
+   "good": "الغطاء موضوع قبل الـcoverall",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-120",
+   "text": "افحص تغطية الشعر بالكامل أسفل الغطاء",
+   "good": "لا شعر ظاهر من الأمام أو الجانبين",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-121",
+   "text": "تحقق من تغطية الأذنين حسب متطلبات المنطقة",
+   "good": "الأذنان مغطاتان عند الطلب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-122",
+   "text": "افحص وضع الكمامة وتغطيتها للأنف والفم",
+   "good": "الكمامة تغطي الأنف والفم بالكامل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-123",
+   "text": "تأكد من أن الكمامة ليست تحت الأنف أو تحت الذقن",
+   "good": "الوضع صحيح طوال العمل",
+   "sev": "Critical",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-124",
+   "text": "افحص مطابقة الكمامة لتصنيف المنطقة",
+   "good": "نوع الكمامة معتمد للمنطقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-125",
+   "text": "تحقق من تغيير الكمامة عند تلفها أو تلوثها",
+   "good": "التغيير فوري وموثق عند اللزوم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-126",
+   "text": "افحص إحكام الـcoverall حول المعصمين بعد ارتداء القفازات",
+   "good": "لا فجوة بين الكم والقفاز",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-127",
+   "text": "تأكد من أن القفازات معتمدة ومناسبة للمقاس",
+   "good": "المقاس مناسب ولا يسبب شد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-128",
+   "text": "افحص سلامة القفازات من الثقوب قبل الارتداء",
+   "good": "لا تمزق أو ثقب ظاهر",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-129",
+   "text": "تحقق من عدم استخدام قفازات ملوثة أو مرمية سابقا",
+   "good": "كل قفاز جديد من العلبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-130",
+   "text": "افحص وجود القفازات بمقاسات مختلفة ومتوفرة",
+   "good": "المقاسات المطلوبة متاحة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-131",
+   "text": "تأكد من تطهير القفازات قبل الدخول للمنطقة",
+   "good": "التطهير منفذ عند نقطة الدخول",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "cleaning",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-132",
+   "text": "افحص وجود النظارات الواقية إن كانت مطلوبة",
+   "good": "موجودة ونظيفة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "gowning",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-133",
+   "text": "تحقق من نظافة العدسات وعدم وجود خدوش تحجب الرؤية",
+   "good": "الرؤية واضحة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-134",
+   "text": "تأكد من تعقيم النظارات بين المستخدمين",
+   "good": "التعقيم موثق",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "cleaning",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-135",
+   "text": "افحص وجود واقي الوجه عند المهام التي تولد غبارا",
+   "good": "الواقي موجود ومستخدم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "safety",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-136",
+   "text": "تحقق من فحص الـgarment في المرآة قبل الدخول",
+   "good": "الفحص منفذ فعليا",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-137",
+   "text": "افحص وجود نقطة فحص أخيرة قبل باب المنطقة",
+   "good": "نقطة محددة ومعلمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-138",
+   "text": "تأكد من أن الشخص يفحص نفسه والآخر يفحصه عند الحاجة",
+   "good": "التحقق المتبادل منفذ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-139",
+   "text": "افحص وجود مسؤول جاوننج أو مدقق في الوردية",
+   "good": "الشخص محدد ومعروف",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-140",
+   "text": "تحقق من تسجيل أي مخالفة جاوننج وتصحيحها",
+   "good": "المخالفات مسجلة ومصححة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-141",
+   "text": "افحص عدم دخول أحد بملابس غير مكتملة",
+   "good": "لا دخول بدون جميع عناصر الجاوننج",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-142",
+   "text": "تأكد من تغيير القفازات عند التمزق أو التلوث",
+   "good": "التغيير فوري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-143",
+   "text": "افحص تنظيف اليدين بالقفاز عند الانتقال بين المهام",
+   "good": "التطهير متكرر حسب الإجراء",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "people",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-144",
+   "text": "تحقق من وجود سجل جاوننج يومي للمنطقة",
+   "good": "السجل مكتمل وموقع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-145",
+   "text": "افحص معرفة العامل بترتيب خلع الملابس عند الخروج",
+   "good": "العامل يشرح الترتيب بدقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-146",
+   "text": "تأكد من وجود سلة مخصصة لكل نوع من الملابس المستعملة",
+   "good": "الفصل بين الأنواع واضح",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "waste",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-147",
+   "text": "افحص نظافة الـbench بعد كل استخدام",
+   "good": "لا بقايا أو أتربة على المقعد",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-148",
+   "text": "تحقق من أن الجاوننج يتم داخل الغرفة لا خارجها",
+   "good": "لا ارتداء في الممرات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-149",
+   "text": "افحص عدم وجود مرايا مكسورة أو حواف حادة",
+   "good": "المرايا سليمة ومؤمنة",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-150",
+   "text": "تأكد من خلع كل المجوهرات قبل الدخول",
+   "good": "لا خواتم أو أساور أو سلاسل أو أقراط",
+   "sev": "Critical",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-151",
+   "text": "افحص عدم وجود ساعة يد أو ساعة ذكية",
+   "good": "لا ساعات ظاهرة أو تحت الـgarment",
+   "sev": "Critical",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-152",
+   "text": "تحقق من خلع الحلقات والأقراط الصغيرة غير الظاهرة",
+   "good": "لا ثقوب مفتوحة أو حلي صغيرة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-153",
+   "text": "افحص عدم وجود طلاء أظافر أو أظافر صناعية",
+   "good": "الأظافر قصيرة وطبيعية ونظيفة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-154",
+   "text": "تحقق من نظافة الأظافر وخلوها من الأتربة",
+   "good": "الأظافر مقصوصة ونظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-155",
+   "text": "افحص عدم وجود مكياج ظاهر على الوجه",
+   "good": "الوجه خالٍ من المكياج والكريمات الملونة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.19",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-156",
+   "text": "تأكد من عدم استخدام العطور أو مزيلات الروائح القوية",
+   "good": "لا رائحة عطر ملحوظة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-157",
+   "text": "افحص عدم استخدام جل الشعر أو المواد اللاصقة",
+   "good": "الشعر نظيف بدون مواد مثبتة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.19",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-158",
+   "text": "تحقق من أن شعر الذقن مغطى بالكامل بغطاء beard cover",
+   "good": "لا شعرة ظاهرة خارج الغطاء",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-159",
+   "text": "افحص ثبات غطاء الذقن أثناء الحركة",
+   "good": "الغطاء لا ينزلق أو ينفتح",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-160",
+   "text": "تأكد من تغطية الشارب والشعر القصير عند الوجه",
+   "good": "كل شعر الوجه مغطى",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-161",
+   "text": "افحص عدم وجود شعر ظاهر عند الرقبة أو الأذنين",
+   "good": "الرقبة والأذنان مغطاتان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-162",
+   "text": "تحقق من أن الشعر الطويل مربوط قبل ارتداء الغطاء",
+   "good": "الشعر مجموع ولا يبرز",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-163",
+   "text": "افحص عدم وجود رموش صناعية أو وصلات",
+   "good": "لا رموش أو وصلات ظاهرة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-164",
+   "text": "تأكد من عدم دخول الهاتف المحمول إلى المنطقة",
+   "good": "لا هاتف مع أي شخص داخل المنطقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.19",
+   "tags": [
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-165",
+   "text": "افحص ترك الهاتف والأغراض الشخصية في الـlocker",
+   "good": "كل الأغراض في الـlocker خارج المنطقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.19",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-166",
+   "text": "تحقق من عدم وجود مفاتيح أو محفظة أو نقود داخل المنطقة",
+   "good": "لا أشياء شخصية في الجيوب",
+   "sev": "Major",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-167",
+   "text": "افحص عدم وجود أدوية شخصية داخل غرفة التغيير",
+   "good": "لا أدوية أو مكملات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.19",
+   "tags": [
+    "people",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-169",
+   "text": "افحص عدم التدخين أو التدخين الإلكتروني في المنطقة",
+   "good": "لا أثر دخان أو أجهزة تدخين",
+   "sev": "Critical",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people",
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-170",
+   "text": "تحقق من عدم وجود أعواد أذن أو مناديل مستخدمة",
+   "good": "لا مخلفات شخصية في الغرفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-171",
+   "text": "افحص وجود مكان مخصص للنظارات الطبية وتعقيمها",
+   "good": "المكان محدد ومعروف",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-172",
+   "text": "تأكد من أن النظارات الطبية تخضع لتنظيف معتمد",
+   "good": "التنظيف منفذ قبل الدخول",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "cleaning",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-173",
+   "text": "افحص عدم استخدام العدسات اللاصقة في المنطقة دون إذن",
+   "good": "الاستخدام محكوم بسياسة معتمدة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-174",
+   "text": "تحقق من وجود ملصق يمنع إدخال الأشياء الشخصية",
+   "good": "الملصق واضح عند المدخل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-175",
+   "text": "افحص وجود تعليمات مكتوبة لما يجب خلعه قبل الدخول",
+   "good": "قائمة واضحة ومعلقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-177",
+   "text": "افحص وجود سجل جاوننج للزوار والمقاولين",
+   "good": "كل زيارة مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-178",
+   "text": "تحقق من أن العاملين في الصيانة يرتدون ملابس مناسبة للمنطقة",
+   "good": "الجاوننج مطابق لمستوى التدخل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-179",
+   "text": "افحص نظافة أرضية غرفة التغيير في نهاية الوردية",
+   "good": "الأرضية نظيفة وجافة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-180",
+   "text": "تحقق من تنظيف الـlockers دوريا وتسجيله",
+   "good": "التنظيف مسجل حسب الجدول",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-181",
+   "text": "افحص عدم تراكم ملابس أو أغراض على الأرض",
+   "good": "المساحات خالية وآمنة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-182",
+   "text": "تأكد من عدم وجود رطوبة أو عفن في غرفة التغيير",
+   "good": "لا بقع أو روائح عفن",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "surfaces",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "GOWN-186",
+   "text": "تأكد من وجود تهوية كافية في غرفة التغيير",
+   "good": "لا رائحة أو ركود هواء",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-187",
+   "text": "افحص سجل حرارة ورطوبة غرفة التغيير إن كانت مراقبة",
+   "good": "القراءات داخل المدى",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-188",
+   "text": "تحقق من وجود إنذار عند تجاوز الحد الأقصى للأشخاص",
+   "good": "الإنذار يعمل إن وجد",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "equipment",
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-189",
+   "text": "افحص لافتة توضح مسار الجاوننج بالأسهم",
+   "good": "الأسهم واضحة وتطابق الحركة الفعلية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "labels",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-190",
+   "text": "تأكد من أن اللافتات نظيفة وغير ممزقة",
+   "good": "اللافتات مقروءة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-192",
+   "text": "تحقق من وجود تقييم كفاءة الجاوننج (gowning qualification)",
+   "good": "التقييم موثق ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "training",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [
+    "first_batch"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-193",
+   "text": "افحص معرفة العامل بمتى يجب تغيير الـgarment",
+   "good": "العامل يذكر المعايير",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-194",
+   "text": "تأكد من عدم وجود ملابس معلقة على أبواب أو مقابض",
+   "good": "الملابس في أماكنها فقط",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-195",
+   "text": "افحص عدم استخدام غرفة التغيير كممر بين منطقتين",
+   "good": "الاستخدام مقصور على الجاوننج",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-196",
+   "text": "تحقق من وجود إجراء للتعامل مع تلوث الـgarment بالبودرة",
+   "good": "الإجراء معروف ومطبق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-197",
+   "text": "افحص وجود مرآة إضافية عند الخروج للتأكد من الملابس",
+   "good": "المرآة موجودة وسليمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-198",
+   "text": "تأكد من أن العامل يغسل يديه بعد لمس وجهه أو أنفه",
+   "good": "السلوك ملتزم والإجراء معروف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.21",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "GOWN-199",
+   "text": "افحص عدم استخدام الـbench للجلوس أثناء فترات الراحة",
+   "good": "الراحة في أماكن مخصصة",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "GOWN-200",
+   "text": "تحقق من وجود سجل ملاحظات سابقة على الجاوننج",
+   "good": "الملاحظات مغلقة وبدون تكرار",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  }
+ ]
+}

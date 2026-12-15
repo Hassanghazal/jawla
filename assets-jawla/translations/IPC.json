@@ -1,0 +1,966 @@
+{
+  "area_code": "IPC",
+  "area_sha256": "07aed0289de7ef7a6532b997d26d443308f757a41e305be08eaf41832b5e642b",
+  "items": {
+    "IPC-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the balance with a valid certificate",
+      "good_en": "Calibration certificate valid and affixed"
+    },
+    "IPC-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration label on the balance",
+      "good_en": "Label with the calibration date and the due date"
+    },
+    "IPC-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the daily check procedure for the balance before use",
+      "good_en": "Daily check recorded with a standard weight"
+    },
+    "IPC-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the daily check results against the limits",
+      "good_en": "Within the accepted limits"
+    },
+    "IPC-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of approved standard weights",
+      "good_en": "Weights approved and within their validity period"
+    },
+    "IPC-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the level of the balance",
+      "good_en": "Level bubble in the centre"
+    },
+    "IPC-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the balance pan",
+      "good_en": "Clean without powder or residues"
+    },
+    "IPC-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the placement of the balance away from air currents",
+      "good_en": "Away from the AHU and the vents"
+    },
+    "IPC-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the draft shield doors are closed during weighing",
+      "good_en": "Closed during reading"
+    },
+    "IPC-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of suitable weighing vessels",
+      "good_en": "Clean, dry and labelled vessel"
+    },
+    "IPC-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the weight is within the range of the balance",
+      "good_en": "Within the minimum and maximum of the instrument"
+    },
+    "IPC-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of every weight in the weighing ticket",
+      "good_en": "Ticket printed and signed"
+    },
+    "IPC-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the conformity of the recorded weight with the required weight",
+      "good_en": "Within the permitted limits"
+    },
+    "IPC-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a second check for critical weights",
+      "good_en": "Double check documented"
+    },
+    "IPC-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the storage of the standard weights in a protected manner",
+      "good_en": "Kept in a locked box"
+    },
+    "IPC-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the validity of the standard weights and their recalibration dates",
+      "good_en": "Within the approved cycle"
+    },
+    "IPC-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the balance is not used during maintenance",
+      "good_en": "Out of service label applied"
+    },
+    "IPC-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an out of service label on the defective balance",
+      "good_en": "Label clear and locked"
+    },
+    "IPC-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a balance failure log",
+      "good_en": "Every failure recorded"
+    },
+    "IPC-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the assessment of the impact of any failure on previous weights",
+      "good_en": "Impact assessment documented"
+    },
+    "IPC-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the room temperature during weighing",
+      "good_en": "Matching the approved range"
+    },
+    "IPC-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no powder accumulated around the balance",
+      "good_en": "The area is clean"
+    },
+    "IPC-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the placement of the balance on a stable table",
+      "good_en": "Not subject to vibration"
+    },
+    "IPC-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the balance is suitable for the required weighing accuracy",
+      "good_en": "Readability suitable for the required weight"
+    },
+    "IPC-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the hardness tester",
+      "good_en": "Valid certificate"
+    },
+    "IPC-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the daily check with reference tablets",
+      "good_en": "Results within the limits"
+    },
+    "IPC-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the jaw and the probe",
+      "good_en": "Clean of powder"
+    },
+    "IPC-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of the tester within the correct range",
+      "good_en": "Tablets within the range of the instrument"
+    },
+    "IPC-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of every hardness result",
+      "good_en": "Value recorded in the log"
+    },
+    "IPC-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the number of tablets tested per sample",
+      "good_en": "Matching the sampling plan"
+    },
+    "IPC-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of the specification limits beside the instrument",
+      "good_en": "Limits clear and approved"
+    },
+    "IPC-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the method of fixing the tablet in the tester",
+      "good_en": "Correct position for each tablet"
+    },
+    "IPC-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calculation of the average and the range of the results",
+      "good_en": "Calculated and recorded"
+    },
+    "IPC-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the handling of a broken tablet during testing",
+      "good_en": "Recorded and not counted in the average"
+    },
+    "IPC-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of the SOP beside the instrument",
+      "good_en": "Valid copy"
+    },
+    "IPC-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the inspection of the instrument after any drop or impact",
+      "good_en": "Inspection documented before use"
+    },
+    "IPC-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an instrument maintenance log",
+      "good_en": "Maintenance visits recorded"
+    },
+    "IPC-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the friabilator",
+      "good_en": "Valid certificate"
+    },
+    "IPC-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the speed setting at 25 rpm",
+      "good_en": "Speed matching the approved value"
+    },
+    "IPC-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the setting of the required number of revolutions",
+      "good_en": "Counter set and matching the method"
+    },
+    "IPC-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the drum from the inside",
+      "good_en": "Clean and dry"
+    },
+    "IPC-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the weight of the tablets before and after the test",
+      "good_en": "Weights recorded"
+    },
+    "IPC-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calculation of the friability percentage",
+      "good_en": "Percentage calculated and recorded"
+    },
+    "IPC-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the removal of dust from the tablets before weighing",
+      "good_en": "Removal documented"
+    },
+    "IPC-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of the correct number of tablets",
+      "good_en": "Matching the SOP"
+    },
+    "IPC-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the result against the limit",
+      "good_en": "Within the approved limit"
+    },
+    "IPC-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no broken tablets before starting the test",
+      "good_en": "Visual inspection documented"
+    },
+    "IPC-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an instrument use log",
+      "good_en": "Every run recorded"
+    },
+    "IPC-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the condition of the drum and that there are no scratches",
+      "good_en": "Intact and clean"
+    },
+    "IPC-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the thickness gauge",
+      "good_en": "Valid certificate"
+    },
+    "IPC-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the zero check of the instrument",
+      "good_en": "Zero set before use"
+    },
+    "IPC-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the thickness values for each sample",
+      "good_en": "Values recorded"
+    },
+    "IPC-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of the instrument perpendicular to the tablet",
+      "good_en": "Correct measurement"
+    },
+    "IPC-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the thickness limits in the specification",
+      "good_en": "Limits approved and posted"
+    },
+    "IPC-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the measuring points",
+      "good_en": "Clean of powder"
+    },
+    "IPC-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the measurement of the diameter when needed",
+      "good_en": "Recorded according to the specification"
+    },
+    "IPC-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the use of the thickness gauge in its log",
+      "good_en": "Recorded"
+    },
+    "IPC-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the storage of the instrument in its designated place",
+      "good_en": "Not left on the bench"
+    },
+    "IPC-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the moisture analyser",
+      "good_en": "Valid certificate"
+    },
+    "IPC-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the performance of a test with a known reference",
+      "good_en": "Documented check"
+    },
+    "IPC-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the setting of the drying temperature",
+      "good_en": "Matching the approved method"
+    },
+    "IPC-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the required sample weight",
+      "good_en": "Matching the SOP"
+    },
+    "IPC-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the homogeneity of the sample before weighing",
+      "good_en": "Representative sample"
+    },
+    "IPC-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the drying time",
+      "good_en": "Time recorded"
+    },
+    "IPC-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the pan and the chamber",
+      "good_en": "Both clean"
+    },
+    "IPC-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of the specification limit for the LOD",
+      "good_en": "Clear limit"
+    },
+    "IPC-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the placement of the analyser in an environmentally stable place",
+      "good_en": "Away from air currents"
+    },
+    "IPC-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the result in the IPC log",
+      "good_en": "Recorded and signed"
+    },
+    "IPC-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the trend of the moisture results",
+      "good_en": "Within expectation and without an upward trend"
+    },
+    "IPC-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the use of the moisture analyser in its log",
+      "good_en": "Recorded"
+    },
+    "IPC-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the instrument is not used during calibration",
+      "good_en": "Status label clear"
+    },
+    "IPC-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the sieves and that there are no holes",
+      "good_en": "Mesh intact"
+    },
+    "IPC-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the mesh number on each sieve",
+      "good_en": "Matching the specification"
+    },
+    "IPC-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the periodic verification of the sieves",
+      "good_en": "Verification documented"
+    },
+    "IPC-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the sieves between products",
+      "good_en": "Cleaning documented"
+    },
+    "IPC-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the setting of the vibratory shaker at the approved speed",
+      "good_en": "Setting adjusted"
+    },
+    "IPC-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the sieving time applied",
+      "good_en": "Matching the method"
+    },
+    "IPC-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the sample weight before sieving",
+      "good_en": "Matching the SOP"
+    },
+    "IPC-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the weights on each sieve",
+      "good_en": "Recorded"
+    },
+    "IPC-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calculation of the particle size distribution percentage",
+      "good_en": "Calculated and recorded"
+    },
+    "IPC-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no agglomerates in the sample",
+      "good_en": "Homogeneous sample"
+    },
+    "IPC-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the storage of the sieves in a dry place",
+      "good_en": "Protected from humidity"
+    },
+    "IPC-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the isolation and labelling of the damaged sieve",
+      "good_en": "Isolated and labelled"
+    },
+    "IPC-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a sieve use log",
+      "good_en": "Recorded"
+    },
+    "IPC-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the agreement of the sieving result with previous results",
+      "good_en": "Consistent with the trend"
+    },
+    "IPC-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the tap density instrument",
+      "good_en": "Valid certificate"
+    },
+    "IPC-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the number of taps applied",
+      "good_en": "Matching the method"
+    },
+    "IPC-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calculation of the bulk and tapped density",
+      "good_en": "Both calculated and recorded"
+    },
+    "IPC-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the method of measuring the angle of repose",
+      "good_en": "Matching the SOP"
+    },
+    "IPC-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the metal detector challenge procedure with the standard samples",
+      "good_en": "Successful and recorded"
+    },
+    "IPC-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the metal detector check at the start and the end of the run",
+      "good_en": "Recorded and signed"
+    },
+    "IPC-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the tablet weight reading on the tablet press",
+      "good_en": "Matching the limits"
+    },
+    "IPC-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recorded compression force reading",
+      "good_en": "Matching the approved value"
+    },
+    "IPC-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the operation and condition of the deduster",
+      "good_en": "Working and clean"
+    },
+    "IPC-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the air velocity in the weighing booth",
+      "good_en": "Matching the approved limit and recorded"
+    },
+    "IPC-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a calibration list for all IPC instruments",
+      "good_en": "List updated"
+    },
+    "IPC-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration label on every instrument",
+      "good_en": "Label clear and valid"
+    },
+    "IPC-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a calibration certificate for each instrument in the file",
+      "good_en": "Certificate in the file and available"
+    },
+    "IPC-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the due dates for each instrument",
+      "good_en": "No instrument overdue for calibration"
+    },
+    "IPC-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the daily check procedure for the hardness tester and the friabilator",
+      "good_en": "Checks recorded"
+    },
+    "IPC-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the periodic check procedure according to the plan",
+      "good_en": "Matching the approved plan"
+    },
+    "IPC-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the check results in a dedicated log",
+      "good_en": "Log organised and updated"
+    },
+    "IPC-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the handling of an out-of-limit check result",
+      "good_en": "Procedure documented and notification made"
+    },
+    "IPC-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the assessment of the impact of an out-of-calibration instrument on previous results",
+      "good_en": "Impact assessment documented"
+    },
+    "IPC-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no unidentified instruments inside the area",
+      "good_en": "Every instrument registered in the list"
+    },
+    "IPC-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the identification of every instrument with a unique number",
+      "good_en": "Clear ID on the instrument"
+    },
+    "IPC-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the calibration is carried out by an approved body",
+      "good_en": "Certificate from an approved laboratory"
+    },
+    "IPC-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the acceptance limits in the calibration certificate are met",
+      "good_en": "Within the tolerance limits"
+    },
+    "IPC-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an updated instrument card",
+      "good_en": "Card updated"
+    },
+    "IPC-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that personal instruments are not used inside the area",
+      "good_en": "No personal instruments"
+    },
+    "IPC-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a preventive maintenance log for each instrument",
+      "good_en": "PM plan applied"
+    },
+    "IPC-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the check procedure after every maintenance",
+      "good_en": "Documented check"
+    },
+    "IPC-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the validity of the reference standards used in the checks",
+      "good_en": "Within validity"
+    },
+    "IPC-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the correct storage of the reference standards",
+      "good_en": "According to the label conditions"
+    },
+    "IPC-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of the valid sampling plan in the area",
+      "good_en": "Valid copy"
+    },
+    "IPC-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the number of samples required for each step",
+      "good_en": "Matching the plan"
+    },
+    "IPC-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the identification of who takes the sample",
+      "good_en": "Authorised person only"
+    },
+    "IPC-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the training of the person taking the sample",
+      "good_en": "Training documented"
+    },
+    "IPC-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of clean sampling tools",
+      "good_en": "Clean and dedicated tools"
+    },
+    "IPC-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that tools from another area are not used without cleaning",
+      "good_en": "Tools dedicated to each area"
+    },
+    "IPC-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the volume of the sample taken",
+      "good_en": "Matching the requirement"
+    },
+    "IPC-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the method of taking the sample from the top and the bottom of the container",
+      "good_en": "Representative sample"
+    },
+    "IPC-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of every sample immediately",
+      "good_en": "Label with product, batch and time"
+    },
+    "IPC-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the signature of the sampler on the label",
+      "good_en": "Signature and date"
+    },
+    "IPC-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the storage of samples in suitable containers",
+      "good_en": "Clean and closed containers"
+    },
+    "IPC-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the sample in the sampling log",
+      "good_en": "Recorded with the time"
+    },
+    "IPC-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the transfer of the sample to QC at the required speed",
+      "good_en": "Within the time limit"
+    },
+    "IPC-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the conditions of sample transport",
+      "good_en": "Protection from humidity and contamination"
+    },
+    "IPC-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no unlabelled samples in the area",
+      "good_en": "Every sample labelled"
+    },
+    "IPC-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the controlled disposal of sample residues",
+      "good_en": "Returned to the material or destruction documented"
+    },
+    "IPC-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleaning of the sampling tools after use",
+      "good_en": "Cleaning documented"
+    },
+    "IPC-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the storage of the sampling tools in a dedicated place",
+      "good_en": "Clean and closed place"
+    },
+    "IPC-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the conformity of the raw material sampling plan with the specification",
+      "good_en": "Conforming"
+    },
+    "IPC-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that IPC samples are taken at the correct time",
+      "good_en": "According to the defined frequency"
+    },
+    "IPC-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sample is taken from different positions of the blender",
+      "good_en": "Representative sample"
+    },
+    "IPC-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sampler is not moved in a way that causes contamination",
+      "good_en": "Correct technique"
+    },
+    "IPC-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a log for samples drawn for retention",
+      "good_en": "Recorded"
+    },
+    "IPC-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the identity of the person who drew the IPC sample",
+      "good_en": "Recorded by name"
+    },
+    "IPC-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that samples are not taken with bare hands",
+      "good_en": "Gloves and suitable tools"
+    },
+    "IPC-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the availability of sufficient sampling tools at the station",
+      "good_en": "Sufficient and dedicated tools"
+    },
+    "IPC-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an IPC record for each batch",
+      "good_en": "Dedicated and numbered record"
+    },
+    "IPC-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the results immediately on measurement",
+      "good_en": "No collection of results at the end of the shift"
+    },
+    "IPC-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the signature of every result",
+      "good_en": "Signature of the performer"
+    },
+    "IPC-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of the supervisor's review of the IPC record",
+      "good_en": "Supervisor's signature"
+    },
+    "IPC-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the time of each measurement",
+      "good_en": "Time recorded"
+    },
+    "IPC-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the sample or container number",
+      "good_en": "Clear reference"
+    },
+    "IPC-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the conformity of the results with the approved limits",
+      "good_en": "Within the specification"
+    },
+    "IPC-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of the average and deviation calculation when needed",
+      "good_en": "Both calculated and recorded"
+    },
+    "IPC-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no crossed-out numbers without explanation",
+      "good_en": "Corrections documented"
+    },
+    "IPC-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of the approved form for the record",
+      "good_en": "Form numbered with a valid version"
+    },
+    "IPC-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the transfer of the IPC results to the Batch Record",
+      "good_en": "Transferred accurately"
+    },
+    "IPC-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a monthly trend record for the IPC results",
+      "good_en": "Updated"
+    },
+    "IPC-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the conformity of the results with the validation results",
+      "good_en": "Consistent"
+    },
+    "IPC-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of any deviation in the IPC",
+      "good_en": "Recorded and investigated"
+    },
+    "IPC-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a log for rejected samples",
+      "good_en": "Recorded"
+    },
+    "IPC-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the archiving of the IPC records",
+      "good_en": "Archived and available"
+    },
+    "IPC-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an IPC record of another product is not used",
+      "good_en": "Separate record for each batch"
+    },
+    "IPC-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the equipment number used in the measurement",
+      "good_en": "Recorded"
+    },
+    "IPC-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of the QA signature on the IPC record when needed",
+      "good_en": "According to policy"
+    },
+    "IPC-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the measurement conditions when needed",
+      "good_en": "Temperature and humidity recorded"
+    },
+    "IPC-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a clear procedure for handling an out-of-limit result",
+      "good_en": "SOP available and applied"
+    },
+    "IPC-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the stopping of the process on an OOS result",
+      "good_en": "Process stopped and recorded"
+    },
+    "IPC-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the immediate notification of the supervisor on OOS",
+      "good_en": "Notification documented"
+    },
+    "IPC-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that retesting is not carried out without approval",
+      "good_en": "Retest approved"
+    },
+    "IPC-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the retention of the original sample for the investigation",
+      "good_en": "Retained"
+    },
+    "IPC-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the OOS in the deviation log",
+      "good_en": "Recorded with a reference number"
+    },
+    "IPC-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the performance of an initial assessment of the cause",
+      "good_en": "Initial investigation"
+    },
+    "IPC-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the specification is not modified to justify the result",
+      "good_en": "No change without change control"
+    },
+    "IPC-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the segregation and labelling of the affected product",
+      "good_en": "Isolated and labelled"
+    },
+    "IPC-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a documented decision for the affected product",
+      "good_en": "Decision from QA"
+    },
+    "IPC-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the verification of the instrument when an OOS result is suspected",
+      "good_en": "Documented check"
+    },
+    "IPC-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the review of previous IPC results on OOS",
+      "good_en": "Review documented"
+    },
+    "IPC-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the corrective action after the OOS",
+      "good_en": "CAPA recorded"
+    },
+    "IPC-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that operation does not continue with verbal approval",
+      "good_en": "Any approval must be in writing"
+    },
+    "IPC-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the closure of the OOS within the defined time",
+      "good_en": "Within the timeline"
+    },
+    "IPC-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of retention samples for the batch when needed",
+      "good_en": "According to policy"
+    },
+    "IPC-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the storage of the retention samples in a dedicated place",
+      "good_en": "Protected place"
+    },
+    "IPC-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the complete labelling of the retention samples",
+      "good_en": "Complete label"
+    },
+    "IPC-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the quantities of the retention samples",
+      "good_en": "Sufficient for duplicate testing"
+    },
+    "IPC-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the storage conditions of the retention samples",
+      "good_en": "According to the specification"
+    },
+    "IPC-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a log for the retention samples",
+      "good_en": "Log updated"
+    },
+    "IPC-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the retention samples are not used in production",
+      "good_en": "Retained only"
+    },
+    "IPC-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the destruction of the retention samples after the defined period",
+      "good_en": "Destruction documented"
+    },
+    "IPC-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the IPC station surfaces",
+      "good_en": "Surfaces clean and free of powder"
+    },
+    "IPC-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the orderliness of the station and the definition of the tool locations",
+      "good_en": "Everything in its designated place"
+    },
+    "IPC-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an area status label",
+      "good_en": "Cleaned or in use label correct and updated"
+    },
+    "IPC-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no open unlabelled vessels",
+      "good_en": "Every vessel labelled and closed"
+    },
+    "IPC-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no tablet or powder residues on the floor",
+      "good_en": "Floor clean"
+    },
+    "IPC-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a suitable waste bin at the station",
+      "good_en": "Closed and labelled bin"
+    },
+    "IPC-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no food or drink materials at the station",
+      "good_en": "Completely prohibited"
+    },
+    "IPC-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no cross-contamination between products at the station",
+      "good_en": "One product at a time"
+    },
+    "IPC-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of sufficient space to carry out the measurements safely",
+      "good_en": "Station not crowded"
+    }
+  }
+}

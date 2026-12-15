@@ -1,0 +1,2354 @@
+{
+ "area_code": "FAC",
+ "area_name_ar": "الـFacility والمبنى",
+ "items": [
+  {
+   "id": "FAC-001",
+   "text": "افحص الجدران الخارجية بحثا عن شقوق تسمح بدخول الماء أو الحشرات",
+   "good": "لا شقوق نافذة وكل الفتحات مسدودة",
+   "sev": "Major",
+   "ref": "21 CFR 211.42(a)",
+   "tags": [
+    "walls",
+    "fabric"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-002",
+   "text": "تحقق من سلامة الـrender أو الـplaster وعدم تقشره",
+   "good": "السطح متماسك وخالٍ من التقشر",
+   "sev": "Minor",
+   "ref": "21 CFR 211.42(a)",
+   "tags": [
+    "walls",
+    "fabric"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-003",
+   "text": "ابحث عن بقع رطوبة أو efflorescence على الجدران الداخلية",
+   "good": "لا آثار رطوبة أو أملاح على الأسطح الداخلية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "damp",
+    "walls"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-004",
+   "text": "تأكد من عدم وجود نباتات متسلقة على الجدران",
+   "good": "الجدران خالية من النباتات والطحالب",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "vegetation",
+    "walls"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-005",
+   "text": "افحص فتحات دخول المواسير والكابلات في الجدران الخارجية",
+   "good": "كل فتحة مغلقة بإحكام ومادة مناسبة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "penetration",
+    "pest"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-006",
+   "text": "تحقق من ثبات ألواح الـcladding وعدم وجود فتحات بينها",
+   "good": "الألواح مثبتة ومتلاصقة بدون فراغات",
+   "sev": "Major",
+   "ref": "21 CFR 211.42(a)",
+   "tags": [
+    "cladding",
+    "fabric"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-007",
+   "text": "افحص قاعدة الجدار الخارجي بحثا عن جحور أو فراغات",
+   "good": "القاعدة سليمة ومغلقة عند الأرضية",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "walls"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-008",
+   "text": "ابحث عن آثار ماء تحت النوافذ وحواف السقف",
+   "good": "لا خطوط ماء أو تقشر دهان",
+   "sev": "Major",
+   "ref": "21 CFR 211.42(a)",
+   "tags": [
+    "water-ingress",
+    "fabric"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-009",
+   "text": "تأكد من إحكام التقاء الأبواب الخارجية بالجدران",
+   "good": "لا فتحات حول إطار الباب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "seal"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-010",
+   "text": "تحقق من عدم وجود ترقيعات مؤقتة بالأسمنت أو الفوم غير مغلقة",
+   "good": "كل إصلاح مكتمل ومادة مناسبة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "repair",
+    "fabric"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "FAC-012",
+   "text": "تأكد من سلامة الـexpansion joints وإغلاقها",
+   "good": "الفواصل مغلقة ومادة الإغلاق سليمة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "fabric",
+    "joints"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-014",
+   "text": "تأكد من عدم تخزين مواد أو معدات ملاصقة للجدران الخارجية",
+   "good": "مسافة خالية حول المبنى",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "storage",
+    "pest"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-015",
+   "text": "تحقق من عدم وجود صناديق أو مخلفات في زوايا المبنى",
+   "good": "الزوايا نظيفة وخالية",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "pest"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-016",
+   "text": "ابحث عن آثار جحور أو مسارات قوارض قرب الجدران",
+   "good": "لا آثار نشاط قوارض",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "rodent"
+   ],
+   "core": false,
+   "triggers": [
+    "pest"
+   ]
+  },
+  {
+   "id": "FAC-017",
+   "text": "تأكد من عدم تقشر دهان الجدران باتجاه المنطقة النظيفة",
+   "good": "الدهان متماسك ولا يتساقط",
+   "sev": "Minor",
+   "ref": "21 CFR 211.42(a)",
+   "tags": [
+    "paint",
+    "fabric"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-018",
+   "text": "افحص التقاء الجدار بالأرضية (الـ coving) في الممرات وأماكن التشغيل: سليم ومتلاصق بدون فتحات",
+   "good": "الـ coving سليم ومتلاصق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "coving",
+    "fabric",
+    "floor"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-019",
+   "text": "ابحث عن آثار تسريب ماء على الأسقف الداخلية",
+   "good": "لا بقع أو تقاطر أو تلف ألواح",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "water-ingress",
+    "ceiling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-020",
+   "text": "تأكد من تسجيل الشقوق الإنشائية ومتابعتها",
+   "good": "الشقوق مرصودة بأجهزة قياس ومسجلة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "structure",
+    "monitoring"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "FAC-022",
+   "text": "افحص الـflashing عند التقاء السقف بالجدار",
+   "good": "سليم ومثبت ولا يسمح بتسريب",
+   "sev": "Major",
+   "ref": "21 CFR 211.42(a)",
+   "tags": [
+    "roof",
+    "water-ingress"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-023",
+   "text": "تحقق من عدم وجود رطوبة في غرف الكهرباء أو غرف الخدمات",
+   "good": "الغرف جافة وخالية من التسريب",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "damp",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-024",
+   "text": "تأكد من عدم تعشيش الطيور على الحواف والأفاريز وحواف النوافذ",
+   "good": "لا أعشاش أو مخلفات طيور",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "birds",
+    "pest"
+   ],
+   "core": false,
+   "triggers": [
+    "pest"
+   ]
+  },
+  {
+   "id": "FAC-025",
+   "text": "افحص قناة تصريف الماء على طول الجدار الخارجي",
+   "good": "خالية من الأتربة وتصرف بسرعة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "drainage",
+    "external"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-026",
+   "text": "افحص غشاء السقف بحثا عن تلف أو ترقيع أو تجمع ماء",
+   "good": "الغشاء سليم ولا توجد برك",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "roof",
+    "water-ingress"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-027",
+   "text": "تأكد من نظافة سطح السقف من الأوراق والمخلفات",
+   "good": "السطح نظيف ومرتب",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "roof",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-028",
+   "text": "تحقق من انفتاح مصارف السقف وسلامة الشبك عليها",
+   "good": "المصارف مفتوحة ومغطاة بشبك سليم",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "roof",
+    "drainage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-029",
+   "text": "تأكد من إغلاق باب أو فتحة السقف وضبط مفاتيحها",
+   "good": "الباب مقفل والمفتاح مسجل باسم حامله",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "roof",
+    "access"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-030",
+   "text": "افحص سلم أو درج الصعود للسقف",
+   "good": "سليم ومثبت وبه حماية من السقوط",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "roof",
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-031",
+   "text": "تحقق من إحكام seal باب السقف وإغلاقه الذاتي",
+   "good": "الباب يغلق تلقائيا ولا فتحات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "roof",
+    "seal"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-032",
+   "text": "تأكد من عدم وجود ماء راكد على السقف",
+   "good": "لا برك أو انسدادات",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "roof",
+    "water"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-033",
+   "text": "افحص فتحات التهوية والمداخن في الجدران والسقف: مغطاة بشبك سليم وبدون فتحات",
+   "good": "كل فتحة محمية بشبك سليم وغير ممزق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "screens",
+    "vent"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-034",
+   "text": "ابحث عن أعشاش أو مخلفات طيور عند وحدات التكييف",
+   "good": "لا أعشاش ولا مخلفات",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "birds"
+   ],
+   "core": false,
+   "triggers": [
+    "pest"
+   ]
+  },
+  {
+   "id": "FAC-035",
+   "text": "تأكد من إحكام كل الفتحات حول المواسير والكابلات على السقف",
+   "good": "لا فتحات مفتوحة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "penetration",
+    "roof"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-036",
+   "text": "تحقق من إغلاق فتحة السقف (hatch) بإحكام من الداخل",
+   "good": "الفتحة مغلقة ولا ضوء أو هواء يدخل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "roof",
+    "seal"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-037",
+   "text": "افحص الـparapet والـcoping من حيث التشقق والثبات",
+   "good": "سليم ومثبت ولا شقوق نافذة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.42(a)",
+   "tags": [
+    "roof",
+    "structure"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-038",
+   "text": "تحقق من وحدات التكييف على السقف: الفلاتر نظيفة ولا تسريب",
+   "good": "الفلاتر سارية والتجمعات جافة",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "hvac",
+    "roof"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-039",
+   "text": "تأكد من تصريف صواني الـcondensate وعدم وجود ماء راكد",
+   "good": "الصواني جافة والمصارف تعمل",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "hvac",
+    "water"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-040",
+   "text": "راجع سجلات فحص السقف والمحيط والممرات والفراغ العلوي والفتحات ودوريتها",
+   "good": "كل الفحوص مسجلة وموقعة وبتكرار محدد",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "ceiling",
+    "corridor",
+    "penetration",
+    "perimeter",
+    "records",
+    "roof"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-041",
+   "text": "تأكد من عدم ترك معدات أو مواد على السقف",
+   "good": "السقف خالٍ من التخزين",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "roof",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-042",
+   "text": "تحقق من تسجيل دخول المقاولين للسقف",
+   "good": "السجل مكتمل ومربوط بتصريح عمل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "roof",
+    "contractor"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-043",
+   "text": "تأكد من خلو الـgutters من الأوراق والأتربة",
+   "good": "الماء يمر بحرية ولا يفيض",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "gutter",
+    "drainage"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-044",
+   "text": "افحص الـdownpipes: متصلة وسليمة وغير مفصولة",
+   "good": "كل ماسورة موصولة حتى نقطة التصريف",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "downpipe",
+    "drainage"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-045",
+   "text": "تحقق من تصريف مياه الأمطار بعيدا عن أساس المبنى",
+   "good": "الماء لا يتجمع بجانب الجدران",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "drainage",
+    "water"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-046",
+   "text": "تأكد من وجود شبك على مصارف الـyard",
+   "good": "الشبك سليم ومثبت",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "drainage",
+    "pest"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-047",
+   "text": "افحص تصريف المصارف الخارجية وسرعة سحب الماء",
+   "good": "لا انسداد ولا ماء راكد",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "drainage",
+    "external"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-048",
+   "text": "تأكد من عدم وجود برك ماء عند نقاط التصريف",
+   "good": "الأرض مستوية والماء يسحب",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "drainage",
+    "water"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-049",
+   "text": "لاحظ أي رائحة من المصارف الخارجية",
+   "good": "لا روائح مجاري",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "drainage",
+    "odour"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-050",
+   "text": "تحقق من تثبيت أغطية المصارف ومنع خطر التعثر",
+   "good": "الأغطية مثبتة ومستوية",
+   "sev": "Minor",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "drainage",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-051",
+   "text": "تأكد من عدم دخول مياه الأمطار إلى مناطق الإنتاج",
+   "good": "لا آثار ماء عند الأبواب والمصارف الداخلية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.42(a)",
+   "tags": [
+    "water-ingress",
+    "production"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "FAC-053",
+   "text": "تحقق من سلامة رصف الـyard قرب المبنى",
+   "good": "لا شقوق واسعة أو هبوط",
+   "sev": "Minor",
+   "ref": "21 CFR 211.42(a)",
+   "tags": [
+    "paving",
+    "fabric"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-054",
+   "text": "تأكد من توفر مخططات الصرف الصحي وتحديثها",
+   "good": "المخططات متاحة ومطابقة للواقع",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "drawing",
+    "drainage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-056",
+   "text": "تأكد من إغلاق النوافذ وتثبيت الـlatches",
+   "good": "كل نافذة مغلقة ومحكمة",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "window",
+    "seal"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-057",
+   "text": "افحص الـgaskets حول زجاج النوافذ",
+   "good": "سليمة ومتلاصقة بدون فراغات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "window",
+    "seal"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-058",
+   "text": "تحقق من عدم وجود زجاج مشقوق أو مكسور",
+   "good": "كل الزجاج سليم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.9",
+   "tags": [
+    "window",
+    "glass"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-059",
+   "text": "تأكد من عدم وجود نوافذ تفتح على مناطق الإنتاج بدون شبك",
+   "good": "كل نافذة قابلة للفتح محمية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "window",
+    "screens"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-061",
+   "text": "تحقق من إحكام الشبك على الإطار وعدم وجود فراغات",
+   "good": "الشبك مثبت بكامل الإطار",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "screens",
+    "seal"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-063",
+   "text": "افحص حواف النوافذ من الداخل: حشرات ميتة أو أتربة",
+   "good": "الحواف نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "window",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-064",
+   "text": "تحقق من عدم وجود تكاثف أو عفن حول إطارات النوافذ",
+   "good": "الإطارات جافة ونظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "window",
+    "mould"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-065",
+   "text": "تأكد من نظافة الستائر أو الـblinds وسلامتها",
+   "good": "نظيفة وغير ممزقة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "window",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-066",
+   "text": "تحقق من عدم تخزين أي أشياء على حواف النوافذ",
+   "good": "الحواف خالية",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "window",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-067",
+   "text": "تأكد من وجود محدد فتح للنوافذ القابلة للفتح",
+   "good": "الفتح محدود ولا يسمح بالدخول",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "window",
+    "restriction"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-068",
+   "text": "افحص إطارات النوافذ من حيث الصدأ أو التعفن",
+   "good": "الإطارات سليمة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "window",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-069",
+   "text": "تحقق من سلامة الـsealant حول النوافذ المغلقة دائما",
+   "good": "الـsealant متصل وغير متشقق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "window",
+    "seal"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-070",
+   "text": "تأكد من عدم وجود ضوء ظاهر حول نافذة مغلقة",
+   "good": "لا فتحات ضوء تدل على فراغ",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "window",
+    "seal"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-071",
+   "text": "افحص الـskylights من حيث الإحكام وعدم التسريب",
+   "good": "مغلقة ولا آثار ماء تحتها",
+   "sev": "Major",
+   "ref": "21 CFR 211.42(a)",
+   "tags": [
+    "skylight",
+    "water-ingress"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-072",
+   "text": "تحقق من حالة النوافذ الداخلية بين المناطق",
+   "good": "سليمة ومغلقة ولا فراغات",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "window",
+    "separation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-074",
+   "text": "راجع برنامج تنظيف النوافذ وسجله",
+   "good": "التنظيف منفذ بتكرار محدد ومسجل",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "window",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-075",
+   "text": "تحقق من عمل نوافذ الطوارئ ووجود اللوحات الإرشادية",
+   "good": "تفتح بسهولة واللوحات واضحة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "window",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-076",
+   "text": "افحص السياج المحيط: سليم وبدون فتحات",
+   "good": "السياج متصل بكامل المحيط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "perimeter",
+    "security"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-077",
+   "text": "تأكد من إغلاق البوابات وقفلها خارج أوقات العمل",
+   "good": "البوابات مغلقة ومقفلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "perimeter",
+    "security"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-078",
+   "text": "تحقق من وسيلة التحكم في دخول البوابة",
+   "good": "الدخول مسجل ومصرح به",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "perimeter",
+    "access"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-079",
+   "text": "تأكد من عمل الإضاءة الخارجية للمحيط ليلاً وتغطيتها لكل الاتجاهات",
+   "good": "الإضاءة تعمل وتغطي المحيط",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "lighting",
+    "perimeter",
+    "security"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-080",
+   "text": "تحقق من عدم وجود نباتات كثيفة ملاصقة للمبنى",
+   "good": "مسافة خالية ونباتات مشذبة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "vegetation",
+    "pest"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-081",
+   "text": "تأكد من قص العشب والأعشاب الضارة",
+   "good": "الأرض مرتبة ولا أماكن اختباء",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "vegetation",
+    "pest"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-082",
+   "text": "ابحث عن ماء راكد في ساحة المنشأة",
+   "good": "لا برك أو مستنقعات",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "water",
+    "pest"
+   ],
+   "core": true,
+   "triggers": [
+    "pest"
+   ]
+  },
+  {
+   "id": "FAC-083",
+   "text": "تحقق من نظافة الساحة من المخلفات وعدم وجود انسكابات أو بقع زيت أو مواد كيميائية",
+   "good": "الساحة نظيفة بلا نفايات أو انسكابات",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "external",
+    "spill",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-085",
+   "text": "تأكد من وجود محطات طُعم مرقمة وسارية",
+   "good": "كل محطة مرقمة وموثقة على المخطط",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "bait"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-086",
+   "text": "راجع سجلات فحص محطات الطُعم",
+   "good": "السجلات مكتملة وموقعة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest",
+    "records"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-087",
+   "text": "تحقق من إغلاق حاويات النفايات الخارجية",
+   "good": "الأغطية مغلقة ولا تسريب",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "pest"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-088",
+   "text": "تأكد من عدم تكديس المنصات أو المواد بجانب المبنى",
+   "good": "المنطقة خالية حول المبنى",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "storage",
+    "pest"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-090",
+   "text": "تأكد من فصل حركة السيارات عن مناطق الإنتاج",
+   "good": "مسار واضح ومنفصل",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "traffic",
+    "separation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-092",
+   "text": "تحقق من عدم وجود مبانٍ أو مخازن غير مصرح بها",
+   "good": "كل المنشآت معتمدة ومرسومة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "perimeter",
+    "unauthorised"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-093",
+   "text": "تأكد من أن الأبواب الخارجية تغلق ذاتيا",
+   "good": "الباب يغلق كاملا بعد المرور",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "self-closing"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-094",
+   "text": "افحص الـseals حول الأبواب الخارجية",
+   "good": "سليمة ومتلاصقة بدون فراغات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "seal"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-095",
+   "text": "تحقق من عدم وجود فراغ أسفل الباب",
+   "good": "الفراغ صفر أو ضمن الحد المسموح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "seal"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-096",
+   "text": "تأكد من بقاء الأبواب مغلقة عند عدم الاستخدام",
+   "good": "لا أبواب مفتوحة على الخارج",
+   "sev": "Critical",
+   "ref": "21 CFR 211.42(a)",
+   "tags": [
+    "door",
+    "pest"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-097",
+   "text": "تحقق من عمل الـair curtain حيث يوجد",
+   "good": "يعمل ويغطي عرض الباب",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "air-curtain",
+    "door"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-098",
+   "text": "افحص ستائر الشرائح (strip curtains) وسلامتها ونظافتها",
+   "good": "كاملة وغير ممزقة ونظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "curtain"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-099",
+   "text": "تأكد من ضبط الـdoor closers",
+   "good": "الباب لا يغلق بعنف ولا يبقى مفتوحا",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "door",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-100",
+   "text": "تحقق من عدم تثبيت أي باب خارجي مفتوحا",
+   "good": "لا استخدام لأدوات تثبيت",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "deviation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-101",
+   "text": "افحص مقابض ومفصلات الأبواب الخارجية",
+   "good": "تعمل بسلاسة وبدون خلل",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "door",
+    "hardware"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-102",
+   "text": "تحقق من سلامة فتحات الرؤية في الأبواب",
+   "good": "الزجاج سليم ومثبت",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "door",
+    "glass"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-103",
+   "text": "تأكد من عمل الـinterlocks بين الأبواب حيث توجد",
+   "good": "لا يفتح بابان معا",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "interlock"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-104",
+   "text": "تحقق من وجود لوحات إرشادية على الأبواب: ممنوع الفتح",
+   "good": "اللوحات موجودة وواضحة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-105",
+   "text": "افحص الـthreshold ولوح الركل أسفل الباب",
+   "good": "سليم ومثبت ولا فراغات",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "door",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-106",
+   "text": "تأكد من إحكام التقاء إطار الباب بالجدار",
+   "good": "لا فراغات أو مواد مالئة مكشوفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "seal"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-107",
+   "text": "تحقق من عمل إنذار الباب المفتوح حيث يوجد",
+   "good": "الإنذار يعمل ومختبر",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "door",
+    "alarm"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-109",
+   "text": "تحقق من عدم وجود فراغ أعلى الباب الخارجي",
+   "good": "الحافة العليا محكمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "seal"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-110",
+   "text": "تأكد من إحكام أبواب الـloading dock عند إغلاقها",
+   "good": "لا فراغات تسمح بدخول الهواء أو الحشرات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "dock",
+    "seal"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-114",
+   "text": "تحقق من عدم فتح بابي الـair lock في نفس الوقت",
+   "good": "الترتيب محترم من العاملين",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "airlock",
+    "behaviour"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-115",
+   "text": "راجع سجل حالة الأبواب الخاضعة للرقابة",
+   "good": "السجل محدث ويعكس الواقع",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "door",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-116",
+   "text": "تأكد من قفل غرفة المرافق وتحديد من يحمل المفتاح",
+   "good": "الدخول مقصور على المصرح لهم ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "plant-room",
+    "access"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-117",
+   "text": "افحص نظافة غرفة المرافق وعدم استخدامها للتخزين",
+   "good": "الأرضية والمساحات خالية من المخلفات",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "plant-room",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-118",
+   "text": "تحقق من عدم وجود تسريب من المضخات أو المواسير",
+   "good": "لا ماء راكد أو آثار تسريب",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "plant-room",
+    "leak"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "FAC-119",
+   "text": "افحص عزل المواسير وعدم وجود lagging مكشوف أو تالف",
+   "good": "العزل مغلق وسليم",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "insulation",
+    "plant-room"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "FAC-120",
+   "text": "تحقق من وسم المواسير بالمحتوى والاتجاه",
+   "good": "كل ماسورة موسومة وواضحة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labelling",
+    "plant-room"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-121",
+   "text": "تأكد من عدم وجود ماء راكد في الصواني أو الخزانات",
+   "good": "الصواني جافة والتصريف يعمل",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "water",
+    "plant-room"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-123",
+   "text": "تحقق من وسم براميل معالجة المياه وإغلاقها",
+   "good": "البراميل موسومة ومغلقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "chemical",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-124",
+   "text": "تأكد من إغلاق لوحات الكهرباء وعدم وجود أبواب مفتوحة",
+   "good": "كل اللوحات مغلقة وموسومة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "electrical",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-125",
+   "text": "تحقق من عدم تخزين مواد قابلة للاشتعال في غرفة المرافق",
+   "good": "لا مواد قابلة للاشتعال أو مخلفات",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-126",
+   "text": "تأكد من كفاية تهوية غرفة المرافق",
+   "good": "لا رطوبة أو تكاثف على الأسطح",
+   "sev": "Minor",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "ventilation",
+    "plant-room"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-127",
+   "text": "افحص مصارف أرضية غرفة المرافق",
+   "good": "موجودة وتعمل ومغطاة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "drainage",
+    "plant-room"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-128",
+   "text": "راجع سجل الزيارات والقراءات في غرفة المرافق",
+   "good": "السجل مكتمل وموقع",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "plant-room",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-130",
+   "text": "لاحظ أي صوت أو اهتزاز غير طبيعي في المضخات",
+   "good": "الأصوات طبيعية ولا تسريب",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "pump",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-131",
+   "text": "تأكد من سلامة خطوط البخار أو الـcondensate وعدم تسريبها",
+   "good": "الخطوط معزولة وسليمة",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "steam",
+    "leak"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "FAC-132",
+   "text": "تحقق من حالة حساسات الحرارة والرطوبة في غرفة المرافق",
+   "good": "مثبتة ومعايرة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "sensor",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-133",
+   "text": "تحقق من نظافة ممرات الصيانة والسلالم والممرات الخارجية من الأتربة والمخلفات والماء الراكد",
+   "good": "كل الممرات نظيفة بلا أتربة أو مخلفات أو ماء راكد",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "corridor",
+    "external",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-134",
+   "text": "تأكد من عدم تخزين قطع غيار أو مواد في الممر أو في الفراغ العلوي",
+   "good": "الممر والفراغ العلوي خاليان من التخزين",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "ceiling",
+    "corridor",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-135",
+   "text": "افحص عبوات الزيوت والشحوم: موسومة ومغلقة",
+   "good": "كل عبوة موسومة وفي مكان مخصص",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "lubricant",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-136",
+   "text": "تأكد من وجود مكان مخصص للأدوات",
+   "good": "الأدوات مرتبة ومسجلة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "tools",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-137",
+   "text": "تحقق من عدم وجود منتج أو مكونات في ممر الصيانة",
+   "good": "لا مواد إنتاج في الممر",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "corridor",
+    "separation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-138",
+   "text": "تأكد من كفاية الإضاءة في الممر",
+   "good": "الإضاءة كافية وتعمل بالكامل",
+   "sev": "Minor",
+   "ref": "21 CFR 211.44",
+   "tags": [
+    "lighting",
+    "corridor"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-139",
+   "text": "تأكد من عدم وجود كابلات ممددة على الأرض أو مستندة على ألواح السقف، وأنها في مساراتها",
+   "good": "الكابلات في مساراتها ولا كابلات على الأرض أو السقف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "cable",
+    "ceiling",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-141",
+   "text": "تحقق من إغلاق أبواب الممر وعدم إعاقتها",
+   "good": "الأبواب مغلقة وغير معاقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "corridor"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-142",
+   "text": "تأكد من خلو مسار معدات الإطفاء",
+   "good": "المسار خالٍ وواضح",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-143",
+   "text": "تحقق من عدم بقاء إصلاحات مؤقتة مفتوحة",
+   "good": "كل الإصلاحات مكتملة ومسجلة",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "repair",
+    "corridor"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "FAC-144",
+   "text": "تأكد من إزالة مخلفات الصيانة فورا",
+   "good": "لا بقايا أسلاك أو معادن",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "FAC-146",
+   "text": "تأكد من وجود فتحات تفتيش للسقف وإغلاقها",
+   "good": "الفتحات مغلقة ومثبتة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "ceiling",
+    "access"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-147",
+   "text": "افحص نظافة الفراغ العلوي من الأتربة المتراكمة",
+   "good": "لا تراكم أتربة على الألواح",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "ceiling",
+    "dust"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-149",
+   "text": "تحقق من عدم وجود تسريب أو بقع ماء فوق الأسقف",
+   "good": "لا بقع أو آثار تسريب",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "ceiling",
+    "water-ingress"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-151",
+   "text": "افحص ألواح السقف: سليمة وبدون فراغات",
+   "good": "كل الألواح مثبتة وسليمة",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "ceiling",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-154",
+   "text": "تحقق من سلامة العزل في الفراغ العلوي",
+   "good": "العزل مكتمل وغير ممزق",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "insulation",
+    "ceiling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-155",
+   "text": "تأكد من فصل الفراغ العلوي عن مناطق أخرى حيث يلزم",
+   "good": "لا اتصال مفتوح بين المناطق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "ceiling",
+    "separation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-156",
+   "text": "تحقق من وسم مواقع فتحات التفتيش على المخطط",
+   "good": "المواقع مرسومة ومطابقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "ceiling",
+    "drawing"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-157",
+   "text": "تأكد من عدم وجود فراغات بين السقف والجدران",
+   "good": "الالتقاء محكم بكامل المحيط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "ceiling",
+    "seal"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-158",
+   "text": "افحص إحكام وحدات الإضاءة في السقف",
+   "good": "الوحدات محكمة ولا فراغات حولها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "lighting",
+    "ceiling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-159",
+   "text": "تحقق من إغلاق كل فتحات الكابلات بين المناطق",
+   "good": "كل فتحة مسدودة بمادة مناسبة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "penetration",
+    "seal"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-160",
+   "text": "افحص مادة الإغلاق: سليمة وغير متشققة أو منكمشة",
+   "good": "الإغلاق متصل وبدون شقوق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.9",
+   "tags": [
+    "penetration",
+    "seal"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-161",
+   "text": "تأكد من وجود جلب مطاطية حول الكابلات",
+   "good": "الجلب موجودة وسليمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "penetration",
+    "grommet"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-162",
+   "text": "تحقق من عدم وجود فتحات غير مستخدمة مفتوحة",
+   "good": "كل فتحة قديمة مغلقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "penetration",
+    "seal"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-163",
+   "text": "تأكد من تغطية مسارات الكابلات في مناطق الإنتاج",
+   "good": "المسارات مغطاة ولا تجمع أتربة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "cable",
+    "dust"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-164",
+   "text": "افحص صناديق التوصيل: مغلقة وموسومة",
+   "good": "مغلقة بإحكام ووسم واضح",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "electrical",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-165",
+   "text": "تحقق من عدم وجود كابلات تمر عبر جدران المنطقة النظيفة بدون إغلاق",
+   "good": "كل عبور مغلق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "penetration",
+    "clean-area"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-166",
+   "text": "تأكد من وجود fire stopping حيث يلزم",
+   "good": "موجود وسليم وموسوم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "fire",
+    "penetration"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-167",
+   "text": "افحص إغلاق فتحات المواسير والهواء والبخار",
+   "good": "كل فتحة مغلقة حول الماسورة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "penetration",
+    "services"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-168",
+   "text": "تأكد من توفر مخطط لفتحات الخدمات",
+   "good": "المخطط متاح ومحدث",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "drawing",
+    "penetration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-171",
+   "text": "افحص بلاط أرضية الممرات من حيث الشقوق والكسر",
+   "good": "الأرضية سليمة بدون أجزاء مقلوعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.9",
+   "tags": [
+    "floor",
+    "corridor"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-172",
+   "text": "تحقق من إحكام الـjoints بين البلاط",
+   "good": "الفواصل مغلقة ومستوية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.9",
+   "tags": [
+    "floor",
+    "joints"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-174",
+   "text": "تحقق من عدم وجود ماء أو رطوبة على الأرضية في الممرات وأماكن التشغيل",
+   "good": "الأرضية جافة في كل المواضع",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "corridor",
+    "floor",
+    "water"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-175",
+   "text": "تأكد من نظافة الأرضية من الأتربة والبقايا",
+   "good": "الأرضية نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "floor",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-176",
+   "text": "افحص خطوط تحديد المناطق والأسهم على الأرضية",
+   "good": "واضحة وغير ممسوحة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "marking",
+    "floor"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-177",
+   "text": "تحقق من عدم وجود انتفاخ أو انفصال في أرضيات الفينيل",
+   "good": "السطح مستوٍ وملتصق بالكامل",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "floor",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-178",
+   "text": "تأكد من تغطية ونظافة مصارف الممرات",
+   "good": "مغطاة ونظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "drainage",
+    "corridor"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-179",
+   "text": "تحقق من مقاومة الانزلاق وعدم وجود سطح لامع خطر",
+   "good": "السطح آمن للمشي",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "floor",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-180",
+   "text": "تأكد من عدم سحب المنصات بشكل يضر بالأرضية",
+   "good": "لا خدوش أو كسر بسبب النقل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "floor",
+    "handling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-181",
+   "text": "راجع أي إصلاح أرضية: مادة معتمدة وموثقة",
+   "good": "الإصلاح معتمد ومطابق للمواد السابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "floor",
+    "change-control"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-182",
+   "text": "راجع سجل فحص حالة الأرضيات",
+   "good": "الفحص مسجل ويعكس الحالة الفعلية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "floor",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-183",
+   "text": "تأكد من عمل الـdock leveller وسلامته",
+   "good": "يعمل بسلاسة وبدون فتحات",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "dock",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-184",
+   "text": "افحص الـdock shelter أو الـseal حول الشاحنة",
+   "good": "سليم ويغلق الفراغ بالكامل",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "dock",
+    "seal"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-185",
+   "text": "تحقق من إغلاق أبواب الـdock وإحكامها",
+   "good": "مغلقة ولا فراغات عند عدم الاستخدام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "dock",
+    "door"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-186",
+   "text": "تأكد من عدم وجود فراغات حول باب الـdock عند إغلاقه",
+   "good": "الباب محكم على الإطار والأرضية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "dock",
+    "pest"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FAC-188",
+   "text": "تحقق من نظافة منطقة الـdock من المخلفات",
+   "good": "لا أتربة أو بقايا تغليف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "dock",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-189",
+   "text": "افحص المنصات الواردة: نظيفة وغير مكسورة",
+   "good": "لا خشب متشقق أو ملوث",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "dock",
+    "pallets"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-190",
+   "text": "تأكد من فصل منطقة فحص الوارد عن الإنتاج",
+   "good": "منطقة مخصصة وموسومة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "dock",
+    "separation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-191",
+   "text": "تحقق من عدم وجود انسكابات من الشاحنات",
+   "good": "لا بقع أو سوائل على الأرضية",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "dock",
+    "spill"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-192",
+   "text": "تأكد من التحكم في دخول السائقين والمقاولين",
+   "good": "الدخول بمنطقة محددة وبمرافقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "dock",
+    "access"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-193",
+   "text": "تحقق من فصل أنواع النفايات في منطقة الحفظ",
+   "good": "كل نوع في حاوية مخصصة وموسومة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-194",
+   "text": "تأكد من إغلاق حاويات النفايات ووسمها",
+   "good": "مغلقة وموسومة بنوع النفايات",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-195",
+   "text": "راجع تكرار التخلص من النفايات وسجله",
+   "good": "مطابق للبرنامج ومسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-196",
+   "text": "تحقق من نظافة المنطقة وعدم وجود روائح",
+   "good": "نظيفة ولا رائحة كريهة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "waste",
+    "odour"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-198",
+   "text": "تأكد من عدم وجود فتحات من منطقة النفايات إلى الإنتاج",
+   "good": "منفصلة تماما ولا أبواب مشتركة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "separation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FAC-199",
+   "text": "افحص مصرف منطقة النفايات: نظيف ومغطى",
+   "good": "مغطى ويعمل ولا رائحة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "waste",
+    "drainage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FAC-200",
+   "text": "تحقق من تقييد الدخول إلى منطقة النفايات",
+   "good": "الدخول مقصور على المصرح لهم",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "access"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

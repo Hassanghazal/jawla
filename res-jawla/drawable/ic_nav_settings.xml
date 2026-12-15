@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- One icon set: 24dp grid, 2dp stroke, round caps and joins, no decoration. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp"
+    android:viewportWidth="24" android:viewportHeight="24">
+    <path android:pathData="M18.10,12.00 L20.90,12.00 M16.31,16.31 L18.29,18.29 M12.00,18.10 L12.00,20.90 M7.69,16.31 L5.71,18.29 M5.90,12.00 L3.10,12.00 M7.69,7.69 L5.71,5.71 M12.00,5.90 L12.00,3.10 M16.31,7.69 L18.29,5.71 M18.10,12.00 A6.10,6.10 0 1,1 18.10,11.99 M14.60,12.00 A2.60,2.60 0 1,1 14.60,12.00"
+        android:strokeColor="#FF000000" android:strokeWidth="2"
+        android:strokeLineJoin="round" android:strokeLineCap="round"
+        android:fillColor="@android:color/transparent"/>
+</vector>

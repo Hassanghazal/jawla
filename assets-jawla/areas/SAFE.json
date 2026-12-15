@@ -1,0 +1,2490 @@
+{
+ "area_code": "SAFE",
+ "area_name_ar": "السلامة المهنية",
+ "items": [
+  {
+   "id": "SAFE-001",
+   "text": "تأكد من ارتداء العاملين لـPPE المطلوب قبل دخول المنطقة.",
+   "good": "PPE كامل قبل الدخول وليس بعده.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §11",
+   "tags": [
+    "ppe",
+    "compliance"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-002",
+   "text": "طابق ما يرتديه العامل مع مصفوفة الـPPE المعتمدة للمنطقة.",
+   "good": "المطابقة كاملة للمصفوفة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "ppe",
+    "matrix"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-003",
+   "text": "افحص سلامة safety glasses وخلوها من الخدوش.",
+   "good": "العدسات سليمة وواضحة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "ppe",
+    "eyes"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-004",
+   "text": "تحقق من استخدام face shield عند مناولة المواد المهيجة.",
+   "good": "الواقي مستخدم أثناء المناولة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "ppe",
+    "eyes"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-005",
+   "text": "تأكد من وجود respirator مناسب لنوع التعرض في كل عملية.",
+   "good": "النوع مطابق لبطاقة المادة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "ppe",
+    "respiratory"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-006",
+   "text": "افحص سريان fit test للعامل الذي يستخدم respirator.",
+   "good": "الاختبار ساري وموثق.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "ppe",
+    "respiratory"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-007",
+   "text": "تحقق من نظافة الـrespirator وتخزينه في مكان مخصص.",
+   "good": "نظيف ومخزن بشكل صحيح.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "ppe",
+    "respiratory"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-008",
+   "text": "تأكد من تغيير فلاتر الـrespirator في موعدها.",
+   "good": "التاريخ مسجل وضمن الموعد.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "ppe",
+    "respiratory"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-011",
+   "text": "تأكد من سلامة gloves ومناسبتها للمادة المناولة.",
+   "good": "القفاز مطابق ولسليم.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "ppe",
+    "hands"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-014",
+   "text": "تأكد من استخدام safety shoes في منطقة الوزن والتخزين.",
+   "good": "الحذاء مستخدم من الجميع.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "ppe",
+    "feet"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-015",
+   "text": "افحص سلامة safety shoes من التلف أو النعل المفتوح.",
+   "good": "الحذاء سليم ومغلق.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "ppe",
+    "feet"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-016",
+   "text": "تحقق من ارتداء coverall أو lab coat المطلوب للمنطقة.",
+   "good": "الزي مطابق للمطلوب.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §11",
+   "tags": [
+    "ppe",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-017",
+   "text": "تأكد من إغلاق الـcoverall بالكامل.",
+   "good": "كل الأزرار أو السوستة مغلقة.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §11",
+   "tags": [
+    "ppe",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-018",
+   "text": "افحص استخدام hearing protection في مناطق الضوضاء العالية.",
+   "good": "الواقي مستخدم في المناطق المحددة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "ppe",
+    "hearing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-019",
+   "text": "تحقق من وجود لوحة توضح الـPPE المطلوب عند مدخل المنطقة.",
+   "good": "اللوحة موجودة وواضحة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "ppe",
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-020",
+   "text": "تأكد من توفر الـPPE بأحجام مناسبة للعاملين.",
+   "good": "كل المقاسات متاحة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "ppe",
+    "availability"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-021",
+   "text": "افحص وجود مخزون احتياطي كافٍ من الـPPE في المنطقة.",
+   "good": "المخزون يكفي للوردية.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "ppe",
+    "availability"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-022",
+   "text": "تحقق من عدم استخدام PPE تالف أو مستعمل من شخص آخر.",
+   "good": "كل PPE مخصص لصاحبه.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "ppe",
+    "compliance"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-023",
+   "text": "افحص نظافة غرفة تغيير الملابس.",
+   "good": "الغرفة نظيفة ومرتبة.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §11",
+   "tags": [
+    "ppe",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-024",
+   "text": "تأكد من وجود فصل بين الملابس المدنية وملابس العمل.",
+   "good": "الفصل واضح ومحترم.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §11",
+   "tags": [
+    "ppe",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-026",
+   "text": "افحص وجود سجل تسليم الـPPE للموظفين.",
+   "good": "السجل مكتمل وموقّع.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ppe",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-028",
+   "text": "تحقق من أن الـPPE لا يعيق الحركة أو الرؤية.",
+   "good": "الحركة والرؤية طبيعية.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "ppe",
+    "ergonomics"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-029",
+   "text": "افحص التخلص من الـPPE المستعمل في حاويات مخصصة.",
+   "good": "الحاويات مخصصة وموسومة.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "ppe",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-030",
+   "text": "تأكد من عدم إعادة استخدام PPE مخصص لمرة واحدة.",
+   "good": "لا إعادة استخدام.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "ppe",
+    "compliance"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-031",
+   "text": "تأكد من وجود eyewash على مسافة وصول سريعة من المواد الكاوية.",
+   "good": "يمكن الوصول إليها خلال ثوانٍ.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "eyewash",
+    "access"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-032",
+   "text": "افحص تشغيل الـeyewash ووجود تدفق مياه مستمر.",
+   "good": "تدفق مياه ثابت وواضح.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "eyewash",
+    "function"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-033",
+   "text": "تحقق من نظافة رأس الـeyewash ووجود غطاء واقٍ.",
+   "good": "الرأس نظيف ومغطى.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "eyewash",
+    "cleanliness"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-034",
+   "text": "افحص وجود لافتة واضحة تدل على مكان الـeyewash.",
+   "good": "اللافتة مرئية من مسافة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "eyewash",
+    "signage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-035",
+   "text": "تأكد من خلو المسار إلى الـeyewash من العوائق.",
+   "good": "المسار مفتوح تماماً.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "eyewash",
+    "access"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-036",
+   "text": "تحقق من وجود safety shower في منطقة المواد الكاوية.",
+   "good": "الدش موجود وقريب من موقع الخطر.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "shower",
+    "access"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-037",
+   "text": "افحص تشغيل الـsafety shower وضغط المياه.",
+   "good": "ضغط كافٍ وتدفق غزير.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "shower",
+    "function"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-038",
+   "text": "تأكد من عمل تصريف مياه الـshower بدون تراكم.",
+   "good": "تصريف سريع وبدون تجمع.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "shower",
+    "drainage"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-039",
+   "text": "افحص سجل الاختبار الأسبوعي للـeyewash.",
+   "good": "الاختبار مسجل أسبوعياً.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "eyewash",
+    "records"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-040",
+   "text": "تحقق من تاريخ آخر غسل للمياه (flushing).",
+   "good": "الغسل حديث ومسجل.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "eyewash",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-041",
+   "text": "راجع وجود صيانة دورية موثقة للـeyewash.",
+   "good": "الصيانة منفذة وموثقة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "eyewash",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "SAFE-042",
+   "text": "افحص وجود تسريب في مواسير أو محابس الـeyewash.",
+   "good": "لا تسريب في أي وصلة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "eyewash",
+    "maintenance"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-043",
+   "text": "تأكد من أن ماء الـeyewash نظيف وبدون رائحة أو صدأ.",
+   "good": "الماء صافٍ وبدون شوائب.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "eyewash",
+    "water"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-044",
+   "text": "تحقق من وجود حاجز يمنع تلوث فتحة الـeyewash.",
+   "good": "الحاجز موجود ويثبت الماء.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "eyewash",
+    "cleanliness"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-045",
+   "text": "افحص وجود بروتوكول للاستخدام عند تلامس العين أو الجسم.",
+   "good": "البروتوكول معتمد ومعلق بالموقع.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "eyewash",
+    "sop"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-046",
+   "text": "تأكد من تدريب العاملين على الاستخدام الصحيح للـeyewash.",
+   "good": "التدريب منفذ وموثق.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §11",
+   "tags": [
+    "eyewash",
+    "training"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-047",
+   "text": "تحقق من وجود مرآة قريبة من الـeyewash.",
+   "good": "المرآة موجودة وسليمة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "eyewash",
+    "facility"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-048",
+   "text": "افحص إمكانية تشغيل الـeyewash بيد واحدة.",
+   "good": "يعمل بيد واحدة بدون جهد.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "eyewash",
+    "function"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-049",
+   "text": "تأكد من عدم استخدام الـeyewash لتخزين أو غسل الأدوات.",
+   "good": "مخصص للطوارئ فقط.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "eyewash",
+    "misuse"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-050",
+   "text": "تحقق من تسجيل أي استخدام فعلي للـeyewash كحادث وشيك.",
+   "good": "كل استخدام مسجل ومحقق.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "eyewash",
+    "incident"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-051",
+   "text": "افحص وجود بطاقة تعريف على الـeyewash بتاريخ الاختبار.",
+   "good": "البطاقة محدثة ومقروءة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "eyewash",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-052",
+   "text": "تأكد من سهولة فتح محابس الـeyewash بدون عزم كبير.",
+   "good": "المحابس سهلة الحركة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.42",
+   "tags": [
+    "eyewash",
+    "function"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-053",
+   "text": "تحقق من أن أرضية منطقة الـshower غير زلقة.",
+   "good": "الأرضية مقاومة للانزلاق.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "shower",
+    "floor"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-054",
+   "text": "افحص وجود ستارة أو حاجز خصوصية للـshower.",
+   "good": "الستارة موجودة وسليمة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "shower",
+    "facility"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-055",
+   "text": "تأكد من وجود إضاءة كافية في مكان الـeyewash.",
+   "good": "الإضاءة واضحة وبدون ظل.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "eyewash",
+    "lighting"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-056",
+   "text": "تأكد من وجود spill kit في كل منطقة تداول كيماوي.",
+   "good": "العدة موجودة وقريبة من الخطر.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "spillkit",
+    "availability"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-057",
+   "text": "طابق محتويات العدة مع قائمة المحتويات المعلقة عليها.",
+   "good": "المطابقة كاملة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.42",
+   "tags": [
+    "spillkit",
+    "contents"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-058",
+   "text": "تحقق من عدم نقص أي عنصر من عناصر العدة.",
+   "good": "لا نقص في أي عنصر.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "spillkit",
+    "contents"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-059",
+   "text": "افحص صلاحية المواد الماصة داخل العدة.",
+   "good": "المواد سارية وغير متشبعة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "spillkit",
+    "expiry"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-060",
+   "text": "تأكد من مناسبة المواد الماصة لنوع المادة المسكوبة.",
+   "good": "النوع مطابق للمواد المتداولة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "spillkit",
+    "suitability"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-061",
+   "text": "افحص وجود كيس مخصص للتخلص من المخلفات.",
+   "good": "الكيس موجود وموسوم.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "spillkit",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-062",
+   "text": "تحقق من وجود مجرفة أو ملعقة لجمع المخلفات.",
+   "good": "الأداة موجودة ونظيفة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "spillkit",
+    "tools"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-063",
+   "text": "تأكد من وجود PPE إضافي داخل العدة.",
+   "good": "PPE مغلف وموجود.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "spillkit",
+    "ppe"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-064",
+   "text": "افحص وجود واقي للعين داخل العدة.",
+   "good": "الواقي موجود وسليم.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "spillkit",
+    "ppe"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-065",
+   "text": "تحقق من وجود بطاقة تعريف واضحة على العدة.",
+   "good": "البطاقة واضحة ومقروءة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "spillkit",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-066",
+   "text": "تأكد من إمكانية فتح العدة بدون أدوات.",
+   "good": "تُفتح باليد مباشرة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "spillkit",
+    "access"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-067",
+   "text": "افحص موضع العدة بحيث لا تحجبها بالتة أو معدة.",
+   "good": "الوصول متاح دائماً.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "spillkit",
+    "access"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-068",
+   "text": "تحقق من وجود خريطة توضح مواقع عدات الانسكاب.",
+   "good": "الخريطة موجودة ومحدثة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "spillkit",
+    "layout"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-069",
+   "text": "افحص وجود سجل فحص دوري لمحتويات العدة.",
+   "good": "الفحص مسجل ومؤرخ.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "spillkit",
+    "records"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-070",
+   "text": "تأكد من إعادة تعبئة العدة بعد أي استخدام.",
+   "good": "العدة معاد تعبئتها بالكامل.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "spillkit",
+    "restock"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "SAFE-071",
+   "text": "افحص وجود بروتوكول مكتوب للتعامل مع الانسكاب.",
+   "good": "البروتوكول معتمد ومعلق.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "spillkit",
+    "sop"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-072",
+   "text": "تحقق من وجود حاجز احتواء حول أوعية المواد السائلة.",
+   "good": "الحواجز موجودة وسليمة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "spillkit",
+    "containment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-073",
+   "text": "افحص وجود وعاء ثانوي تحت البراميل الكبيرة.",
+   "good": "الوعاء موجود وسليم.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "spillkit",
+    "containment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-074",
+   "text": "تأكد من توفر مصدر مياه أو محبس لغسل المنطقة بعد الانسكاب.",
+   "good": "المصدر متاح وقريب.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "spillkit",
+    "facility"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-075",
+   "text": "افحص توفر مواد تعادل مناسبة للأحماض أو القواعد.",
+   "good": "المواد متوفرة وموسومة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "spillkit",
+    "chemicals"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-076",
+   "text": "تحقق من توفر بطاقة بيانات السلامة في متناول اليد.",
+   "good": "SDS متاح لكل مادة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "spillkit",
+    "sds"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-077",
+   "text": "افحص نظافة العدة من الغبار أو التلف.",
+   "good": "العدة نظيفة وسليمة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "spillkit",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-078",
+   "text": "تأكد من حماية العدة من الرطوبة والحرارة.",
+   "good": "العدة محمية في مكان جاف.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "spillkit",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-079",
+   "text": "افحص وجود علامة على الأرض تحدد موقع العدة.",
+   "good": "العلامة موجودة وواضحة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "spillkit",
+    "marking"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-080",
+   "text": "تحقق من تسجيل أي انسكاب في سجل الحوادث.",
+   "good": "كل انسكاب مسجل ومحقق.",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "spillkit",
+    "incident"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-081",
+   "text": "تأكد من وجود طفاية حريق مناسبة لنوع الخطر في كل موقع.",
+   "good": "النوع مطابق لطبيعة المخاطر.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "extinguisher"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-082",
+   "text": "افحص سهولة الوصول إلى الطفاية وعدم حجبها.",
+   "good": "الوصول حر وبدون عائق.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-083",
+   "text": "تحقق من وجود لافتة تدل على مكان الطفاية.",
+   "good": "اللافتة مرئية من الممر.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "signage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-084",
+   "text": "افحص بطاقة الفحص المعلقة على الطفاية وتاريخها.",
+   "good": "الفحص داخل الموعد المحدد.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-085",
+   "text": "تأكد من سريان صلاحية الطفاية ومؤشر الضغط.",
+   "good": "المؤشر في المنطقة الخضراء.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-086",
+   "text": "افحص وجود الختم أو دبوس الأمان في مكانه.",
+   "good": "الختم سليم ودبوس الأمان موجود.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-087",
+   "text": "تحقق من سلامة الخرطوم وعدم وجود تشقق.",
+   "good": "الخرطوم سليم ومرن.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "fire",
+    "condition"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-088",
+   "text": "افحص نظافة الطفاية من الغبار أو الصدأ.",
+   "good": "الطفاية نظيفة وبدون صدأ.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-089",
+   "text": "تأكد من تثبيت الطفاية على الحامل المخصص.",
+   "good": "مثبتة وثابتة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "installation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-090",
+   "text": "تحقق من الارتفاع الصحيح لتركيب الطفاية.",
+   "good": "الارتفاع مطابق للمعيار.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "installation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-091",
+   "text": "افحص كفاية عدد الطفايات في المنطقة.",
+   "good": "العدد مطابق لمخطط التوزيع.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "coverage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-092",
+   "text": "تأكد من وجود طفاية عند مدخل المنطقة.",
+   "good": "موجودة وواضحة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "coverage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-093",
+   "text": "تحقق من وجود طفايات مناسبة للمعدات الكهربائية.",
+   "good": "نوع CO2 أو بودرة جافة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "extinguisher"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-094",
+   "text": "افحص وجود طفاية داخل منطقة تداول المذيبات.",
+   "good": "موجودة ومناسبة للنوع.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "solvent"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-095",
+   "text": "تأكد من وجود سجل الصيانة السنوية للطفايات.",
+   "good": "السجل مكتمل وموقّع.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "records"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "SAFE-096",
+   "text": "تحقق من وجود علامة على الأرض تحدد مساحة الطفاية.",
+   "good": "المساحة محددة وواضحة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "marking"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-097",
+   "text": "افحص عدم استخدام مساحة الطفاية لتخزين مواد.",
+   "good": "لا تخزين في المساحة المحددة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-098",
+   "text": "تأكد من تدريب العاملين على استخدام الطفاية.",
+   "good": "التدريب منفذ وموثق.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "training"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-099",
+   "text": "تحقق من بقاء الطفاية في موقعها المحدد.",
+   "good": "لا نقل بدون تسجيل.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "compliance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-100",
+   "text": "افحص وجود كاشف دخان أو حرارة يعمل في المنطقة.",
+   "good": "الكاشف موجود ومختبر.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "detection"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-101",
+   "text": "تأكد من عدم إغلاق مخارج الطوارئ بأي عائق.",
+   "good": "المخارج مفتوحة تماماً.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "exits",
+    "access"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-102",
+   "text": "افحص إمكانية فتح أبواب الطوارئ من الداخل بدون مفتاح.",
+   "good": "تفتح بسهولة من الداخل.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "exits",
+    "function"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-103",
+   "text": "تحقق من عمل لافتات مخارج الطوارئ المضيئة.",
+   "good": "اللافتات مضيئة وتعمل.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "exits",
+    "signage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-104",
+   "text": "افحص عمل إضاءة الطوارئ عند انقطاع الكهرباء.",
+   "good": "تعمل تلقائياً.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "exits",
+    "lighting"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-106",
+   "text": "تحقق من وضوح خطوط تحديد الممرات على الأرض.",
+   "good": "الخطوط واضحة وغير مهترئة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "exits",
+    "marking"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-107",
+   "text": "افحص وجود خريطة إخلاء محدثة عند المداخل.",
+   "good": "الخريطة محدثة ومقروءة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "exits",
+    "signage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-108",
+   "text": "تأكد من وجود نقطة تجمع محددة ومعلنة للعاملين.",
+   "good": "النقطة معلنة ويعرفها الجميع.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "exits",
+    "emergency"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-109",
+   "text": "تحقق من أن أبواب الطوارئ تفتح في اتجاه الخروج.",
+   "good": "تفتح للخارج.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "exits",
+    "function"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-110",
+   "text": "افحص عمل ذراع الدفع (panic bar) على باب الطوارئ.",
+   "good": "يعمل بضغطة واحدة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "exits",
+    "function"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-111",
+   "text": "تأكد من عدم قفل باب الطوارئ بمفتاح أثناء العمل.",
+   "good": "غير مقفل إطلاقاً.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "exits",
+    "compliance"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-112",
+   "text": "تحقق من سماع إنذار الحريق في كل نقطة بالمنطقة.",
+   "good": "الإنذار مسموع بوضوح.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "alarm"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-113",
+   "text": "افحص توزيع كواشف الحريق على المنطقة.",
+   "good": "التوزيع مطابق للمخطط.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "detection"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-114",
+   "text": "تأكد من وجود سجل اختبار إنذار الحريق.",
+   "good": "السجل مكتمل ومؤرخ.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-115",
+   "text": "تحقق من وجود طفايات على مسار الإخلاء.",
+   "good": "موجودة ومتاحة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "fire",
+    "coverage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-116",
+   "text": "افحص كفاية عدد مخارج الطوارئ للمنطقة.",
+   "good": "العدد كافٍ لحجم الإشغال.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "exits",
+    "coverage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-117",
+   "text": "تأكد من سلامة سلالم الطوارئ ودرابزينها.",
+   "good": "سليمة وبدون عوائق.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "exits",
+    "structure"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-118",
+   "text": "تحقق من عدم استخدام ممر الطوارئ للتخزين المؤقت.",
+   "good": "لا تخزين ولو مؤقتاً.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "exits",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-119",
+   "text": "افحص وجود أسهم اتجاه على الممرات.",
+   "good": "الأسهم موجودة وواضحة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "exits",
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-120",
+   "text": "تأكد من تنفيذ تمرين إخلاء دوري.",
+   "good": "التمرين منفذ وموثق.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "exits",
+    "training"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-121",
+   "text": "تأكد من وجود first aid box في المنطقة.",
+   "good": "الصندوق موجود ومتاح.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "firstaid",
+    "availability"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-122",
+   "text": "طابق محتويات الصندوق مع قائمة المحتويات.",
+   "good": "المطابقة كاملة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.42",
+   "tags": [
+    "firstaid",
+    "contents"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-123",
+   "text": "تحقق من صلاحية كل صنف داخل الصندوق.",
+   "good": "كل الأصناف سارية.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "firstaid",
+    "expiry"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-124",
+   "text": "افحص عدم وجود أي صنف منتهي الصلاحية.",
+   "good": "لا يوجد صنف منتهي.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "firstaid",
+    "expiry"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-125",
+   "text": "تأكد من كفاية الضمادات ومواد التطهير.",
+   "good": "كمية كافية للوردية.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "firstaid",
+    "contents"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-126",
+   "text": "تحقق من وجود بطانية أو غطاء حراري.",
+   "good": "موجود ونظيف.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "firstaid",
+    "contents"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-127",
+   "text": "افحص وجود قفازات نظيفة داخل الصندوق.",
+   "good": "موجودة ومغلفة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "firstaid",
+    "contents"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-128",
+   "text": "تأكد من نظافة المقص والملقط.",
+   "good": "نظيفان وجاهزان.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "firstaid",
+    "contents"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-129",
+   "text": "تحقق من وجود دليل إسعافات أولية مختصر.",
+   "good": "الدليل موجود ومقروء.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "firstaid",
+    "sop"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-130",
+   "text": "افحص وجود سجل استخدام الصندوق.",
+   "good": "السجل مكتمل.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "firstaid",
+    "records"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-131",
+   "text": "تأكد من وجود مسعف مدرب في كل وردية.",
+   "good": "مسعف موجود ومحدد بالاسم.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "firstaid",
+    "training"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-132",
+   "text": "تحقق من تعليق أرقام الطوارئ بشكل واضح.",
+   "good": "الأرقام معلقة ومقروءة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "firstaid",
+    "signage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-133",
+   "text": "افحص سهولة الوصول إلى الصندوق من موقع العمل.",
+   "good": "الوصول سهل وسريع.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "firstaid",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-134",
+   "text": "تأكد من وجود علامة تدل على مكان الصندوق.",
+   "good": "العلامة موجودة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "firstaid",
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-135",
+   "text": "تحقق من تسجيل الإصابات البسيطة ومعالجتها.",
+   "good": "كل إصابة مسجلة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "firstaid",
+    "incident"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-136",
+   "text": "تأكد من وجود SDS لكل مادة كيميائية في المنطقة.",
+   "good": "SDS متاح وحديث لكل مادة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "chemical",
+    "sds"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-137",
+   "text": "تحقق من تطابق الملصق على العبوة مع محتواها.",
+   "good": "الملصق مطابق للمحتوى.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "chemical",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-138",
+   "text": "افحص وجود ملصق واضح على كل عبوة ثانوية.",
+   "good": "كل عبوة موسومة باسم المادة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "chemical",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-139",
+   "text": "تأكد من عدم استخدام عبوات مياه أو مشروبات لتخزين المواد.",
+   "good": "لا عبوات غير مخصصة.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "chemical",
+    "labeling"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-140",
+   "text": "تحقق من تخزين المواد الكيميائية حسب توافقها.",
+   "good": "الأحماض مفصولة عن القواعد والمؤكسدات.",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "chemical",
+    "storage"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-141",
+   "text": "افحص وجود وعاء احتواء ثانوي أسفل العبوات السائلة.",
+   "good": "الوعاء موجود وسليم.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "chemical",
+    "containment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-142",
+   "text": "تأكد من إغلاق العبوات بإحكام بعد كل استخدام.",
+   "good": "كل العبوات مغلقة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "chemical",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-143",
+   "text": "تحقق من عدم ترك عبوات مفتوحة بدون استخدام.",
+   "good": "لا عبوات مفتوحة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "chemical",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-144",
+   "text": "افحص وجود تهوية كافية في منطقة تخزين الكيماويات.",
+   "good": "التهوية كافية وفعالة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "chemical",
+    "ventilation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-145",
+   "text": "تأكد من عدم تجاوز الحد المسموح لتخزين المواد القابلة للاشتعال.",
+   "good": "الكمية داخل الحد.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "chemical",
+    "flammable"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-146",
+   "text": "تحقق من وجود خزانة معدنية للمواد القابلة للاشتعال.",
+   "good": "الخزانة موجودة ومغلقة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "chemical",
+    "flammable"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-147",
+   "text": "افحص تأريض البراميل أثناء نقل المذيبات.",
+   "good": "التأريض موصول وفعال.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "chemical",
+    "grounding"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-148",
+   "text": "تأكد من استخدام مضخة أو قمع مناسب عند النقل.",
+   "good": "الأداة مناسبة ومستخدمة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "chemical",
+    "handling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-149",
+   "text": "تحقق من عدم وجود رش أو تطاير أثناء الوزن.",
+   "good": "لا تطاير ملحوظ.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "chemical",
+    "handling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-150",
+   "text": "افحص عمل الشفط الموضعي عند نقطة الوزن.",
+   "good": "الشفط يعمل بكفاءة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "chemical",
+    "ventilation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-151",
+   "text": "تأكد من تنظيف أي تنقيط فور حدوثه.",
+   "good": "لا تنقيط متروك.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "chemical",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "SAFE-152",
+   "text": "تحقق من التخلص من العبوات الفارغة بشكل صحيح.",
+   "good": "في حاويات مخصصة وموسومة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "chemical",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-153",
+   "text": "افحص وجود سجل استلام وصرف للمواد الكيميائية.",
+   "good": "السجل مكتمل ومتوازن.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.22",
+   "tags": [
+    "chemical",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-155",
+   "text": "تحقق من وجود علامات تحذير على أبواب منطقة الكيماويات.",
+   "good": "العلامات موجودة وواضحة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "chemical",
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-158",
+   "text": "تحقق من عدم تخزين مواد كيميائية على الأرض مباشرة.",
+   "good": "مرفوعة على حوامل.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "chemical",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-159",
+   "text": "افحص توافق المواد المخزنة مع بعضها في نفس المكان.",
+   "good": "لا مواد غير متوافقة معاً.",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "chemical",
+    "storage"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-160",
+   "text": "تأكد من تسجيل أي تعرض أو رش على الجلد.",
+   "good": "كل حالة مسجلة ومحققة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "chemical",
+    "incident"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-161",
+   "text": "تأكد من تصنيف المنطقة كمنطقة خطر غبار قابل للانفجار.",
+   "good": "التصنيف معلن وموثق.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "dust",
+    "classification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-162",
+   "text": "افحص مطابقة المعدات الكهربائية لتصنيف المنطقة.",
+   "good": "كل المعدات مطابقة وموسومة.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "dust",
+    "atex"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-163",
+   "text": "تحقق من وجود لافتات تحذير من الغبار القابل للانفجار.",
+   "good": "اللافتات موجودة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "dust",
+    "signage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-164",
+   "text": "افحص تأريض وربط المعدات المعدنية.",
+   "good": "كل المعدات موصولة بالأرضي.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "dust",
+    "grounding"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-165",
+   "text": "تأكد من استخدام سائل توصيل أرضي في نقل المساحيق.",
+   "good": "مستخدم حسب الإجراء.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "dust",
+    "grounding"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-166",
+   "text": "تحقق من عدم وجود مصادر اشتعال مكشوفة في المنطقة.",
+   "good": "لا مصادر مكشوفة.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "dust",
+    "ignition"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-167",
+   "text": "افحص عمل شفط الغبار عند نقاط التوليد.",
+   "good": "الشفط يعمل بكفاءة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "dust",
+    "extraction"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-168",
+   "text": "تأكد من عدم تراكم الغبار على الأسطح والأنابيب.",
+   "good": "لا تراكم مرئي.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "dust",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-169",
+   "text": "تحقق من تنظيف الأرضيات بطريقة لا تنشر الغبار.",
+   "good": "تنظيف رطب أو شفط.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "dust",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-170",
+   "text": "افحص استخدام مكنسة مناسبة وآمنة للغبار.",
+   "good": "مكنسة مطابقة للتصنيف.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "dust",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-172",
+   "text": "تحقق من وجود وسائل إخماد مناسبة للغبار.",
+   "good": "متوفرة ومعلومة للعاملين.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "dust",
+    "fire"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-173",
+   "text": "افحص سلامة نظام كشف الشرر أو الإخماد إن وجد.",
+   "good": "النظام يعمل ومختبر.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "dust",
+    "detection"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-174",
+   "text": "تأكد من وجود فتحات تنفيس للانفجار إن كانت مطلوبة.",
+   "good": "موجودة وغير محجوبة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "dust",
+    "protection"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-175",
+   "text": "تحقق من عدم تخزين مساحيق بكميات كبيرة داخل المنطقة.",
+   "good": "الكميات محدودة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "dust",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-176",
+   "text": "افحص وجود فصل مادي بين منطقة الغبار والمناطق الأخرى.",
+   "good": "الفصل موجود.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.14",
+   "tags": [
+    "dust",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-178",
+   "text": "تحقق من إغلاق صناديق الكهرباء بشكل محكم.",
+   "good": "مغلقة وبدون فتحات.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "dust",
+    "atex"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-179",
+   "text": "افحص عدم وجود أسلاك مكشوفة أو توصيلات مؤقتة.",
+   "good": "لا توصيلات مؤقتة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "dust",
+    "electrical"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "SAFE-183",
+   "text": "تأكد من عدم تنفيذ أعمال لحام أثناء وجود غبار.",
+   "good": "لا أعمال متزامنة.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "dust",
+    "hotwork"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-184",
+   "text": "تحقق من فصل نظام شفط الغبار عن باقي الأنظمة.",
+   "good": "منفصل تماماً.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dust",
+    "extraction"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-185",
+   "text": "افحص سلامة مرشحات شفط الغبار.",
+   "good": "المرشحات سليمة وغير مسدودة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dust",
+    "extraction"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-186",
+   "text": "تأكد من وجود علامات السلامة على المعدات.",
+   "good": "العلامات موجودة ومقروءة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "safety",
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-187",
+   "text": "افحص وجود بطاقة تحذير على أي معدة معطلة.",
+   "good": "البطاقة موجودة وواضحة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "safety",
+    "tagging"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "SAFE-188",
+   "text": "تحقق من تطبيق lockout/tagout عند أعمال الصيانة.",
+   "good": "مطبق ومسجل.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "loto"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "SAFE-189",
+   "text": "افحص عدم وجود أدوات حادة متروكة في المنطقة.",
+   "good": "لا أدوات حادة مكشوفة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "safety",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-190",
+   "text": "تأكد من سلامة السلالم الثابتة والمتحركة.",
+   "good": "سليمة وبدون عيوب.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "ladder"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-191",
+   "text": "تحقق من وجود درابزين على المنصات المرتفعة.",
+   "good": "موجود وثابت.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "safety",
+    "fall"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-192",
+   "text": "افحص وجود حواجز على فتحات الأرضية.",
+   "good": "موجودة ومثبتة.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "safety",
+    "fall"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-194",
+   "text": "تحقق من مقاومة الأرضيات للانزلاق.",
+   "good": "الأرضية مقاومة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "floor"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-195",
+   "text": "افحص عدم وجود بقع زيت أو ماء على الأرض.",
+   "good": "الأرض جافة ونظيفة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "safety",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SAFE-196",
+   "text": "تأكد من وجود علامات تحدد مسارات المشي.",
+   "good": "العلامات موجودة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "safety",
+    "marking"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-197",
+   "text": "تحقق من وجود عزل أو حواجز للضوضاء العالية.",
+   "good": "موجودة عند الحاجة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.21",
+   "tags": [
+    "safety",
+    "noise"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-198",
+   "text": "افحص تثبيت أسطوانات الغاز في مكانها.",
+   "good": "مثبتة بقفل أو سلسلة.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "safety",
+    "gas"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-199",
+   "text": "تأكد من وجود سجل فحص سلامة شهري للمنطقة.",
+   "good": "السجل مكتمل.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "safety",
+    "audit"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SAFE-200",
+   "text": "تحقق من إغلاق ملاحظات السلامة من التفتيش السابق.",
+   "good": "كل الملاحظات مغلقة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1, 1.4(xvii)",
+   "tags": [
+    "safety",
+    "capa"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  }
+ ]
+}

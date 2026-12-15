@@ -1,0 +1,2565 @@
+{
+ "area_code": "MAINT",
+ "area_name_ar": "الصيانة والأعمال الجارية",
+ "items": [
+  {
+   "id": "MAINT-001",
+   "text": "تأكد من وجود work permit معتمد قبل بدء أي عمل صيانة.",
+   "good": "التصريح موجود وموقّع قبل البدء.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "control"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-002",
+   "text": "طابق نوع التصريح مع نوع العمل المطلوب.",
+   "good": "النوع مطابق للعمل.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "control"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-003",
+   "text": "افحص تحديد نطاق العمل بوضوح داخل التصريح.",
+   "good": "النطاق محدد بدقة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "scope"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-004",
+   "text": "تأكد من توقيع مسؤول المنطقة على التصريح.",
+   "good": "التوقيع موجود.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "approval"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-005",
+   "text": "تحقق من وجود تاريخ بدء وانتهاء محدد للتصريح.",
+   "good": "التواريخ محددة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "control"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-006",
+   "text": "افحص صلاحية التصريح وعدم انتهاء مدته.",
+   "good": "التصريح ساري.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "control"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-007",
+   "text": "تأكد من إغلاق التصريح بعد انتهاء العمل.",
+   "good": "التصريح مغلق وموقّع.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "closure"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-008",
+   "text": "تحقق من وجود تقييم مخاطر مصاحب للتصريح.",
+   "good": "التقييم موجود.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.20",
+   "tags": [
+    "permit",
+    "risk"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-009",
+   "text": "افحص تحديد المخاطر الخاصة بالمنطقة في التقييم.",
+   "good": "المخاطر محددة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1",
+   "tags": [
+    "permit",
+    "risk"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-010",
+   "text": "تأكد من تحديد إجراءات التحكم المطلوبة.",
+   "good": "الإجراءات محددة ومطبقة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "permit",
+    "risk"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-011",
+   "text": "تحقق من إبلاغ الإنتاج ببدء العمل.",
+   "good": "الإبلاغ موثق.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "coordination"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-012",
+   "text": "افحص وجود تنسيق موثق بين الصيانة والإنتاج.",
+   "good": "التنسيق موثق.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "permit",
+    "coordination"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-013",
+   "text": "تأكد من إيقاف خط الإنتاج عند الحاجة لذلك.",
+   "good": "الإيقاف موثق.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "coordination"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-014",
+   "text": "تحقق من عزل المعدة عن مصادر الطاقة قبل العمل.",
+   "good": "العزل مطبق.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.21",
+   "tags": [
+    "permit",
+    "loto"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-015",
+   "text": "افحص وجود بطاقة العزل على نقطة العزل.",
+   "good": "البطاقة موجودة.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "permit",
+    "loto"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-016",
+   "text": "تأكد من وجود hot work permit لأعمال اللحام.",
+   "good": "التصريح موجود.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "permit",
+    "hotwork"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-017",
+   "text": "تحقق من وجود confined space permit للدخول المحدود.",
+   "good": "التصريح موجود.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "confined"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-018",
+   "text": "افحص وجود تصريح للعمل على ارتفاع.",
+   "good": "التصريح موجود.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "height"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-019",
+   "text": "تأكد من وجود تصريح للعمل الكهربائي.",
+   "good": "التصريح موجود.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "electrical"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-022",
+   "text": "تأكد من تغطية المعدات المجاورة أثناء العمل.",
+   "good": "المعدات مغطاة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §12",
+   "tags": [
+    "permit",
+    "protection"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-023",
+   "text": "تحقق من وجود سجل لجميع التصاريح المفتوحة.",
+   "good": "السجل محدث.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "permit",
+    "records"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-024",
+   "text": "افحص عدم وجود تصاريح مفتوحة بدون عمل فعلي.",
+   "good": "لا تصاريح معلقة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "permit",
+    "records"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-025",
+   "text": "تأكد من وجود حد أقصى للتصاريح المتزامنة.",
+   "good": "الحد محدد ومحترم.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "control"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-026",
+   "text": "تحقق من تدريب منفذي العمل على إجراء التصاريح.",
+   "good": "التدريب موثق.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §11",
+   "tags": [
+    "permit",
+    "training"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-027",
+   "text": "افحص وجود نسخة من التصريح في موقع العمل.",
+   "good": "النسخة موجودة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-028",
+   "text": "تأكد من تنظيف المنطقة بعد انتهاء العمل.",
+   "good": "المنطقة نظيفة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §12",
+   "tags": [
+    "permit",
+    "housekeeping"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MAINT-029",
+   "text": "تحقق من إعادة تشغيل المعدة بموافقة موثقة.",
+   "good": "الموافقة موثقة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "permit",
+    "release"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MAINT-030",
+   "text": "افحص وجود تقرير إنجاز العمل.",
+   "good": "التقرير موجود وموقّع.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "permit",
+    "records"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-031",
+   "text": "تأكد من عدم وجود أدوات متروكة في المنطقة.",
+   "good": "لا أدوات متروكة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "tools",
+    "housekeeping"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-032",
+   "text": "تحقق من وجود مكان مخصص لتخزين الأدوات.",
+   "good": "المكان مخصص ومعلّم.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §12",
+   "tags": [
+    "tools",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-033",
+   "text": "افحص عدم وجود مفاتيح أو صواميل على الأرض.",
+   "good": "لا شيء على الأرض.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "tools",
+    "housekeeping"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MAINT-034",
+   "text": "تأكد من عدم ترك أدوات على المعدات.",
+   "good": "المعدات خالية من الأدوات.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "tools",
+    "housekeeping"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-035",
+   "text": "تحقق من سلامة السلالم وعدم وجود عيوب.",
+   "good": "السلالم سليمة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "ladder",
+    "condition"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-036",
+   "text": "افحص وجود بطاقة فحص على السلم.",
+   "good": "البطاقة موجودة وسارية.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "ladder",
+    "records"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-037",
+   "text": "تأكد من عدم ترك سلم في الممر أو أمام مخرج.",
+   "good": "لا سلم في الممر.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "ladder",
+    "access"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-038",
+   "text": "تحقق من استخدام سلم مناسب لارتفاع العمل.",
+   "good": "السلم مناسب.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "ladder",
+    "selection"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-039",
+   "text": "افحص وجود مانع انزلاق أسفل السلم.",
+   "good": "المانع موجود.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "ladder",
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-040",
+   "text": "تأكد من عدم استخدام صناديق أو كراسي كسلم.",
+   "good": "لا استخدام.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "ladder",
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-041",
+   "text": "تحقق من تخزين السلالم في مكان مخصص.",
+   "good": "المكان مخصص.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §12",
+   "tags": [
+    "ladder",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-042",
+   "text": "افحص عدم وجود أدوات حادة مكشوفة.",
+   "good": "الأدوات محمية.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "tools",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-043",
+   "text": "تأكد من تنظيف الأدوات بعد كل استخدام.",
+   "good": "الأدوات نظيفة.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "tools",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-044",
+   "text": "تحقق من وجود سجل استعارة الأدوات.",
+   "good": "السجل موجود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "tools",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-045",
+   "text": "افحص عدم وجود أدوات شخصية داخل المنطقة.",
+   "good": "لا أدوات شخصية.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "tools",
+    "compliance"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-046",
+   "text": "تأكد من وجود توصيل أرضي للأدوات الكهربائية.",
+   "good": "التوصيل موجود.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "tools",
+    "electrical"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-047",
+   "text": "تحقق من سلامة كابلات الأدوات الكهربائية.",
+   "good": "الكابلات سليمة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "tools",
+    "electrical"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-048",
+   "text": "افحص إغلاق صندوق الأدوات أثناء التخزين.",
+   "good": "الصندوق مغلق.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "tools",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-049",
+   "text": "تأكد من عدم ترك مواد تثبيت أو مسامير في المنطقة.",
+   "good": "لا مواد متروكة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "tools",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MAINT-050",
+   "text": "تحقق من إزالة الأدوات قبل بدء التنظيف.",
+   "good": "منفذ ومسجل.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "tools",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-052",
+   "text": "تحقق من عدم وجود أغطية مفقودة على المعدات.",
+   "good": "كل الأغطية موجودة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "panel",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-053",
+   "text": "افحص إغلاق أبواب لوحات التحكم.",
+   "good": "الأبواب مغلقة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "panel",
+    "electrical"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-054",
+   "text": "تأكد من عدم وجود فتحات مكشوفة في جسم المعدة.",
+   "good": "لا فتحات مكشوفة.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.63",
+   "tags": [
+    "panel",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-055",
+   "text": "تحقق من إغلاق أغطية الأجزاء الدوارة.",
+   "good": "الأغطية مغلقة ومثبتة.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "panel",
+    "guard"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-056",
+   "text": "افحص وجود أغطية واقية على السيور والبكرات.",
+   "good": "الأغطية موجودة.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "panel",
+    "guard"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-057",
+   "text": "تأكد من إغلاق فتحات التفتيش بعد الاستخدام.",
+   "good": "مغلقة بإحكام.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "panel",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-058",
+   "text": "تحقق من سلامة حشوات الأبواب والأغطية.",
+   "good": "الحشوات سليمة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "panel",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-059",
+   "text": "افحص عدم وجود أسلاك مكشوفة داخل اللوحة.",
+   "good": "لا أسلاك مكشوفة.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "panel",
+    "electrical"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-060",
+   "text": "تأكد من وجود بطاقة تحذير على أي لوحة مفتوحة.",
+   "good": "البطاقة موجودة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "panel",
+    "tagging"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-061",
+   "text": "تحقق من إغلاق صندوق التوصيلات الكهربائية.",
+   "good": "الصندوق مغلق.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "panel",
+    "electrical"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-062",
+   "text": "افحص إغلاق أغطية نقاط التشحيم.",
+   "good": "الأغطية مغلقة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "panel",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-063",
+   "text": "تأكد من إغلاق فتحات السحب والتعبئة.",
+   "good": "مغلقة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.63",
+   "tags": [
+    "panel",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-064",
+   "text": "تحقق من عدم وجود أجزاء مفكوكة داخل المعدة.",
+   "good": "لا أجزاء مفكوكة.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "panel",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-065",
+   "text": "افحص اكتمال البراغي والصواميل على الأغطية.",
+   "good": "كل البراغي موجودة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "panel",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-066",
+   "text": "تأكد من عدم وجود إصلاحات مؤقتة بشريط لاصق.",
+   "good": "لا شريط لاصق على المعدات.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "tempfix",
+    "tape"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-067",
+   "text": "تحقق من عدم استخدام شريط على خطوط الأنابيب.",
+   "good": "لا شريط على الأنابيب.",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "tempfix",
+    "tape"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-068",
+   "text": "افحص عدم وجود تسريب مسدود بشكل مؤقت.",
+   "good": "لا تسريب ولا سد مؤقت.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "tempfix",
+    "leak"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-069",
+   "text": "تأكد من وجود تصريح لأي إصلاح مؤقت.",
+   "good": "التصريح موجود.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "tempfix",
+    "permit"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-070",
+   "text": "تحقق من تحديد تاريخ انتهاء للإصلاح المؤقت.",
+   "good": "التاريخ محدد.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "tempfix",
+    "control"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-071",
+   "text": "افحص وجود بطاقة على الإصلاح المؤقت.",
+   "good": "البطاقة موجودة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "tempfix",
+    "tagging"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-072",
+   "text": "تأكد من عدم بقاء الإصلاح المؤقت أكثر من المدة المسموحة.",
+   "good": "داخل المدة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "tempfix",
+    "control"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-073",
+   "text": "تحقق من وجود أمر عمل دائم للإصلاح.",
+   "good": "أمر العمل موجود.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "tempfix",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-074",
+   "text": "افحص سلامة الأجزاء المرقعة من التلف.",
+   "good": "الأجزاء سليمة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "tempfix",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-075",
+   "text": "تأكد من عدم استخدام مواد غير معتمدة في الإصلاح.",
+   "good": "المواد معتمدة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "tempfix",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-076",
+   "text": "تحقق من عدم وجود قطع غيار ملصقة بشكل غير آمن.",
+   "good": "لا يوجد.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "tempfix",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-077",
+   "text": "افحص عدم استخدام صناديق كسقالة مؤقتة.",
+   "good": "لا يوجد.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "tempfix",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-078",
+   "text": "تأكد من تسجيل كل إصلاح مؤقت في سجل الصيانة.",
+   "good": "مسجل ومؤرخ.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "tempfix",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-079",
+   "text": "تحقق من إزالة الإصلاح المؤقت بعد الإصلاح الدائم.",
+   "good": "منفذ.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "tempfix",
+    "closure"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-080",
+   "text": "افحص عدم وجود أسلاك مكشوفة مغطاة بشريط.",
+   "good": "لا يوجد.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "tempfix",
+    "electrical"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-081",
+   "text": "تأكد من وجود مكان مخصص لقطع الغيار في المنطقة.",
+   "good": "المكان مخصص.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §12",
+   "tags": [
+    "spares",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-082",
+   "text": "تحقق من عدم وجود قطع غيار موضوعة على الأرض.",
+   "good": "مرفوعة على رفوف.",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "spares",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-083",
+   "text": "افحص وجود ملصق على كل قطعة غيار.",
+   "good": "كل قطعة موسومة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "spares",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-084",
+   "text": "تأكد من تعريف القطعة باسم المعدة المرتبطة بها.",
+   "good": "التعريف موجود.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "spares",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-085",
+   "text": "تحقق من عدم وجود قطع غيار مكشوفة أو ملوثة.",
+   "good": "القطع محمية.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "spares",
+    "condition"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-086",
+   "text": "افحص تخزين قطع الغيار في أكياس أو صناديق مغلقة.",
+   "good": "مغلقة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "spares",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-087",
+   "text": "تأكد من عدم تخزين قطع غيار تالفة.",
+   "good": "لا قطع تالفة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "spares",
+    "condition"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-088",
+   "text": "تحقق من وجود سجل لقطع الغيار المستخدمة.",
+   "good": "السجل موجود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "spares",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-089",
+   "text": "افحص مطابقة قطع الغيار للمواصفة المطلوبة.",
+   "good": "مطابقة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "spares",
+    "compliance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-090",
+   "text": "تأكد من تخزين قطع الغيار الحساسة في مكان مقفل.",
+   "good": "مقفل.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "spares",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-091",
+   "text": "تحقق من عدم وجود قطع غيار في منطقة الإنتاج بدون حاجة.",
+   "good": "لا يوجد.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §12",
+   "tags": [
+    "spares",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-092",
+   "text": "افحص نظافة قطع الغيار من الصدأ.",
+   "good": "نظيفة وبدون صدأ.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "spares",
+    "condition"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-093",
+   "text": "تأكد من حماية قطع الغيار من الرطوبة.",
+   "good": "محمية.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "spares",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-094",
+   "text": "تحقق من وجود حد أدنى محدد لمخزون قطع الغيار.",
+   "good": "الحد محدد.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "spares",
+    "control"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-095",
+   "text": "افحص عدم خلط قطع الغيار مع مواد الإنتاج.",
+   "good": "منفصلة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "spares",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-096",
+   "text": "تأكد من وجود بطاقة على الرف توضح المحتوى.",
+   "good": "البطاقة موجودة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "spares",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-097",
+   "text": "تحقق من إزالة قطع الغيار من المنطقة بعد انتهاء العمل.",
+   "good": "منفذ.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "spares",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-098",
+   "text": "افحص وجود سجل جرد لقطع الغيار.",
+   "good": "السجل موجود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "spares",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-099",
+   "text": "تأكد من عدم وجود قطع غيار مخصصة لمعدة أخرى في الموقع.",
+   "good": "لا يوجد.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "spares",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-100",
+   "text": "تحقق من التخلص من قطع الغيار التالفة بشكل صحيح.",
+   "good": "منفذ ومسجل.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "spares",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-101",
+   "text": "تأكد من وجود ملصق واضح على كل عبوة زيت أو شحم.",
+   "good": "كل عبوة موسومة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "lubricant",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-102",
+   "text": "تحقق من استخدام lubricant معتمد للاستخدام في الغذاء.",
+   "good": "النوع معتمد food grade.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "lubricant",
+    "foodgrade"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-103",
+   "text": "افحص وجود شهادة food grade للمنتج.",
+   "good": "الشهادة موجودة وسارية.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "lubricant",
+    "foodgrade"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-104",
+   "text": "تأكد من تخزين الزيوت بعيداً عن المواد الخام.",
+   "good": "منفصلة تماماً.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "lubricant",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-105",
+   "text": "تحقق من وجود مكان مخصص لتخزين الزيوت.",
+   "good": "المكان مخصص ومعلّم.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §12",
+   "tags": [
+    "lubricant",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-107",
+   "text": "تأكد من إغلاق عبوات الزيوت بعد كل استخدام.",
+   "good": "مغلقة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "lubricant",
+    "closure"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-108",
+   "text": "تحقق من عدم وجود تسريب من عبوات الزيوت.",
+   "good": "لا تسريب.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "lubricant",
+    "condition"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-109",
+   "text": "افحص وجود وعاء احتواء تحت العبوات.",
+   "good": "الوعاء موجود.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "lubricant",
+    "containment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-110",
+   "text": "تأكد من عدم تخزين الزيوت على الأرض.",
+   "good": "مرفوعة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "lubricant",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-111",
+   "text": "تحقق من وجود أداة dispensing مخصصة لكل نوع.",
+   "good": "مخصصة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.37",
+   "tags": [
+    "lubricant",
+    "crosscontamination"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-112",
+   "text": "افحص نظافة أدوات التشحيم.",
+   "good": "نظيفة.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §13",
+   "tags": [
+    "lubricant",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-114",
+   "text": "تحقق من وجود سجل صرف للزيوت.",
+   "good": "السجل موجود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "lubricant",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-115",
+   "text": "افحص عدم وجود زيوت غير معتمدة في المنطقة.",
+   "good": "لا يوجد.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "lubricant",
+    "compliance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-116",
+   "text": "تأكد من وضع بطاقة على نقاط التشحيم توضح النوع.",
+   "good": "البطاقة موجودة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "lubricant",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-117",
+   "text": "تحقق من عدم خلط أنواع مختلفة من الزيوت.",
+   "good": "لا خلط.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "lubricant",
+    "compliance"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-118",
+   "text": "افحص وجود مسدادات أو أغطية على نقاط التشحيم.",
+   "good": "موجودة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "lubricant",
+    "closure"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-119",
+   "text": "تأكد من تنظيف أي تنقيط زيت فوراً.",
+   "good": "منفذ.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "lubricant",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MAINT-120",
+   "text": "تحقق من عدم وجود بقع زيت على الأرض.",
+   "good": "لا بقع.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "lubricant",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MAINT-121",
+   "text": "افحص وجود سجل لتغيير الزيوت.",
+   "good": "السجل موجود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "lubricant",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-122",
+   "text": "تأكد من التخلص من الزيوت المستعملة بشكل صحيح.",
+   "good": "في حاويات مخصصة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "lubricant",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-123",
+   "text": "تحقق من عدم استخدام عبوات مياه لتخزين الزيت.",
+   "good": "لا يوجد.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "lubricant",
+    "labeling"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-124",
+   "text": "افحص توفر SDS لكل زيت مستخدم.",
+   "good": "متاح.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "lubricant",
+    "sds"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-127",
+   "text": "تحقق من إزالة المواد القابلة للاشتعال من المكان.",
+   "good": "منفذة بالكامل.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "hotwork",
+    "fire"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-128",
+   "text": "افحص وجود ستائر حماية حول مكان اللحام.",
+   "good": "الستائر موجودة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "hotwork",
+    "fire"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-129",
+   "text": "تأكد من تغطية المعدات والأسطح القريبة.",
+   "good": "مغطاة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "hotwork",
+    "protection"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-132",
+   "text": "تأكد من حماية كاشف الدخان أثناء العمل.",
+   "good": "محمي.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "hotwork",
+    "detection"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-133",
+   "text": "تحقق من عدم تنفيذ اللحام في منطقة بها غبار.",
+   "good": "لا تنفيذ.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "hotwork",
+    "dust"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-134",
+   "text": "افحص وجود تهوية كافية أثناء اللحام.",
+   "good": "التهوية كافية.",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "hotwork",
+    "ventilation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-135",
+   "text": "تأكد من استخدام PPE اللحام الكامل.",
+   "good": "PPE كامل.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §11",
+   "tags": [
+    "hotwork",
+    "ppe"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-136",
+   "text": "تحقق من تثبيت أسطوانات الغاز.",
+   "good": "مثبتة.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "hotwork",
+    "gas"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-137",
+   "text": "افحص وجود صمام مانع للرجوع في أسطوانات الغاز.",
+   "good": "موجود.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "hotwork",
+    "gas"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-138",
+   "text": "تأكد من فحص المكان بعد انتهاء اللحام.",
+   "good": "منفذ ومسجل.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "hotwork",
+    "fire"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-139",
+   "text": "تحقق من الانتظار الكافي قبل مغادرة المكان.",
+   "good": "مطبق.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "hotwork",
+    "fire"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-140",
+   "text": "افحص إزالة مخلفات اللحام من المنطقة.",
+   "good": "منفذة.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "hotwork",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MAINT-141",
+   "text": "تأكد من وجود تصريح لتركيب السقالة.",
+   "good": "التصريح موجود.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "scaffold",
+    "permit"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-142",
+   "text": "تحقق من وجود بطاقة فحص على السقالة.",
+   "good": "البطاقة موجودة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "scaffold",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-143",
+   "text": "افحص ثبات قاعدة السقالة على الأرض.",
+   "good": "القاعدة ثابتة.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "scaffold",
+    "stability"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-144",
+   "text": "تأكد من وجود درابزين على جميع جوانب السقالة.",
+   "good": "الدرابزين موجود.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "scaffold",
+    "fall"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-145",
+   "text": "تحقق من اكتمال ألواح أرضية السقالة.",
+   "good": "الألواح كاملة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "scaffold",
+    "platform"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-146",
+   "text": "افحص عدم وجود ألواح مكسورة أو مفقودة.",
+   "good": "لا يوجد.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "scaffold",
+    "platform"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-147",
+   "text": "تأكد من وجود سلالم وصول آمنة للسقالة.",
+   "good": "موجودة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "scaffold",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-148",
+   "text": "تحقق من عدم تحميل السقالة بأكثر من الحد المسموح.",
+   "good": "مطبق.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "scaffold",
+    "load"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-149",
+   "text": "افحص عدم وجود سقالة متروكة بدون مراقبة.",
+   "good": "لا يوجد.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "scaffold",
+    "control"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-150",
+   "text": "تأكد من تفكيك السقالة بعد انتهاء العمل.",
+   "good": "منفذ.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "scaffold",
+    "closure"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MAINT-151",
+   "text": "تأكد من وجود بطاقة خارج الخدمة على المعدة تحت الإصلاح.",
+   "good": "البطاقة موجودة وواضحة.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "repair",
+    "tagging"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-152",
+   "text": "تحقق من فصل المعدة عن مصادر الطاقة.",
+   "good": "المعدة مفصولة.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "repair",
+    "loto"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-153",
+   "text": "تحقق من تركيب قفل شخصي لكل فني على نقطة العزل.",
+   "good": "قفل لكل فني موجود ومسجل.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "repair",
+    "loto"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-154",
+   "text": "تأكد من عدم استخدام المعدة أثناء الإصلاح.",
+   "good": "لا استخدام.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "repair",
+    "compliance"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-155",
+   "text": "تحقق من وجود حاجز حول مكان الإصلاح.",
+   "good": "الحاجز موجود.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §12",
+   "tags": [
+    "repair",
+    "barrier"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-156",
+   "text": "افحص نظافة المنطقة حول المعدة.",
+   "good": "نظيفة.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "repair",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-157",
+   "text": "تأكد من تغطية الأجزاء المكشوفة.",
+   "good": "مغطاة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "repair",
+    "protection"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-158",
+   "text": "تحقق من عدم وجود أجزاء مفكوكة على الأرض.",
+   "good": "لا يوجد.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "repair",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-159",
+   "text": "افحص وجود حاوية للأجزاء المفكوكة.",
+   "good": "الحاوية موجودة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "repair",
+    "control"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-160",
+   "text": "تأكد من وجود ملصق على الأجزاء المفكوكة.",
+   "good": "الملصق موجود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "repair",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-161",
+   "text": "تحقق من عدم وجود زيوت أو سوائل مسكوبة.",
+   "good": "لا يوجد.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "repair",
+    "spill"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-162",
+   "text": "افحص وجود وعاء لتجميع السوائل.",
+   "good": "الوعاء موجود.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "repair",
+    "spill"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-163",
+   "text": "تأكد من حماية المواد الجديدة أثناء العمل.",
+   "good": "محمية.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §12",
+   "tags": [
+    "repair",
+    "protection"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-164",
+   "text": "تحقق من وجود سجل تقدم العمل.",
+   "good": "السجل موجود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "repair",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-165",
+   "text": "افحص ترتيب قطع الغيار في مكان العمل.",
+   "good": "مرتبة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "repair",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-166",
+   "text": "تأكد من عدم وجود أدوات على أجزاء المعدة.",
+   "good": "لا يوجد.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "repair",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-167",
+   "text": "تحقق من وجود حالة نظافة مقبولة بعد كل وردية.",
+   "good": "نظيفة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "repair",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-168",
+   "text": "افحص وجود بطاقة توضح تاريخ بدء الإصلاح.",
+   "good": "البطاقة موجودة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "repair",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-169",
+   "text": "تأكد من تحديد تاريخ متوقع لانتهاء الإصلاح.",
+   "good": "التاريخ محدد.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "repair",
+    "control"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-170",
+   "text": "تحقق من وجود تواصل موثق مع الإنتاج عن حالة الإصلاح.",
+   "good": "التواصل موثق.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "repair",
+    "coordination"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-171",
+   "text": "افحص عدم وجود تسريب من المعدة تحت الإصلاح.",
+   "good": "لا تسريب.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "repair",
+    "leak"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-172",
+   "text": "تأكد من عدم وجود رائحة غريبة في المنطقة.",
+   "good": "لا رائحة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "repair",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-173",
+   "text": "تحقق من سلامة الأسطح بعد فك الأجزاء.",
+   "good": "الأسطح سليمة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.63",
+   "tags": [
+    "repair",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-175",
+   "text": "تأكد من عدم وجود بقايا مواد داخل المعدة.",
+   "good": "المعدة نظيفة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "repair",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-176",
+   "text": "تحقق من تنظيف المعدة قبل إعادة التجميع.",
+   "good": "منفذ ومسجل.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "repair",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-177",
+   "text": "افحص وجود سجل لفحص ما بعد الإصلاح.",
+   "good": "السجل موجود.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "repair",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-178",
+   "text": "تأكد من إعادة تركيب كل الأغطية بعد الإصلاح.",
+   "good": "مركبة بالكامل.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "repair",
+    "closure"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-179",
+   "text": "تحقق من تنفيذ اختبار تشغيل بعد الإصلاح.",
+   "good": "منفذ وموثق.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "repair",
+    "release"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-180",
+   "text": "افحص إزالة بطاقات العزل والخارج عن الخدمة بعد الانتهاء.",
+   "good": "منفذة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "repair",
+    "closure"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-181",
+   "text": "تأكد من وجود خطة صيانة وقائية معتمدة.",
+   "good": "الخطة معتمدة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "pm",
+    "planning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-182",
+   "text": "تحقق من تنفيذ الصيانة الوقائية في مواعيدها.",
+   "good": "منفذة في الموعد.",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "pm",
+    "compliance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-183",
+   "text": "افحص وجود سجل لكل أمر عمل.",
+   "good": "السجل موجود.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pm",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-184",
+   "text": "تأكد من توقيع الفني والمسؤول على أمر العمل.",
+   "good": "التوقيعان موجودان.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pm",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-185",
+   "text": "تحقق من وجود سجل لتغيير قطع الغيار.",
+   "good": "السجل موجود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pm",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-186",
+   "text": "افحص وجود سجل معايرة للأجهزة.",
+   "good": "السجل موجود.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "pm",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-187",
+   "text": "تأكد من وجود تاريخ آخر صيانة على المعدة.",
+   "good": "التاريخ موجود.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "pm",
+    "tagging"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-188",
+   "text": "تحقق من وجود بطاقة تعريف على كل معدة.",
+   "good": "البطاقة موجودة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "pm",
+    "tagging"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-189",
+   "text": "افحص وجود سجل للأعطال المتكررة.",
+   "good": "السجل موجود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pm",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-191",
+   "text": "تحقق من وجود إجراء معتمد لإغلاق أمر العمل.",
+   "good": "الإجراء معتمد.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "pm",
+    "sop"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-192",
+   "text": "افحص وجود مراجعة دورية لحالة المعدات.",
+   "good": "المراجعة منفذة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "pm",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-193",
+   "text": "تأكد من عدم وجود أعمال صيانة بدون أمر عمل.",
+   "good": "لا يوجد.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "pm",
+    "compliance"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-195",
+   "text": "افحص وجود سجل لصيانة أنظمة المياه.",
+   "good": "السجل موجود.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "pm",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-196",
+   "text": "تأكد من وجود تقرير سنوي لحالة المعدات.",
+   "good": "التقرير موجود.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "pm",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MAINT-197",
+   "text": "تحقق من إغلاق ملاحظات الصيانة من التفتيش السابق.",
+   "good": "مغلقة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "pm",
+    "capa"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-198",
+   "text": "افحص وجود خطة لإعادة المنطقة لحالتها بعد العمل.",
+   "good": "الخطة موجودة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "pm",
+    "restoration"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MAINT-199",
+   "text": "تأكد من توقيع استلام المنطقة من الإنتاج بعد العمل.",
+   "good": "موقّع.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "pm",
+    "handback"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MAINT-200",
+   "text": "تحقق من وجود متابعة للتأكد من عدم تكرار المشكلة.",
+   "good": "المتابعة موثقة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1, 1.4(xiv)",
+   "tags": [
+    "pm",
+    "capa"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  }
+ ]
+}

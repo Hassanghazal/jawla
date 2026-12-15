@@ -1,0 +1,946 @@
+{
+  "area_code": "MAINT",
+  "area_sha256": "bdb7690c5ae1236c7e09ed94c1ec2216ae8ab58580e9f89933355d9172179524",
+  "items": {
+    "MAINT-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an approved work permit exists before starting any maintenance work.",
+      "good_en": "The permit exists and is signed before starting."
+    },
+    "MAINT-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Match the permit type to the type of work required.",
+      "good_en": "The type matches the work."
+    },
+    "MAINT-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the scope of work is clearly defined in the permit.",
+      "good_en": "The scope is precisely defined."
+    },
+    "MAINT-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the area responsible person has signed the permit.",
+      "good_en": "The signature is present."
+    },
+    "MAINT-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a defined start date and end date are present on the permit.",
+      "good_en": "The dates are defined."
+    },
+    "MAINT-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the validity of the permit and that its duration has not expired.",
+      "good_en": "The permit is valid."
+    },
+    "MAINT-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the permit is closed after the work is finished.",
+      "good_en": "The permit is closed and signed."
+    },
+    "MAINT-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a risk assessment accompanies the permit.",
+      "good_en": "The assessment is present."
+    },
+    "MAINT-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the area-specific risks are identified in the assessment.",
+      "good_en": "The risks are identified."
+    },
+    "MAINT-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the required control measures are identified.",
+      "good_en": "The measures are identified and implemented."
+    },
+    "MAINT-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that Production was notified of the start of work.",
+      "good_en": "The notification is documented."
+    },
+    "MAINT-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that documented coordination exists between Maintenance and Production.",
+      "good_en": "The coordination is documented."
+    },
+    "MAINT-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the production line is stopped when this is required.",
+      "good_en": "The stop is documented."
+    },
+    "MAINT-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the equipment is isolated from energy sources before work.",
+      "good_en": "The isolation is implemented."
+    },
+    "MAINT-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the isolation tag is present at the isolation point.",
+      "good_en": "The tag is present."
+    },
+    "MAINT-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a hot work permit exists for welding work.",
+      "good_en": "The permit is present."
+    },
+    "MAINT-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a confined space permit exists for confined entry.",
+      "good_en": "The permit is present."
+    },
+    "MAINT-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a permit exists for work at height.",
+      "good_en": "The permit is present."
+    },
+    "MAINT-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a permit exists for electrical work.",
+      "good_en": "The permit is present."
+    },
+    "MAINT-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that adjacent equipment is covered during the work.",
+      "good_en": "The equipment is covered."
+    },
+    "MAINT-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a record exists for all open permits.",
+      "good_en": "The record is up to date."
+    },
+    "MAINT-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that no open permits exist without actual work.",
+      "good_en": "No permits are pending."
+    },
+    "MAINT-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a maximum limit exists for concurrent permits.",
+      "good_en": "The limit is defined and respected."
+    },
+    "MAINT-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the persons carrying out the work are trained on the permit procedure.",
+      "good_en": "The training is documented."
+    },
+    "MAINT-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a copy of the permit is present at the work site.",
+      "good_en": "The copy is present."
+    },
+    "MAINT-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the area is cleaned after the work is finished.",
+      "good_en": "The area is clean."
+    },
+    "MAINT-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the equipment is restarted with documented approval.",
+      "good_en": "The approval is documented."
+    },
+    "MAINT-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a work completion report exists.",
+      "good_en": "The report is present and signed."
+    },
+    "MAINT-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no tools are left in the area.",
+      "good_en": "No tools are left behind."
+    },
+    "MAINT-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a designated place exists for storing tools.",
+      "good_en": "The place is designated and marked."
+    },
+    "MAINT-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that no screws or nuts are on the floor.",
+      "good_en": "Nothing is on the floor."
+    },
+    "MAINT-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no tools are left on the equipment.",
+      "good_en": "The equipment is free of tools."
+    },
+    "MAINT-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the ladders are intact and free of defects.",
+      "good_en": "The ladders are intact."
+    },
+    "MAINT-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that an inspection tag is present on the ladder.",
+      "good_en": "The tag is present and valid."
+    },
+    "MAINT-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no ladder is left in the corridor or in front of an exit.",
+      "good_en": "No ladder is in the corridor."
+    },
+    "MAINT-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a ladder suitable for the working height is used.",
+      "good_en": "The ladder is suitable."
+    },
+    "MAINT-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a non-slip device is present at the base of the ladder.",
+      "good_en": "The device is present."
+    },
+    "MAINT-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that boxes or chairs are not used as a ladder.",
+      "good_en": "No such use."
+    },
+    "MAINT-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that ladders are stored in a designated place.",
+      "good_en": "The place is designated."
+    },
+    "MAINT-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that no sharp tools are left exposed.",
+      "good_en": "The tools are protected."
+    },
+    "MAINT-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that tools are cleaned after each use.",
+      "good_en": "The tools are clean."
+    },
+    "MAINT-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a tool loan record exists.",
+      "good_en": "The record is present."
+    },
+    "MAINT-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that no personal tools are inside the area.",
+      "good_en": "No personal tools."
+    },
+    "MAINT-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an earth connection is present for electrical tools.",
+      "good_en": "The connection is present."
+    },
+    "MAINT-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the cables of electrical tools are intact.",
+      "good_en": "The cables are intact."
+    },
+    "MAINT-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the tool box is closed during storage.",
+      "good_en": "The box is closed."
+    },
+    "MAINT-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no fastening materials or screws are left in the area.",
+      "good_en": "No materials are left behind."
+    },
+    "MAINT-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the tools are removed before cleaning starts.",
+      "good_en": "Implemented and recorded."
+    },
+    "MAINT-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no covers are missing on the equipment.",
+      "good_en": "All covers are present."
+    },
+    "MAINT-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the control panel doors are closed.",
+      "good_en": "The doors are closed."
+    },
+    "MAINT-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there are no exposed openings in the equipment body.",
+      "good_en": "No exposed openings."
+    },
+    "MAINT-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the covers of rotating parts are closed.",
+      "good_en": "The covers are closed and secured."
+    },
+    "MAINT-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that protective covers are present on the belts and pulleys.",
+      "good_en": "The covers are present."
+    },
+    "MAINT-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the inspection openings are closed after use.",
+      "good_en": "Closed tightly."
+    },
+    "MAINT-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the gaskets of doors and covers are intact.",
+      "good_en": "The gaskets are intact."
+    },
+    "MAINT-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that no exposed wires are present inside the panel.",
+      "good_en": "No exposed wires."
+    },
+    "MAINT-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a warning tag is present on any open panel.",
+      "good_en": "The tag is present."
+    },
+    "MAINT-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the electrical connection box is closed.",
+      "good_en": "The box is closed."
+    },
+    "MAINT-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the caps of the lubrication points are closed.",
+      "good_en": "The caps are closed."
+    },
+    "MAINT-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the extraction and filling openings are closed.",
+      "good_en": "Closed."
+    },
+    "MAINT-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no loose parts are present inside the equipment.",
+      "good_en": "No loose parts."
+    },
+    "MAINT-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the bolts and nuts on the covers are complete.",
+      "good_en": "All bolts are present."
+    },
+    "MAINT-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no temporary repairs with adhesive tape are present.",
+      "good_en": "No adhesive tape on the equipment."
+    },
+    "MAINT-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no tape is used on pipelines.",
+      "good_en": "No tape on the pipes."
+    },
+    "MAINT-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that no leak is temporarily plugged.",
+      "good_en": "No leak and no temporary plug."
+    },
+    "MAINT-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a permit exists for any temporary repair.",
+      "good_en": "The permit is present."
+    },
+    "MAINT-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an end date is defined for the temporary repair.",
+      "good_en": "The date is defined."
+    },
+    "MAINT-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a tag is present on the temporary repair.",
+      "good_en": "The tag is present."
+    },
+    "MAINT-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the temporary repair does not remain longer than the permitted duration.",
+      "good_en": "Within the duration."
+    },
+    "MAINT-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a permanent work order exists for the repair.",
+      "good_en": "The work order is present."
+    },
+    "MAINT-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the patched parts are intact and free of damage.",
+      "good_en": "The parts are intact."
+    },
+    "MAINT-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no non-approved materials are used in the repair.",
+      "good_en": "The materials are approved."
+    },
+    "MAINT-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no spare parts are attached in an unsafe way.",
+      "good_en": "None."
+    },
+    "MAINT-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that boxes are not used as a temporary scaffold.",
+      "good_en": "None."
+    },
+    "MAINT-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that every temporary repair is recorded in the maintenance log.",
+      "good_en": "Recorded and dated."
+    },
+    "MAINT-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the temporary repair is removed after the permanent repair.",
+      "good_en": "Implemented."
+    },
+    "MAINT-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that no exposed wires are covered with tape.",
+      "good_en": "None."
+    },
+    "MAINT-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a designated place for spare parts exists in the area.",
+      "good_en": "The place is designated."
+    },
+    "MAINT-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no spare parts are placed on the floor.",
+      "good_en": "Raised on shelves."
+    },
+    "MAINT-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a label is present on every spare part.",
+      "good_en": "Every part is labelled."
+    },
+    "MAINT-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the part is identified by the name of the equipment it belongs to.",
+      "good_en": "The identification is present."
+    },
+    "MAINT-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no spare parts are exposed or contaminated.",
+      "good_en": "The parts are protected."
+    },
+    "MAINT-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that spare parts are stored in closed bags or boxes.",
+      "good_en": "Closed."
+    },
+    "MAINT-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no damaged spare parts are stored.",
+      "good_en": "No damaged parts."
+    },
+    "MAINT-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a record exists for the spare parts used.",
+      "good_en": "The record is present."
+    },
+    "MAINT-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the spare parts match the required specification.",
+      "good_en": "Matching."
+    },
+    "MAINT-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that sensitive spare parts are stored in a locked place.",
+      "good_en": "Locked."
+    },
+    "MAINT-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no spare parts are in the production area without need.",
+      "good_en": "None."
+    },
+    "MAINT-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the spare parts are clean of rust.",
+      "good_en": "Clean and free of rust."
+    },
+    "MAINT-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the spare parts are protected from humidity.",
+      "good_en": "Protected."
+    },
+    "MAINT-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a defined minimum level exists for the spare parts stock.",
+      "good_en": "The level is defined."
+    },
+    "MAINT-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the spare parts are not mixed with production materials.",
+      "good_en": "Separate."
+    },
+    "MAINT-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a tag is present on the shelf showing the contents.",
+      "good_en": "The tag is present."
+    },
+    "MAINT-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the spare parts are removed from the area after the work is finished.",
+      "good_en": "Implemented."
+    },
+    "MAINT-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that an inventory record exists for the spare parts.",
+      "good_en": "The record is present."
+    },
+    "MAINT-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no spare parts belonging to another equipment are at the site.",
+      "good_en": "None."
+    },
+    "MAINT-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that damaged spare parts are disposed of correctly.",
+      "good_en": "Implemented and recorded."
+    },
+    "MAINT-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a clear label is present on every oil or grease container.",
+      "good_en": "Every container is labelled."
+    },
+    "MAINT-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a lubricant approved for food use is used.",
+      "good_en": "The type is approved food grade."
+    },
+    "MAINT-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a food grade certificate is present for the product.",
+      "good_en": "The certificate is present and valid."
+    },
+    "MAINT-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the oils are stored away from the raw materials.",
+      "good_en": "Completely separate."
+    },
+    "MAINT-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a designated place exists for storing the oils.",
+      "good_en": "The place is designated and marked."
+    },
+    "MAINT-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the oil containers are closed after each use.",
+      "good_en": "Closed."
+    },
+    "MAINT-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no leakage from the oil containers.",
+      "good_en": "No leakage."
+    },
+    "MAINT-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a containment tray is present under the containers.",
+      "good_en": "The tray is present."
+    },
+    "MAINT-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the oils are not stored on the floor.",
+      "good_en": "Raised."
+    },
+    "MAINT-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a dedicated dispensing tool exists for each type.",
+      "good_en": "Dedicated."
+    },
+    "MAINT-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the lubrication tools are clean.",
+      "good_en": "Clean."
+    },
+    "MAINT-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an issue record exists for the oils.",
+      "good_en": "The record is present."
+    },
+    "MAINT-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that no non-approved oils are present in the area.",
+      "good_en": "None."
+    },
+    "MAINT-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a tag is placed on the lubrication points showing the type.",
+      "good_en": "The tag is present."
+    },
+    "MAINT-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that different types of oil are not mixed.",
+      "good_en": "No mixing."
+    },
+    "MAINT-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that plugs or caps are present on the lubrication points.",
+      "good_en": "Present."
+    },
+    "MAINT-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that any oil drip is cleaned immediately.",
+      "good_en": "Implemented."
+    },
+    "MAINT-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no oil stains on the floor.",
+      "good_en": "No stains."
+    },
+    "MAINT-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a record exists for oil changes.",
+      "good_en": "The record is present."
+    },
+    "MAINT-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that used oils are disposed of correctly.",
+      "good_en": "In designated containers."
+    },
+    "MAINT-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that water containers are not used to store oil.",
+      "good_en": "None."
+    },
+    "MAINT-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that an SDS is available for every oil used.",
+      "good_en": "Available."
+    },
+    "MAINT-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that combustible materials are removed from the place.",
+      "good_en": "Completely removed."
+    },
+    "MAINT-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that protective curtains are present around the welding place.",
+      "good_en": "The curtains are present."
+    },
+    "MAINT-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the equipment and nearby surfaces are covered.",
+      "good_en": "Covered."
+    },
+    "MAINT-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the smoke detector is protected during the work.",
+      "good_en": "Protected."
+    },
+    "MAINT-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that welding is not carried out in an area with dust.",
+      "good_en": "No such execution."
+    },
+    "MAINT-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that adequate ventilation is present during welding.",
+      "good_en": "The ventilation is adequate."
+    },
+    "MAINT-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that full welding PPE is used.",
+      "good_en": "Full PPE."
+    },
+    "MAINT-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the gas cylinders are secured.",
+      "good_en": "Secured."
+    },
+    "MAINT-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a non-return valve is present on the gas cylinders.",
+      "good_en": "Present."
+    },
+    "MAINT-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the place is inspected after the welding is finished.",
+      "good_en": "Implemented and recorded."
+    },
+    "MAINT-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that sufficient waiting time is observed before leaving the place.",
+      "good_en": "Applied."
+    },
+    "MAINT-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that welding residues are removed from the area.",
+      "good_en": "Removed."
+    },
+    "MAINT-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a permit exists for erecting the scaffold.",
+      "good_en": "The permit is present."
+    },
+    "MAINT-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an inspection tag is present on the scaffold.",
+      "good_en": "The tag is present."
+    },
+    "MAINT-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the base of the scaffold is stable on the ground.",
+      "good_en": "The base is stable."
+    },
+    "MAINT-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a handrail is present on all sides of the scaffold.",
+      "good_en": "The handrail is present."
+    },
+    "MAINT-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the floor boards of the scaffold are complete.",
+      "good_en": "The boards are complete."
+    },
+    "MAINT-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that no boards are broken or missing.",
+      "good_en": "None."
+    },
+    "MAINT-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that safe access ladders to the scaffold are present.",
+      "good_en": "Present."
+    },
+    "MAINT-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the scaffold is not loaded beyond the permitted limit.",
+      "good_en": "Applied."
+    },
+    "MAINT-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that no scaffold is left without supervision.",
+      "good_en": "None."
+    },
+    "MAINT-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the scaffold is dismantled after the work is finished.",
+      "good_en": "Implemented."
+    },
+    "MAINT-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an out-of-service tag is present on the equipment under repair.",
+      "good_en": "The tag is present and clear."
+    },
+    "MAINT-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the equipment is disconnected from energy sources.",
+      "good_en": "The equipment is disconnected."
+    },
+    "MAINT-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a personal lock is fitted by each technician at the isolation point.",
+      "good_en": "A lock for each technician is present and recorded."
+    },
+    "MAINT-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the equipment is not used during the repair.",
+      "good_en": "No use."
+    },
+    "MAINT-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a barrier is present around the repair place.",
+      "good_en": "The barrier is present."
+    },
+    "MAINT-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the area around the equipment is clean.",
+      "good_en": "Clean."
+    },
+    "MAINT-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the exposed parts are covered.",
+      "good_en": "Covered."
+    },
+    "MAINT-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no loose parts are on the floor.",
+      "good_en": "None."
+    },
+    "MAINT-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a container is present for the dismantled parts.",
+      "good_en": "The container is present."
+    },
+    "MAINT-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a label is present on the dismantled parts.",
+      "good_en": "The label is present."
+    },
+    "MAINT-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no oils or liquids are spilled.",
+      "good_en": "None."
+    },
+    "MAINT-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a tray is present for collecting liquids.",
+      "good_en": "The tray is present."
+    },
+    "MAINT-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the new materials are protected during the work.",
+      "good_en": "Protected."
+    },
+    "MAINT-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a work progress record exists.",
+      "good_en": "The record is present."
+    },
+    "MAINT-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the spare parts are arranged at the work site.",
+      "good_en": "Arranged."
+    },
+    "MAINT-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no tools are on the equipment parts.",
+      "good_en": "None."
+    },
+    "MAINT-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an acceptable cleanliness status exists after each shift.",
+      "good_en": "Clean."
+    },
+    "MAINT-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a tag is present showing the start date of the repair.",
+      "good_en": "The tag is present."
+    },
+    "MAINT-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an expected end date is defined for the repair.",
+      "good_en": "The date is defined."
+    },
+    "MAINT-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that documented communication with Production exists about the repair status.",
+      "good_en": "The communication is documented."
+    },
+    "MAINT-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that there is no leakage from the equipment under repair.",
+      "good_en": "No leakage."
+    },
+    "MAINT-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no unusual odour is present in the area.",
+      "good_en": "No odour."
+    },
+    "MAINT-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the surfaces are intact after dismantling the parts.",
+      "good_en": "The surfaces are intact."
+    },
+    "MAINT-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no material residues are present inside the equipment.",
+      "good_en": "The equipment is clean."
+    },
+    "MAINT-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the equipment is cleaned before reassembly.",
+      "good_en": "Implemented and recorded."
+    },
+    "MAINT-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a record exists for the post-repair inspection.",
+      "good_en": "The record is present."
+    },
+    "MAINT-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that all covers are refitted after the repair.",
+      "good_en": "Fully fitted."
+    },
+    "MAINT-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a running test is carried out after the repair.",
+      "good_en": "Implemented and documented."
+    },
+    "MAINT-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the isolation and out-of-service tags are removed after completion.",
+      "good_en": "Removed."
+    },
+    "MAINT-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an approved preventive maintenance plan exists.",
+      "good_en": "The plan is approved."
+    },
+    "MAINT-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the preventive maintenance is carried out at its due times.",
+      "good_en": "Carried out on time."
+    },
+    "MAINT-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a record exists for each work order.",
+      "good_en": "The record is present."
+    },
+    "MAINT-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the technician and the responsible person have signed the work order.",
+      "good_en": "Both signatures are present."
+    },
+    "MAINT-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a record exists for spare part replacement.",
+      "good_en": "The record is present."
+    },
+    "MAINT-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a calibration record exists for the instruments.",
+      "good_en": "The record is present."
+    },
+    "MAINT-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the date of the last maintenance is present on the equipment.",
+      "good_en": "The date is present."
+    },
+    "MAINT-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an identification tag is present on each equipment.",
+      "good_en": "The tag is present."
+    },
+    "MAINT-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a record exists for recurring breakdowns.",
+      "good_en": "The record is present."
+    },
+    "MAINT-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an approved procedure exists for closing the work order.",
+      "good_en": "The procedure is approved."
+    },
+    "MAINT-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a periodic review of the equipment status exists.",
+      "good_en": "The review is carried out."
+    },
+    "MAINT-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no maintenance work is carried out without a work order.",
+      "good_en": "None."
+    },
+    "MAINT-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a record exists for the maintenance of the water systems.",
+      "good_en": "The record is present."
+    },
+    "MAINT-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an annual report on the equipment status exists.",
+      "good_en": "The report is present."
+    },
+    "MAINT-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the maintenance observations from the previous inspection are closed.",
+      "good_en": "Closed."
+    },
+    "MAINT-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a plan exists to return the area to its condition after the work.",
+      "good_en": "The plan is present."
+    },
+    "MAINT-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that Production has signed the receipt of the area after the work.",
+      "good_en": "Signed."
+    },
+    "MAINT-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that follow-up exists to confirm that the problem does not recur.",
+      "good_en": "The follow-up is documented."
+    }
+  }
+}

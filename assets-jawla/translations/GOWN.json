@@ -1,0 +1,921 @@
+{
+  "area_code": "GOWN",
+  "area_sha256": "d223525e6a96a80169425ce225894463c7c63310bda949cd213b5a740304e891",
+  "items": {
+    "GOWN-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the changing room: clean and free of packaging and personal clothing",
+      "good_en": "The room is clean and contains only what relates to gowning"
+    },
+    "GOWN-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a clear separation between the clean side and the unclean side",
+      "good_en": "The separation is physical and visually clear"
+    },
+    "GOWN-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the separation markings on the floor between the two sides",
+      "good_en": "Lines clear and not worn"
+    },
+    "GOWN-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the bench is double and well fixed",
+      "good_en": "The bench is stable and does not wobble"
+    },
+    "GOWN-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bench is used for the separation between clean and unclean shoes",
+      "good_en": "Sitting on it while changing shoes is actually practised"
+    },
+    "GOWN-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the bench from dust",
+      "good_en": "Surface clean from above and below"
+    },
+    "GOWN-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the bench is not used for storing clothes or objects",
+      "good_en": "The bench completely empty"
+    },
+    "GOWN-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the hooks, their number and their distribution",
+      "good_en": "Number sufficient and firmly fixed"
+    },
+    "GOWN-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that each hook holds only one garment",
+      "good_en": "No clothes piled on one hook"
+    },
+    "GOWN-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a space between hanging clothes to prevent contact",
+      "good_en": "No contact between clean clothes"
+    },
+    "GOWN-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the posted gowning sequence sign",
+      "good_en": "Sign clear and readable at the point of use"
+    },
+    "GOWN-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sign matches the room design and the number of stages",
+      "good_en": "Number of steps matches actual practice"
+    },
+    "GOWN-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the actual number of gowning stages and their conformity with the procedure",
+      "good_en": "No step shortened or bypassed"
+    },
+    "GOWN-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that movement inside the room is in one direction",
+      "good_en": "No going back after advancing"
+    },
+    "GOWN-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that persons do not return from the clean side to the unclean side",
+      "good_en": "No reverse crossing during work"
+    },
+    "GOWN-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is a door or partition between the stages, if present",
+      "good_en": "The partition works and closes"
+    },
+    "GOWN-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the room doors: self-closing and tight",
+      "good_en": "Closing automatic and complete"
+    },
+    "GOWN-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the room doors are not fixed open",
+      "good_en": "No fixing device on any door"
+    },
+    "GOWN-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the condition and integrity of the lockers",
+      "good_en": "Doors and hinges intact"
+    },
+    "GOWN-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the lockers are assigned to each person and are not shared",
+      "good_en": "Each person has a known locker"
+    },
+    "GOWN-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness inside the lockers",
+      "good_en": "No dust or residues at the bottom"
+    },
+    "GOWN-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the presence of a designated place for outside shoes",
+      "good_en": "Place defined and marked"
+    },
+    "GOWN-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the separation of outside shoes from the shoes of the area",
+      "good_en": "No contact and no mixing"
+    },
+    "GOWN-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the condition and cleanliness of the shoe shelves",
+      "good_en": "Shelves clean and not rusty"
+    },
+    "GOWN-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the shoes of the area are clean and dedicated",
+      "good_en": "Each area has its own shoes"
+    },
+    "GOWN-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect a sign showing the shoes permitted at each stage",
+      "good_en": "Sign present and matching"
+    },
+    "GOWN-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a full-length mirror for checking clothing",
+      "good_en": "Mirror present and intact"
+    },
+    "GOWN-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness and integrity of the mirror",
+      "good_en": "No cracks or dust"
+    },
+    "GOWN-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is sufficient lighting at the mirror",
+      "good_en": "Details clearly visible"
+    },
+    "GOWN-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the used-clothing bin is in the correct place",
+      "good_en": "The bin is at the end of the route and not at its start"
+    },
+    "GOWN-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is a source of clean clothing inside the room",
+      "good_en": "A clean garment store or cabinet"
+    },
+    "GOWN-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the clothing bins are covered",
+      "good_en": "Cover present and closed"
+    },
+    "GOWN-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the condition of the bins inside and outside",
+      "good_en": "Clean and not torn"
+    },
+    "GOWN-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the bins are not filled above the limit",
+      "good_en": "Level below the limit"
+    },
+    "GOWN-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the bin markings and their clarity",
+      "good_en": "Clean label and clear used-clothing marking"
+    },
+    "GOWN-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that used clothing is not placed on the floor",
+      "good_en": "All used clothing in the bin"
+    },
+    "GOWN-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the floor: dry, clean and not slippery",
+      "good_en": "No water or residues on the floor"
+    },
+    "GOWN-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an adhesive mat or mat at the entrance",
+      "good_en": "Mat present and correctly positioned"
+    },
+    "GOWN-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the mat and its replacement",
+      "good_en": "Mat clean and its layers intact"
+    },
+    "GOWN-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the DP of the room and its conformity with the approved value",
+      "good_en": "Reading within range"
+    },
+    "GOWN-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the DP reading is recorded daily",
+      "good_en": "Log complete and signed"
+    },
+    "GOWN-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the room lighting: sufficient and without flicker",
+      "good_en": "Lighting stable and clear"
+    },
+    "GOWN-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a sign stating the maximum number of persons in the room",
+      "good_en": "Number written and clear"
+    },
+    "GOWN-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the maximum number is actually respected",
+      "good_en": "Number present does not exceed the limit"
+    },
+    "GOWN-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the coverall before wearing: no tears or holes",
+      "good_en": "All stitching intact without openings"
+    },
+    "GOWN-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the zipper and that no teeth are missing",
+      "good_en": "Zipper works and closes fully"
+    },
+    "GOWN-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the buttons or snaps and their fastening",
+      "good_en": "All buttons present and closed"
+    },
+    "GOWN-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the velcro and its condition, if present",
+      "good_en": "Adheres well and contains no fibres"
+    },
+    "GOWN-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the sleeves and the elastic cuffs",
+      "good_en": "Cuffs elastic and not torn"
+    },
+    "GOWN-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the length of the coverall and its conformity with the size of the person",
+      "good_en": "No exposure of the ankle or the wrist"
+    },
+    "GOWN-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the size is suitable and does not cause tension or tearing",
+      "good_en": "Comfortable movement without tension"
+    },
+    "GOWN-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the coverall does not touch the floor when standing",
+      "good_en": "Hem raised above the floor"
+    },
+    "GOWN-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the coverall is free of visible stains or contamination",
+      "good_en": "No stains or traces of powder or oils"
+    },
+    "GOWN-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the garment is intended for the correct area",
+      "good_en": "Garment type matches the area classification"
+    },
+    "GOWN-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the presence of a label or coding on the garment showing its area of use",
+      "good_en": "Coding clear and matching"
+    },
+    "GOWN-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the date of the last washing or sterilisation of the garment",
+      "good_en": "Date recorded and within the limit"
+    },
+    "GOWN-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the permitted number of uses of the garment",
+      "good_en": "Number of uses not exceeded"
+    },
+    "GOWN-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the garment is ironed or treated in a way that prevents shedding of fibres",
+      "good_en": "Texture smooth and without sharp creases"
+    },
+    "GOWN-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the garment is free of visible lint",
+      "good_en": "No fibres on the surface"
+    },
+    "GOWN-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the hood and the head cover",
+      "good_en": "Cover complete and without openings"
+    },
+    "GOWN-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the conformity of the garment colour with the area (code colour)",
+      "good_en": "Colour matches the area guide"
+    },
+    "GOWN-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that clean garments are kept in a cabinet or a tight bag",
+      "good_en": "Kept away from contamination"
+    },
+    "GOWN-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the condition and cleanliness of the garment storage cabinet",
+      "good_en": "Interior clean and closed"
+    },
+    "GOWN-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the cabinet or bag is closed after taking the garment",
+      "good_en": "Closed immediately after use"
+    },
+    "GOWN-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the log of receipt of clean clothing from the laundry",
+      "good_en": "Date, quantity and area recorded"
+    },
+    "GOWN-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is a contract or agreement with the laundry",
+      "good_en": "Contract valid and includes the requirements"
+    },
+    "GOWN-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a qualification of the laundry",
+      "good_en": "Qualification documented and approved"
+    },
+    "GOWN-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the presence of a certificate or report for the laundry washing of each batch",
+      "good_en": "Certificate available and matching"
+    },
+    "GOWN-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the method of transporting clean clothing to the area",
+      "good_en": "Transport in closed containers"
+    },
+    "GOWN-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the clothing transport containers and their cleanliness",
+      "good_en": "Containers dedicated and clean"
+    },
+    "GOWN-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the separation of the clean clothing route from the used clothing route",
+      "good_en": "Two different routes"
+    },
+    "GOWN-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the used-clothing bin: closed and lined with a bag",
+      "good_en": "Bag present and intact"
+    },
+    "GOWN-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that used clothing is not pressed down to save space",
+      "good_en": "No compacting or pressing inside the bin"
+    },
+    "GOWN-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the disposal of used clothing daily",
+      "good_en": "No accumulation of used clothing"
+    },
+    "GOWN-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that used clothing does not return to the cabinet",
+      "good_en": "No mixing of clean and used"
+    },
+    "GOWN-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the method of removing the garment (doffing) and its conformity with the sequence",
+      "good_en": "Removal from inside to outside without touching the outer surface"
+    },
+    "GOWN-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the used garment does not touch walls or doors",
+      "good_en": "Doffing carried out away from surfaces"
+    },
+    "GOWN-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect hand washing after removing the garment",
+      "good_en": "Washing performed before exit"
+    },
+    "GOWN-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the used garment is placed directly in the bin",
+      "good_en": "No hanging or leaving on the hooks"
+    },
+    "GOWN-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the condition and integrity of the boots or shoe covers",
+      "good_en": "Cover intact and fixed around the leg"
+    },
+    "GOWN-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the boot covers do not slip or open during movement",
+      "good_en": "Cover fixed in its place"
+    },
+    "GOWN-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the shoe sole on entry",
+      "good_en": "No dust or powder on the sole"
+    },
+    "GOWN-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the presence of a shoe cleaning device, where one is provided",
+      "good_en": "Working and actually used"
+    },
+    "GOWN-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the log of clothing change on contamination or tearing",
+      "good_en": "Every change case recorded"
+    },
+    "GOWN-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify a clear procedure for tearing of the garment during work",
+      "good_en": "Procedure known and includes exit and change"
+    },
+    "GOWN-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the presence of spare clothing in different sizes",
+      "good_en": "Sizes available inside the area"
+    },
+    "GOWN-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that spare clothing is kept clean",
+      "good_en": "In bags or a closed cabinet"
+    },
+    "GOWN-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that clothing intended for another area is not used",
+      "good_en": "No mixing between area clothing"
+    },
+    "GOWN-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a tracking system for each garment (number or barcode)",
+      "good_en": "Tracking allows the washing date to be known"
+    },
+    "GOWN-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the condition of the aprons or additional sleeves, if used",
+      "good_en": "Intact and clean"
+    },
+    "GOWN-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that clothing with pockets is not used inside the area",
+      "good_en": "No pockets or openings that collect powder"
+    },
+    "GOWN-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that no watches or bracelets are worn over the garment",
+      "good_en": "Nothing visible above the sleeve"
+    },
+    "GOWN-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the garment covers the neck and the chest completely",
+      "good_en": "No exposed skin at the neck opening"
+    },
+    "GOWN-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the hand wash sink inside the changing room",
+      "good_en": "Sink present, intact and not blocked"
+    },
+    "GOWN-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the taps operate without touching",
+      "good_en": "Tap operates by sensor or by foot"
+    },
+    "GOWN-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there are no broken or peeling parts in the sink",
+      "good_en": "Surface smooth and free of cracks"
+    },
+    "GOWN-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the soap label and the opening date",
+      "good_en": "Data present and within expiry"
+    },
+    "GOWN-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the soap dispenser works and does not clog",
+      "good_en": "Dispenser gives a sufficient amount"
+    },
+    "GOWN-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the presence of paper tissues or air hand dryers",
+      "good_en": "Means approved and available"
+    },
+    "GOWN-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that shared cloth towels are not used",
+      "good_en": "No cloth towels inside the area"
+    },
+    "GOWN-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the presence of a bin for used tissues and its proximity to the sink",
+      "good_en": "Bin present and covered"
+    },
+    "GOWN-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the sink and the area around it",
+      "good_en": "No stagnant water or dried soap"
+    },
+    "GOWN-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the sink drain and its cleanliness",
+      "good_en": "Drain clean and without odour"
+    },
+    "GOWN-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the sink is not used for purposes other than hand washing",
+      "good_en": "No tools or containers in the sink"
+    },
+    "GOWN-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect a sign showing the hand washing method",
+      "good_en": "Sign present and clear"
+    },
+    "GOWN-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the hand washing duration followed matches the procedure",
+      "good_en": "Actual duration sufficient"
+    },
+    "GOWN-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the donning sequence step by step",
+      "good_en": "Sequence matches the posted SOP"
+    },
+    "GOWN-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the head cover is put on first",
+      "good_en": "Cover put on before the coverall"
+    },
+    "GOWN-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the complete coverage of the hair under the cover",
+      "good_en": "No hair visible from the front or the sides"
+    },
+    "GOWN-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the coverage of the ears according to the requirements of the area",
+      "good_en": "Ears covered where required"
+    },
+    "GOWN-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the positioning of the mask and its coverage of the nose and mouth",
+      "good_en": "Mask covers the nose and mouth completely"
+    },
+    "GOWN-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the mask is not under the nose or under the chin",
+      "good_en": "Position correct throughout work"
+    },
+    "GOWN-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the conformity of the mask with the area classification",
+      "good_en": "Mask type approved for the area"
+    },
+    "GOWN-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the change of the mask when it is damaged or contaminated",
+      "good_en": "Immediate change, documented when needed"
+    },
+    "GOWN-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the tightness of the coverall around the wrists after putting on the gloves",
+      "good_en": "No gap between the sleeve and the glove"
+    },
+    "GOWN-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the gloves are approved and suitable in size",
+      "good_en": "Size suitable and does not cause tension"
+    },
+    "GOWN-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the integrity of the gloves against holes before wearing",
+      "good_en": "No visible tear or hole"
+    },
+    "GOWN-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no previously used or discarded gloves are used",
+      "good_en": "Every glove new from the box"
+    },
+    "GOWN-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the availability of gloves in different sizes",
+      "good_en": "Required sizes available"
+    },
+    "GOWN-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the gloves are disinfected before entering the area",
+      "good_en": "Disinfection performed at the entry point"
+    },
+    "GOWN-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the presence of protective glasses, if required",
+      "good_en": "Present and clean"
+    },
+    "GOWN-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the lenses and that there are no scratches blocking vision",
+      "good_en": "Vision clear"
+    },
+    "GOWN-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the disinfection of the glasses between users",
+      "good_en": "Disinfection documented"
+    },
+    "GOWN-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the presence of a face shield for tasks that generate dust",
+      "good_en": "Shield present and used"
+    },
+    "GOWN-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the check of the garment in the mirror before entry",
+      "good_en": "Check actually performed"
+    },
+    "GOWN-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the presence of a final check point before the area door",
+      "good_en": "Point defined and marked"
+    },
+    "GOWN-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the person checks himself and that another person checks him when needed",
+      "good_en": "Mutual verification performed"
+    },
+    "GOWN-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the presence of a gowning officer or auditor in the shift",
+      "good_en": "Person defined and known"
+    },
+    "GOWN-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of any gowning non-compliance and its correction",
+      "good_en": "Non-compliances recorded and corrected"
+    },
+    "GOWN-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that no one enters with incomplete clothing",
+      "good_en": "No entry without all gowning items"
+    },
+    "GOWN-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the change of gloves on tearing or contamination",
+      "good_en": "Immediate change"
+    },
+    "GOWN-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleaning of the gloved hands on moving between tasks",
+      "good_en": "Disinfection repeated according to the procedure"
+    },
+    "GOWN-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a daily gowning log for the area",
+      "good_en": "Log complete and signed"
+    },
+    "GOWN-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the operator's knowledge of the order of removing clothing on exit",
+      "good_en": "The operator explains the order accurately"
+    },
+    "GOWN-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the presence of a dedicated bin for each type of used clothing",
+      "good_en": "Separation between types clear"
+    },
+    "GOWN-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the bench after each use",
+      "good_en": "No residues or dust on the bench"
+    },
+    "GOWN-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that gowning is carried out inside the room and not outside it",
+      "good_en": "No donning in the corridors"
+    },
+    "GOWN-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there are no broken mirrors or sharp edges",
+      "good_en": "Mirrors intact and secured"
+    },
+    "GOWN-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the removal of all jewellery before entry",
+      "good_en": "No rings, bracelets, chains or earrings"
+    },
+    "GOWN-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no wristwatch or smart watch",
+      "good_en": "No watches visible or under the garment"
+    },
+    "GOWN-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the removal of rings and small non-visible earrings",
+      "good_en": "No open piercings or small jewellery"
+    },
+    "GOWN-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no nail polish or artificial nails",
+      "good_en": "Nails short, natural and clean"
+    },
+    "GOWN-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the nails and that they are free of dirt",
+      "good_en": "Nails cut and clean"
+    },
+    "GOWN-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no visible makeup on the face",
+      "good_en": "Face free of makeup and coloured creams"
+    },
+    "GOWN-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no perfumes or strong deodorants are used",
+      "good_en": "No noticeable perfume odour"
+    },
+    "GOWN-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that no hair gel or fixative products are used",
+      "good_en": "Hair clean without fixing products"
+    },
+    "GOWN-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the beard is completely covered with a beard cover",
+      "good_en": "No hair visible outside the cover"
+    },
+    "GOWN-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the stability of the beard cover during movement",
+      "good_en": "Cover does not slip or open"
+    },
+    "GOWN-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the coverage of the moustache and short facial hair",
+      "good_en": "All facial hair covered"
+    },
+    "GOWN-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that no hair is visible at the neck or the ears",
+      "good_en": "Neck and ears covered"
+    },
+    "GOWN-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that long hair is tied back before putting on the cover",
+      "good_en": "Hair gathered and not protruding"
+    },
+    "GOWN-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there are no false eyelashes or extensions",
+      "good_en": "No visible lashes or extensions"
+    },
+    "GOWN-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the mobile phone does not enter the area",
+      "good_en": "No phone with anyone inside the area"
+    },
+    "GOWN-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the phone and personal belongings are left in the locker",
+      "good_en": "All belongings in the locker outside the area"
+    },
+    "GOWN-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no keys, wallet or money inside the area",
+      "good_en": "No personal items in the pockets"
+    },
+    "GOWN-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there are no personal medicines inside the changing room",
+      "good_en": "No medicines or supplements"
+    },
+    "GOWN-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no smoking or e-smoking in the area",
+      "good_en": "No trace of smoke or smoking devices"
+    },
+    "GOWN-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no cotton buds or used tissues",
+      "good_en": "No personal waste in the room"
+    },
+    "GOWN-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the presence of a designated place for prescription glasses and their disinfection",
+      "good_en": "Place defined and known"
+    },
+    "GOWN-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that prescription glasses are subject to approved cleaning",
+      "good_en": "Cleaning performed before entry"
+    },
+    "GOWN-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that contact lenses are not used in the area without permission",
+      "good_en": "Use governed by an approved policy"
+    },
+    "GOWN-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a label prohibiting the entry of personal items",
+      "good_en": "Label clear at the entrance"
+    },
+    "GOWN-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the presence of written instructions on what must be removed before entry",
+      "good_en": "Clear list posted"
+    },
+    "GOWN-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the presence of a gowning log for visitors and contractors",
+      "good_en": "Every visit recorded"
+    },
+    "GOWN-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that maintenance personnel wear clothing suitable for the area",
+      "good_en": "Gowning matches the level of intervention"
+    },
+    "GOWN-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the changing room floor at the end of the shift",
+      "good_en": "Floor clean and dry"
+    },
+    "GOWN-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the periodic cleaning of the lockers and its recording",
+      "good_en": "Cleaning recorded according to the schedule"
+    },
+    "GOWN-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that no clothing or objects accumulate on the floor",
+      "good_en": "Areas clear and safe"
+    },
+    "GOWN-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no damp or mould in the changing room",
+      "good_en": "No stains or mould odours"
+    },
+    "GOWN-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is sufficient ventilation in the changing room",
+      "good_en": "No odour or air stagnation"
+    },
+    "GOWN-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the temperature and humidity log of the changing room, if monitored",
+      "good_en": "Readings within range"
+    },
+    "GOWN-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an alarm when the maximum number of persons is exceeded",
+      "good_en": "Alarm works, if present"
+    },
+    "GOWN-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect a sign showing the gowning route with arrows",
+      "good_en": "Arrows clear and matching actual movement"
+    },
+    "GOWN-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the signs are clean and not torn",
+      "good_en": "Signs readable"
+    },
+    "GOWN-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a gowning competence assessment (gowning qualification)",
+      "good_en": "Assessment documented and approved"
+    },
+    "GOWN-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the operator's knowledge of when the garment must be changed",
+      "good_en": "The operator states the criteria"
+    },
+    "GOWN-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no clothing is hung on doors or handles",
+      "good_en": "Clothing only in its places"
+    },
+    "GOWN-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the changing room is not used as a passage between two areas",
+      "good_en": "Use limited to gowning"
+    },
+    "GOWN-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a procedure for dealing with powder contamination of the garment",
+      "good_en": "Procedure known and applied"
+    },
+    "GOWN-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the presence of an additional mirror at the exit to check the clothing",
+      "good_en": "Mirror present and intact"
+    },
+    "GOWN-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the operator washes his hands after touching his face or nose",
+      "good_en": "Behaviour compliant and procedure known"
+    },
+    "GOWN-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the bench is not used for sitting during rest periods",
+      "good_en": "Rest in designated places"
+    },
+    "GOWN-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a log of previous observations on gowning",
+      "good_en": "Observations closed and without recurrence"
+    }
+  }
+}

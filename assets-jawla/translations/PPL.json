@@ -1,0 +1,826 @@
+{
+  "area_code": "PPL",
+  "area_sha256": "6003b8a29f22e6a97d2ccda35645444bcfa861cb70b74b0c316366bc8cf76da6",
+  "items": {
+    "PPL-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a sign stating the maximum capacity of the room.",
+      "good_en": "The number is written and clear at the entrance."
+    },
+    "PPL-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the number of persons present matches the entry log.",
+      "good_en": "The log reflects reality without discrepancies."
+    },
+    "PPL-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the attendance log inside the area and its timing.",
+      "good_en": "Every entry and exit is recorded with the time."
+    },
+    "PPL-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that entry is restricted to authorised workers.",
+      "good_en": "No unauthorised person inside the room."
+    },
+    "PPL-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that every person inside the area has a clear work reason.",
+      "good_en": "No persons present without a task."
+    },
+    "PPL-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that persons do not enter during critical operations without necessity.",
+      "good_en": "Minimum attendance during product exposure."
+    },
+    "PPL-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the door is closed behind every person who enters or leaves.",
+      "good_en": "The door is not left open."
+    },
+    "PPL-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that entrances not designated for personnel are not used.",
+      "good_en": "Every entry through the approved route."
+    },
+    "PPL-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that visitors are accompanied by a responsible person.",
+      "good_en": "Every visitor is accompanied throughout the visit."
+    },
+    "PPL-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the recording of visitors in the visits log.",
+      "good_en": "The name, the time and the purpose are recorded."
+    },
+    "PPL-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the contractors have received training on entry to the area.",
+      "good_en": "The training is documented before entry."
+    },
+    "PPL-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a valid entry card or permit for every worker.",
+      "good_en": "The card is valid and clear."
+    },
+    "PPL-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows the SOP for the area.",
+      "good_en": "Can explain the basic steps."
+    },
+    "PPL-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the availability of an up-to-date training record for the workers in the room.",
+      "good_en": "Every worker has a valid record."
+    },
+    "PPL-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the training covers gowning, cleaning and behaviour.",
+      "good_en": "The three topics are documented."
+    },
+    "PPL-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the validity of the annual training.",
+      "good_en": "It has not exceeded one year."
+    },
+    "PPL-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the training on the new SOP was done before its implementation.",
+      "good_en": "The date precedes the effective date of the revision."
+    },
+    "PPL-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the worker's knowledge of the area boundaries and its classification.",
+      "good_en": "The worker states the classification accurately."
+    },
+    "PPL-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the worker knows the procedure for reporting any violation.",
+      "good_en": "Explains the method and the party to be informed."
+    },
+    "PPL-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the worker's knowledge of the temperature, humidity and DP limits.",
+      "good_en": "States the approved limits."
+    },
+    "PPL-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker has received training on the safe handling of materials.",
+      "good_en": "The training is documented."
+    },
+    "PPL-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a copy of the SOP close to the work point.",
+      "good_en": "The copy is available and valid."
+    },
+    "PPL-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the available SOP is the latest revision.",
+      "good_en": "The revision number matches the approved one."
+    },
+    "PPL-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that no cancelled copies of the SOP are present in the area.",
+      "good_en": "No old copies in circulation."
+    },
+    "PPL-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows what must be done when a deviation occurs.",
+      "good_en": "Explains stopping and reporting."
+    },
+    "PPL-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the worker's familiarity with the safety requirements in the area.",
+      "good_en": "Knows the hazards and the preventive measures."
+    },
+    "PPL-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the worker knows the locations of the safety equipment.",
+      "good_en": "States the location of the fire extinguisher and the emergency exit."
+    },
+    "PPL-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the worker's knowledge of how to act on a power failure.",
+      "good_en": "Explains the correct steps."
+    },
+    "PPL-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the attendance log of the previous shift and its reconciliation.",
+      "good_en": "The log is complete and matches reality."
+    },
+    "PPL-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the number inside the room is proportionate to the volume of work.",
+      "good_en": "No crowding that impedes movement."
+    },
+    "PPL-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the workers do not gather at points that cause congestion.",
+      "good_en": "The distribution is appropriate inside the room."
+    },
+    "PPL-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there are no children or non-workers in the area.",
+      "good_en": "No presence of unauthorised persons."
+    },
+    "PPL-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that every person is signed out on leaving the area.",
+      "good_en": "The log reflects the exit."
+    },
+    "PPL-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows the batch number they are working on.",
+      "good_en": "States the number and the product accurately."
+    },
+    "PPL-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the worker's knowledge of the next step in the process.",
+      "good_en": "Explains the sequence without hesitation."
+    },
+    "PPL-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the worker does not work at more than one critical step at the same time.",
+      "good_en": "The tasks are defined and clear."
+    },
+    "PPL-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a responsible person is present inside the area.",
+      "good_en": "The responsible person is present and known."
+    },
+    "PPL-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the worker's knowledge of the name of the responsible person on the shift.",
+      "good_en": "States the name accurately."
+    },
+    "PPL-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the worker knows how to request assistance.",
+      "good_en": "Explains the available channels."
+    },
+    "PPL-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that equipment is not operated without documented training.",
+      "good_en": "Every operator is qualified for the machine."
+    },
+    "PPL-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows the limits of the machine and its capacity.",
+      "good_en": "States the approved limits."
+    },
+    "PPL-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the worker's training on the electronic recording system, if present.",
+      "good_en": "The training is documented and a personal account exists."
+    },
+    "PPL-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that another person's account is not used in the system.",
+      "good_en": "Every entry is in the name of its owner."
+    },
+    "PPL-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the worker's knowledge of the corrections policy in records.",
+      "good_en": "Explains the single line and the signature."
+    },
+    "PPL-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows that pre-recording or late recording is prohibited.",
+      "good_en": "Explains the principle of contemporaneous recording."
+    },
+    "PPL-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the log of observations from previous walks on personnel.",
+      "good_en": "The observations are closed and without recurrence."
+    },
+    "PPL-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows the procedure on feeling ill.",
+      "good_en": "Explains reporting and withdrawing."
+    },
+    "PPL-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a list of the names of the workers qualified to enter.",
+      "good_en": "The list is up to date and approved."
+    },
+    "PPL-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no running or fast movement inside the area.",
+      "good_en": "Movement is calm and regular."
+    },
+    "PPL-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no sitting on the equipment or the barriers.",
+      "good_en": "No use of the equipment as seats."
+    },
+    "PPL-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no scratching of the body or the head over exposed product.",
+      "good_en": "No movement that causes shedding of particles."
+    },
+    "PPL-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no eating, drinking or chewing of gum.",
+      "good_en": "No trace of any of them in the area."
+    },
+    "PPL-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no smoking or use of e-cigarettes.",
+      "good_en": "No trace or devices inside the area."
+    },
+    "PPL-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the mobile phone is not used inside the area.",
+      "good_en": "No phones visible or in use."
+    },
+    "PPL-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that photography inside the area is not carried out without a permit.",
+      "good_en": "No camera or personal photography."
+    },
+    "PPL-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that personal items are not brought into the room.",
+      "good_en": "No wallet, keys or bags."
+    },
+    "PPL-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no talking over the product or the open containers.",
+      "good_en": "Talking away from the openings."
+    },
+    "PPL-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the mouth and the nose are covered on sneezing or coughing.",
+      "good_en": "The mask is used and the person moves away from the product."
+    },
+    "PPL-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no sneezing or coughing in the direction of the product.",
+      "good_en": "Moving away to the outside when needed."
+    },
+    "PPL-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker leaves the area when ill.",
+      "good_en": "No continuing to work with symptoms."
+    },
+    "PPL-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no moving between different areas in the same clothing.",
+      "good_en": "The garment is changed when moving between areas."
+    },
+    "PPL-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the movement of individuals follows the approved route only.",
+      "good_en": "No shortcuts between the areas."
+    },
+    "PPL-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no return from a cleaner area to a less clean area.",
+      "good_en": "No reverse movement without a procedure."
+    },
+    "PPL-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no entry to another area in the same shift without permission.",
+      "good_en": "Every entry is recorded and justified."
+    },
+    "PPL-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the airlock waiting time is respected before the second opening.",
+      "good_en": "No opening before the time has elapsed."
+    },
+    "PPL-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no sitting on the floor or on the crates.",
+      "good_en": "No sitting in the area."
+    },
+    "PPL-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no tools or papers on the floor.",
+      "good_en": "The spaces are clear and safe."
+    },
+    "PPL-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the equipment settings are not changed without authorisation.",
+      "good_en": "Every change is documented and approved."
+    },
+    "PPL-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that personal papers are not read inside the area.",
+      "good_en": "No newspapers, phones or books."
+    },
+    "PPL-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the floor demarcation lines are not crossed.",
+      "good_en": "Movement within the permitted boundaries."
+    },
+    "PPL-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the containers or the packs are not stepped over.",
+      "good_en": "Walking around the obstacles, not over them."
+    },
+    "PPL-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that a distance is kept from the open containers.",
+      "good_en": "No bending over the product."
+    },
+    "PPL-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that movement is reduced during the critical steps.",
+      "good_en": "Movement is limited during weighing and packing."
+    },
+    "PPL-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that sweeping or dry cleaning does not take place during production.",
+      "good_en": "Wet cleaning at specified times."
+    },
+    "PPL-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that compressed air is not used to clean the surfaces.",
+      "good_en": "No blowing of powder with air."
+    },
+    "PPL-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no unnecessary side conversation.",
+      "good_en": "Focus on the work."
+    },
+    "PPL-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no earphones or audio devices are used.",
+      "good_en": "No personal audio devices."
+    },
+    "PPL-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no spitting or throwing of anything in the area.",
+      "good_en": "No improper behaviour."
+    },
+    "PPL-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sinks are not used for anything other than washing hands.",
+      "good_en": "The use matches the purpose."
+    },
+    "PPL-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that no food or drink is stored in the refrigerator of the area.",
+      "good_en": "No food in any store in the area."
+    },
+    "PPL-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that bags or personal containers are not brought in.",
+      "good_en": "No bag inside the area."
+    },
+    "PPL-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the product is not touched after touching the face or the floor.",
+      "good_en": "Sanitising or changing the glove is mandatory."
+    },
+    "PPL-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that no one stands in the direct air flow path over the product.",
+      "good_en": "Standing aside from the air path."
+    },
+    "PPL-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the equipment is not pulled or dragged on the floor.",
+      "good_en": "Movement by lifting or by wheels."
+    },
+    "PPL-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that no unauthorised materials are brought into the room.",
+      "good_en": "Every material entering is recorded and approved."
+    },
+    "PPL-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no material or document is taken out without recording.",
+      "good_en": "Every removal is documented."
+    },
+    "PPL-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the area is not used for purposes other than production.",
+      "good_en": "No personal or social use."
+    },
+    "PPL-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a periodic health declaration for every worker in the area.",
+      "good_en": "The declaration is documented and current."
+    },
+    "PPL-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that any infectious illness or skin symptoms are reported.",
+      "good_en": "The report exists and is applied."
+    },
+    "PPL-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no exposed wounds on the hands or the forearms.",
+      "good_en": "Any wound is covered with a leak-proof dressing."
+    },
+    "PPL-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the responsible person is informed of any injury in the area.",
+      "good_en": "The injury is recorded and followed up."
+    },
+    "PPL-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a first aid kit at a known point.",
+      "good_en": "The kit is complete and not expired."
+    },
+    "PPL-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the worker does not work with a glove contaminated with powder.",
+      "good_en": "Changing the glove when contaminated."
+    },
+    "PPL-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker washes their hands after using the toilet.",
+      "good_en": "The procedure is clear and applied."
+    },
+    "PPL-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect full re-gowning after every exit and entry.",
+      "good_en": "No entry in previous clothing."
+    },
+    "PPL-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the rest periods do not include staying in the area.",
+      "good_en": "Going out to rest in a designated place."
+    },
+    "PPL-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that drinks are not consumed anywhere in the area.",
+      "good_en": "No cups or bottles."
+    },
+    "PPL-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the hands and the nails on visual examination.",
+      "good_en": "The hands are clean and the nails short."
+    },
+    "PPL-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no direct contact of the bare hand with the product.",
+      "good_en": "The product is touched with tools or with a glove."
+    },
+    "PPL-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the personal cleanliness of the worker (odour, clean underwear).",
+      "good_en": "The appearance is clean and not conspicuous."
+    },
+    "PPL-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no cosmetics or perfumed creams are used.",
+      "good_en": "No trace of perfumed substances."
+    },
+    "PPL-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the worker knows the gowning rules on exposure to contamination.",
+      "good_en": "Explains the correct action."
+    },
+    "PPL-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the worker's behaviour when handling waste.",
+      "good_en": "Correct segregation and handling without contaminating the clothing."
+    },
+    "PPL-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker does not move from the waste area to the product directly.",
+      "good_en": "Sanitising and changing when necessary."
+    },
+    "PPL-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the coordination of movement between the workers to avoid contact.",
+      "good_en": "The distances are maintained inside the room."
+    },
+    "PPL-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no unnecessary movement during sampling.",
+      "good_en": "Movement is limited during sampling."
+    },
+    "PPL-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that no one stands at the airlock entrance while others are working.",
+      "good_en": "The entrance is clear except when in use."
+    },
+    "PPL-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows when to leave the area on contamination.",
+      "good_en": "Explains the cases and the action."
+    },
+    "PPL-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that personal tools such as pens are not used inside the area.",
+      "good_en": "The pens are dedicated and controlled."
+    },
+    "PPL-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the notebooks used are approved and numbered.",
+      "good_en": "No loose sheets inside the area."
+    },
+    "PPL-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the worker records in their own name and with their personal signature.",
+      "good_en": "No signature on behalf of another."
+    },
+    "PPL-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that data of another batch is not recorded from memory.",
+      "good_en": "Every number comes from a document or a label."
+    },
+    "PPL-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows the handover procedure between the shifts.",
+      "good_en": "Explains the key points."
+    },
+    "PPL-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a signed shift handover record.",
+      "good_en": "The record is complete from both parties."
+    },
+    "PPL-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that critical information is transferred verbally and in writing.",
+      "good_en": "No reliance on memory only."
+    },
+    "PPL-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the shift does not leave before the critical steps are finished.",
+      "good_en": "The handover at a safe point."
+    },
+    "PPL-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker reports any non-compliant behaviour they see.",
+      "good_en": "A reporting culture exists."
+    },
+    "PPL-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no production pressure driving the bypassing of the procedures.",
+      "good_en": "The procedures are respected even under pressure."
+    },
+    "PPL-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the worker knows the penalty for incorrect recording.",
+      "good_en": "The policy is known and announced."
+    },
+    "PPL-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that every worker in the area can show their identification card.",
+      "good_en": "The card is with them or in the locker according to the policy."
+    },
+    "PPL-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the person present in the area is listed in the daily work plan.",
+      "good_en": "The name is present in the task allocation."
+    },
+    "PPL-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the number in the room matches the limit stated in the batch record.",
+      "good_en": "The number is recorded and matches."
+    },
+    "PPL-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the maintenance team does not enter without a work permit.",
+      "good_en": "The permit is documented before starting."
+    },
+    "PPL-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the maintenance team wears gowning appropriate to the level of intervention.",
+      "good_en": "The clothing matches the area."
+    },
+    "PPL-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the accompaniment of the maintenance team by a person from production.",
+      "good_en": "The accompaniment is present throughout the work."
+    },
+    "PPL-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that maintenance is not carried out during product exposure.",
+      "good_en": "The area is shut down or the product is protected."
+    },
+    "PPL-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the maintenance work and its effect on the area.",
+      "good_en": "The record is complete and assessed."
+    },
+    "PPL-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleaning of the area after the maintenance ends and before work resumes.",
+      "good_en": "The cleaning is documented and confirmed."
+    },
+    "PPL-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no person from maintenance remains after the work is finished.",
+      "good_en": "The exit is recorded."
+    },
+    "PPL-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the informing of the production team of the result of the maintenance.",
+      "good_en": "The handover is documented."
+    },
+    "PPL-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows the procedure for reporting a deviation in behaviour.",
+      "good_en": "Explains the steps."
+    },
+    "PPL-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a log of deviations related to individuals.",
+      "good_en": "The deviations are recorded and assessed."
+    },
+    "PPL-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the deviations relating to gowning or behaviour are investigated by QA.",
+      "good_en": "The investigation is documented and closed."
+    },
+    "PPL-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a corrective and preventive action after any behaviour violation.",
+      "good_en": "The action is specified and followed up."
+    },
+    "PPL-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the repeated recurrence of a behaviour violation was addressed effectively.",
+      "good_en": "No recurrence of the same observation."
+    },
+    "PPL-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the training record on behaviour inside the area.",
+      "good_en": "The training is documented."
+    },
+    "PPL-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a periodic reminder of the behaviour rules exists (toolbox talk).",
+      "good_en": "The meeting is recorded and the team attended it."
+    },
+    "PPL-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the worker's knowledge of the prohibitions of the area (no food, no phone, no jewellery).",
+      "good_en": "States all of them."
+    },
+    "PPL-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no clear signs of stress that affect accuracy.",
+      "good_en": "The team works with appropriate concentration."
+    },
+    "PPL-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the worker stops work when contamination is noticed.",
+      "good_en": "Stopping and reporting are applied."
+    },
+    "PPL-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the worker does not conceal any error they have made.",
+      "good_en": "Immediate reporting exists."
+    },
+    "PPL-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows the difference between a deviation and an observation.",
+      "good_en": "Explains the difference."
+    },
+    "PPL-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the human error log and its causes.",
+      "good_en": "The log is analysed and is not merely a listing."
+    },
+    "PPL-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that honest reporting of an error is not punished.",
+      "good_en": "The policy encourages reporting."
+    },
+    "PPL-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows how to stop the line when needed.",
+      "good_en": "Holds the authority and knows the procedure."
+    },
+    "PPL-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a clear authority to stop work on a quality risk.",
+      "good_en": "The authority is announced and applied."
+    },
+    "PPL-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the worker knows whom to inform when in doubt about quality.",
+      "good_en": "States the name or the function."
+    },
+    "PPL-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there are no verbal instructions that contradict the SOP.",
+      "good_en": "All the instructions are documented."
+    },
+    "PPL-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the changes in tasks were formally communicated to the team.",
+      "good_en": "The communication is documented."
+    },
+    "PPL-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a clear task list for every person on the shift.",
+      "good_en": "The allocation is written and known."
+    },
+    "PPL-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that teamwork does not cause the verification steps to be skipped.",
+      "good_en": "Double verification is preserved."
+    },
+    "PPL-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that one person does not sign instead of another in the records.",
+      "good_en": "Every signature belongs to its owner."
+    },
+    "PPL-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows the meaning of their signature in the record.",
+      "good_en": "Explains the responsibility."
+    },
+    "PPL-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect for a defined authorisation to sign for the critical steps.",
+      "good_en": "The authorisation list is up to date."
+    },
+    "PPL-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the worker knows the procedure for handling a damaged document.",
+      "good_en": "Explains reporting and replacement."
+    },
+    "PPL-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows how to handle an electronic record.",
+      "good_en": "Uses their personal account only."
+    },
+    "PPL-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the worker reports any failure in the screen or the system.",
+      "good_en": "The reporting is documented."
+    },
+    "PPL-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the worker's knowledge of the risks of mix-up between similar products.",
+      "good_en": "States the segregation measures."
+    },
+    "PPL-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker checks the identity before any step.",
+      "good_en": "Verification is double and applied."
+    },
+    "PPL-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no exchange of tasks without a documented handover.",
+      "good_en": "The handover is written."
+    },
+    "PPL-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the worker knows their position in the emergency plan.",
+      "good_en": "States their role."
+    },
+    "PPL-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the record of the team's training on the emergency plan.",
+      "good_en": "The training is documented and up to date."
+    },
+    "PPL-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that no person works alone on critical tasks.",
+      "good_en": "Double verification is present."
+    },
+    "PPL-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that equipment is not used while a person is in an unsafe position.",
+      "good_en": "Operation starts only after the place has been secured."
+    }
+  }
+}

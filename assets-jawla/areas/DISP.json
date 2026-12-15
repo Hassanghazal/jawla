@@ -1,0 +1,2274 @@
+{
+ "area_code": "DISP",
+ "area_name_ar": "الوزن والصرف (Dispensing and Weighing)",
+ "items": [
+  {
+   "id": "DISP-001",
+   "text": "تأكد من أن balance الخاص بالوزن في وضع أفقي وفق فقاعة التسوية",
+   "good": "الفقاعة في المنتصف تماماً",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "calibration",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-002",
+   "text": "تأكد من استواء طاولة الوزن وعدم اهتزازها",
+   "good": "الطاولة ثابتة ولا تهتز",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-003",
+   "text": "افحص weighing pan من النظافة والتلف",
+   "good": "الـ pan نظيف وسليم",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-005",
+   "text": "تأكد من نظافة الحواف الداخلية للـ draft shield",
+   "good": "الحواف نظيفة بلا بودرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-006",
+   "text": "افحص calibration weights من التلف ووجود علبة محكمة",
+   "good": "الأوزان سليمة ومحفوظة في علبتها",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-007",
+   "text": "تأكد من صلاحية شهادة معايرة الأوزان القياسية",
+   "good": "الشهادة سارية ومطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-008",
+   "text": "تأكد من عدم لمس الأوزان باليد المجردة",
+   "good": "التعامل بملقط أو قفاز",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-009",
+   "text": "افحص downflow booth من عمل تدفق الهواء",
+   "good": "الهواء يتدفق بانتظام",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-010",
+   "text": "تأكد من قراءة air velocity في الـ booth داخل الحد",
+   "good": "القراءة داخل المدى المسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-011",
+   "text": "تأكد من نظافة HEPA filter في الـ booth من الأتربة",
+   "good": "الفلتر نظيف وتاريخ تغييره داخل الجدول",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-012",
+   "text": "تأكد من سلامة pre-filter في الـ booth",
+   "good": "الفلتر سليم وغير مسدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-014",
+   "text": "تأكد من وجود تقرير اختبار سلامة HEPA الخاص بالـ downflow booth ساري",
+   "good": "التقرير ساري",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 8",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-015",
+   "text": "تأكد من نظافة شبكة السحب السفلية في الـ booth",
+   "good": "الشبكة نظيفة بلا بودرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-016",
+   "text": "تأكد من عمل static eliminator أو شريط الأرضي",
+   "good": "الجهاز يعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-018",
+   "text": "تأكد من عمل طابعة الملصقات الخاصة بالوزن",
+   "good": "الطابعة تعمل والطباعة واضحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-019",
+   "text": "تأكد من عمل قارئ الباركود المستخدم في التحقق",
+   "good": "الجهاز يقرأ بدقة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-020",
+   "text": "تأكد من وجود label رقم الميزان على الجهاز",
+   "good": "الملصق موجود ومطابق للسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-021",
+   "text": "تأكد من تنفيذ الفحص اليومي للميزان قبل الاستخدام",
+   "good": "الفحص مسجل والنتيجة مقبولة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.160",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DISP-022",
+   "text": "تأكد من أن الفحص اليومي يشمل نقطة قريبة من وزن الاستخدام",
+   "good": "النتيجة داخل حد القبول",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-023",
+   "text": "تأكد من تصفير الميزان tare قبل كل وزن",
+   "good": "القراءة على صفر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-024",
+   "text": "تأكد من عدم تجاوز الحد الأدنى للوزن القابل للوزن على الميزان",
+   "good": "الكمية أكبر من الحد الأدنى",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-025",
+   "text": "تأكد من عدم تجاوز سعة الميزان القصوى",
+   "good": "الوزن أقل من السعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-026",
+   "text": "تأكد من مطابقة الوزن المسجل للوزن المطلوب داخل حد التفاوت",
+   "good": "الوزن داخل حد التفاوت",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-027",
+   "text": "تأكد من وجود تحقق ثانٍ لوزن المواد الحرجة",
+   "good": "التحقق موقّع من شخص ثانٍ",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-028",
+   "text": "تأكد من تسجيل الوزن الفعلي والوزن المطلوب في السجل",
+   "good": "الوزنان مسجلان بوضوح",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-029",
+   "text": "تأكد من عدم استخدام ميزان مختلف عن المخصص للمنتج",
+   "good": "الميزان مطابق للتعليمات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-030",
+   "text": "تأكد من إعادة الوزن عند تجاوز حد التفاوت وعدم تعديل الرقم يدوياً",
+   "good": "إعادة الوزن موثقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-031",
+   "text": "تأكد من وزن كل مادة في حاوية منفصلة ومعنونة",
+   "good": "كل مادة في حاويتها",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-032",
+   "text": "تأكد من مطابقة مجموع أوزان المكونات للوزن النظري",
+   "good": "المجموع مطابق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.101",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DISP-033",
+   "text": "تأكد من عدم استخدام أوزان محسوبة يدوياً دون تحقق",
+   "good": "الحسابات مراجعة وموقعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-034",
+   "text": "تأكد من أن الوزن يتم داخل الـ booth وليس خارجه",
+   "good": "الوزن داخل منطقة التحكم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-035",
+   "text": "تأكد من عدم فتح أبواب الـ booth أثناء الوزن",
+   "good": "الأبواب مغلقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-036",
+   "text": "تأكد من عدم وجود تيار هواء خارجي يؤثر على القراءة",
+   "good": "القراءة مستقرة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-037",
+   "text": "تأكد من استقرار قراءة الميزان قبل التسجيل",
+   "good": "القراءة ثابتة لعدة ثوانٍ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-038",
+   "text": "تأكد من عدم وزن مواد ساخنة أو باردة مباشرة",
+   "good": "المواد في درجة حرارة الغرفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-039",
+   "text": "تأكد من وزن المواد المتطايرة بسرعة ودون تأخير",
+   "good": "الوزن دقيق ومسجل فوراً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-040",
+   "text": "تأكد من تسجيل وقت الوزن في السجل",
+   "good": "الوقت مسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-041",
+   "text": "تأكد من صلاحية معايرة الميزان الرئيسي",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-042",
+   "text": "تأكد من صلاحية معايرة كل موازين الغرفة",
+   "good": "كل الملصقات سارية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-043",
+   "text": "تأكد من وجود شهادة معايرة حديثة في ملف الميزان",
+   "good": "الشهادة سارية ومطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-044",
+   "text": "تأكد من أن برنامج الميزان لا يسمح بتعديل الوزن المسجل",
+   "good": "البيانات محمية",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DISP-048",
+   "text": "تأكد من عدم إمكانية حذف سجل وزن",
+   "good": "السجلات محفوظة ولا تحذف",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DISP-050",
+   "text": "تأكد من صلاحية معايرة مقياس سرعة الهواء في الـ booth",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-052",
+   "text": "تأكد من صلاحية معايرة ميزان الرطوبة أو الـ moisture analyzer إن وجد",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-054",
+   "text": "تأكد من عدم وجود رسائل خطأ متجاهلة على شاشة الميزان",
+   "good": "لا توجد رسائل غير معالجة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-055",
+   "text": "تأكد من أن بيانات الطباعة تحمل رقم الميزان ورقم الـ batch",
+   "good": "البيانات كاملة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-056",
+   "text": "تأكد من عدم استخدام حساب الصيانة في الوزن الروتيني",
+   "good": "الحساب مخصص للصيانة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-057",
+   "text": "تأكد من وجود سجل تغيير الإعدادات في نظام الوزن",
+   "good": "السجل موجود",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "DISP-058",
+   "text": "تأكد من نظافة شاشة الميزان",
+   "good": "الشاشة نظيفة",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-059",
+   "text": "تأكد من أن الميزان لا يعرض قراءة سالبة عند الفراغ",
+   "good": "القراءة صفر أو موجبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-060",
+   "text": "تأكد من وجود سجل تدقيق على نتائج الفحص اليومي",
+   "good": "السجل مكتمل",
+   "sev": "Major",
+   "ref": "21 CFR 211.160",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-061",
+   "text": "تأكد من وجود dispensing record في الغرفة وكتابته متزامنة",
+   "good": "السجل مكتوب في الوقت الفعلي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.37",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-062",
+   "text": "تأكد من تسجيل رقم الـ batch واسم المنتج في كل صفحة",
+   "good": "البيانات كاملة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-063",
+   "text": "تأكد من تسجيل رقم تشغيلة كل مادة مصروفة",
+   "good": "الرقم مسجل لكل مادة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-064",
+   "text": "تأكد من تسجيل تاريخ انتهاء صلاحية كل مادة",
+   "good": "التاريخ مسجل ومقبول",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-065",
+   "text": "تأكد من تسجيل اسم المادة بالاسم المعتمد في المواصفة",
+   "good": "الاسم مطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-066",
+   "text": "تأكد من تسجيل الوزن بالوحدة الصحيحة",
+   "good": "الوحدة صحيحة وواضحة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-068",
+   "text": "تأكد من وجود قائمة المواد المصروفة موقعة بالكامل",
+   "good": "القائمة مكتملة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-069",
+   "text": "تأكد من تسجيل وقت بداية ونهاية الصرف",
+   "good": "الأزمنة مسجلة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-070",
+   "text": "تأكد من وجود سجل تنظيف الغرفة والـ booth",
+   "good": "السجل مكتمل",
+   "sev": "Major",
+   "ref": "21 CFR 211.182",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-071",
+   "text": "تأكد من إزالة حاويات وأدوات الـ batch السابق من طاولة الوزن",
+   "good": "القائمة موقعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-072",
+   "text": "تأكد من تسجيل عدد الحاويات المصروفة",
+   "good": "العدد مسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-073",
+   "text": "تأكد من تسجيل الوزن المتبقي في الحاوية الأصلية",
+   "good": "الوزن مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-074",
+   "text": "تأكد من وجود مراجعة ثانية للسجل قبل تسليمه",
+   "good": "المراجعة موقعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.38",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-075",
+   "text": "تأكد من توثيق أي انحراف في الوزن",
+   "good": "الانحراف مسجل ومعتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-076",
+   "text": "تأكد من تسجيل حرارة ورطوبة غرفة الوزن كل وردية",
+   "good": "القراءات داخل الحدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-077",
+   "text": "تأكد من تسجيل رقم الـ dispensing kit أو الحاوية المجمعة",
+   "good": "الرقم مسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-078",
+   "text": "تأكد من وجود سجل استلام المواد من المخزن",
+   "good": "السجل مكتمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-079",
+   "text": "تأكد من وجود سجل إعادة المتبقي للمخزن",
+   "good": "السجل مكتمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-081",
+   "text": "تأكد من نظافة الأرضية تحت الـ downflow booth من البودرة المتساقطة",
+   "good": "الأرضية نظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-083",
+   "text": "افحص الحيطان حول الـ booth من أثر بودرة ملتصقة",
+   "good": "الحيطان نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-084",
+   "text": "افحص السقف فوق الـ booth من تراكم غبار ناعم",
+   "good": "السقف نظيف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-086",
+   "text": "تأكد من نظافة شبكة التكييف أعلى الـ booth",
+   "good": "الشبكة نظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-087",
+   "text": "تأكد من إغلاق باب الغرفة أثناء الوزن",
+   "good": "الباب مغلق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-089",
+   "text": "تأكد من أن الرطوبة في الغرفة لا تؤثر على استقرار قراءة الميزان",
+   "good": "الرطوبة داخل الحد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-090",
+   "text": "تأكد من عدم وجود مياه على الأرض قرب طاولة الوزن",
+   "good": "الأرض جافة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-091",
+   "text": "تأكد من سلامة زجاج النافذة المجاورة للـ booth",
+   "good": "الزجاج سليم",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-093",
+   "text": "تأكد من نظافة الرفوف المستخدمة لحفظ الحاويات المصروفة",
+   "good": "الرفوف نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-094",
+   "text": "تأكد من نظافة السطح العلوي لطابعة الملصقات",
+   "good": "السطح نظيف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "dust"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-095",
+   "text": "تأكد من عدم وجود فتحات مفتوحة خلف الـ booth",
+   "good": "كل الفتحات مسدودة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-097",
+   "text": "تأكد من نظافة الزوايا خلف الـ booth",
+   "good": "الزوايا نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-098",
+   "text": "تأكد من سلامة رف حفظ الأوزان القياسية",
+   "good": "الرف سليم ونظيف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-099",
+   "text": "تأكد من نظافة حوض الغسل المستخدم لأدوات الصرف",
+   "good": "الحوض نظيف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.52",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-101",
+   "text": "تأكد من وجود status label بحالة Cleaned على الـ booth",
+   "good": "الملصق موجود وساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-102",
+   "text": "تأكد من وجود label To Be Cleaned على الـ booth بعد صرف مواد potent",
+   "good": "الملصق مثبت وواضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-103",
+   "text": "تأكد من تنفيذ line clearance على طاولة الوزن والـ booth قبل البدء",
+   "good": "القائمة موقعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-104",
+   "text": "تأكد من عدم بقاء label مواد من batch سابق على الحاويات",
+   "good": "لا توجد آثار سابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-105",
+   "text": "تأكد من أن label تنظيف الـ booth يحمل اسم المنفذ والتاريخ",
+   "good": "البيانات كاملة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-106",
+   "text": "تأكد من مطابقة اسم المنتج على label الحاوية المصروفة مع الـ batch",
+   "good": "الاسم مطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-107",
+   "text": "تأكد من وجود label على كل حاوية مصروفة يحمل رقم تشغيلة المادة",
+   "good": "الرقم مكتوب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-108",
+   "text": "تأكد من وجود label على الحاوية يوضح الوزن المطلوب والوزن الفعلي",
+   "good": "الوزنان مكتوبان",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-109",
+   "text": "تأكد من أن label المواد potent يحمل علامة تحذير واضحة",
+   "good": "العلامة موجودة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-110",
+   "text": "تأكد من وجود بطاقة حالة على الموازين غير المستخدمة",
+   "good": "البطاقة تحدد الحالة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-111",
+   "text": "تأكد من سلامة ملصق معايرة الميزان ووضوحه",
+   "good": "الملصق ساري وغير ممزق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-112",
+   "text": "تأكد من عدم وجود label مكتوب باليد على حاوية دون توقيع",
+   "good": "كل label موقّع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-113",
+   "text": "تأكد من وجود label Out of Service على الميزان المعطل",
+   "good": "الملصق واضح على الشاشة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-114",
+   "text": "تأكد من وجود لافتة تحظر الدخول لغير المصرح لهم",
+   "good": "اللافتة مثبتة عند الباب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-115",
+   "text": "تأكد من وجود label على كل ملعقة وسكوب يوضح المادة المخصص لها",
+   "good": "الأدوات معنونة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-116",
+   "text": "تأكد من وجود label على حاوية الأوزان القياسية يوضح مجموعتها",
+   "good": "الملصق موجود",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-117",
+   "text": "تأكد من نظافة لافتات تحذير المواد potent",
+   "good": "اللافتات سليمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-118",
+   "text": "تأكد من وجود label على الـ dispensing kit يوضح المنتج ورقم الـ batch",
+   "good": "الملصق كامل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-119",
+   "text": "تأكد من أن label الحاوية يوضح أن المادة موزونة وجاهزة للاستخدام",
+   "good": "الحالة مكتوبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-120",
+   "text": "تأكد من إزالة label المادة بعد تفريغ الحاوية",
+   "good": "لا توجد ملصقات على الفوارغ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-121",
+   "text": "تأكد من أن كل حاوية مصروفة مغلقة بإحكام قبل نقلها",
+   "good": "الحاويات مغلقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-122",
+   "text": "تأكد من عدم وجود أكياس مفتوحة على طاولة الوزن",
+   "good": "كل الأكياس مغلقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-123",
+   "text": "تأكد من نظافة الحاويات الفارغة المخصصة للصرف قبل الاستخدام",
+   "good": "الحاويات نظيفة وجافة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-124",
+   "text": "تأكد من عدم وجود بقايا مادة سابقة في الحاوية",
+   "good": "الحاوية خالية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-125",
+   "text": "تأكد من تغليف المواد potent مزدوجاً قبل الخروج من الغرفة",
+   "good": "التغليف المزدوج مطبق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.6",
+   "tags": [
+    "materials",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-126",
+   "text": "تأكد من عدم وجود مواد زائدة عن حاجة الـ batch على الطاولة",
+   "good": "المواد بمقدار الـ batch فقط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-127",
+   "text": "تأكد من وجود حاوية معنونة للفوارغ والأكياس المستعملة",
+   "good": "الحاوية موجودة ومغلقة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-128",
+   "text": "تأكد من عدم وجود بودرة على طاولة الوزن بعد الانتهاء",
+   "good": "الطاولة نظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "dust",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-129",
+   "text": "تأكد من أن المادة المتبقية أعيدت إلى حاويتها الأصلية وأغلقت",
+   "good": "الحاوية مغلقة ومعنونة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-130",
+   "text": "تأكد من عدم وجود مواد من batch آخر على نفس الطاولة",
+   "good": "لا يوجد خلط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.9",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-131",
+   "text": "تأكد من مطابقة مجموع الأوزان المصروفة مع قائمة المواد",
+   "good": "المجموع متطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-132",
+   "text": "تأكد من أن المواد شديدة الحساسية محفوظة في حاوية مقفلة",
+   "good": "الحاوية مقفلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "materials",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-133",
+   "text": "تأكد من عدم ترك سكوب داخل حاوية مادة",
+   "good": "الأدوات أزيلت",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.37",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-134",
+   "text": "تأكد من وجود مكان مخصص للأدوات النظيفة بعيداً عن مواد الوزن",
+   "good": "المكان محدد ومعنون",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-135",
+   "text": "تأكد من نظافة الحاويات من الخارج قبل وضعها على الطاولة",
+   "good": "الحاويات نظيفة من الخارج",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-136",
+   "text": "تأكد من عدم استخدام أدوات مخصصة لمادة potent لمادة عادية دون تنظيف معتمد",
+   "good": "التخصيص مطبق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-137",
+   "text": "تأكد من صلاحية كل مادة على رف الصرف قبل استخدامها",
+   "good": "لا يوجد منتهي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.34",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-138",
+   "text": "تأكد من وجود حاوية مخصصة للمواد المرفوضة أثناء الوزن",
+   "good": "الحاوية معنونة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-139",
+   "text": "تأكد من عدم وجود بقايا بودرة على منصة الميزان أو حوله",
+   "good": "المنطقة نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-140",
+   "text": "تأكد من حفظ الـ dispensing kits الجاهزة في مكان مخصص مغلق",
+   "good": "المكان محدد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.37",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-141",
+   "text": "تأكد من مطابقة الزي (gowning) لمتطلب غرفة الوزن",
+   "good": "الزي مطابق للمتطلب ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-144",
+   "text": "تأكد من استخدام respirator مناسب أثناء وزن المواد potent",
+   "good": "الـ respirator مطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-146",
+   "text": "تأكد من توصيل earthing للحاويات المعدنية قبل الوزن",
+   "good": "الأرضي موصول",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-147",
+   "text": "تأكد من عمل زر إيقاف تدفق الهواء في الـ booth",
+   "good": "الزر يعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-148",
+   "text": "تأكد من عدم فتح باب الغرفة أثناء وزن مادة potent",
+   "good": "الباب مغلق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-149",
+   "text": "تأكد من عدم لمس الوجه أو الـ respirator أثناء الوزن",
+   "good": "لا يوجد لمس غير ضروري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.19",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-150",
+   "text": "تأكد من عدم وجود عمل صيانة على الـ booth أثناء الصرف",
+   "good": "لا يوجد عمل متزامن",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-151",
+   "text": "تأكد من وجود لافتة تحذير مواد potent على باب الغرفة",
+   "good": "اللافتة مثبتة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-152",
+   "text": "تأكد من تدريب العامل على التعامل مع المواد شديدة الفعالية",
+   "good": "التدريب موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.10",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-153",
+   "text": "تأكد من معرفة العامل بحد التفاوت المسموح لكل مادة",
+   "good": "الإجابة مطابقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-154",
+   "text": "تأكد من نظافة مريلة العامل قبل مغادرة الغرفة",
+   "good": "المريلة نظيفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-156",
+   "text": "تأكد من أن عدد العاملين داخل الـ booth لا يزيد عن الحد",
+   "good": "العدد مطابق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-157",
+   "text": "تأكد من عدم وجود مجوهرات ظاهرة أثناء الوزن",
+   "good": "لا توجد مجوهرات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-159",
+   "text": "تأكد من وجود إجراء واضح للتعامل مع انسكاب مادة potent",
+   "good": "الإجراء متاح",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "DISP-160",
+   "text": "تأكد من وجود سجل فحص صحي أو تطعيم للعاملين إن كان مطلوباً",
+   "good": "السجل موجود",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.16",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-161",
+   "text": "تأكد من فحص الوجه السفلي للـ weighing pan",
+   "good": "السطح نظيف بلا بودرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-162",
+   "text": "تأكد من فحص أرجل الميزان وقاعدة التثبيت",
+   "good": "القاعدة نظيفة وثابتة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-163",
+   "text": "تأكد من فحص علبة الأوزان من الداخل",
+   "good": "العلبة نظيفة والأوزان مرتبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-164",
+   "text": "تأكد من فحص الزوايا الميتة داخل الـ booth",
+   "good": "الزوايا نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-165",
+   "text": "تأكد من فحص المنطقة تحت الطاولة",
+   "good": "المنطقة نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-166",
+   "text": "تأكد من فحص خلف الميزان وحول الكابلات",
+   "good": "نظيف بلا أتربة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-167",
+   "text": "تأكد من فحص سطح HEPA الأمامي من البودرة",
+   "good": "السطح نظيف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-168",
+   "text": "تأكد من فحص عنق الأكياس بعد الوزن من البودرة العالقة",
+   "good": "العنق نظيف ومغلق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-169",
+   "text": "تأكد من فحص مقابض السكوب والملعقة",
+   "good": "المقابض نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-170",
+   "text": "تأكد من فحص حامل الأكياس أو الحاويات",
+   "good": "الحامل نظيف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-171",
+   "text": "تأكد من فحص منطقة رمي الفوارغ",
+   "good": "المنطقة نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-172",
+   "text": "تأكد من فحص الجزء الخلفي من طابعة الملصقات",
+   "good": "نظيف بلا أتربة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-174",
+   "text": "تأكد من فحص ركن الغرفة خلف الباب",
+   "good": "الركن نظيف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-175",
+   "text": "تأكد من فحص حافة الـ draft shield السفلية",
+   "good": "الحافة نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-176",
+   "text": "تأكد من فحص فتحة شفط الهواء السفلية من الانسداد",
+   "good": "الفتحة مفتوحة ونظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-177",
+   "text": "تأكد من فحص صينية التسريب أو الحاجز السفلي",
+   "good": "الصينية نظيفة وجافة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-178",
+   "text": "تأكد من فحص الكابلات تحت الطاولة من الغبار",
+   "good": "الكابلات نظيفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "dust"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-179",
+   "text": "تأكد من فحص حاوية الـ calibration weights من الغبار",
+   "good": "الحاوية نظيفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-181",
+   "text": "تأكد من وجود تقييم مخاطر للتلوين المتبادل في غرفة الصرف",
+   "good": "التقييم موجود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-182",
+   "text": "تأكد من وجود حد MACO محسوب لكل منتج",
+   "good": "الحد محسوب وموثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.20",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-183",
+   "text": "تأكد من وجود تحقق من فعالية التنظيف للـ booth",
+   "good": "التحقق مكتمل",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 10",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-184",
+   "text": "تأكد من وجود فصل مخصص للمنتجات شديدة الحساسية",
+   "good": "الفصل مطبق وموثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-185",
+   "text": "تأكد من وجود برنامج مراقبة بيئية للغرفة إن كان مطلوباً",
+   "good": "البرنامج مطبق والنتائج مقبولة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-187",
+   "text": "تأكد من وجود تقرير تأهيل ساري للميزان والـ booth",
+   "good": "التأهيل مكتمل",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 3",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "first_batch"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-188",
+   "text": "تأكد من وجود سجل صيانة وقائية للميزان والـ booth",
+   "good": "الزيارة غير متأخرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "DISP-189",
+   "text": "تأكد من إبلاغ QA عند أي فرق وزن يتجاوز حد التفاوت",
+   "good": "الإبلاغ موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-190",
+   "text": "تأكد من عدم تسجيل أوزان قبل تنفيذها",
+   "good": "التسجيل متزامن",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-191",
+   "text": "تأكد من مطابقة أوزان الطباعة الصادرة من الميزان مع السجل اليدوي",
+   "good": "البيانات متطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-192",
+   "text": "تأكد من مراجعة سجل الصرف بواسطة المشرف قبل تسليم الـ kit",
+   "good": "المراجعة موقعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-194",
+   "text": "تأكد من عدم وجود نسخ ملغاة متداولة",
+   "good": "لا توجد نسخة ملغاة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-195",
+   "text": "تأكد من وجود سجل عينات محفوظة من المواد المصروفة",
+   "good": "العينات محفوظة بالكمية والتاريخ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-196",
+   "text": "تأكد من وجود إجراء للتعامل مع فرق الوزن المكتشف بعد الصرف",
+   "good": "الإجراء موجود ومطبق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-197",
+   "text": "تأكد من وجود سجل مراجعة سنوية لبيانات الغرفة",
+   "good": "المراجعة موجودة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-198",
+   "text": "تأكد من وجود تحقق من دقة الميزان عند حدود التشغيل",
+   "good": "التحقق موثق",
+   "sev": "Major",
+   "ref": "21 CFR 211.160",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "DISP-199",
+   "text": "تأكد من وجود سجل للانحرافات المتكررة في الوزن",
+   "good": "السجل موجود وتحليل الاتجاهات موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "DISP-200",
+   "text": "تأكد من أن الـ dispensing kit مغلق ومعنون عند التسليم",
+   "good": "الـ kit مغلق ومعنون",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.37",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

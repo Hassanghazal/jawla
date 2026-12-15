@@ -1,0 +1,901 @@
+{
+  "area_code": "CLEAN",
+  "area_sha256": "11d15a3f84c6e5280aa4d71a8ee34c7c1e65ea2ce20f1c48e5ad53d813eea0ad",
+  "items": {
+    "CLEAN-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the mop: clean and not worn out.",
+      "good_en": "The head is coherent without loose fibres."
+    },
+    "CLEAN-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the mop head can be detached and cleaned.",
+      "good_en": "Detachment is possible without damage."
+    },
+    "CLEAN-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the colour of the mop and its conformity to the colour coding system.",
+      "good_en": "The colour matches the area of use."
+    },
+    "CLEAN-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the mop is dedicated to the area and does not move between areas.",
+      "good_en": "Every area has its own tools."
+    },
+    "CLEAN-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the storage of the mop hung up and dry.",
+      "good_en": "The head is raised and does not touch the floor."
+    },
+    "CLEAN-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the mop is not left wet in the bucket.",
+      "good_en": "Drying before storage."
+    },
+    "CLEAN-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the bucket: clean and not cracked.",
+      "good_en": "The bucket is intact and without cracks."
+    },
+    "CLEAN-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that two separate buckets exist for clean water and used water.",
+      "good_en": "The separation is clear and applied."
+    },
+    "CLEAN-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether a mop wringer is present and works.",
+      "good_en": "The wringer is intact and presses effectively."
+    },
+    "CLEAN-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that one bucket is not used for more than one area.",
+      "good_en": "Every area has its dedicated bucket."
+    },
+    "CLEAN-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the bucket label and the area name.",
+      "good_en": "The label is clear and legible."
+    },
+    "CLEAN-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the drying of the tools before storage.",
+      "good_en": "No wet tools are stored."
+    },
+    "CLEAN-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the storage place of the cleaning tools and its separation from production.",
+      "good_en": "The store is outside the classified area."
+    },
+    "CLEAN-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the storage place is dry and ventilated.",
+      "good_en": "No humidity or odours."
+    },
+    "CLEAN-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cloths: clean and not torn.",
+      "good_en": "The pieces are intact and clean."
+    },
+    "CLEAN-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of single-use wipes where required.",
+      "good_en": "Single use is applied."
+    },
+    "CLEAN-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the same wipe is not used for more than one surface.",
+      "good_en": "The wipe is changed between surfaces."
+    },
+    "CLEAN-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the wipe is folded to use multiple faces according to the procedure.",
+      "good_en": "The folding is applied as in the SOP."
+    },
+    "CLEAN-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that no wet wipes are left in the area.",
+      "good_en": "No wipes are left on the surfaces."
+    },
+    "CLEAN-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the washing or the disposal of the cloth wipes after use.",
+      "good_en": "The route is documented."
+    },
+    "CLEAN-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the squeegee and its condition.",
+      "good_en": "The edge is intact and removes water effectively."
+    },
+    "CLEAN-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleaning brush and its cleanliness.",
+      "good_en": "The bristles are intact and free from residue."
+    },
+    "CLEAN-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a metal brush is not used on coated surfaces.",
+      "good_en": "The brush is suitable for the surface."
+    },
+    "CLEAN-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the vacuum cleaner: clean and working.",
+      "good_en": "Operation is sound and without dust leakage."
+    },
+    "CLEAN-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a HEPA filter is present in the vacuum cleaner if it is required.",
+      "good_en": "The filter is present and valid."
+    },
+    "CLEAN-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the vacuum bag and that it is not full.",
+      "good_en": "The level is below the limit."
+    },
+    "CLEAN-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the vacuum cleaner is cleaned after each use.",
+      "good_en": "The cleaning is documented."
+    },
+    "CLEAN-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that a vacuum cleaner is not shared between different areas.",
+      "good_en": "Every area has its own vacuum cleaner."
+    },
+    "CLEAN-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the vacuum cleaner label and the dedicated area.",
+      "good_en": "The label is clear."
+    },
+    "CLEAN-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleaning trolley and its cleanliness.",
+      "good_en": "The trolley is clean and tidy."
+    },
+    "CLEAN-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the trolley is in order and that there are no tools other than the dedicated ones.",
+      "good_en": "Only approved cleaning tools."
+    },
+    "CLEAN-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the trolley is not used to carry materials or waste.",
+      "good_en": "Use is confined to cleaning."
+    },
+    "CLEAN-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the maintenance record of the cleaning tools.",
+      "good_en": "The maintenance is documented."
+    },
+    "CLEAN-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the replacement of the mop heads according to the schedule.",
+      "good_en": "The replacement is on time."
+    },
+    "CLEAN-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the replacement of the tools is recorded.",
+      "good_en": "The record is complete."
+    },
+    "CLEAN-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there are no loose fibres from the tools.",
+      "good_en": "No visible lint on the surfaces after wiping."
+    },
+    "CLEAN-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that tools dedicated to another area are not used.",
+      "good_en": "The colour coding is respected."
+    },
+    "CLEAN-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleaning tools in the changing room and their conformity.",
+      "good_en": "Dedicated and their colour is matching."
+    },
+    "CLEAN-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the tools are not stored inside the classified area.",
+      "good_en": "Storage is in the dedicated place outside it."
+    },
+    "CLEAN-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a clean label is present on the tools ready for use.",
+      "good_en": "The label distinguishes them from the used ones."
+    },
+    "CLEAN-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the separation of the clean tools from the used ones.",
+      "good_en": "Separate storage areas."
+    },
+    "CLEAN-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that used tools are not used before cleaning.",
+      "good_en": "No indiscriminate use."
+    },
+    "CLEAN-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether a record of receipt of new tools exists.",
+      "good_en": "The record is documented."
+    },
+    "CLEAN-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the tools do not scratch the surfaces.",
+      "good_en": "The tools are soft and suitable."
+    },
+    "CLEAN-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the tools are disinfected before they enter the area.",
+      "good_en": "The disinfection is performed and documented."
+    },
+    "CLEAN-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there are no broken or unfit tools.",
+      "good_en": "All the tools are intact."
+    },
+    "CLEAN-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the disposal of damaged tools immediately.",
+      "good_en": "No damaged tools in the store."
+    },
+    "CLEAN-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the record of cleaning of the tools themselves.",
+      "good_en": "The cleaning is recorded according to the schedule."
+    },
+    "CLEAN-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that every disinfectant used is approved and recorded.",
+      "good_en": "The container carries the approval code."
+    },
+    "CLEAN-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the disinfectant container label: name, concentration and preparation date.",
+      "good_en": "All the data is present and clear."
+    },
+    "CLEAN-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the expiry date of the disinfectant before use.",
+      "good_en": "The expiry is valid."
+    },
+    "CLEAN-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the preparation date of the diluted solution and its period of validity.",
+      "good_en": "Use is within the permitted period."
+    },
+    "CLEAN-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the preparation of the solution is recorded (dilution record).",
+      "good_en": "The record states the quantity, the concentration and the signature."
+    },
+    "CLEAN-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the accuracy of the concentration measurement using an approved cylinder.",
+      "good_en": "The measurement is with the dedicated measuring cylinder."
+    },
+    "CLEAN-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the conformity of the concentration to the instructions on the container.",
+      "good_en": "The ratio matches the SOP."
+    },
+    "CLEAN-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that two disinfectants are not mixed together without approval.",
+      "good_en": "No indiscriminate mixing of chemicals."
+    },
+    "CLEAN-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the rotation between disinfectants according to the plan.",
+      "good_en": "The schedule is applied and recorded."
+    },
+    "CLEAN-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the use of the sporicide at the defined times.",
+      "good_en": "The application matches the plan."
+    },
+    "CLEAN-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the observance of the contact time for each disinfectant.",
+      "good_en": "The actual time matches the instructions."
+    },
+    "CLEAN-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the disinfectant is not wiped off directly after its application.",
+      "good_en": "Natural drying or as per the SOP."
+    },
+    "CLEAN-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the surface remains wet throughout the contact time.",
+      "good_en": "No early drying that reduces efficacy."
+    },
+    "CLEAN-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that an MSDS is present for every chemical in the area.",
+      "good_en": "The copy is available and close by."
+    },
+    "CLEAN-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the MSDS is updated to the latest issue.",
+      "good_en": "The date is recent."
+    },
+    "CLEAN-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the storage of the chemicals in a locked and dedicated place.",
+      "good_en": "A locked and labelled cabinet."
+    },
+    "CLEAN-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that chemicals are not stored inside the classified area.",
+      "good_en": "Storage is outside it in an approved place."
+    },
+    "CLEAN-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the separation of the compatible materials from the incompatible ones.",
+      "good_en": "Separation according to the compatibility table."
+    },
+    "CLEAN-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that water or beverage containers are not used to store chemicals.",
+      "good_en": "Every container is dedicated and labelled."
+    },
+    "CLEAN-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the disinfectant is not refilled into spray containers without a label.",
+      "good_en": "Every spray container carries the name of the material."
+    },
+    "CLEAN-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the spray containers and the condition of their nozzles.",
+      "good_en": "The spray works and is regular."
+    },
+    "CLEAN-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a measuring cylinder or a measure is dedicated to each material.",
+      "good_en": "No shared use without cleaning."
+    },
+    "CLEAN-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleaning of the measuring tools after use.",
+      "good_en": "The cleaning is documented."
+    },
+    "CLEAN-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the disposal of the used solutions by the approved method.",
+      "good_en": "No pouring into a non-dedicated drain."
+    },
+    "CLEAN-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the cleaning water is clean and is replaced regularly.",
+      "good_en": "The water does not remain turbid or dirty."
+    },
+    "CLEAN-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the quality of the water used in the preparation.",
+      "good_en": "Matching the approved in the SOP."
+    },
+    "CLEAN-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an expired disinfectant is not used even if it appears intact.",
+      "good_en": "The expiry is the judge."
+    },
+    "CLEAN-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether the list of approved disinfectants is present in the area.",
+      "good_en": "The list is posted and updated."
+    },
+    "CLEAN-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that every disinfectant is authorised for use on product-contact surfaces.",
+      "good_en": "The approval is present."
+    },
+    "CLEAN-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there is no disinfectant residue on the surfaces after cleaning.",
+      "good_en": "No sticky trace or white streaks."
+    },
+    "CLEAN-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of water for rinsing when needed to remove residue.",
+      "good_en": "The rinsing is performed according to the SOP."
+    },
+    "CLEAN-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the consumption record of the disinfectants and its conformity to the actual use.",
+      "good_en": "The consumption is balanced."
+    },
+    "CLEAN-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the quantities prepared are proportional to the volume of work.",
+      "good_en": "No excess preparation left unused."
+    },
+    "CLEAN-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that perfumed materials or household detergents are not used.",
+      "good_en": "The materials are dedicated to pharmaceutical use."
+    },
+    "CLEAN-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no chemicals in the general waste bins.",
+      "good_en": "Disposal is by the approved route."
+    },
+    "CLEAN-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the condition of the labels on the spray containers against humidity.",
+      "good_en": "The label is legible and not damaged."
+    },
+    "CLEAN-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the disinfectants are not stored near heat sources.",
+      "good_en": "Storage in a suitable place."
+    },
+    "CLEAN-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether there is adequate ventilation in the chemical store.",
+      "good_en": "No accumulated odours."
+    },
+    "CLEAN-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no old chemical spill in the store.",
+      "good_en": "The floor and the shelves are clean."
+    },
+    "CLEAN-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows how to handle a disinfectant spill.",
+      "good_en": "They explain the steps."
+    },
+    "CLEAN-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that damaged or cracked containers are not used.",
+      "good_en": "All the containers are intact."
+    },
+    "CLEAN-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the record of training of the workers on the preparation of disinfectants.",
+      "good_en": "The training is documented."
+    },
+    "CLEAN-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows the contact time for each material.",
+      "good_en": "They state the times accurately."
+    },
+    "CLEAN-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the conformity of the disinfectant used to the approved schedule for the area.",
+      "good_en": "No use of a non-dedicated disinfectant."
+    },
+    "CLEAN-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that one disinfectant is not used for a long period without rotation.",
+      "good_en": "The rotation is applied."
+    },
+    "CLEAN-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether a record exists for the evaluation of the efficacy of the disinfectants.",
+      "good_en": "The evaluation is documented and approved."
+    },
+    "CLEAN-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the availability of the cleaning SOP of the area at the point of use.",
+      "good_en": "The copy is available and valid."
+    },
+    "CLEAN-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the SOP issue number and its conformity to the approved.",
+      "good_en": "The latest issue is the one used."
+    },
+    "CLEAN-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOP states the tools, the disinfectants and the contact time.",
+      "good_en": "All the details are present."
+    },
+    "CLEAN-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleaning frequency schedule for each surface and its conformity to the SOP.",
+      "good_en": "The schedule is actually applied."
+    },
+    "CLEAN-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a dedicated cleaning record exists for each area.",
+      "good_en": "The record is approved and numbered."
+    },
+    "CLEAN-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the completeness of the cleaning record: date, time and performer.",
+      "good_en": "Every field is complete."
+    },
+    "CLEAN-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the signature of the performer and of the reviewer on the record.",
+      "good_en": "Two signatures are present."
+    },
+    "CLEAN-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the conformity of the recorded time to the actual shift.",
+      "good_en": "No recording of a time at which nobody worked."
+    },
+    "CLEAN-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there are no missing or torn pages in the record.",
+      "good_en": "The record is complete and sequential."
+    },
+    "CLEAN-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the supervisor's review of the record after each shift.",
+      "good_en": "The review is signed."
+    },
+    "CLEAN-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether a cleanliness status label is present on each equipment and area.",
+      "good_en": "The label is present in a visible place."
+    },
+    "CLEAN-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the label matches the actual cleanliness status.",
+      "good_en": "No clean label on a dirty place."
+    },
+    "CLEAN-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether an \"Under Cleaning\" label is present during the work.",
+      "good_en": "The label is posted throughout the cleaning."
+    },
+    "CLEAN-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the old label is removed before the new one is placed.",
+      "good_en": "No accumulation of labels."
+    },
+    "CLEAN-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether a cleaning validation report exists.",
+      "good_en": "The report is approved and covers the product and the area."
+    },
+    "CLEAN-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the report covers the products most difficult to clean.",
+      "good_en": "The worst case is stated."
+    },
+    "CLEAN-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether acceptance criteria for residue exist.",
+      "good_en": "The limits are defined and justified."
+    },
+    "CLEAN-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the validation was repeated after any change in the disinfectant or the tool.",
+      "good_en": "The revalidation is documented."
+    },
+    "CLEAN-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether a record of the visual check after cleaning exists.",
+      "good_en": "The visual check is documented."
+    },
+    "CLEAN-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the visual check is carried out with suitable lighting.",
+      "good_en": "The lighting is sufficient to detect residue."
+    },
+    "CLEAN-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether swab or rinse records exist if they are required.",
+      "good_en": "The results are within limits."
+    },
+    "CLEAN-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the microbiological monitoring results of the surfaces are within limits.",
+      "good_en": "No upward trend."
+    },
+    "CLEAN-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether an environmental monitoring plan covering the surfaces of the area exists.",
+      "good_en": "The plan is approved and updated."
+    },
+    "CLEAN-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the monitoring points cover the places that are difficult to clean.",
+      "good_en": "The points are defined on the drawing."
+    },
+    "CLEAN-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the floor cleaning record and its conformity to the approved frequency.",
+      "good_en": "No gaps in the frequency."
+    },
+    "CLEAN-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the cleaning is carried out after the end of each batch.",
+      "good_en": "The record proves it."
+    },
+    "CLEAN-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleaning of the area before the start of the batch (line clearance).",
+      "good_en": "Documented and approved."
+    },
+    "CLEAN-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that there are no residues of the previous batch in the area.",
+      "good_en": "No old materials or labels."
+    },
+    "CLEAN-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that all the labels of the previous batch are removed.",
+      "good_en": "No old label on the equipment."
+    },
+    "CLEAN-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleaning of the product-contact surfaces before each batch.",
+      "good_en": "The cleaning is documented."
+    },
+    "CLEAN-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether a record of the cleaning between products (changeover) exists.",
+      "good_en": "The record is complete."
+    },
+    "CLEAN-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a risk assessment of the transition between products exists.",
+      "good_en": "The assessment is approved."
+    },
+    "CLEAN-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleaning record of the fixed equipment inside the room.",
+      "good_en": "Every equipment is recorded."
+    },
+    "CLEAN-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the records are retained for the required period.",
+      "good_en": "Retention matches the policy."
+    },
+    "CLEAN-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether a defined person is assigned to each cleaning task.",
+      "good_en": "The allocation is written."
+    },
+    "CLEAN-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows the surface they are cleaning and the sequence.",
+      "good_en": "They explain the sequence from top to bottom."
+    },
+    "CLEAN-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the actual sequence of cleaning: from top to bottom.",
+      "good_en": "The sequence is applied."
+    },
+    "CLEAN-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the cleaning starts from the cleanest to the most contaminated.",
+      "good_en": "The direction is correct."
+    },
+    "CLEAN-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that a clean surface is not re-contaminated during cleaning.",
+      "good_en": "No wiping of a clean surface with a used tool."
+    },
+    "CLEAN-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the solution is changed when it becomes contaminated.",
+      "good_en": "No use of turbid water."
+    },
+    "CLEAN-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the record of the previous observations on cleaning.",
+      "good_en": "The observations are closed and without recurrence."
+    },
+    "CLEAN-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the deviations related to cleaning have been investigated by QA.",
+      "good_en": "The investigation is closed and assessed."
+    },
+    "CLEAN-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether a procedure exists for a failed cleaning validation result.",
+      "good_en": "The procedure includes re-cleaning and assessment."
+    },
+    "CLEAN-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the record of receipt and approval of a new disinfectant.",
+      "good_en": "The approval is documented before use."
+    },
+    "CLEAN-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the floor at the corners and under the equipment.",
+      "good_en": "No powder accumulation in the corners."
+    },
+    "CLEAN-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the ceiling and the absence of stains or peeling.",
+      "good_en": "The ceiling is intact and clean."
+    },
+    "CLEAN-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleaning of the high-level areas according to the schedule.",
+      "good_en": "The cleaning is recorded and recent."
+    },
+    "CLEAN-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the air grilles and that they are not blocked.",
+      "good_en": "The grilles are clean and the air passes."
+    },
+    "CLEAN-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the doors on both sides and of their handles.",
+      "good_en": "No trace of hands or powder."
+    },
+    "CLEAN-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the door gaskets and that they are free from powder.",
+      "good_en": "The gasket is clean and intact."
+    },
+    "CLEAN-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the drains and the absence of odours.",
+      "good_en": "The drain is clean and disinfected."
+    },
+    "CLEAN-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the floor under the pallets and the shelves.",
+      "good_en": "No accumulation in the hidden areas."
+    },
+    "CLEAN-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the lifting or moving of the equipment to clean under it.",
+      "good_en": "The cleaning under the equipment is documented."
+    },
+    "CLEAN-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the external surfaces of the equipment from powder.",
+      "good_en": "No layer of powder on the surfaces."
+    },
+    "CLEAN-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleaning of the control panels and the screens.",
+      "good_en": "Clean and without dust."
+    },
+    "CLEAN-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of protective cones or covers during wet cleaning.",
+      "good_en": "The protection is in place."
+    },
+    "CLEAN-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the containers and the trays used in the room.",
+      "good_en": "Free from residue."
+    },
+    "CLEAN-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleaning of the hand tools after each use.",
+      "good_en": "The cleaning is documented."
+    },
+    "CLEAN-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the balance, the tables and the shelves.",
+      "good_en": "No powder residue."
+    },
+    "CLEAN-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleaning of the barriers and the protective fences.",
+      "good_en": "Clean on both sides."
+    },
+    "CLEAN-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the waste bins from outside.",
+      "good_en": "No trace of powder or liquids."
+    },
+    "CLEAN-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleaning of the bins after each emptying.",
+      "good_en": "The cleaning is recorded."
+    },
+    "CLEAN-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleaning of the floor under the bins.",
+      "good_en": "No residue under the bin."
+    },
+    "CLEAN-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether there are stains on the floor that are difficult to remove.",
+      "good_en": "No old accumulated stains."
+    },
+    "CLEAN-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of a suitable detergent for each type of surface.",
+      "good_en": "The detergent matches the material."
+    },
+    "CLEAN-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect that the surfaces are not damaged by the disinfectants (colour change or peeling).",
+      "good_en": "The surfaces are intact."
+    },
+    "CLEAN-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a surface condition report exists.",
+      "good_en": "The report is recent."
+    },
+    "CLEAN-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the condition of the silicone at the corners and that it has not blackened.",
+      "good_en": "The silicone is intact and clean."
+    },
+    "CLEAN-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleaning of the drainage openings around the floor.",
+      "good_en": "Clean and not blocked."
+    },
+    "CLEAN-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no stagnant water at any point.",
+      "good_en": "The floor is dry after cleaning."
+    },
+    "CLEAN-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleaning of the area around the fixed equipment.",
+      "good_en": "The gaps are clean."
+    },
+    "CLEAN-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a schedule exists for cleaning the hidden areas.",
+      "good_en": "The schedule is approved and implemented."
+    },
+    "CLEAN-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the upper shelves and the cabinets.",
+      "good_en": "No dust on the upper surfaces."
+    },
+    "CLEAN-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleaning of the visible cables and pipes.",
+      "good_en": "Clean and without accumulation."
+    },
+    "CLEAN-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of the vacuum cleaner instead of dry sweeping.",
+      "good_en": "The method matches the SOP."
+    },
+    "CLEAN-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the floor after the completion of maintenance work.",
+      "good_en": "The cleaning is documented."
+    },
+    "CLEAN-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no grease or oil residue on the surfaces.",
+      "good_en": "No oily stains."
+    },
+    "CLEAN-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleaning of the tools used in maintenance before they are taken out.",
+      "good_en": "The cleaning is documented."
+    },
+    "CLEAN-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the product-contact surfaces are cleaned before each batch.",
+      "good_en": "The cleaning is documented."
+    },
+    "CLEAN-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cleanliness of the hoppers and the covers after use.",
+      "good_en": "No powder residue."
+    },
+    "CLEAN-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no accumulated powder in the blind corners of the equipment.",
+      "good_en": "No unclean dead areas."
+    },
+    "CLEAN-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether a plan exists for cleaning the areas that are difficult to reach.",
+      "good_en": "The plan is approved."
+    },
+    "CLEAN-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the worker knows the surfaces that are reached only with special tools.",
+      "good_en": "They explain the method."
+    },
+    "CLEAN-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect whether a weekly and monthly cleaning record of the area exists.",
+      "good_en": "The records are complete."
+    },
+    "CLEAN-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the conformity of the area status to the label at the start of the shift.",
+      "good_en": "The visual check is documented."
+    }
+  }
+}

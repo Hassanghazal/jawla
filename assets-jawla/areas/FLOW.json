@@ -1,0 +1,2381 @@
+{
+ "area_code": "FLOW",
+ "area_name_ar": "حركة الأشخاص والخامات بين الـgrades",
+ "items": [
+  {
+   "id": "FLOW-001",
+   "text": "راجع وجود flow diagram معتمد لحركة الأشخاص والخامات في القطاع",
+   "good": "مخطط معتمد وساري ومطابق للواقع",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 12.10",
+   "tags": [
+    "route",
+    "diagram"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-002",
+   "text": "طابق المسار الفعلي مع المخطط المعتمد خطوة بخطوة",
+   "good": "المسار الفعلي مطابق للمخطط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.7",
+   "tags": [
+    "route",
+    "layout"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-003",
+   "text": "تأكد إن المسار من الـgrade الأقل للـgrade الأعلى منفصل عن مسار الرجوع",
+   "good": "مدخل ومخرج منفصلان",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 5.2",
+   "tags": [
+    "route",
+    "one-way"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-004",
+   "text": "راجع وجود مسار واحد للاتجاه الواحد (one-way) وعلاماته على الأرض",
+   "good": "أسهم واضحة على الأرض",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "one-way",
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-005",
+   "text": "تأكد إن غرفة الوزن والـdispensary بتدخل من الـcorridor الصح",
+   "good": "المدخل مطابق للتصميم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "route",
+    "weighing"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-006",
+   "text": "راجع مدخل ومخرج غرفة الـgranulation وتأكد إنهم مش نفس الباب",
+   "good": "دخول وخروج منفصلان لو التصميم كده",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "route",
+    "granulation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-007",
+   "text": "راجع مسار الخامات من الـstaging للغرفة وتأكد إنه مش بيعدي على منطقة أنضف",
+   "good": "المسار بيحافظ على التدرج",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 5.2",
+   "tags": [
+    "material",
+    "route"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-008",
+   "text": "تأكد إن مسار الـwaste منفصل عن مسار الخامات النظيفة",
+   "good": "مساران منفصلان وواضحان",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.7",
+   "tags": [
+    "waste",
+    "route"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-009",
+   "text": "راجع مسار الـrejected material وتأكد إنه بيخرج من غير ما يعدي على منطقة إنتاج",
+   "good": "مسار مخصص وموسوم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "reject",
+    "route"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-010",
+   "text": "تأكد إن مسار المعدات (trolleys, drums) محدد ومش بيتعارض مع مسار الأشخاص",
+   "good": "مسارات منفصلة أو مواعيد منفصلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "equipment",
+    "route"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-011",
+   "text": "راجع مسار الـsampling من الغرفة للمعمل وتأكد إنه محدد",
+   "good": "مسار معتمد للعينات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "sampling",
+    "route"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-012",
+   "text": "تأكد إن مسار المستندات (batch record) محدد ومحمي",
+   "good": "المستندات بتتحرك في مسار معتمد",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documents",
+    "route"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-013",
+   "text": "راجع علامات الأرضيات (خطوط صفراء/حمراء) ومطابقتها للمسارات المعتمدة",
+   "good": "العلامات واضحة وغير مهترئة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "floor-marking"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-014",
+   "text": "تأكد إن كل باب فيه رقم أو كود مطابق للـlayout",
+   "good": "الأبواب مرقمة وواضحة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-015",
+   "text": "تأكد إن مفيش طريق مختصر (shortcut) مستخدم بين غرفتين",
+   "good": "كل العبور من المسار المعتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "route",
+    "sop"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-016",
+   "text": "راجع إن الممرات مش مستخدمة للتخزين أو كمساحة عمل",
+   "good": "الممر خالي من العوائق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.8",
+   "tags": [
+    "corridor",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-017",
+   "text": "راجع فصل غرف الـpotent وتأكد إن ليها مدخل ومخرج مخصصين",
+   "good": "مدخل مستقل ومسار محمي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.6",
+   "tags": [
+    "potent",
+    "route"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-018",
+   "text": "تأكد إن مسار الـpersonnel في منطقة الـpenicillin أو beta-lactam منفصل تماماً",
+   "good": "فصل كامل بدون تقاطع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.6",
+   "tags": [
+    "dedication",
+    "route"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-019",
+   "text": "راجع مسار الدخول لغرفة الـcoating وتأكد إنه مش بيعدي على منطقة الـcompression",
+   "good": "المسار مباشر وبدون تقاطع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "route",
+    "coating"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-020",
+   "text": "راجع مسار الخامات من الـwarehouse للـdispensary وتأكد إنه محدد",
+   "good": "مسار معتمد وموثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.20",
+   "tags": [
+    "material",
+    "route"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-021",
+   "text": "راجع مسار الـprinted packaging material وتأكد إنه محمي ومقفول",
+   "good": "المواد المطبوعة بتتحرك في حاويات مقفولة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.25",
+   "tags": [
+    "packaging",
+    "route"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-022",
+   "text": "تأكد إن مسار الـcontractors والفنيين محدد ومصحوب",
+   "good": "كل فني بيتحرك بمسار معتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "contractor",
+    "route"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-024",
+   "text": "تأكد إن مفيش رجوع من منطقة أنضف لمنطقة أقل بدون تغيير أو تدبير محدد",
+   "good": "الرجوع له إجراء معتمد",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 5.2",
+   "tags": [
+    "step-up",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-025",
+   "text": "راجع إجراء الـstep-up عند كل باب وتأكد إنه مكتوب ومطبق",
+   "good": "الخطوات معروفة للعاملين",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "step-up",
+    "sop"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-027",
+   "text": "تأكد إن مفيش شخص بيرجع لغرفة أنضف بعد ما دخل غرفة أقل نظافة",
+   "good": "مفيش رجوع عكسي بدون تدبير",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 5.2",
+   "tags": [
+    "step-up",
+    "movement"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-029",
+   "text": "تأكد إن الـovergarment بيتغير لما بيرجع من منطقة أقل نظافة",
+   "good": "تغيير فعلي مش شكلي",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-030",
+   "text": "راجع إن الفصل الزمني بين مرور نظيف ومرور ملوث مطبق لو المسار مشترك",
+   "good": "الفصل موثق وملتزم به",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 5.2",
+   "tags": [
+    "separation",
+    "time"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-031",
+   "text": "تأكد إن جدول الفصل الزمني معتمد ومتاح للمشرفين",
+   "good": "الجدول معلن ومحدث",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "separation",
+    "schedule"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-032",
+   "text": "راجع إن مفيش تعارض زمني بين نقل خامة نظيفة ونقل waste في نفس الممر",
+   "good": "المواعيد مش متعارضة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "separation",
+    "waste"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-033",
+   "text": "تأكد إن التنظيف بيتم بعد مرور الـwaste وقبل المرور النظيف",
+   "good": "التسلسل مطبق ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "cleaning",
+    "separation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-034",
+   "text": "راجع سجل الحركة لو موجود وتأكد إنه بيثبت الفصل الزمني",
+   "good": "السجل يثبت الالتزام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "log",
+    "separation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-035",
+   "text": "تأكد إن الـairlock مستخدم للغرض المصمم له مش كغرفة تخزين",
+   "good": "الـairlock فاضي من أي تخزين",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "airlock"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-036",
+   "text": "راجع إن الـairlock مش مستخدم كطريق مختصر بين قطاعين",
+   "good": "الاستخدام مطابق للتصميم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "airlock",
+    "route"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-037",
+   "text": "اختبر الـinterlock وراقب إن البابين مش بيتفتحوا في نفس الوقت",
+   "good": "الـinterlock شغال وفعلي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "interlock",
+    "airlock"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-038",
+   "text": "تأكد إن وقت الـflush بين مرحلتي الـairlock محترم قبل فتح الباب التاني",
+   "good": "الزمن مطابق للـSOP",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "airlock",
+    "timing"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-039",
+   "text": "راجع إن الـairlock نضيف ومفيش فيه كراتين أو أدوات",
+   "good": "الـairlock نضيف وفاضي",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "airlock",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-040",
+   "text": "تأكد إن الـairlock بيتنظف بتردد محدد ومطابق للـSOP",
+   "good": "سجل التنظيف مكتمل",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "airlock",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-041",
+   "text": "راجع استخدام الـpass box للمواد الصغيرة وتأكد إنه مش للـwaste",
+   "good": "الاستخدام مطابق للغرض",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "passbox",
+    "waste"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-042",
+   "text": "تأكد إن الـpass box مش مستخدم لنقل أدوات ملوثة للجهة النظيفة",
+   "good": "الاتجاه واحد من النظيف للملوث أو حسب التصميم",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 5.2",
+   "tags": [
+    "passbox"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-043",
+   "text": "اختبر interlock الـpass box وتأكد إن البابين مش بيتفتحوا مع بعض",
+   "good": "الـinterlock شغال",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "passbox",
+    "interlock"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-044",
+   "text": "راجع إن الـpass box بيتنظف بعد كل استخدام أو حسب التردد المعتمد",
+   "good": "سجل التنظيف موجود",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "passbox",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-045",
+   "text": "تأكد إن لمبة الـUV في الـpass box شغالة ومسجل عمرها",
+   "good": "اللمبة شغالة ومتابعة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "passbox",
+    "uv"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-046",
+   "text": "تأكد إن حجم الـpass box مناسب للمواد المنقولة ومش بيتزحم",
+   "good": "الحمل داخل الحد",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "passbox"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-047",
+   "text": "افحص gasket أبواب الـpass box وتأكد إنه سليم",
+   "good": "الإغلاق محكم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "passbox",
+    "seal"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-048",
+   "text": "راجع طريقة نقل المعدات الكبيرة وتأكد إنها بتم من خلال airlock مناسب",
+   "good": "المسار مطابق للتصميم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "equipment",
+    "airlock"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-050",
+   "text": "راجع إن الـtrolley مخصصة للمنطقة ومش بتخرج لمسارات ملوثة وترجع",
+   "good": "كل منطقة ليها عرباتها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "trolley",
+    "route"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-051",
+   "text": "تأكد إن الـairlock بيستخدم لنقل الأشخاص مش الخامات في نفس الوقت",
+   "good": "فصل الاستخدام بالتصميم أو بالمواعيد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "airlock",
+    "separation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-052",
+   "text": "راجع وجود لافتة على كل airlock توضح الغرض والاتجاه",
+   "good": "اللافتة واضحة ومطابقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "airlock",
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-054",
+   "text": "راجع إن الـmaterial airlock مش مستخدم لعبور الأشخاص",
+   "good": "كل airlock للغرض المصمم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.7",
+   "tags": [
+    "airlock",
+    "route"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-055",
+   "text": "راجع مسار الخامات الداخل للغرفة وتأكد إنه بيتم من الـpass box أو الباب المخصص",
+   "good": "المسار مطابق للـSOP",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "material",
+    "route"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-056",
+   "text": "تأكد إن الخامات بتدخل في حاويات مغلقة ونضيفة",
+   "good": "الحاويات مغلقة وموسومة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.10",
+   "tags": [
+    "material",
+    "container"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-057",
+   "text": "راجع إن الـouter packaging بيتشال في المكان المخصص قبل الدخول",
+   "good": "الـdeboxing بيتم في منطقة محددة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.20",
+   "tags": [
+    "material",
+    "deboxing"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-058",
+   "text": "تأكد إن الكراتين مش بتدخل منطقة الإنتاج",
+   "good": "مفيش كرتون داخل الغرف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "material",
+    "carton"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-059",
+   "text": "راجع وجود منطقة deboxing منفصلة وبتنظيف مناسب",
+   "good": "المنطقة محددة وموسومة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "deboxing"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-060",
+   "text": "تأكد إن الـpallets بتتشال أو بتتغطى قبل الدخول",
+   "good": "البالتات مش بتدخل الغرفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "pallet"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-061",
+   "text": "راجع تنظيف الحاويات من بره قبل دخولها",
+   "good": "التنظيف بيتم عند البوابة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "cleaning",
+    "container"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-062",
+   "text": "تأكد إن الخامات بتتحط في الـstaging المخصص مش في الممر",
+   "good": "التخزين في المكان المخصص",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.8",
+   "tags": [
+    "staging"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-064",
+   "text": "تأكد إن الخامات الـreleased فقط اللي بتدخل الغرفة",
+   "good": "مفيش خامة quarantined في الإنتاج",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.34",
+   "tags": [
+    "status-label",
+    "material"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-065",
+   "text": "راجع إن مفيش خامة من دفعة تانية في الغرفة أثناء التصنيع",
+   "good": "غرفة واحدة لمنتج واحد في نفس الوقت",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.9",
+   "tags": [
+    "segregation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-067",
+   "text": "راجع الـSOP بتاع حركة الأشخاص ومطابقته للواقع الملاحظ",
+   "good": "الممارسة مطابقة للـSOP",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "sop",
+    "gap"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-068",
+   "text": "سجل أي فرق بين الـSOP والواقع وابدأ إجراء تصحيحي",
+   "good": "الفرق موثق ومتابع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "sop",
+    "deviation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-069",
+   "text": "اسأل العامل عن إجراء الدخول والخروج وقارن إجابته بالـSOP",
+   "good": "الإجابة مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "training",
+    "sop"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-070",
+   "text": "راجع إن الـSOP محدث بعد أي تغيير في الـlayout",
+   "good": "الـSOP مطابق للوضع الحالي",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "sop",
+    "change-control"
+   ],
+   "core": false,
+   "triggers": [
+    "first_batch"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-071",
+   "text": "تأكد إن الممارسة المتعارف عليها (ده إحنا بنعمله كده) مش مخالفة للـSOP",
+   "good": "مفيش عرف مخالف مكتوب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "sop",
+    "drift"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-072",
+   "text": "راجع إن الـworkaround المؤقت (باب مفتوح، مسار بديل) مش بقى دائم",
+   "good": "مفيش حل مؤقت مستمر",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "drift",
+    "workaround"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-074",
+   "text": "راجع إن العاملين الجدد بيتدربوا قبل الدخول للمنطقة",
+   "good": "تدريب قبل التكليف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-075",
+   "text": "تأكد إن المشرف بيراقب الالتزام بالمسارات فعلياً",
+   "good": "المراقبة موثقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "supervision"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-076",
+   "text": "راجع إن الـQA بيعمل جولات على الحركة مش بس على السجلات",
+   "good": "جولات موثقة بملاحظات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "qa",
+    "tour"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-077",
+   "text": "تأكد إن أي انحراف في المسار اتسجل واتحقق",
+   "good": "الانحراف موثق ومغلق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "deviation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-078",
+   "text": "راجع مسار الخروج من الغرفة بعد نهاية العملية وتأكد إنه مطابق",
+   "good": "الخروج من المسار المعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "route",
+    "exit"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-079",
+   "text": "تأكد إن الـwaste بيتجمع في حاويات مقفولة وموسومة قبل الخروج",
+   "good": "الحاويات مقفولة وموسومة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-080",
+   "text": "راجع مسار الـwaste وتأكد إنه مش بيعدي على منطقة نظيفة",
+   "good": "مسار منفصل ومحدد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.7",
+   "tags": [
+    "waste",
+    "route"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-081",
+   "text": "تأكد إن أكياس الـwaste مقفولة قبل الخروج من الغرفة",
+   "good": "الأكياس مقفولة ومحكمة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "sealing"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-082",
+   "text": "راجع إن الـwaste بيتنقل في عربة مخصصة وموسومة",
+   "good": "عربة مخصصة للـwaste",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "waste",
+    "trolley"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-083",
+   "text": "تأكد إن الـwaste مش بيتخزن في الممر أو الـairlock",
+   "good": "مفيش تراكم في المسارات",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-084",
+   "text": "راجع مسار الـrejected tablets أو الـbulk المرفوض وتأكد إنه موثق",
+   "good": "المرفوض بيتنقل في حاوية مقفولة موسومة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "reject",
+    "waste"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-085",
+   "text": "تأكد إن الـprinted packaging waste بيتدمر بطريقة موثقة",
+   "good": "التدمير موثق ومصحوب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.25",
+   "tags": [
+    "packaging",
+    "waste"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-086",
+   "text": "راجع إن مفيش تقاطع بين عربة الـwaste وعربة الخامات في نفس الممر",
+   "good": "التقاطع ممنوع أو بفصل زمني",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "waste",
+    "crossing"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-087",
+   "text": "تأكد إن عربات التنظيف ليها مسار ومواعيد محددة",
+   "good": "التنظيف بعد الإنتاج وبترتيب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "cleaning",
+    "route"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-089",
+   "text": "تأكد إن الـdirty linen أو الـovergarments المستعملة ليها مسار خروج محدد",
+   "good": "مسار مخصص وموسوم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "linen",
+    "route"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-090",
+   "text": "راجع مسار الـreturned goods والـrecalled materials وتأكد إنه معزول",
+   "good": "مسار معزول وموثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "returns",
+    "route"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-092",
+   "text": "راجع إن أي تسريب أو انسكاب في الممر اتنظف فوراً وبطريقة موثقة",
+   "good": "إجراء الانسكاب مطبق",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "spill",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-093",
+   "text": "تأكد إن مفيش مواد غذائية أو مشروبات في مسارات الإنتاج",
+   "good": "ممنوع الأكل والشرب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.30",
+   "tags": [
+    "personnel",
+    "hygiene"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-094",
+   "text": "راجع حركة الأشخاص بين الغرف خلال الشيفت وتأكد إنها للعمل فقط",
+   "good": "مفيش تنقل بدون سبب عمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "personnel",
+    "movement"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-095",
+   "text": "تأكد إن العامل مش بيتنقل بين خطين مختلفين في نفس الوقت",
+   "good": "كل عامل في منطقة واحدة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "personnel",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-096",
+   "text": "راجع إجراء تغيير الشيفت وتأكد إنه مش بيسبب تزاحم في الـairlock",
+   "good": "التسليم بيتم بترتيب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "shift",
+    "airlock"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-097",
+   "text": "تأكد إن عدد الأشخاص في الغرفة مطابق للحد المصمم",
+   "good": "العدد داخل الحد ومسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "occupancy"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-098",
+   "text": "راجع إن الـRDS بيحدد أقصى عدد أشخاص للغرفة",
+   "good": "الحد مكتوب وواضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "occupancy",
+    "rds"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-100",
+   "text": "راجع سلوك الأشخاص داخل الغرفة (سرعة الحركة، التلامس مع الأسطح)",
+   "good": "حركة هادية وبدون تلامس غير ضروري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "behaviour"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-101",
+   "text": "تأكد إن الـbreaks بتحصل بره منطقة الإنتاج وبإجراء خروج معتمد",
+   "good": "الخروج بيتطلب إعادة gowning",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "break",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-103",
+   "text": "تأكد إن مفيش شخص بيدخل الغرفة وهو مريض أو مصاب بجرح مكشوف",
+   "good": "الفحص الصحي بيتم قبل الدخول",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.17",
+   "tags": [
+    "health"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-105",
+   "text": "راجع نظافة الأيدي والأظافر وعدم استخدام مستحضرات تجميل",
+   "good": "المظهر مطابق لسياسة النظافة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "hygiene"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-107",
+   "text": "راجع تغيير الـgloves بتردد محدد وأثناء العمل",
+   "good": "التغيير بيتم في المواعيد المعتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gloves"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-108",
+   "text": "تأكد إن الـmask بيتلبس صح وبيتغير لما يبقى مبلول أو متسخ",
+   "good": "الاستخدام صحيح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "mask"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-110",
+   "text": "تأكد إن الـgown بيتقفل صح ومش بيسيب جلد مكشوف",
+   "good": "تغطية كاملة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-111",
+   "text": "راجع إن الـgown بيتغير لما بيتلوث أو بعد فترة محددة",
+   "good": "التغيير موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-112",
+   "text": "تأكد إن الـvisitors بيدخلوا بتصريح ومصحوبين ومسجلين",
+   "good": "كل زائر مسجل ومصحوب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "visitor",
+    "access"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-114",
+   "text": "تأكد إن الـcontractors بيدخلوا بتصريح عمل وتدريب مناسب",
+   "good": "التصريح والتدريب موثقان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.10",
+   "tags": [
+    "contractor"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-115",
+   "text": "راجع إن الفني بيتحرك بمسار معتمد وبيتطهير أدواته",
+   "good": "الأدوات مطهرة والمسار محدد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "contractor",
+    "tools"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-116",
+   "text": "تأكد إن الصيانة أثناء الإنتاج بتتم بموافقة ومبرر",
+   "good": "الموافقة موثقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-117",
+   "text": "راجع حركة الأشخاص أثناء التنظيف وتأكد إنها مش بتعارض النظافة",
+   "good": "التنظيف بيتم بدون حركة عكسية",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "movement"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-118",
+   "text": "تأكد إن الغرفة فاضية أو محمية أثناء التنظيف العميق",
+   "good": "إجراء التنظيف محدد",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-119",
+   "text": "راجع إجراءات الحركة أثناء الـfumigation أو الـdisinfection الدوري",
+   "good": "ممنوع الدخول للفترة المحددة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "fumigation",
+    "access"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-121",
+   "text": "راجع إن حركة الأشخاص مسجلة في الـbatch record لو مطلوبة",
+   "good": "التسجيل مكتمل",
+   "sev": "Major",
+   "ref": "21 CFR 211.188",
+   "tags": [
+    "batch-record",
+    "log"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-122",
+   "text": "تأكد إن سجل الدخول والخروج للغرفة موجود ومحدث",
+   "good": "سجل بوقت الدخول والخروج",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "log",
+    "entry-exit"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-123",
+   "text": "راجع سجل الدخول وفيه الاسم والوقت والغرض",
+   "good": "الحقول مكتملة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "log"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-124",
+   "text": "تأكد إن الـlog مطابق للـbatch record في الأسماء والأوقات",
+   "good": "التطابق كامل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "log",
+    "consistency"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-125",
+   "text": "راجع إن مفيش توقيع جماعي أو توقيع بعد انتهاء الشيفت",
+   "good": "التوقيع في وقته",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "log",
+    "data-integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-127",
+   "text": "راجع سجل الـpass box لو موجود ومطابق للاستخدام",
+   "good": "السجل مكتمل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "passbox",
+    "log"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-128",
+   "text": "راجع سجل الـairlock وفيه من عبر ومتى",
+   "good": "السجل مكتمل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "airlock",
+    "log"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-129",
+   "text": "تأكد إن door open alarms متراجعة ومسجل سببها",
+   "good": "المراجعة موثقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "alarm",
+    "log"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-130",
+   "text": "راجع إن سجلات الحركة محفوظة للمدة المطلوبة",
+   "good": "الحفظ مطابق للسياسة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "retention"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-132",
+   "text": "راجع مدخل الخامات للغرفة وتأكد إنه مسجل بالوقت",
+   "good": "التسجيل دقيق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "material",
+    "log"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-133",
+   "text": "تأكد إن كل حاوية خامات ليها وزن أو عدد مطابق للـbatch record",
+   "good": "التطابق موثق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.101",
+   "tags": [
+    "material",
+    "batch-record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-134",
+   "text": "راجع إرجاع الخامات الزائدة للـstaging وتأكد إنه موثق ومقفول",
+   "good": "الإرجاع مسجل ومغلق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "material",
+    "return"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-135",
+   "text": "تأكد إن الخامات المرتجعة مش بتتحط مع خامات جديدة",
+   "good": "فصل واضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "material",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-136",
+   "text": "راجع إن الـdispensed materials بتتنقل في حاويات مغلقة وموسومة",
+   "good": "الحاويات مقفولة وموسومة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.37",
+   "tags": [
+    "material",
+    "container"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-137",
+   "text": "تأكد إن الـsampling من الحاويات بيتم في مكان مخصص ومحمي",
+   "good": "مكان السحب مطابق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "sampling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-138",
+   "text": "راجع إن عينات الـIPQC بتتنقل من الغرفة بطريقة محمية",
+   "good": "النقل محمي وموثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "sampling",
+    "ipqc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-139",
+   "text": "تأكد إن العينات مش بتتخزن في الممر أو في غرفة الإنتاج",
+   "good": "التخزين في المكان المخصص",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "sampling",
+    "staging"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-140",
+   "text": "راجع إن أدوات الـsampling بتتنظف أو تستبدل بين المنتجات",
+   "good": "أدوات مخصصة أو مغسولة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "sampling",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-141",
+   "text": "تأكد إن الـIPQC equipment (balances, hardness tester) بتتنقل بطريقة لا تلوث المنطقة",
+   "good": "النقل نظيف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "ipqc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-142",
+   "text": "راجع إن الـbulk بين المراحل بيتنقل في حاويات موسومة باسم المنتج والدفعة",
+   "good": "الوسم كامل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.12",
+   "tags": [
+    "bulk",
+    "labelling"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-143",
+   "text": "تأكد إن حاويات الـbulk مقفولة أثناء النقل",
+   "good": "الأغطية محكمة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "bulk",
+    "container"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-146",
+   "text": "راجع إن الخامات مش بتتخزن على الأرض مباشرة",
+   "good": "الحاويات على رفوف أو بالتات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-147",
+   "text": "تأكد إن مفيش تلامس بين حاويات دفعتين مختلفتين",
+   "good": "فصل مادي واضح",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-148",
+   "text": "راجع إن المواد المطبوعة بتتسلم وتترجع بعدّ ومطابقة",
+   "good": "العدّ والمطابقة موثقان",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "packaging",
+    "reconciliation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-149",
+   "text": "تأكد إن الـline clearance بعد نهاية الدفعة بيشمل الـbulk والـwaste والـdocuments",
+   "good": "الـclearance مكتمل وموقع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "line-clearance"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-150",
+   "text": "راجع إن مفيش بقايا من الدفعة السابقة في الغرفة أو على المعدات",
+   "good": "الغرفة فاضية تماماً",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "line-clearance",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-151",
+   "text": "تأكد إن الـstatus board للغرفة محدث (منتج، دفعة، مرحلة)",
+   "good": "اللوحة مطابقة للواقع",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "status-board"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-152",
+   "text": "راجع إن الغرفة متسجلة كـin use ومفيش استخدام مزدوج",
+   "good": "الاستخدام الحصري موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.9",
+   "tags": [
+    "room-status"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-153",
+   "text": "تأكد إن مفيش تخزين مؤقت لمعدات في الممر بين الدفعات",
+   "good": "المعدات في أماكنها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-154",
+   "text": "راجع عادة فتح الباب للتسهيل أو التهوية",
+   "good": "الأبواب مقفولة دايماً",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "door",
+    "drift"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-155",
+   "text": "راجع عادة استخدام الـmaterial airlock لعبور الأشخاص",
+   "good": "الاستخدام مطابق للتصميم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "airlock",
+    "drift"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-156",
+   "text": "راجع عادة تحميل الـpass box فوق طاقته أو تركه مفتوح",
+   "good": "الاستخدام مطابق للـSOP",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "passbox",
+    "drift"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-157",
+   "text": "راجع عادة إدخال كراتين أو صناديق خشب للمنطقة",
+   "good": "ممنوع دخول الكرتون",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "carton",
+    "drift"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-158",
+   "text": "راجع عادة تخزين الـwaste في الممر لحد نهاية الشيفت",
+   "good": "الـwaste بيخرج فوراً",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "waste",
+    "drift"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-159",
+   "text": "راجع عادة استخدام نفس الـtrolley لكل المناطق",
+   "good": "كل منطقة ليها عربتها",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "trolley",
+    "drift"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-161",
+   "text": "راجع عادة دخول شخص غير مصرح بالمرور للغرفة بمساعدة زميل",
+   "good": "الدخول بتصريح فقط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "access",
+    "drift"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-162",
+   "text": "راجع عادة نقل العينات في جيب الـgown",
+   "good": "العينات في حاويات معتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "sampling",
+    "drift"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-164",
+   "text": "راجع عادة تمديد سلك أو خرطوم من غرفة لغرفة عبر الباب",
+   "good": "ممنوع تمرير الكابلات بين الغرف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "drift",
+    "door"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-165",
+   "text": "راجع عادة فتح الباب بين غرفتين متجاورتين في نفس الوقت",
+   "good": "ممنوع الفتح المتزامن",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "drift"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-166",
+   "text": "راجع عادة مرور الأشخاص من غرفة أنضف لمنطقة أقل نظافة ثم الرجوع",
+   "good": "الرجوع بتدبير معتمد",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 5.2",
+   "tags": [
+    "movement",
+    "drift"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-167",
+   "text": "راجع عادة استخدام الـairlock كممر بين قطاعين",
+   "good": "الـairlock للغرض المصمم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "airlock",
+    "drift"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-169",
+   "text": "راجع عادة فتح الباب للتهوية بعد انسكاب أو تراب",
+   "good": "الاستجابة للانسكاب معتمدة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "spill",
+    "drift"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-170",
+   "text": "راجع عادة تسجيل الدخول في نهاية الشيفت بدل وقت الدخول",
+   "good": "التسجيل في وقته",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "log",
+    "data-integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-171",
+   "text": "راجع عادة توقيع المشرف عن العاملين",
+   "good": "كل شخص يوقع عن نفسه",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "signature"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-172",
+   "text": "تأكد إن أي ملاحظة على الحركة من الجولة السابقة اتقفلت",
+   "good": "الملاحظات مغلقة بفعالية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "capa"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "FLOW-174",
+   "text": "تأكد إن التدريب على المسارات بيتكرر بعد أي تغيير",
+   "good": "إعادة التدريب موثقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "training",
+    "change-control"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-175",
+   "text": "راجع إن الـSOP بيحدد ماذا يحدث عند تعارض مسارين",
+   "good": "الحل مكتوب وواضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "sop"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-176",
+   "text": "تأكد إن الـSOP بيحدد مدة فتح الباب المسموحة",
+   "good": "المدة محددة رقمياً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "sop",
+    "door"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-177",
+   "text": "راجع إن الـSOP بيحدد عدد الأشخاص المسموح لكل غرفة",
+   "good": "الحد مكتوب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "sop",
+    "occupancy"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-178",
+   "text": "تأكد إن الـSOP بيحدد إجراء نقل العينات والخامات",
+   "good": "الإجراء تفصيلي",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "sop",
+    "material"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-179",
+   "text": "راجع إن الـSOP بيحدد إجراء التخلص من الـwaste داخل الغرفة",
+   "good": "الإجراء تفصيلي",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "sop",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-180",
+   "text": "تأكد إن العاملين عارفين إيه اللي يعملوه لو المسار اتسد",
+   "good": "الإجراء البديل معتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "sop",
+    "contingency"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-181",
+   "text": "راجع إن الحركة أثناء الـchangeover بين منتجين منظمة ومعتمدة",
+   "good": "خطة changeover موثقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "changeover"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-182",
+   "text": "تأكد إن مفيش تزامن بين تفكيك الدفعة السابقة وبدء التالية",
+   "good": "فصل زمني أو مكاني",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "changeover",
+    "separation"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-183",
+   "text": "راجع إن مفيش حركة للـpersonnel بين منطقتين مختلفتين في نفس الوقت بدون تغيير gown",
+   "good": "تغيير الـgown إجباري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "gowning",
+    "crossing"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-184",
+   "text": "تأكد إن الـentry log بيوضح الغرض من الدخول (تصنيع، تنظيف، صيانة)",
+   "good": "الغرض مكتوب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "log"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-185",
+   "text": "راجع إن سجل الدخول متاح للمراجعة وقت التفتيش",
+   "good": "السجلات متاحة وفورية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "log",
+    "inspection"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-186",
+   "text": "تأكد إن الـmovement log بيتطابق مع الـCCTV أو الـaccess control لو موجود",
+   "good": "التطابق متحقق",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "log",
+    "access-control"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-187",
+   "text": "راجع إن نظام الـaccess control بيمنع الدخول لغير المصرح",
+   "good": "البطاقات مبرمجة صح",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "access-control"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-188",
+   "text": "تأكد إن بطاقات الدخول مش بتتشارك بين الأشخاص",
+   "good": "كل بطاقة لشخص واحد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "access-control"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-189",
+   "text": "راجع إن صلاحيات الدخول بتتراجع دورياً وبتتشال عند النقل",
+   "good": "المراجعة موثقة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "access-control",
+    "review"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-190",
+   "text": "تأكد إن الـemergency exit مش بيستخدم كمسار عادي ومسجل لو استخدم",
+   "good": "الاستخدام للطوارئ فقط",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "exit",
+    "route"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "FLOW-191",
+   "text": "راجع إن الحركة بين الـwarehouse والقطاع محكومة ببوابة ومسجلة",
+   "good": "البوابة منظمة والسجل مكتمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.20",
+   "tags": [
+    "warehouse",
+    "log"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-192",
+   "text": "تأكد إن الخامات بتدخل القطاع بموافقة QC وstatus released",
+   "good": "الموافقة موثقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.34",
+   "tags": [
+    "material",
+    "qc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-193",
+   "text": "راجع إن مفيش خامات بتدخل من مسار الـpersonnel",
+   "good": "كل خامة من مسارها",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "material",
+    "route"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-194",
+   "text": "تأكد إن أي خامة اتفتحت واترجعت للـstaging ليها وسم وتاريخ فتح",
+   "good": "الوسم مكتمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "material",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-195",
+   "text": "راجع إن صلاحية الخامات المفتوحة محددة ومطبقة",
+   "good": "الصلاحية مكتوبة ومحترمة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "material",
+    "expiry"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-196",
+   "text": "تأكد إن الحركة الكلية للقطاع (دخول وخروج) مسجلة يومياً",
+   "good": "سجل يومي مكتمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "log"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-197",
+   "text": "راجع تقرير الجولة وفيه ملاحظات حركة محددة مش عامة",
+   "good": "الملاحظات محددة وقابلة للتصحيح",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "tour",
+    "report"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "FLOW-199",
+   "text": "راجع إن الممارسات المخالفة المتكررة اتحللت من جذورها",
+   "good": "تحليل جذري مكتوب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1, 1.4(xiv)",
+   "tags": [
+    "rca"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "FLOW-200",
+   "text": "قيّم الأداء العام: هل المسارات محترمة في كل الجولات والملاحظات قليلة ومتجهة للانخفاض",
+   "good": "اتجاه واضح للتحسن",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "trend",
+    "overall"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

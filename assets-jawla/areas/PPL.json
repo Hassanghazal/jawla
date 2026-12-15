@@ -1,0 +1,2268 @@
+{
+ "area_code": "PPL",
+ "area_name_ar": "الأشخاص والسلوك",
+ "items": [
+  {
+   "id": "PPL-002",
+   "text": "افحص وجود لافتة بالسعة القصوى للغرفة",
+   "good": "الرقم مكتوب وواضح عند المدخل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "labels",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-003",
+   "text": "تحقق من مطابقة عدد الحاضرين لسجل الدخول",
+   "good": "السجل يعكس الواقع بدون فروق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-004",
+   "text": "افحص سجل الحضور داخل المنطقة وتوقيته",
+   "good": "كل دخول وخروج مسجل بالوقت",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-005",
+   "text": "تأكد من أن الدخول مقصور على العاملين المصرح لهم",
+   "good": "لا شخص غير مصرح داخل الغرفة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.16",
+   "tags": [
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-006",
+   "text": "تحقق من أن كل شخص داخل المنطقة له سبب عمل واضح",
+   "good": "لا وجود لأشخاص بلا مهمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-007",
+   "text": "افحص عدم دخول أشخاص في أثناء العمليات الحرجة بلا ضرورة",
+   "good": "الحد الأدنى من الحضور أثناء التعرض للمنتج",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-008",
+   "text": "تحقق من إغلاق الباب خلف كل شخص يدخل أو يخرج",
+   "good": "لا بقاء للباب مفتوحا",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "people",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-009",
+   "text": "افحص عدم استخدام مداخل غير مخصصة للأفراد",
+   "good": "كل دخول من المسار المعتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-010",
+   "text": "تأكد من أن الزوار برفقة شخص مسؤول",
+   "good": "كل زائر مصحوب طوال الزيارة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.13",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-011",
+   "text": "افحص تسجيل الزوار في سجل الزيارات",
+   "good": "الاسم والوقت والهدف مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-012",
+   "text": "تحقق من أن المقاولين تلقوا تدريبا على دخول المنطقة",
+   "good": "التدريب موثق قبل الدخول",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.13",
+   "tags": [
+    "training",
+    "people"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-013",
+   "text": "افحص وجود بطاقة أو تصريح دخول ساري لكل عامل",
+   "good": "البطاقة سارية وواضحة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-014",
+   "text": "تحقق من أن العامل يعرف الـSOP الخاص بالمنطقة",
+   "good": "يستطيع شرح الخطوات الأساسية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "training",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-015",
+   "text": "افحص توفر سجل تدريب محدث للعاملين بالغرفة",
+   "good": "كل عامل لديه سجل ساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "training",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-016",
+   "text": "تأكد من أن التدريب يشمل الجاوننج والنظافة والسلوك",
+   "good": "المواضيع الثلاثة موثقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.10",
+   "tags": [
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-017",
+   "text": "افحص صلاحية التدريب السنوي",
+   "good": "لم يتجاوز العام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.10",
+   "tags": [
+    "training",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-018",
+   "text": "تحقق من أن التدريب على الـSOP الجديد تم قبل تنفيذه",
+   "good": "التاريخ قبل سريان الإصدار",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.10",
+   "tags": [
+    "training",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "first_batch"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-019",
+   "text": "افحص معرفة العامل بحدود المنطقة وتصنيفها",
+   "good": "العامل يذكر التصنيف بدقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-020",
+   "text": "تأكد من أن العامل يعرف إجراء الإبلاغ عن أي مخالفة",
+   "good": "يشرح الطريقة والجهة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-021",
+   "text": "افحص معرفة العامل بحدود درجة الحرارة والرطوبة والـDP",
+   "good": "يذكر الحدود المعتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-022",
+   "text": "تحقق من أن العامل تلقى تدريبا على المناولة الآمنة للمواد",
+   "good": "التدريب موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "training",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-023",
+   "text": "افحص وجود نسخة من الـSOP قريبة من نقطة العمل",
+   "good": "النسخة متاحة وسارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-024",
+   "text": "تأكد من أن الـSOP المتاح هو أحدث إصدار",
+   "good": "رقم الإصدار مطابق للمعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-025",
+   "text": "افحص عدم وجود نسخ ملغاة من الـSOP في المنطقة",
+   "good": "لا نسخ قديمة متداولة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-026",
+   "text": "تحقق من أن العامل يعرف ما يجب فعله عند حدوث انحراف",
+   "good": "يشرح التوقف والإبلاغ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.15",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-027",
+   "text": "افحص إلمام العامل بمتطلبات السلامة في المنطقة",
+   "good": "يعرف المخاطر وإجراءات الوقاية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2",
+   "tags": [
+    "safety",
+    "training"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-028",
+   "text": "تأكد من أن العامل يعرف مواقع معدات السلامة",
+   "good": "يذكر موقع الطفاية ومخرج الطوارئ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "safety",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-029",
+   "text": "افحص معرفة العامل بكيفية التصرف عند انقطاع الكهرباء",
+   "good": "يشرح الخطوات الصحيحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "safety",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-031",
+   "text": "افحص سجل الحضور في الوردية السابقة ومطابقته",
+   "good": "السجل مكتمل ومطابق للواقع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-032",
+   "text": "تأكد من أن العدد داخل الغرفة يتناسب مع حجم العمل",
+   "good": "لا ازدحام يعيق الحركة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-033",
+   "text": "تحقق من أن العاملين لا يتجمعون في نقاط تسبب تكدسا",
+   "good": "التوزيع مناسب داخل الغرفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-034",
+   "text": "افحص عدم وجود أطفال أو غير عاملين في المنطقة",
+   "good": "لا تواجد لغير المصرح لهم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "people",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-035",
+   "text": "تأكد من تسجيل خروج كل شخص عند مغادرة المنطقة",
+   "good": "السجل يعكس الخروج",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-036",
+   "text": "تحقق من أن العامل يعرف رقم التشغيلة التي يعمل عليها",
+   "good": "يذكر الرقم والصنف بدقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-037",
+   "text": "افحص معرفة العامل بالخطوة التالية في العملية",
+   "good": "يشرح التسلسل بدون تردد",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "training",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-038",
+   "text": "تأكد من أن العامل لا يعمل في أكثر من خطوة حرجة في نفس الوقت",
+   "good": "المهام محددة وواضحة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-039",
+   "text": "تحقق من وجود شخص مسؤول داخل المنطقة",
+   "good": "المسؤول حاضر ومعروف",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-040",
+   "text": "افحص معرفة العامل باسم المسؤول في الوردية",
+   "good": "يذكر الاسم بدقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-041",
+   "text": "تأكد من أن العامل يعرف كيفية طلب المساعدة",
+   "good": "يشرح القنوات المتاحة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-042",
+   "text": "افحص عدم تشغيل معدات دون تدريب موثق",
+   "good": "كل مشغل مؤهل للجهاز",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "training",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-043",
+   "text": "تحقق من أن العامل يعرف حدود الجهاز وسعته",
+   "good": "يذكر الحدود المعتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "training",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-044",
+   "text": "افحص تدريب العامل على نظام التسجيل الإلكتروني إن وجد",
+   "good": "التدريب موثق وحساب شخصي",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "training",
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-045",
+   "text": "تأكد من عدم استخدام حساب شخص آخر في النظام",
+   "good": "كل تسجيل باسم صاحبه",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity",
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-046",
+   "text": "افحص معرفة العامل بسياسة التصحيحات في السجلات",
+   "good": "يشرح الخط الواحد والتوقيع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "data_integrity",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-047",
+   "text": "تحقق من أن العامل يعرف منع التسجيل المسبق أو المتأخر",
+   "good": "يشرح مبدأ التسجيل المتزامن",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "data_integrity",
+    "training"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-048",
+   "text": "افحص سجل ملاحظات الجولات السابقة على الأشخاص",
+   "good": "الملاحظات مغلقة وبدون تكرار",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-049",
+   "text": "تحقق من أن العامل يعرف الإجراء عند الشعور بمرض",
+   "good": "يشرح الإبلاغ والانسحاب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-050",
+   "text": "افحص وجود قائمة بأسماء العاملين المؤهلين للدخول",
+   "good": "القائمة محدثة ومعتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.16",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-051",
+   "text": "تأكد من عدم الجري أو الحركة السريعة داخل المنطقة",
+   "good": "الحركة هادئة ومنتظمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.19",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-053",
+   "text": "تحقق من عدم الجلوس على المعدات أو الحواجز",
+   "good": "لا استخدام للمعدات كمقاعد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-055",
+   "text": "تحقق من عدم حك الجسم أو الرأس فوق المنتج المكشوف",
+   "good": "لا حركة تسبب تساقط جزيئات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-056",
+   "text": "افحص عدم الأكل أو الشرب أو مضغ العلكة",
+   "good": "لا أثر لأي منها في المنطقة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-057",
+   "text": "تأكد من عدم التدخين أو استخدام السجائر الإلكترونية",
+   "good": "لا أثر أو أجهزة داخل المنطقة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people",
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-058",
+   "text": "افحص عدم استخدام الهاتف المحمول داخل المنطقة",
+   "good": "لا هواتف ظاهرة أو مستخدمة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.19",
+   "tags": [
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-059",
+   "text": "تحقق من عدم التصوير داخل المنطقة بدون تصريح",
+   "good": "لا كاميرا أو تصوير شخصي",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people",
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-060",
+   "text": "افحص عدم إدخال أغراض شخصية إلى الغرفة",
+   "good": "لا محفظة أو مفاتيح أو أكياس",
+   "sev": "Major",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-063",
+   "text": "افحص عدم التحدث فوق المنتج أو الحاويات المفتوحة",
+   "good": "الحديث بعيدا عن الفتحات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-064",
+   "text": "تأكد من تغطية الفم والأنف عند العطس أو الكحة",
+   "good": "الكمامة تستخدم والابتعاد عن المنتج",
+   "sev": "Critical",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-065",
+   "text": "افحص عدم العطس أو الكحة في اتجاه المنتج",
+   "good": "الابتعاد للخارج عند الحاجة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-066",
+   "text": "تحقق من أن العامل يغادر المنطقة عند المرض",
+   "good": "لا استمرار في العمل مع أعراض",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-067",
+   "text": "افحص عدم الانتقال بين مناطق مختلفة بنفس الملابس",
+   "good": "تغيير الـgarment عند الانتقال",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-068",
+   "text": "تأكد من أن حركة الأفراد تتبع المسار المعتمد فقط",
+   "good": "لا اختصار بين المناطق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-069",
+   "text": "تحقق من عدم الرجوع من منطقة أنظف إلى منطقة أقل نظافة",
+   "good": "لا حركة عكسية بدون إجراء",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-070",
+   "text": "افحص عدم الدخول لمنطقة أخرى في نفس الوردية بدون إذن",
+   "good": "كل دخول مسجل ومبرر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "people",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-074",
+   "text": "افحص عدم تثبيت الأبواب أو تعطيل الـinterlock",
+   "good": "لا محاولة تجاوز للنظام",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "people",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-075",
+   "text": "تأكد من احترام زمن انتظار الـairlock قبل الفتح الثاني",
+   "good": "لا فتح قبل انتهاء الزمن",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "people",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-076",
+   "text": "افحص عدم الجلوس على الأرض أو على السلال",
+   "good": "لا جلوس في المنطقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-077",
+   "text": "تحقق من عدم وجود أدوات أو أوراق على الأرض",
+   "good": "المساحات خالية وآمنة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "people",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-078",
+   "text": "افحص عدم تعديل إعدادات المعدات بدون تصريح",
+   "good": "كل تعديل موثق ومعتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "people",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-079",
+   "text": "تأكد من عدم قراءة أوراق شخصية داخل المنطقة",
+   "good": "لا صحف أو هواتف أو كتب",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-080",
+   "text": "افحص عدم تجاوز الخطوط الأرضية الفاصلة",
+   "good": "الحركة داخل الحدود المسموحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "people",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-081",
+   "text": "تحقق من عدم الخطو فوق الحاويات أو العبوات",
+   "good": "المرور حول العوائق لا فوقها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-082",
+   "text": "افحص الحفاظ على مسافة من الحاويات المفتوحة",
+   "good": "لا انحناء فوق المنتج",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-083",
+   "text": "تأكد من تقليل الحركة أثناء الخطوات الحرجة",
+   "good": "الحركة محدودة عند الوزن والتعبئة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-084",
+   "text": "افحص عدم الكنس أو التنظيف الجاف أثناء الإنتاج",
+   "good": "التنظيف الرطب في أوقات محددة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-085",
+   "text": "تحقق من عدم استخدام الهواء المضغوط لتنظيف الأسطح",
+   "good": "لا نفخ للبودرة بالهواء",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-086",
+   "text": "افحص عدم وجود حديث جانبي غير ضروري",
+   "good": "التركيز على العمل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-087",
+   "text": "تأكد من عدم استخدام سماعات أو أجهزة صوت",
+   "good": "لا أجهزة صوتية شخصية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-088",
+   "text": "افحص عدم البصق أو إلقاء أي شيء في المنطقة",
+   "good": "لا سلوك غير لائق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-089",
+   "text": "تحقق من عدم استخدام الأحواض لغير غسل اليدين",
+   "good": "الاستخدام مطابق للغرض",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "people",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-090",
+   "text": "افحص عدم تخزين طعام أو شراب في ثلاجة المنطقة",
+   "good": "لا طعام في أي مخزن بالمنطقة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people",
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-091",
+   "text": "تأكد من عدم إدخال الحقائب أو العبوات الشخصية",
+   "good": "لا حقيبة داخل المنطقة",
+   "sev": "Major",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-092",
+   "text": "افحص عدم لمس المنتج بعد لمس الوجه أو الأرض",
+   "good": "التطهير أو تغيير القفاز إلزامي",
+   "sev": "Critical",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-094",
+   "text": "افحص عدم الوقوف في مسار تدفق الهواء المباشر فوق المنتج",
+   "good": "الوقوف جانبا عن مسار الهواء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-096",
+   "text": "افحص عدم سحب أو جر المعدات على الأرض",
+   "good": "الحركة بالرفع أو بالعجلات",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "people",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-098",
+   "text": "افحص عدم إدخال مواد غير مصرح بها للغرفة",
+   "good": "كل مادة داخلة مسجلة ومعتمدة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "people",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-099",
+   "text": "تأكد من عدم إخراج أي مادة أو وثيقة بدون تسجيل",
+   "good": "كل خروج موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-100",
+   "text": "افحص عدم استخدام المنطقة لأغراض غير الإنتاج",
+   "good": "لا استخدام شخصي أو اجتماعي",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-101",
+   "text": "افحص وجود إقرار صحي دوري لكل عامل بالمنطقة",
+   "good": "الإقرار موثق وحديث",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.16",
+   "tags": [
+    "people",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-102",
+   "text": "تأكد من الإبلاغ عن أي مرض معدي أو أعراض جلدية",
+   "good": "التقرير موجود ومطبق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-103",
+   "text": "تحقق من عدم وجود جروح مكشوفة على اليدين أو الذراعين",
+   "good": "أي جرح مغطى بضمادة مانعة للتسرب",
+   "sev": "Critical",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-105",
+   "text": "تأكد من إبلاغ المسؤول عن أي إصابة في المنطقة",
+   "good": "الإصابة مسجلة ومتابعة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "PPL-106",
+   "text": "افحص وجود أول aid kit في نقطة معروفة",
+   "good": "الـkit كامل وغير منتهي الصلاحية",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-109",
+   "text": "تأكد من أن العامل لا يعمل بقفاز ملوث بالبودرة",
+   "good": "تغيير القفاز عند التلوث",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-111",
+   "text": "تحقق من أن العامل يغسل يديه بعد استخدام الحمام",
+   "good": "الإجراء واضح ومطبق",
+   "sev": "Major",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-112",
+   "text": "افحص إعادة الجاوننج الكامل بعد كل خروج ودخول",
+   "good": "لا دخول بملابس سابقة",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-113",
+   "text": "تأكد من أن فترات الراحة لا تشمل البقاء بالمنطقة",
+   "good": "الخروج للاستراحة في مكان مخصص",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-114",
+   "text": "افحص عدم تناول المشروبات في أي مكان بالمنطقة",
+   "good": "لا أكواب أو زجاجات",
+   "sev": "Critical",
+   "ref": "21 CFR 211.28",
+   "tags": [
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-116",
+   "text": "افحص نظافة الأيدي والأظافر عند الفحص البصري",
+   "good": "الأيدي نظيفة والأظافر قصيرة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-118",
+   "text": "افحص عدم وجود أي تلامس مباشر لليد العارية بالمنتج",
+   "good": "المنتج يلمس بأدوات أو بقفاز",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.20",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-126",
+   "text": "افحص نظافة العامل الشخصية (رائحة، ملابس داخلية نظيفة)",
+   "good": "المظهر نظيف وغير لافت",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-127",
+   "text": "تحقق من عدم استخدام مستحضرات تجميل أو كريمات معطرة",
+   "good": "لا أثر مواد عطرية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.19",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-129",
+   "text": "تأكد من أن العامل يعرف قواعد الجاوننج عند التعرض للتلوث",
+   "good": "يشرح التصرف الصحيح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-130",
+   "text": "افحص سلوك العامل عند التعامل مع المخلفات",
+   "good": "فصل وتعامل سليم دون تلويث الملابس",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "people",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-131",
+   "text": "تحقق من عدم انتقال العامل من منطقة المخلفات للمنتج مباشرة",
+   "good": "تطهير وتغيير عند اللزوم",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-132",
+   "text": "افحص تنسيق الحركة بين العاملين لتجنب التلامس",
+   "good": "المسافات محفوظة داخل الغرفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-133",
+   "text": "تأكد من عدم وجود حركة غير ضرورية أثناء سحب العينات",
+   "good": "الحركة محدودة عند السحب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-134",
+   "text": "افحص عدم وقوف شخص في مدخل الـairlock أثناء عمل الآخرين",
+   "good": "المدخل خالٍ إلا عند الاستخدام",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-135",
+   "text": "تحقق من أن العامل يعرف متى يغادر المنطقة عند التلوث",
+   "good": "يشرح الحالات والتصرف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-136",
+   "text": "افحص عدم استخدام أدوات شخصية مثل الأقلام داخل المنطقة",
+   "good": "الأقلام مخصصة ومراقبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "people",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-137",
+   "text": "تأكد من أن الدفاتر المستخدمة معتمدة ومرقمة",
+   "good": "لا أوراق حرة داخل المنطقة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-140",
+   "text": "تأكد من أن العامل يسجل باسمه وتوقيعه الشخصي",
+   "good": "لا توقيع بالنيابة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "data_integrity",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-141",
+   "text": "افحص عدم تسجيل بيانات تشغيلة أخرى من الذاكرة",
+   "good": "كل رقم من وثيقة أو ملصق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-142",
+   "text": "تحقق من أن العامل يعرف إجراء التسليم بين الورديات",
+   "good": "يشرح النقاط الأساسية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-143",
+   "text": "افحص وجود سجل تسليم وردية موقّع",
+   "good": "السجل مكتمل من الطرفين",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-144",
+   "text": "تأكد من أن المعلومات الحرجة تنتقل شفهيا وكتابيا",
+   "good": "لا اعتماد على الذاكرة فقط",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-145",
+   "text": "افحص عدم مغادرة الوردية قبل انتهاء الخطوات الحرجة",
+   "good": "التسليم في نقطة آمنة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-146",
+   "text": "تحقق من أن العامل يبلغ عن أي سلوك مخالف يراه",
+   "good": "ثقافة الإبلاغ موجودة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 1",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-147",
+   "text": "افحص عدم وجود ضغط إنتاجي يدفع لتجاوز الإجراءات",
+   "good": "الإجراءات تحترم حتى تحت الضغط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-148",
+   "text": "تأكد من أن العامل يعرف عقوبة التسجيل غير الصحيح",
+   "good": "السياسة معروفة ومعلنة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "people",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-150",
+   "text": "تأكد من أن كل عامل في المنطقة يستطيع إظهار بطاقة التعريف",
+   "good": "البطاقة معه أو في الـlocker حسب السياسة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-151",
+   "text": "افحص أن الشخص الموجود في المنطقة مدرج في خطة العمل اليومية",
+   "good": "الاسم موجود في توزيع المهام",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-152",
+   "text": "تحقق من أن العدد في الغرفة مطابق للحد المذكور في الـbatch record",
+   "good": "الرقم مسجل ومطابق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-153",
+   "text": "افحص عدم دخول فريق الصيانة دون تصريح عمل",
+   "good": "التصريح موثق قبل البدء",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "maintenance",
+    "people"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "PPL-154",
+   "text": "تأكد من أن فريق الصيانة يرتدي جاوننج مناسبا لمستوى التدخل",
+   "good": "الملابس مطابقة للمنطقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-156",
+   "text": "افحص مرافقة شخص من الإنتاج لفريق الصيانة",
+   "good": "المرافقة موجودة طوال العمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "people",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-157",
+   "text": "تأكد من أن الصيانة لا تتم أثناء التعرض للمنتج",
+   "good": "المنطقة معطلة أو المنتج محمي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "maintenance",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-158",
+   "text": "تحقق من تسجيل أعمال الصيانة وأثرها على المنطقة",
+   "good": "السجل مكتمل ومقيّم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "maintenance",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-159",
+   "text": "افحص تنظيف المنطقة بعد انتهاء الصيانة قبل استئناف العمل",
+   "good": "التنظيف موثق ومؤكد",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "maintenance"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-160",
+   "text": "تأكد من عدم بقاء أي شخص من الصيانة بعد انتهاء العمل",
+   "good": "الخروج مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.35",
+   "tags": [
+    "people",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-161",
+   "text": "افحص إبلاغ فريق الإنتاج بنتيجة الصيانة",
+   "good": "التسليم موثق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "people",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-162",
+   "text": "تحقق من أن العامل يعرف إجراء الإبلاغ عن انحراف في السلوك",
+   "good": "يشرح الخطوات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-163",
+   "text": "افحص وجود سجل انحرافات مرتبطة بالأفراد",
+   "good": "الانحرافات مسجلة ومقيّمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-164",
+   "text": "تأكد من أن الانحرافات المتعلقة بالجاوننج أو السلوك حققت فيها QA",
+   "good": "التحقيق موثق ومغلق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.15",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-165",
+   "text": "افحص وجود إجراء تصحيحي ووقائي بعد أي مخالفة سلوك",
+   "good": "الإجراء محدد ومتابع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-166",
+   "text": "تحقق من أن التكرار المتكرر لمخالفة سلوكية عولج بفاعلية",
+   "good": "لا تكرار لنفس الملاحظة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1, 1.4(xiv)",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-167",
+   "text": "افحص سجل التدريب على السلوك داخل المنطقة",
+   "good": "التدريب موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-168",
+   "text": "تأكد من وجود تذكير دوري بقواعد السلوك (toolbox talk)",
+   "good": "اللقاء مسجل وحضره الفريق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "training",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-169",
+   "text": "افحص معرفة العامل بممنوعات المنطقة (لا أكل، لا هاتف، لا مجوهرات)",
+   "good": "يذكرها كلها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.15",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-170",
+   "text": "تحقق من عدم وجود علامات إجهاد واضحة تؤثر على الدقة",
+   "good": "الفريق يعمل بتركيز مناسب",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-171",
+   "text": "افحص أن العامل يعرف الحد الأقصى للحركة في الغرفة",
+   "good": "يذكر الحد",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-172",
+   "text": "تأكد من أن العامل يتوقف عن العمل عند ملاحظة تلوث",
+   "good": "التوقف والإبلاغ مطبق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-173",
+   "text": "افحص عدم إخفاء أي خطأ ارتكبه العامل",
+   "good": "الإبلاغ الفوري موجود",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 1",
+   "tags": [
+    "data_integrity",
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-174",
+   "text": "تحقق من أن العامل يعرف الفرق بين الانحراف والملاحظة",
+   "good": "يشرح الفرق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.15",
+   "tags": [
+    "training",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-175",
+   "text": "افحص سجل الخطأ البشري (human error) وأسبابه",
+   "good": "السجل محلل وليس مجرد تعداد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-177",
+   "text": "افحص عدم معاقبة الإبلاغ الصادق عن الخطأ",
+   "good": "السياسة تشجع الإبلاغ",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-178",
+   "text": "تحقق من أن العامل يعرف كيف يوقف الخط عند الحاجة",
+   "good": "يملك الصلاحية ويعرف الإجراء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "people",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-179",
+   "text": "افحص وجود سلطة واضحة لوقف العمل عند خطر الجودة",
+   "good": "الصلاحية معلنة ومطبقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1, 1.4(v)",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-180",
+   "text": "تأكد من أن العامل يعرف من يبلغه عند الشك في الجودة",
+   "good": "يذكر الاسم أو الوظيفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-181",
+   "text": "افحص عدم وجود تعليمات شفهية تخالف الـSOP",
+   "good": "كل تعليمات موثقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-182",
+   "text": "تحقق من أن التغييرات في المهام أُبلغت للفريق رسميا",
+   "good": "الإبلاغ موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-183",
+   "text": "افحص وجود قائمة مهام واضحة لكل شخص في الوردية",
+   "good": "التوزيع مكتوب ومعروف",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "people",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-184",
+   "text": "تأكد من أن العمل الجماعي لا يسبب تخطي خطوات التحقق",
+   "good": "التحقق المزدوج محفوظ",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-185",
+   "text": "افحص عدم توقيع شخص بدلا من آخر في السجلات",
+   "good": "كل توقيع لصاحبه",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-186",
+   "text": "تحقق من أن العامل يعرف معنى توقيعه في السجل",
+   "good": "يشرح المسؤولية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "training",
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-187",
+   "text": "افحص وجود صلاحية محددة للتوقيع على الخطوات الحرجة",
+   "good": "قائمة الصلاحيات محدثة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.3",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-188",
+   "text": "تأكد من أن العامل يعرف إجراء التعامل مع وثيقة تالفة",
+   "good": "يشرح الإبلاغ والاستبدال",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-190",
+   "text": "تحقق من أن العامل يعرف كيفية التعامل مع سجل إلكتروني",
+   "good": "يستخدم حسابه الشخصي فقط",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity",
+    "training"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-191",
+   "text": "افحص عدم بقاء أي جلسة مفتوحة على شاشة دون رقابة",
+   "good": "الشاشات مقفلة عند الترك",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PPL-192",
+   "text": "تأكد من أن العامل يبلغ عن أي عطل في الشاشة أو النظام",
+   "good": "الإبلاغ موثق",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-193",
+   "text": "افحص معرفة العامل بمخاطر الخلط بين الأصناف المتشابهة",
+   "good": "يذكر إجراءات الفصل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "training",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-194",
+   "text": "تحقق من أن العامل يتحقق من الهوية قبل أي خطوة",
+   "good": "التحقق مزدوج ومطبق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "people",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-195",
+   "text": "افحص عدم وجود تبادل للمهام دون تسليم موثق",
+   "good": "التسليم مكتوب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-196",
+   "text": "تأكد من أن العامل يعرف موقعه في خطة الطوارئ",
+   "good": "يذكر دوره",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.11",
+   "tags": [
+    "safety",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-197",
+   "text": "افحص سجل تدريب الفريق على خطة الطوارئ",
+   "good": "التدريب موثق ومحدث",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "training",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PPL-199",
+   "text": "افحص عدم وجود شخص يعمل بمفرده في مهام حرجة",
+   "good": "التحقق المزدوج موجود",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PPL-200",
+   "text": "افحص عدم استخدام المعدات أثناء وجود شخص في وضع غير آمن",
+   "good": "التشغيل يبدأ بعد تأمين المكان",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  }
+ ]
+}

@@ -1,0 +1,2557 @@
+{
+ "area_code": "PACK",
+ "area_name_ar": "التغليف النهائي - خط التغليف الكامل - CAM و Uhlmann (Packaging)",
+ "items": [
+  {
+   "id": "PACK-001",
+   "text": "تأكد من تحميل مجلة الكراتين بالكراتين الصحيحة وباتجاه صحيح ودون تجاوز الحد أو انحشار",
+   "good": "الكراتين بالاتجاه الصحيح والتحميل داخل الحد وبدون انحشار",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "equipment",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-002",
+   "text": "قارن تصميم الكرتون بالعينة المعتمدة قبل بدء التشغيل",
+   "good": "التصميم مطابق للعينة وموقّع بالمراجعة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "labels",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-003",
+   "text": "تحقق من تسجيل رقم تشغيلة الكراتين وعددها في الـBMR",
+   "good": "الرقم والعدد مسجلان قبل البدء",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-005",
+   "text": "تأكد من عدم وجود كراتين مسحوقة أو مفتوحة أو مفتوحة بشكل غير صحيح",
+   "good": "كل كرتون مفتوح بشكل كامل وسليم",
+   "sev": "Critical",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-006",
+   "text": "افحص فوهة الصمغ (glue nozzle) للتأكد من نظافتها وعدم انسدادها",
+   "good": "الفوهة نظيفة والصمغ يخرج بانتظام",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-007",
+   "text": "تحقق من نوع الصمغ أو الـhot melt المستخدم ومطابقته للمعتمد وسريان صلاحيته",
+   "good": "النوع مطابق والصلاحية سارية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-008",
+   "text": "راجع ضبط حرارة الـhot melt ومطابقتها للمدى المعتمد",
+   "good": "الحرارة داخل المدى ومسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-009",
+   "text": "تأكد من اكتمال نمط الصمغ على الألسنة (flaps) في كل كرتون",
+   "good": "الصمغ كامل على كل الألسنة وبدون فتح",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-010",
+   "text": "تحقق من إغلاق ألسنة الكرتون (tuck-in) بشكل صحيح وبدون انفتاح",
+   "good": "كل كرتون مغلق بإحكام",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-011",
+   "text": "تأكد من وجود النشرة الداخلية (leaflet) في كل كرتون",
+   "good": "لا يوجد كرتون بدون نشرة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-013",
+   "text": "تأكد من عمل حساس وجود النشرة واختباره بموضع بدون نشرة وبموضع بنشرتين، ورفض الكارتون في الحالتين",
+   "good": "الحساس يعمل والكارتون مرفوض في الحالتين",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-014",
+   "text": "قارن إصدار النشرة (leaflet version) بالمعتمد للدفعة",
+   "good": "الإصدار مطابق ولا يوجد إصدار قديم",
+   "sev": "Critical",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-015",
+   "text": "راجع جرد المطبوعات (النشرات والملصقات والكراتين) في نهاية الدفعة: المستخدم والتالف والمتبقي",
+   "good": "الجرد متطابق لكل نوع والفرق موثق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "documentation",
+    "labels",
+    "waste"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-016",
+   "text": "تحقق من صحة الكود على الكرتون (المنتج والدفعة وتاريخ الانتهاء)",
+   "good": "الكود صحيح ومقروء بالكامل",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "labels",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-017",
+   "text": "تأكد من طباعة الكود على النشرة إن كان مطلوباً ووضوحه",
+   "good": "الكود مطبوع وواضح في موضعه",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "labels",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-018",
+   "text": "تحقق من عدم وقوع الكود على حافة أو ثنية الكرتون",
+   "good": "الكود داخل المساحة المعتمدة",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc",
+    "labels"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-019",
+   "text": "تأكد من نظافة رأس الطباعة وعدم وجود خطوط أو نقاط مفقودة، ومن سلامة شريط الطابعة الحرارية (TTO) من التجعيد أو التمزق",
+   "good": "الطباعة نظيفة والشريط سليم",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-020",
+   "text": "تحقق من نوع الحبر أو الشريط (ribbon) ومطابقته للمعتمد وتسجيل تشغيلته",
+   "good": "النوع مطابق والرقم مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-021",
+   "text": "تأكد من عمل نظام التحقق البصري (vision أو OCR) للكود واختباره بعينة خاطئة",
+   "good": "النظام يرفض الكود الخاطئ والاختبار موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-022",
+   "text": "تحقق من رفض الكراتين التي لم يقرأها النظام وعدم مرورها للتيار الرئيسي",
+   "good": "كل كرتون غير مقروء مرفوض",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-023",
+   "text": "تأكد من قفل صندوق الرفض وتعيينه برقم الدفعة",
+   "good": "الصندوق مقفول ومعنون",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "waste",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-024",
+   "text": "راجع معايرة الميزان الأوتوماتيكي (checkweigher) والتحقق منه بأوزان اختبار في بداية كل وردية على ثلاثة مستويات (أقل من الهدف والهدف وأعلى من الهدف) وتسجيل النتيجة",
+   "good": "المعايرة سارية والمستويات الثلاثة مقبولة ومسجلة والرفض يعمل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-025",
+   "text": "تأكد من عمل الـ metal detector في نهاية الخط وتمرير قطع الاختبار الثلاثة (Fe وNon-Fe وSS) في بداية الوردية ونهايتها مع فتح بوابة الرفض فعلياً في كل مرة",
+   "good": "القطع الثلاثة تُكتشف والبوابة تفتح والاختبارات مسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-026",
+   "text": "تأكد من تركيب ختم العبث (tamper evident) بشكل صحيح على كل علبة",
+   "good": "الختم سليم وملتصق بالكامل",
+   "sev": "Critical",
+   "ref": "21 CFR 211.132",
+   "tags": [
+    "ipc",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-027",
+   "text": "تحقق من إحكام التغليف الحراري (shrink wrap) وعدم وجود ثقوب أو فتحات",
+   "good": "الغلاف مشدود ومغلق بالكامل",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-028",
+   "text": "تأكد من عدد العبوات في كل ربطة (bundle) وكل كرتون شحن (shipper) ومطابقته للمواصفة",
+   "good": "العدد مطابق ومسجل في الحالتين",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-029",
+   "text": "تحقق من محاذاة الملصق على العلبة والتصاقه بالكامل وعدم وجود أطراف مرفوعة",
+   "good": "الملصق مستقيم وملتصق بالكامل",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc",
+    "labels"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-031",
+   "text": "قارن بيانات الملصق مع بيانات الكرتون للتأكد من التطابق",
+   "good": "كل البيانات متطابقة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "labels",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-032",
+   "text": "تحقق من صحة الكود التسلسلي (serialization) إن كان مطبقاً وقراءته بالماسح",
+   "good": "الكود يُقرأ ويطابق السجل",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "data_integrity",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-034",
+   "text": "راجع فحص أول كرتون وآخر كرتون في الدفعة وتوثيقهما بالتوقيع",
+   "good": "الفحصان موثقان وموقعان قبل الاعتماد",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-036",
+   "text": "تحقق من تنفيذ فحوصات الـIPC بالتكرار المعتمد أثناء التشغيل",
+   "good": "التكرار محترم ومسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-037",
+   "text": "راجع حجم العينة ومعايير القبول في كل فحص IPC",
+   "good": "العينة مطابقة للمعتمد والمعايير مطبقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-038",
+   "text": "تأكد من تنفيذ اختبار فتح الكرتون (destructive test) بالتكرار المحدد",
+   "good": "الاختبار منفذ والنتيجة مقبولة",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-039",
+   "text": "قِس أبعاد الكرتون المطوي ومقارنتها بالمواصفة",
+   "good": "الأبعاد داخل المدى ومسجلة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.52",
+   "tags": [
+    "ipc",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-040",
+   "text": "تحقق من وزن العبوة النهائية ومطابقته للمدى المعتمد",
+   "good": "الوزن داخل المدى ومسجل",
+   "sev": "Critical",
+   "ref": "21 CFR 211.110",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-041",
+   "text": "تأكد من عدد الأشرطة أو الأقراص داخل كل عبوة ومطابقته للمواصفة",
+   "good": "العدد مطابق في كل عبوة مفحوصة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.110",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-042",
+   "text": "افحص عبوات مفتوحة بحثاً عن وجود نشرتين في كرتون واحد",
+   "good": "لا يوجد كرتون بنشرتين",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-043",
+   "text": "تأكد من عدم وجود كرتون بدون شريط الـblister داخله",
+   "good": "كل كرتون يحتوي على الشريط",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-044",
+   "text": "تحقق من عدم وجود أقراص أو أشرطة سائبة داخل الكرتون",
+   "good": "لا يوجد أي جسم سائب في الكرتون",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-045",
+   "text": "تأكد من عدم وجود منتج آخر أو عبوة من دفعة أخرى على الخط",
+   "good": "منتج واحد فقط على الخط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.9",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-046",
+   "text": "راجع عزل العبوات المرفوضة (بما فيها المرفوضة بواسطة الـ metal detector) وتعيينها برقم الدفعة وسبب الرفض",
+   "good": "العبوات معزولة ومعنونة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "labels",
+    "waste"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-047",
+   "text": "تأكد من إتلاف الكراتين والنشرات التالفة بحضور شاهد وتوثيقه",
+   "good": "الإتلاف موثق بموقّع وشاهد",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "waste",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-049",
+   "text": "تأكد من تنفيذ line clearance قبل بدء الدفعة لكل محطة على حدة وتوقيعه من المشغل وQA",
+   "good": "النموذج مكتمل وموقع لكل محطة قبل أول عبوة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-050",
+   "text": "راجع نموذج الـline clearance بعد نهاية الدفعة وإزالة كل موادها",
+   "good": "النموذج مكتمل وموقّع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-053",
+   "text": "افحص سيور النقل للتأكد من نظافتها وعدم وجود بقايا صمغ أو غبار",
+   "good": "السيور نظيفة وجافة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-055",
+   "text": "تحقق من خلو مسار الرفض وصندوقه من العوائق قبل التشغيل",
+   "good": "المسار مفتوح والصندوق فارغ",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-056",
+   "text": "اختبر الحواجز وأبواب الحماية والـ interlocks على الخط وتأكد من إيقاف الخط فور فتحها وتسجيل الاختبار",
+   "good": "الخط يتوقف فوراً عند فتح أي حاجز والاختبار مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-057",
+   "text": "اختبر زر الطوارئ في أكثر من موقع على الخط وسجل الاختبار",
+   "good": "كل الأزرار تعمل والاختبار موثق",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-058",
+   "text": "تأكد من توصيل أرضي الخط وجميع وحداته",
+   "good": "التأريض موصول ومختبر",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-060",
+   "text": "افحص فلتر مضخة الشفط وعدم انسداده بغبار الكراتين",
+   "good": "الفلتر نظيف والشفط كافٍ",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "utilities",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-063",
+   "text": "تحقق من دخول كل مشغل بحسابه الخاص على نظام الخط",
+   "good": "لا يوجد حساب مشترك",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity",
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-064",
+   "text": "راجع مطابقة وقت نظام الخط والطابعات وساعة الخط للوقت الفعلي",
+   "good": "الأوقات مطابقة وبدون انحراف",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-066",
+   "text": "تحقق من تسجيل بداية ونهاية التشغيل في equipment log book",
+   "good": "السجل مكتمل وموقّع",
+   "sev": "Major",
+   "ref": "21 CFR 211.182",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-067",
+   "text": "تأكد من تعليق ملصق حالة الخط باسم المنتج ورقم الدفعة",
+   "good": "الملصق كامل ومطابق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-068",
+   "text": "راجع ملصق التنظيف على الخط وتاريخه وسريانه",
+   "good": "الملصق ساري ومطابق للسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "cleaning",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-069",
+   "text": "راجع صفحات الـBMR الخاصة بالتغليف للتأكد من اكتمال كل الحقول",
+   "good": "لا يوجد حقل فارغ بدون تفسير",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-070",
+   "text": "تأكد من أن نسخة SOP المعلقة على الخط هي السارية",
+   "good": "رقم الإصدار مطابق والسجل نظيف",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-071",
+   "text": "تحقق من حفظ الكراتين مغلقة ومحمية قبل تحميلها في المجلة",
+   "good": "الكراتين مغلقة ونظيفة وبدون تلف",
+   "sev": "Major",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-072",
+   "text": "تأكد من عدم وضع أي كراتين أو نشرات مباشرة على الأرض",
+   "good": "كل المواد على منصات أو أرفف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "materials",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-073",
+   "text": "تحقق من إغلاق صناديق النشرات وتعيينها بالمنتج والإصدار",
+   "good": "الصناديق مغلقة وملصقاتها كاملة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-074",
+   "text": "راجع عدّ النشرات عند الصرف للخط وتسجيله",
+   "good": "العدد مسجل وموقّع عند التسليم",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-075",
+   "text": "تأكد من صرف الملصقات مقابل الـBMR بعدّ دقيق وتوقيع",
+   "good": "العدد مطابق وموقّع من الطرفين",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-077",
+   "text": "تحقق من إرجاع الملصقات غير المستخدمة للمخزن بعدّ وتوثيق",
+   "good": "الإرجاع موثق بالعدد والتوقيع",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-078",
+   "text": "تأكد من عدم بقاء أي ملصق على الخط بعد نهاية الدفعة",
+   "good": "لا يوجد أي ملصق في المنطقة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-079",
+   "text": "تحقق من إزالة الكراتين أو النشرات القديمة (obsolete) من منطقة الخط",
+   "good": "لا يوجد أي مطبوع ملغى",
+   "sev": "Critical",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-080",
+   "text": "تأكد من حفظ المطبوعات غير المستخدمة في مكان مقفول أثناء التوقف",
+   "good": "المطبوعات مقفولة ومسجلة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-081",
+   "text": "افحص عينة كراتين قبل التحميل بحثاً عن عيوب طباعة أو بقع",
+   "good": "كل الكراتين المفحوصة سليمة الطباعة",
+   "sev": "Major",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "ipc",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-082",
+   "text": "تأكد من رفض الكراتين التي بها بقع صمغ أو أثر تلوث",
+   "good": "لا يوجد كرتون ملوث في الإنتاج",
+   "sev": "Major",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-083",
+   "text": "قارن لون الكرتون بالعينة المعتمدة للتأكد من عدم وجود اختلاف",
+   "good": "اللون مطابق للعينة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "ipc",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-084",
+   "text": "تحقق من عدم وجود كراتين منتج آخر في نفس منطقة التحميل",
+   "good": "منتج واحد فقط في المنطقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-085",
+   "text": "راجع تعيين حاويات الأشرطة الواردة للخط بالمنتج والدفعة والعدد",
+   "good": "الملصق كامل ومطابق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-086",
+   "text": "تحقق من تسجيل عدد الأشرطة المستلمة والمصروفة على الخط",
+   "good": "العدد مسجل ومطابق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.101",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-087",
+   "text": "تأكد من استبعاد أي شريط مكسور أو به عيب قبل التغليف",
+   "good": "لا يوجد شريط معيب داخل العبوة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.110",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-088",
+   "text": "تحقق من رفض الأشرطة ذات الغطاء المرفوع قبل إدخالها الكرتون",
+   "good": "كل الأشرطة سليمة اللحام",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.52",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-089",
+   "text": "تأكد من عدم إدخال شريطين في كرتون واحد بالخطأ",
+   "good": "شريط واحد لكل عبوة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.110",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-090",
+   "text": "افحص عبوات مفتوحة بحثاً عن أقراص سائبة أو شظايا داخل الكرتون",
+   "good": "الكرتون نظيف وبدون أي جسم سائب",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-091",
+   "text": "راجع فحص الكود كل ساعة وتوثيقه بالعينة الموقعة",
+   "good": "كل فحص موثق بالوقت والعينة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-092",
+   "text": "تأكد من إعادة التحقق من الكود بعد أي تغيير في شريط الحبر أو رأس الطباعة أو إعدادات الطابعة وتوثيقه",
+   "good": "التحقق منفذ وموثق قبل استئناف الإنتاج",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "PACK-094",
+   "text": "قارن الكود المطبوع برقم الدفعة وتاريخ الانتهاء في الـBMR",
+   "good": "الكود مطابق تماماً للسجل",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "labels",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-095",
+   "text": "تأكد من مراجعة حساب تاريخ الانتهاء بواسطة شخص ثانٍ",
+   "good": "المراجعة موقّعة من شخصين",
+   "sev": "Critical",
+   "ref": "21 CFR 211.137",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-097",
+   "text": "تأكد من وضوح كود الليزر أو التباين الكافي للقراءة الآلية",
+   "good": "الكود مقروء بالماسح وبالعين",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.58",
+   "tags": [
+    "ipc",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-099",
+   "text": "تحقق من قفل إعدادات الطابعة ومنع تعديل الكود من المشغل",
+   "good": "الإعدادات مقفولة والتعديل يحتاج تصريح",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-100",
+   "text": "راجع حفظ سجلات التحقق البصري للكود مع الدفعة",
+   "good": "السجلات محفوظة ومرفقة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-103",
+   "text": "راجع إفراغ صندوق الرفض على فترات وتوثيق الكميات",
+   "good": "كل إفراغ موثق بالوقت والكمية",
+   "sev": "Major",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "waste",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-104",
+   "text": "تحقق من تعيين أكياس أو صناديق مخلفات الكراتين قبل إخراجها",
+   "good": "المخلفات معنونة ومغلقة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-105",
+   "text": "تأكد من عدم تخزين مخلفات الكراتين أو أي مخلفات داخل غرفة التغليف ونقلها خارجها",
+   "good": "المخلفات تُنقل خارج الغرفة ولا تُخزن داخلها",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "cleaning",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-106",
+   "text": "راجع توثيق إتلاف العبوات المرفوضة أو المنتج المرفوض بحضور شاهد",
+   "good": "الإتلاف موثق وموقّع",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "waste",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-107",
+   "text": "تحقق من صحة ملصق كرتون الشحن (shipper label) ومطابقته للمحتوى",
+   "good": "البيانات مطابقة للمحتوى الفعلي",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-108",
+   "text": "تأكد من عدّ كراتين الشحن في كل منصة (pallet) وتسجيله",
+   "good": "العدد مطابق ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-109",
+   "text": "راجع ملصق المنصة (pallet label) وتأكد من المنتج والدفعة والعدد",
+   "good": "الملصق كامل ومطابق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-110",
+   "text": "تحقق من ثبات المنصة وشد الغلاف (stretch wrap) حولها",
+   "good": "المنصة ثابتة والغلاف مشدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "safety",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-112",
+   "text": "راجع ظروف تخزين المنتج النهائي بعد التغليف ومطابقتها للمعتمد",
+   "good": "الحرارة والرطوبة داخل المدى",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "utilities",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-114",
+   "text": "تأكد من أن الـline clearance يشمل إزالة كراتين الشحن من المنطقة",
+   "good": "لا توجد كراتين شحن في المنطقة بعد الـclearance",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-115",
+   "text": "تحقق من عدم بقاء أي منتج على الخط في نهاية الوردية",
+   "good": "الخط فارغ والمنتج مسلم أو معزول",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-116",
+   "text": "تأكد من ارتداء الزي الكامل المخصص لغرفة التغليف النهائي ومطابقته للمتطلب",
+   "good": "الزي كامل ونظيف ومطابق للمتطلب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-125",
+   "text": "تأكد من سلامة الأرضية حول الخط وعدم وجود كراتين أو نشرات عليها",
+   "good": "الأرضية سليمة وخالية تماماً",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "cleaning",
+    "surfaces",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-128",
+   "text": "افحص فتحات هواء التغذية بحثاً عن غبار أو ألياف كرتون",
+   "good": "الفتحات نظيفة وبدون تراكم",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "utilities",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-130",
+   "text": "راجع قراءة الحرارة والرطوبة في الغرفة وتسجيلها",
+   "good": "القراءة داخل المدى ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-132",
+   "text": "تحقق من عدم تراكم غبار الكرتون على الأسطح العلوية والأرفف",
+   "good": "لا يوجد تراكم غبار ورق",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-133",
+   "text": "تأكد من تخزين الكراتين في مكان جاف لمنع التموج أو تغير الأبعاد",
+   "good": "الكراتين جافة ومستوية",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "materials",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-134",
+   "text": "تحقق من عدم تخزين كراتين أو نشرات تحت مواسير أو مصادر رطوبة",
+   "good": "لا توجد مواد تحت مصدر ماء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "materials",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-135",
+   "text": "تأكد من عدم استخدام الغرفة لتخزين مواد أو معدات لا تخص التشغيل",
+   "good": "الغرفة مخصصة للتغليف فقط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "materials",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-137",
+   "text": "تأكد من وجود ملصق تأهيل أو تحقق ساري للخط والمنتج",
+   "good": "الملصق موجود ويشمل المنتج",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 3",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "first_batch"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-138",
+   "text": "تحقق من توفر قطع غيار حرجة (أكواب شفط وفوهات صمغ) في المخزن",
+   "good": "القطع متوفرة ومسجلة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-139",
+   "text": "تأكد من عدم بقاء أدوات صيانة أو قطع مستبدلة على الخط",
+   "good": "لا يوجد أي أداة أو قطعة غيار",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-141",
+   "text": "افحص الأسطح الاستانلس بحثاً عن صدأ أو بقع تآكل",
+   "good": "الأسطح لامعة وبدون صدأ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-142",
+   "text": "تأكد من نظافة أعلى الخط واللوحات العلوية من الغبار",
+   "good": "لا يوجد تراكم غبار في الأسطح المرتفعة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-148",
+   "text": "راجع إرفاق مطبوعات الطابعة والـcheckweigher بالـBMR وتوقيعها",
+   "good": "كل مطبوع مرفق وموقّع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-152",
+   "text": "تحقق من عدم وجود إدخالات مسبقة أو مكتوبة قبل حدوث الفحص الفعلي",
+   "good": "لا يوجد تسجيل مسبق في السجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-154",
+   "text": "تأكد من توقيع كل فحص في وقته وليس في نهاية الوردية",
+   "good": "التوقيتات مطابقة لوقت الفحص",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-156",
+   "text": "تأكد من فتح deviation عند أي خطأ في الكود أو اختلاف في العدّ",
+   "good": "الـdeviation مفتوح ومرقّم ومبلغ عنه",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.15",
+   "tags": [
+    "documentation",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-159",
+   "text": "تأكد من حضور المشرف عند بدء التشغيل وفحص أول كرتون",
+   "good": "الحضور موثق في سجل الوردية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "people",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-160",
+   "text": "راجع سجلات التفتيش الذاتي على منطقة التغليف ونتائجها",
+   "good": "التفتيش منفذ والملاحظات متابعة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-161",
+   "text": "راجع حساب الـyield للكراتين ومقارنة المستخدم بالمغلف والمرفوض",
+   "good": "الحساب متطابق والفرق مبرر",
+   "sev": "Critical",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-162",
+   "text": "تحقق من مطابقة عدد النشرات المصروفة مع عدد العبوات المنتجة",
+   "good": "الأرقام متطابقة وكل فرق موثق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-163",
+   "text": "قارن عدد الأشرطة المصروفة مع عدد العبوات المنتجة",
+   "good": "الفرق داخل الحد المسموح ومبرر",
+   "sev": "Critical",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-164",
+   "text": "راجع مطابقة عدد الملصقات المستخدمة مع عدد العبوات",
+   "good": "العدد متطابق والفرق موثق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-165",
+   "text": "تحقق من وجود تحقيق موثق عند تجاوز حد الفرق المسموح في الجرد",
+   "good": "التحقيق مفتوح ومكتوب قبل إغلاق الدفعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.61",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-166",
+   "text": "تأكد من تعيين المنتج المعلب بحالة الحجر حتى إفراج QC، ومن تسليمه للمخزن بملصق حالة واضح",
+   "good": "الملصق يوضح الحجر والمنتج والدفعة قبل التسليم",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-167",
+   "text": "راجع سحب عينات QC من الدفعة المعلبة وتعيينها",
+   "good": "العينات مسحوبة ومعنونة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 6, 6.11",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-168",
+   "text": "تحقق من حفظ عينات الاحتفاظ (retention samples) في مكانها المعتمد",
+   "good": "العينات محفوظة بالعدد المطلوب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 6, 6.14",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-172",
+   "text": "تحقق من بقاء الكود وبيانات الدفعة مقروءة بعد تركيب ختم العبث والتغليف الحراري وبعد التداول دون تلطخ أو مسح",
+   "good": "الكود والبيانات ظاهرة ومقروءة وغير متلطخة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-173",
+   "text": "راجع معدل الرفض على الـcheckweigher ومقارنته بالحد الطبيعي",
+   "good": "المعدل داخل الحد ولا ارتفاع غير مبرر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-174",
+   "text": "تحقق من فتح تحقيق عند ارتفاع معدل الرفض بشكل متكرر",
+   "good": "التحقيق مفتوح والسبب محدد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.61",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-175",
+   "text": "افحص عدم وجود خيوط صمغ (glue string) على الكرتون أو العبوة",
+   "good": "لا يوجد أي خيط صمغ ظاهر",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-178",
+   "text": "تأكد من طي النشرة بشكل صحيح وعدم وجود حواف ممزقة",
+   "good": "النشرة مطوية ونظيفة وبدون تمزق",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-179",
+   "text": "تحقق من عدم بروز النشرة من فتحات الكرتون",
+   "good": "النشرة داخل الكرتون بالكامل",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-180",
+   "text": "تأكد من إغلاق غطاء الكرتون بمستوى واحد وبدون فراغ، ومن عدم انبعاجه أو انتفاخه بعد الإغلاق",
+   "good": "الغطاء مستوٍ ومغلق والكرتون سليم بلا انبعاج أو انتفاخ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-181",
+   "text": "راجع ملصق الربطة أو الباكيت وتأكد من مطابقته للمحتوى",
+   "good": "الملصق مطابق للمحتوى والعدد",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "labels",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-182",
+   "text": "تحقق من إغلاق كرتون الشحن بشريط لاصق كامل وتعيينه",
+   "good": "الشريط كامل والملصق واضح",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-183",
+   "text": "تأكد من مطابقة عدد كراتين الشحن على المنصة مع الملصق",
+   "good": "العدد مطابق للملصق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "labels",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-184",
+   "text": "افحص غلاف المنصة للتأكد من عدم تمزقه أو ارتخائه",
+   "good": "الغلاف سليم ومشدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-185",
+   "text": "تحقق من تخزين المنصات المعلبة في المكان المخصص وبعيداً عن الرطوبة",
+   "good": "المنصات في مكانها المعتمد وجافة",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "materials",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-186",
+   "text": "تأكد من تغطية المنتج على الخط عند التوقف ليلة كاملة",
+   "good": "المنتج مغطى أو مسحوب للمخزن",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-187",
+   "text": "راجع توثيق تنظيف الخط بعد الدفعة وتوقيعه",
+   "good": "التنظيف منفذ ومسجل وموقّع",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-189",
+   "text": "تأكد من أن نموذج الـline clearance يشمل جرد المطبوعات وليس المواد فقط",
+   "good": "النموذج يغطي المطبوعات والأدوات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-191",
+   "text": "افحص تجاويف الماكينة بعد نهاية الدفعة بحثاً عن كراتين أو نشرات محتجزة",
+   "good": "كل التجاويف نظيفة وبدون مطبوعات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-192",
+   "text": "تحقق من مسح غبار الكرتون عن الأسطح قبل بدء الدفعة",
+   "good": "الأسطح ممسوحة وبدون غبار",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-193",
+   "text": "تأكد من عدم إمكانية وصول غير المخولين لصندوق الرفض",
+   "good": "الصندوق مقفول والمفتاح مع المسؤول",
+   "sev": "Major",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "waste",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-195",
+   "text": "افحص رزم الكراتين المخزنة بحثاً عن حشرات أو آثارها",
+   "good": "لا يوجد أي نشاط حشري بين الكراتين",
+   "sev": "Critical",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "pest"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-196",
+   "text": "تأكد من عدم وجود كراتين تالفة أو منبعجة أو متأثرة بالرطوبة أو متعفنة",
+   "good": "كل الكراتين سليمة وجافة",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-197",
+   "text": "راجع توثيق التفتيش الذاتي على خط التغليف وملاحظاته",
+   "good": "التفتيش موثق وملاحظاته متابعة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-198",
+   "text": "تحقق من إغلاق إجراءات CAPA الناتجة عن آخر تفتيش أو تدقيق",
+   "good": "كل إجراء مغلق أو له موعد متابعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-199",
+   "text": "تأكد من حفظ سجلات الدفعة وأرشفتها حسب سياسة الاحتفاظ",
+   "good": "السجلات مؤرشفة ومتاحة للمراجعة",
+   "sev": "Major",
+   "ref": "21 CFR 211.180",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-200",
+   "text": "راجع ملاحظات المشرف على الخط وتأكد من إغلاقها قبل نهاية الدفعة",
+   "good": "كل الملاحظات مغلقة أو لها خطة موثقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-201",
+   "text": "تأكد من تركيب طقم الفورمات الكامل للكارتونر ووحدة النشرة وتوقيع قائمة الفورمات ومطابقتها لرقم الدفعة قبل البدء",
+   "good": "القائمة مكتملة وموقعة وتخص الدفعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "documentation",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-202",
+   "text": "تأكد من عدم بقاء أي قطعة فورمات من منتج أو ماكينة أخرى على خط التغليف",
+   "good": "كل القطع تخص المنتج الحالي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-203",
+   "text": "تحقق من مطابقة مقاسات مجلة الكراتين وجيوب التغذية لفورمات المنتج في خط CAM",
+   "good": "المقاسات مطابقة والكراتين تمر بانتظام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-204",
+   "text": "تحقق من عمل شفط فصل الكراتين في محطة الفتح والتشكيل في خط Uhlmann",
+   "good": "الكراتين تُفصل كرتوناً واحداً في المرة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "rare_machine"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-205",
+   "text": "تحقق من موضع ووضوح الكود على أول وآخر كرتون في كل وردية على خط CAM وخط Uhlmann ومطابقته للعينة المعتمدة",
+   "good": "الكود واضح وفي موضعه على الخطين ومطابق للعينة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-207",
+   "text": "تأكد من اختبار بوابة رفض الـ checkweigher بكرتون معيّن قبل البدء ووصوله لصندوق الرفض المقفول المعنون",
+   "good": "الكرتون المعيّن وصل للصندوق المقفول",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc",
+    "labels",
+    "waste"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-208",
+   "text": "تأكد من أن بوابة الرفض تعمل ولا توجد محاولة لتثبيتها مفتوحة أو تجاوزها",
+   "good": "البوابة تعمل ولا يوجد تجاوز",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "waste",
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-209",
+   "text": "افحص وحدة طي النشرة على خط CAM ومطابقة ضبطها لمقاس النشرة والعينة المعتمدة",
+   "good": "الطي مطابق للمقاس والعينة",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "PACK-210",
+   "text": "افحص ضبط وحدة طي النشرة في خط Uhlmann ومطابقة الطي للعينة المعتمدة",
+   "good": "الطي مطابق للعينة",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "rare_machine"
+   ]
+  },
+  {
+   "id": "PACK-211",
+   "text": "تحقق من ملاءمة قطع النقل بين خط البليستر وخط التغليف وعدم تسببها في قلب الكرتون أو سحقه",
+   "good": "القطع ملائمة والكراتين تمر سليمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-212",
+   "text": "تأكد من تسجيل بارامترات التشغيل على صفحة الماكينة الصحيحة في الـBMR",
+   "good": "الصفحة تخص الماكينة العاملة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-213",
+   "text": "تأكد من مطابقة رقم المعدة وملصق الحالة على كل خط تغليف (CAM وUhlmann)",
+   "good": "الأرقام مطابقة على كل خط",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-215",
+   "text": "تأكد من تنظيف قطع الفورمات ومجاري الكراتين قبل التخزين وتعيينها",
+   "good": "القطع نظيفة ومعنونة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "PACK-216",
+   "text": "تحقق من عدم ظهور خدوش أو انبعاج على الكرتون من محطة التشكيل في كل من الخطين",
+   "good": "الكراتين سليمة بلا خدش أو انبعاج",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-217",
+   "text": "افحص أكواب الشفط ومجاري الهواء في محطة الكراتين من الانسداد أو التمزق",
+   "good": "الأكواب سليمة والشفط كافٍ",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-218",
+   "text": "تأكد من عدّ الكراتين التالفة عند تغيير الفورمات أو ضبط الخط وتوثيقها",
+   "good": "العدد مسجل وموقّع",
+   "sev": "Major",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "PACK-219",
+   "text": "تأكد من ضبط محطة تسليم الأشرطة (blister output) من خط البليستر إلى النقل بحيث لا تنحشر الأشرطة أو تنقلب قبل دخولها الكارتون",
+   "good": "الأشرطة تمر بانتظام دون انحشار أو انقلاب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-220",
+   "text": "تأكد من تركيب قطع الفورمات في محطة استقبال الأشرطة (blister infeed) ومطابقتها لفورمات المنتج",
+   "good": "القطع مطابقة للفورمات والأشرطة تدخل في موضعها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-223",
+   "text": "تأكد من خلو وحدة طي النشرة من أي إصدار سابق بعد التغيير وتركيب الإصدار المعتمد فقط",
+   "good": "الوحدة خالية من الإصدار السابق والإصدار المعتمد هو المركب",
+   "sev": "Major",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-224",
+   "text": "تحقق من توازن الخط (line balance) بين استقبال الأشرطة والكارتونر ومحطة الكود والـ checkweigher وعدم تكدس الكراتين",
+   "good": "لا يوجد تكدس في أي نقطة والخط متوازن",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-226",
+   "text": "تأكد من أن كل كرتون يمر على الـcheckweigher ولا يوجد مسار تجاوز (bypass) مفتوح حوله",
+   "good": "لا يوجد مسار تجاوز والكرتون يمر على سير الوزن",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-228",
+   "text": "تأكد من نظافة سير الـcheckweigher وعدم وجود كراتين أو بقايا تؤثر على دقة الوزن",
+   "good": "السير نظيف وخالٍ من أي بقايا",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-229",
+   "text": "تحقق من تسجيل قراءات وزن العينات على الـcheckweigher في صفحة محطة الوزن بالـBMR",
+   "good": "القراءات مسجلة في صفحتها الصحيحة وموقعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-230",
+   "text": "تأكد من مطابقة ضبط محطة إغلاق الكارتون لفورمات المنتج بعد كل تغيير فورمات",
+   "good": "الضبط مطابق للفورمات والكراتين تُغلق بإحكام",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "PACK-231",
+   "text": "تحقق من عدم وجود كراتين مفتوحة أو غير مغلقة في مخرجات محطة الإغلاق أثناء التشغيل",
+   "good": "كل الكراتين مغلقة بإحكام",
+   "sev": "Major",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-232",
+   "text": "تأكد من تنظيف محطة الإغلاق وفوهات الصمغ بعد نهاية الدفعة وقبل تغيير الفورمات",
+   "good": "المحطة والفوهات نظيفة قبل التغيير",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "PACK-233",
+   "text": "تحقق من مطابقة عدد الكراتين المسلمة للمخزن مع المنتجة والمرفوضة، ومن توثيق التسليم بالوقت والتوقيع ورقم الدفعة",
+   "good": "الأعداد متطابقة والتسليم موثق وموقع",
+   "sev": "Critical",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-234",
+   "text": "تأكد من أن منطقة تجميع المنتج النهائي قبل النقل جافة ومخصصة ولا تُستخدم لتخزين مواد أخرى",
+   "good": "المنطقة جافة ومخصصة وخالية من مواد أخرى",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "materials",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-237",
+   "text": "تأكد من وجود رقم معدة وملصق حالة مستقل على كل محطة بالخط (تسليم الأشرطة، الكارتونر، محطة الكود، الـcheckweigher، الإغلاق)",
+   "good": "كل محطة عليها رقمها وملصق حالتها",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-239",
+   "text": "تأكد من تنظيف كل محطة على حدة بعد الدفعة وتوثيق التنظيف باسم المحطة",
+   "good": "كل محطة موثقة بتنظيفها",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-240",
+   "text": "تحقق من عدّ ووزن المرفوضات من كل محطة بها رفض ومطابقتها لسجل الدفعة",
+   "good": "العدّ والوزن مطابقان ومسجلان لكل محطة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "documentation",
+    "waste"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-241",
+   "text": "تحقق من مطابقة إصدار النشرة وكودها للمنتج والدفعة والعبوة، ومن إزالة الإصدار السابق من منطقة الخط",
+   "good": "الإصدار والكود مطابقان ولا يوجد إصدار سابق في المنطقة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "PACK-247",
+   "text": "اختبر حساس إدخال الشريط ووجوده (blister insertion/presence) بسحب شريط من المسار قبل بدء الدفعة وتأكد من رفض الكارتون المقابل",
+   "good": "الكارتون المقابل يُرفض عند سحب الشريط",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-248",
+   "text": "اختبر حساس وجود الكرتون (carton present): اترك موضعاً فارغاً في مجلة الكارتونر وتأكد من توقف التغذية",
+   "good": "التغذية تتوقف عند الموضع الفارغ",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-249",
+   "text": "اختبر حساس الانحشار (jam) عند محطة النقل بمحاكاة انحشار حقيقي وتأكد من إيقاف الخط وتسجيل النتيجة",
+   "good": "الخط يتوقف عند الانحشار والنتيجة مسجلة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-250",
+   "text": "اختبر حساس تأكيد الرفض (reject confirmation) مع بوابة الرفض بحيث يُتأكد من خروج الكرتون المرفوض وليس إصدار أمر الرفض فقط",
+   "good": "الكرتون المرفوض مؤكد خروجه لكل أمر رفض",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-252",
+   "text": "اختبر حساس انخفاض مستوى الكراتين في المجلة (low level) بمحاكاة مستوى منخفض وتأكد من التنبيه قبل النفاد",
+   "good": "التنبيه يظهر قبل النفاد بوقت كافٍ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-253",
+   "text": "تأكد من عدم تجاوز أي حساس أو كتمه أو تغطيته، ومن أن وظيفة التجاوز (bypass) نفسها مقفلة بكلمة مرور",
+   "good": "لا يوجد حساس متجاوز ووظيفة التجاوز مقفلة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "equipment",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-254",
+   "text": "تحقق من نظافة عدسات كل الحساسات بالفحص البصري ومسحها عند بداية الوردية وتسجيل ذلك في قائمة بدء التشغيل",
+   "good": "العدسات نظيفة والفحص مسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-255",
+   "text": "تحقق من مسافة ومحاذاة كل حساس حسب تعليمات الماكينة بعد أي تعديل على المحطة",
+   "good": "المسافات والمحاذاة مطابقة للتعليمات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-256",
+   "text": "تأكد من أن استجابة الخط عند فشل أي حساس (توقف أو رفض أو إنذار) هي السلوك المؤهل ومسجلة في تقرير التأهيل",
+   "good": "السلوك مطابق للمؤهل في التقرير",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-257",
+   "text": "تحقق من تسجيل إنذارات الحساسات في سجل الخط وعدم إلغائها دون توثيق",
+   "good": "كل إنذار مسجل ومغلق بتوثيق",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PACK-258",
+   "text": "تأكد من تنظيف حوامل الحساسات والأسطح حولها من الغبار وبقايا الصمغ",
+   "good": "الحوامل والأسطح نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PACK-259",
+   "text": "تحقق من تسجيل اختبار كل حساس ونتيجته في صفحة الخط بالـBMR قبل بدء الدفعة",
+   "good": "كل اختبار مسجل وموقع قبل البدء",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-260",
+   "text": "تأكد من وجود تحقق دوري معتمد لكل حساس بالخط (بما فيها الـcheckweigher والـmetal detector) وسريان تاريخه",
+   "good": "التحقق الدوري ساري لكل الحساسات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-262",
+   "text": "تحقق من أن حساس دخول الكرتون إلى الـcheckweigher لا يسمح بمرور كرتونين معاً، وأن كل كرتون يوزن منفرداً",
+   "good": "كل كرتون يوزن منفرداً والمرور المزدوج يُرفض",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PACK-264",
+   "text": "اختبر حساس محطة الكود (coding sensor) بكارتون بدون كود وكارتون بكود ناقص وتأكد من رفض الكارتون في الحالتين",
+   "good": "الكارتون يُرفض في الحالتين",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  }
+ ]
+}

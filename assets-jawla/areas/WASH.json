@@ -1,0 +1,2454 @@
+{
+ "area_code": "WASH",
+ "area_name_ar": "الـWashbay وغسيل المعدات",
+ "items": [
+  {
+   "id": "WASH-001",
+   "text": "تأكد من وجود خط أو علامة تفصل بين الـdirty side والـclean side داخل الـWashbay",
+   "good": "الحد واضح على الأرضية والجدار ومفهوم لكل عامل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "separation",
+    "washbay"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-002",
+   "text": "تحقق أن حركة المعدات من الجانب الملوث إلى الجانب النظيف في اتجاه واحد",
+   "good": "لا رجوع للمعدات النظيفة إلى الجانب الملوث",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "flow",
+    "separation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-004",
+   "text": "تأكد أن ميل الأرضية يتجه إلى الـdrain ولا يتجمع الماء في أي نقطة",
+   "good": "لا توجد برك ماء راكد بعد الغسيل",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "drainage",
+    "floor"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASH-009",
+   "text": "تحقق من عمل الـextraction والـventilation في الـWashbay",
+   "good": "الهواء يسحب البخار ولا يتكاثف على الأسطح",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "ventilation",
+    "washbay"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASH-010",
+   "text": "افحص الـpipes أعلى منطقة الغسيل بحثا عن تسريب أو تكاثف",
+   "good": "لا تقاطر من المواسير على المعدات أو الأرضية",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "pipes",
+    "leak"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "WASH-011",
+   "text": "تأكد أن باب الـWashbay يغلق تماما ولا توجد فتحة على الممر",
+   "good": "الباب مغلق وبه seal سليم عند الإغلاق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "separation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-012",
+   "text": "تحقق أن الـWashbay لا يستخدم كممر عبور لمناطق الإنتاج",
+   "good": "الدخول مقصور على العاملين والغرض المخصص",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "access",
+    "washbay"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASH-013",
+   "text": "افحص نظافة الـWashbay نفسه من الداخل: أرضية وجدران وأركان",
+   "good": "المكان نظيف ومرتب ولا يوجد تراكم أتربة أو بقايا",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "housekeeping",
+    "washbay"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASH-014",
+   "text": "راجع برنامج تنظيف الـWashbay نفسه وسجل تنفيذه",
+   "good": "البرنامج محدد بتكرار وطريقة والسجل مكتمل وموقع",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "housekeeping",
+    "records"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASH-015",
+   "text": "تأكد من عدم تخزين مواد إنتاج أو مواد خام داخل الـWashbay",
+   "good": "الـWashbay خال من أي مواد تخص التصنيع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "storage",
+    "washbay"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-016",
+   "text": "تحقق من عدم وجود كراتين أو ورق في منطقة الغسيل",
+   "good": "لا يوجد cardboard أو مواد تتأثر بالماء",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "cardboard",
+    "washbay"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-018",
+   "text": "لاحظ طريقة التعامل مع الماء المسكوب: هل يزال فورا",
+   "good": "الماء يسحب ويجفف فورا ويسجل إن كان كبيرا",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "spill",
+    "water"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-020",
+   "text": "تأكد من وجود لوحات إرشادية: PPE المطلوب ونوع المياه",
+   "good": "اللوحات واضحة وسليمة وباللغة المعتمدة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "signage",
+    "ppe"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-021",
+   "text": "تحقق من عدم وجود روائح كريهة من الـdrains",
+   "good": "لا توجد رائحة مجاري أو تعفن في المنطقة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "drainage",
+    "odour"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASH-022",
+   "text": "افحص أغطية الـdrains من حيث السلامة والنظافة",
+   "good": "الغطاء موجود ومثبت ونظيف وخال من البقايا",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "drainage",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-023",
+   "text": "تأكد أن الـdrain traps مملوءة بالماء ولا يوجد backflow",
+   "good": "لا رجوع للماء من الشبكة إلى الأرضية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "drainage",
+    "backflow"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASH-024",
+   "text": "راجع سجل تنظيف وتعقيم الـdrains ومطابقته للتكرار المحدد",
+   "good": "السجل مكتمل وموقع ولا توجد فترات مفقودة",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "drainage",
+    "records"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASH-025",
+   "text": "تحقق من عدم وجود ماء راكد قريب من الـclean side",
+   "good": "منطقة المعدات النظيفة جافة تماما",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "water",
+    "separation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-026",
+   "text": "تأكد أن سلة الـwaste في الـWashbay مغلقة وموسومة وتفرغ حسب التكرار",
+   "good": "السلة مغلقة ومسماة والتفريغ مسجل",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "washbay"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-029",
+   "text": "تحقق من وجود لوحة حالة الـWashbay: نظيف أو تحت التنظيف",
+   "good": "اللوحة محدثة وتعكس الحالة الفعلية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status-label",
+    "washbay"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-030",
+   "text": "تأكد من نقطة تغيير الـfootwear قبل الدخول",
+   "good": "حذاء مخصص للمنطقة ومكان تغيير واضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "washbay"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-031",
+   "text": "افحص الفاصل بين الجانبين: هل يمتد بكامل الارتفاع",
+   "good": "الفاصل كامل ولا يسمح بانتقال الرشاش أو الماء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.6",
+   "tags": [
+    "separation",
+    "fabric"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-032",
+   "text": "تأكد من تسجيل درجة الحرارة والرطوبة إن كانت مطلوبة للمنطقة",
+   "good": "القراءات داخل الحدود والسجل مكتمل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "monitoring",
+    "washbay"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-033",
+   "text": "تحقق من عدم وجود تسريب من السقف أو المواسير على المعدات",
+   "good": "لا آثار ماء أو بقع صدأ على الأسطح",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "leak",
+    "fabric"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "WASH-035",
+   "text": "تحقق من عدم وجود طحالب أو عفن في الأركان وخلف المعدات",
+   "good": "الأسطح المخفية نظيفة وجافة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "mould",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-036",
+   "text": "افحص أحواض الغسيل من الداخل: ترسبات أو بقع أو تشقق",
+   "good": "الأحواض نظيفة ولامعة بدون scale أو cracks",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.31",
+   "tags": [
+    "sink",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-037",
+   "text": "تأكد من عدم وجود تسريب أو تقطير من الـtaps",
+   "good": "الـtap محكم ولا يقطر بعد الإغلاق",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "sink",
+    "leak"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "WASH-038",
+   "text": "افحص الـaerator في الـtap من حيث النظافة والـbiofilm",
+   "good": "الـaerator مفكوك ونظيف ومزال الـscale حسب البرنامج",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "sink",
+    "biofilm"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-039",
+   "text": "تحقق من عدم توصيل hose على حوض غسيل الأيدي",
+   "good": "حوض الأيدي مخصص لذلك فقط بدون أي توصيلات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "sink",
+    "hose"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-040",
+   "text": "تأكد من توفر صابون معتمد ووسيلة تجفيف في حوض الأيدي",
+   "good": "الصابون مخصص ومنضبطة والمجفف أو المناديل متوفرة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "sink",
+    "hygiene"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-041",
+   "text": "تحقق من عدم تخزين أجزاء معدات أو أدوات داخل الأحواض",
+   "good": "الأحواض فارغة عند عدم الاستخدام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.31",
+   "tags": [
+    "sink",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-042",
+   "text": "تأكد أن مياه الحوض تصرف بسرعة بدون تراكم",
+   "good": "التصريف حر ولا يوجد انسداد جزئي",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "sink",
+    "drainage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-043",
+   "text": "افحص الـplumbing من حيث إصلاحات مؤقتة أو شرائط لاصقة",
+   "good": "المواسير سليمة وبدون tape أو rags أو ترقيع",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "plumbing",
+    "maintenance"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "WASH-044",
+   "text": "تحقق من عدم وجود dead legs أو مواسير غير مستخدمة",
+   "good": "كل التوصيلات مستخدمة ومتصلة بالـloop",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.42",
+   "tags": [
+    "plumbing",
+    "deadleg"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-045",
+   "text": "افحص الـhoses من الخارج: تشققات أو انتفاخ أو بقع سوداء",
+   "good": "الـhose سليم من الداخل والخارج بدون تعفن",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.9",
+   "tags": [
+    "hose",
+    "biofilm"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-046",
+   "text": "تأكد أن الـhoses معلقة أو ملفوفة بعيدا عن الأرضية",
+   "good": "نهاية الـhose مرفوعة ولا تلامس الأرض",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "hose",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-047",
+   "text": "تحقق من عدم لمس الـnozzle للأرضية أو الأحواض",
+   "good": "الـnozzle معلق في مكان مخصص",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "hose",
+    "hygiene"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-048",
+   "text": "تأكد من تفريغ الـhose من الماء بعد الاستخدام",
+   "good": "لا ماء راكد داخل الـhose عند التخزين",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "hose",
+    "stagnation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-049",
+   "text": "تحقق من تخصيص كل hose لمنطقة واحدة ووسمه بالكود اللوني",
+   "good": "الـhose موسوم ولا ينتقل بين المناطق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "hose",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-050",
+   "text": "تأكد من وجود منع ارتداد أو air gap عند نقطة توصيل الـhose",
+   "good": "لا اتصال مباشر بين مياه الغسيل والشبكة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "backflow",
+    "plumbing"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASH-051",
+   "text": "تحقق من كفاية ضغط المياه عند نقطة الاستخدام",
+   "good": "الضغط كافٍ للغسيل بدون رش ضعيف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "water",
+    "plumbing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-052",
+   "text": "تأكد أن درجة حرارة الماء المستخدم مطابقة لما في الـSOP",
+   "good": "الحرارة مقاسة ومسجلة عند الحاجة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "water",
+    "temperature"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-053",
+   "text": "تحقق من عدم تجمع ماء تحت الأحواض أو المواسير",
+   "good": "الأرضية جافة وتحت الأحواض نظيف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "leak",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-054",
+   "text": "افحص وسم المواسير: نوع المياه والاتجاه",
+   "good": "الوسم واضح ومطابق للـP&ID",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "labelling",
+    "plumbing"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-055",
+   "text": "تأكد من سلامة عزل المواسير وعدم وجود lagging مكشوف",
+   "good": "العزل مغلق وسليم وخال من التلف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "insulation",
+    "plumbing"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "WASH-056",
+   "text": "تحقق من تخصيص الأحواض: معدات، أيدي، وأدوات تنظيف",
+   "good": "كل حوض مخصص ومسماة ولا تداخل بينها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.31",
+   "tags": [
+    "sink",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-057",
+   "text": "تأكد أن حوض الأدوات منفصل عن حوض المعدات",
+   "good": "لا غسل للـmops في حوض المعدات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.31",
+   "tags": [
+    "sink",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-058",
+   "text": "تحقق من عدم ترك الـmops في الماء الوسخ",
+   "good": "الـmop يغسل ويعصر ويجفف بعد الاستخدام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "mop",
+    "hygiene"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-059",
+   "text": "تأكد أن تصريف منطقة الغسيل يصل إلى gully بـair break",
+   "good": "لا توصيل مباشر بين الأرضية والشبكة",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "drainage",
+    "backflow"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-060",
+   "text": "تحقق من عدم وجود cross connection بين مياه الشرب ومياه الغسيل",
+   "good": "الشبكتان منفصلتان وواضحتان",
+   "sev": "Critical",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "plumbing",
+    "water"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASH-062",
+   "text": "تأكد من تحديد نوع المياه المستخدمة في آخر rinse في الـSOP",
+   "good": "النوع محدد بوضوح: purified أو potable حسب الحالة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "water",
+    "sop"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-063",
+   "text": "تحقق أن المياه المستخدمة فعليا هي نفسها المذكورة في الـSOP",
+   "good": "لا استبدال بنوع أدنى من المياه",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "water",
+    "compliance"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-064",
+   "text": "تأكد أن نقاط الـsampling موسومة ويمكن الوصول إليها",
+   "good": "كل نقطة لها كود وموقع مطابق للمخطط",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "water",
+    "sampling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-065",
+   "text": "راجع تكرار الـsampling الفعلي مقابل البرنامج المعتمد",
+   "good": "لا نقاط مفقودة أو فترات متأخرة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "water",
+    "sampling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-066",
+   "text": "تحقق من اكتمال سجل الـsampling: التاريخ والنقطة والمسؤول",
+   "good": "السجل مكتمل وموقع في وقت النشاط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "water",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-067",
+   "text": "راجع نتائج الـconductivity و TOC ومطابقتها للحدود",
+   "good": "كل النتائج داخل الحدود وبدون اتجاه صاعد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "water",
+    "testing"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-068",
+   "text": "راجع نتائج الـmicrobial للمياه ومقارنتها بالحدود",
+   "good": "النتائج داخل الحدود ولا توجد trend متزايد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 6, 6.9",
+   "tags": [
+    "water",
+    "microbiology"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-070",
+   "text": "تحقق من تنفيذ flushing لنقاط الاستخدام حسب البرنامج",
+   "good": "السجل يثبت التنفيذ بالمواعيد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "water",
+    "flushing"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-071",
+   "text": "تأكد أن النقاط تستخدم أو تـflush قبل أي فترة ركود",
+   "good": "لا نقطة متروكة بدون استخدام لفترة طويلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "water",
+    "stagnation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-072",
+   "text": "تحقق من تسجيل نوع المياه المستخدمة في آخر rinse لكل معدة",
+   "good": "السجل يذكر النوع والتاريخ",
+   "sev": "Major",
+   "ref": "21 CFR 211.67(c)",
+   "tags": [
+    "water",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-073",
+   "text": "تأكد من إجراء اختبار الكلور أو العسر عند الحاجة",
+   "good": "الاختبار منفذ والشرائط أو الكواشف في الصلاحية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "water",
+    "testing"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-074",
+   "text": "تحقق من صلاحية kits و reagents الخاصة باختبار المياه وظروف تخزينها",
+   "good": "كل الكواشف سارية ومحفوظة حسب التعليمات",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "water",
+    "reagents"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-075",
+   "text": "تأكد من عدم استخدام مياه الـtap حيث يشترط purified water",
+   "good": "لا استثناءات بدون موافقة QA موثقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "water",
+    "deviation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-076",
+   "text": "تحقق من وجود point of use filter وفي الصلاحية",
+   "good": "الفلتر مركب وتاريخه ساري ولا يوجد bypass",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "water",
+    "filter"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-077",
+   "text": "راجع سجل تغيير الفلاتر وتواريخه",
+   "good": "السجل مكتمل ومطابق للتكرار",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "water",
+    "filter"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-079",
+   "text": "راجع مراجعة الـtrend من قبل QA وتوقيتها",
+   "good": "المراجعة موقعة وتشمل كل النتائج",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 6, 6.9",
+   "tags": [
+    "water",
+    "trending"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-080",
+   "text": "تأكد من عدم استخدام المياه بعد نتيجة فاشلة قبل انتهاء التحقيق",
+   "good": "الاستخدام موقوف ومسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "water",
+    "deviation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-081",
+   "text": "تحقق من إعادة الاختبار بعد أي إصلاح في خط المياه",
+   "good": "إعادة الاختبار منفذة قبل استئناف الاستخدام",
+   "sev": "Major",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "water",
+    "repair"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "WASH-082",
+   "text": "تأكد من صحة أسلوب أخذ العينة وعدم تلويثها",
+   "good": "الأسلوب مطابق للـSOP والعينة مسماة ومحفوظة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "water",
+    "sampling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-083",
+   "text": "تحقق من نظافة زجاجات العينات ووسمها وطريقة نقلها",
+   "good": "الزجاجات نظيفة ومسماة وتنقل في ظروف مناسبة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "water",
+    "sampling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-084",
+   "text": "تأكد أن آخر rinse للمعدات الملامسة للمنتج بمياه معتمدة",
+   "good": "السجل يوضح ذلك لكل معدة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "water",
+    "rinse"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-085",
+   "text": "تحقق من طريقة التجفيف بعد الـrinse: هل تستخدم مياه معتمدة فقط",
+   "good": "لا مسح أو مياه غير معتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "drying",
+    "water"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-086",
+   "text": "تأكد من عدم استخدام مياه حنفية الـWashbay لشطف أجزاء المنتج إلا بإذن موثق",
+   "good": "لا استثناءات بدون تقييم مخاطر",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "water",
+    "deviation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-087",
+   "text": "افحص الـloop بحثا عن فروع غير مستخدمة أو dead legs",
+   "good": "كل الفروع في الخدمة أو معزولة ومعتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "water",
+    "deadleg"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-088",
+   "text": "تأكد من استمرار دوران المياه في الـloop حيث ينطبق",
+   "good": "الدوران مستمر ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "water",
+    "loop"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-089",
+   "text": "راجع سجل تعقيم أو UV للـloop وتواريخه",
+   "good": "التنفيذ مطابق للبرنامج والـlamp مستبدل في وقته",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "water",
+    "sanitisation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-090",
+   "text": "تحقق من مطابقة الـP&ID الحالي للواقع",
+   "good": "الرسم محدث ويعكس كل التوصيلات",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "water",
+    "drawing"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-091",
+   "text": "تأكد من عدم وجود خراطيم مؤقتة تتجاوز الـloop",
+   "good": "لا bypass غير معتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "water",
+    "bypass"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-092",
+   "text": "لاحظ أي تغير في لون أو رائحة المياه وأبلغ عنه",
+   "good": "لا شكاوى مفتوحة بدون متابعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "water",
+    "reporting"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-093",
+   "text": "تحقق من أن مياه غسيل الأيدي مطابقة لمياه الشرب",
+   "good": "الاختبارات الدورية متوفرة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.52",
+   "tags": [
+    "water",
+    "handwash"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-095",
+   "text": "راجع ملخص الاتجاهات الفصلي أو الدوري للمياه",
+   "good": "الملخص موجود وموقع ومعروض على QA",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 6, 6.9",
+   "tags": [
+    "water",
+    "trending"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-096",
+   "text": "تأكد من توفر قائمة معتمدة ومحدثة بمواد التنظيف",
+   "good": "القائمة سارية والتغييرات معتمدة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "detergent",
+    "sop"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-097",
+   "text": "تحقق أن المادة المستخدمة فعليا هي المذكورة في SOP المعدة",
+   "good": "لا استبدال بدون اعتماد",
+   "sev": "Major",
+   "ref": "21 CFR 211.67(b)",
+   "tags": [
+    "detergent",
+    "compliance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-098",
+   "text": "افحص العبوات الثانوية: هل هي موسومة بالاسم والتركيز والتاريخ والمسؤول",
+   "good": "كل عبوة تحمل بطاقة كاملة وواضحة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "detergent",
+    "labelling"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-099",
+   "text": "تأكد من عدم وجود عبوات أو sprayers بدون وسم",
+   "good": "لا عبوات مجهولة في المنطقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "detergent",
+    "labelling"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-100",
+   "text": "تحقق من استخدام أدوات قياس معايرة لتحديد الـdilution",
+   "good": "لا تخفيف بالنظر أو بالتقدير",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "detergent",
+    "dilution"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-101",
+   "text": "تأكد أن نسبة الـdilution مطابقة لما على الملصق أو الـSOP",
+   "good": "النسبة محسوبة ومسجلة بدقة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67(b)",
+   "tags": [
+    "detergent",
+    "dilution"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-102",
+   "text": "تحقق من قياس الـconcentration بالـconductivity أو الـtitration حيث يلزم",
+   "good": "القياس داخل المدى ومسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "detergent",
+    "testing"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-103",
+   "text": "تأكد من احترام صلاحية المحلول المحضر والتخلص منه بعدها",
+   "good": "تاريخ التحضير مكتوب ولا استخدام بعد الصلاحية",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "detergent",
+    "expiry"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-104",
+   "text": "تحقق من أن مياه التخفيف من النوع المعتمد",
+   "good": "لا استخدام لمياه غير معتمدة في تحضير المحلول",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "detergent",
+    "water"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-105",
+   "text": "افحص عبوات المواد: سارية الصلاحية ومغلقة وغير ملوثة",
+   "good": "العبوة سليمة والغطاء محكم والمحتوى نظيف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "detergent",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-106",
+   "text": "تأكد من تخزين المواد في مكان مخصص ومغلق ومنفصل عن المواد الخام",
+   "good": "الخزانة مخصصة ومرتبة ومقفلة عند اللزوم",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "detergent",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-107",
+   "text": "تحقق من توفر MSDS لكل مادة عند نقطة الاستخدام",
+   "good": "الـMSDS متوفر ومحدث وسهل الوصول",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "detergent",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-108",
+   "text": "تأكد من عدم تعبئة مواد التنظيف في عبوات مشروبات أو مياه",
+   "good": "كل العبوات مخصصة ومرمزة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "detergent",
+    "labelling"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-109",
+   "text": "تحقق من عدم خلط مواد تنظيف مختلفة بدون اعتماد",
+   "good": "لا خلط عشوائي في نفس العبوة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "detergent",
+    "compatibility"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-110",
+   "text": "تأكد من احترام زمن التلامس المحدد في الـSOP",
+   "good": "الزمن محسوب ومسجل عند الحاجة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67(b)",
+   "tags": [
+    "detergent",
+    "contact-time"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASH-111",
+   "text": "تحقق من تنفيذ خطوة الـrinse بعد المادة المنظفة",
+   "good": "الشطف منفذ بالمياه المعتمدة وبالحجم المحدد",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67(b)",
+   "tags": [
+    "rinse",
+    "detergent"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASH-112",
+   "text": "تأكد من فحص البقايا بعد الشطف: بصريا أو ماء أو pH",
+   "good": "لا أثر للمادة على السطح والفحص مسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "rinse",
+    "residue"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-113",
+   "text": "تحقق من تدوير المطهرات حسب البرنامج المعتمد",
+   "good": "التدوير مطبق ومسجل ولا تكرار لمادة واحدة دائما",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "disinfectant",
+    "rotation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-114",
+   "text": "تأكد من تسجيل صلاحية استخدام المطهر بعد الفتح",
+   "good": "التاريخ مسجل ولا استخدام بعد الصلاحية",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "disinfectant",
+    "expiry"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-115",
+   "text": "افحص الـspray bottles: الـnozzle نظيف وغير مسدود وغير مصدئ",
+   "good": "الرش منتظم والعبوة سليمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "detergent",
+    "tools"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-116",
+   "text": "تحقق من استخدام مغرفة مخصصة لمواد المسحوق ومنع التلوث المتقاطع",
+   "good": "المغرفة مخصصة وتحفظ جافة ونظيفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.37",
+   "tags": [
+    "detergent",
+    "cross-contamination"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-117",
+   "text": "تأكد من توافق المادة مع سطح الـstainless وعدم تسببه في تآكل",
+   "good": "لا بقع تآكل أو تعتيم على المعدات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "detergent",
+    "compatibility"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-118",
+   "text": "تحقق من عدم وجود منظفات منزلية في المنطقة",
+   "good": "كل المواد معتمدة للاستخدام في GMP",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "detergent",
+    "compliance"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-120",
+   "text": "تحقق من تخزين المواد بعيدا عن أسطح تلامس المنتج",
+   "good": "لا عبوات فوق الأحواض أو على الرفوف الملوثة",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "detergent",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-121",
+   "text": "تأكد من تنظيف أي انسكاب لمادة تنظيف وتسجيله",
+   "good": "الانسكاب أزيل بالكامل والسجل مكتمل",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "spill",
+    "detergent"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-122",
+   "text": "تحقق من شطف العبوات الفارغة قبل التخلص منها",
+   "good": "لا بقايا كيميائية في سلة الـwaste",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "detergent"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-126",
+   "text": "تأكد من الترميز اللوني للفرش وتخصيصها لكل منطقة",
+   "good": "كل لون مرتبط بمنطقة ومعلن في مخطط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "brushes",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-129",
+   "text": "تأكد من تنظيف الفرش بعد الاستخدام وتجفيفها",
+   "good": "الفرش نظيفة وجافة عند التخزين",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "brushes",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-130",
+   "text": "تحقق من تعليق الفرش أو وضعها على حامل وليس على الأرض",
+   "good": "لا فرش على الأرضية أو داخل ماء راكد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "brushes",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-131",
+   "text": "تأكد من عدم استخدام نفس الفرشة للجانب الملوث والنظيف",
+   "good": "الفرش منفصلة وموسومة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "brushes",
+    "separation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-132",
+   "text": "افحص الـsqueegee: الشفرة سليمة ولا عفن بين الشفرة والإطار",
+   "good": "الشفرة نظيفة ومثبتة بإحكام",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "tools",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-133",
+   "text": "تحقق من عدم استخدام كاشطات معدنية تخدش الـstainless",
+   "good": "الأدوات مناسبة للسطح",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "tools",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-134",
+   "text": "تأكد من استخدام مناديل لا تترك وبر وليس قطع قماش",
+   "good": "المناديل معتمدة ومخصصة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "wipes",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-135",
+   "text": "افحص رؤوس الـmops: نظيفة ومغسولة حسب البرنامج",
+   "good": "الـmop head نظيف وبدون رائحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "mop",
+    "hygiene"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-136",
+   "text": "تأكد من تفريغ وتنظيف دلو الـmop بعد الاستخدام",
+   "good": "الدلو فارغ ونظيف وجاف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "mop",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-137",
+   "text": "تحقق من سلامة مقابض الـmops وعدم وجود تشقق",
+   "good": "المقابض سليمة ونظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "mop",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-138",
+   "text": "تأكد من وجود حامل مخصص للأدوات ومعرّف بالمنطقة",
+   "good": "الحامل موسوم والترتيب مطابق للمخطط",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "tools",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-139",
+   "text": "تحقق من عدم وجود أدوات صدئة أو تالفة في المنطقة",
+   "good": "كل الأدوات سليمة وصالحة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "tools",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-140",
+   "text": "تأكد من فصل فرش الـdrains ووسمها بوضوح",
+   "good": "فرش الـdrains منفصلة ولا تستخدم لأسطح المنتج",
+   "sev": "Major",
+   "ref": "21 CFR 211.48",
+   "tags": [
+    "brushes",
+    "drainage"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASH-141",
+   "text": "تحقق من تغطية الأدوات المخصصة لأسطح المنتج بعد التنظيف",
+   "good": "الأدوات محفوظة نظيفة ومغطاة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "tools",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-142",
+   "text": "راجع لوحة جرد وحالة أدوات التنظيف",
+   "good": "اللوحة محدثة وتطابق الواقع",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "tools",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-143",
+   "text": "تأكد من عدم ترك أي أداة داخل المعدات بعد التنظيف",
+   "good": "كل الأدوات محسوبة قبل إعادة التجميع",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "tools",
+    "foreign-body"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-144",
+   "text": "تحقق من عدم استخدام إسفنج أو مواد تمتص الماء إلا إذا كانت معتمدة",
+   "good": "المواد المستخدمة معتمدة للتنظيف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "tools",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-145",
+   "text": "تأكد من أن هواء الـair gun مفلتر وخالٍ من الزيت والماء",
+   "good": "الفلتر موجود ومستبدل حسب البرنامج",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "compressed-air",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-146",
+   "text": "افحص الـvacuum cleaner: مخصص لـGMP وحالته جيدة",
+   "good": "الفلتر نظيف والجهاز سليم وليس منزليا",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "vacuum",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-147",
+   "text": "راجع سجل تغيير أكياس الـvacuum",
+   "good": "السجل مكتمل ومطابق للتكرار",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "vacuum",
+    "records"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-148",
+   "text": "تحقق من وجود سجل تنظيف للأدوات نفسها",
+   "good": "السجل موجود وموقع",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "tools",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-149",
+   "text": "تأكد من إزالة أي أداة تالفة من المنطقة فورا",
+   "good": "لا أدوات تالفة في الخدمة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "tools",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-150",
+   "text": "تحقق من عدم انتقال الأدوات بين مناطق منتجات مختلفة بدون تنظيف",
+   "good": "التنظيف موثق قبل النقل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "tools",
+    "cross-contamination"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-151",
+   "text": "تأكد من تخزين الأدوات جافة بدون ماء راكد في الحامل",
+   "good": "الحامل جاف ولا رائحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "tools",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-152",
+   "text": "تحقق من عرض مخطط الترميز اللوني في المنطقة",
+   "good": "المخطط ظاهر ومحدث",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "brushes",
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-153",
+   "text": "تحقق من ضبط درجة حرارة الـdrying oven أو الـcabinet حسب الـSOP",
+   "good": "الـset point مطابق والمؤشر يعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "drying",
+    "temperature"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-154",
+   "text": "راجع سجل درجة الحرارة: هل يوجد فترات مفقودة",
+   "good": "السجل متصل بلا فجوات والقيم داخل المدى",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "drying",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-155",
+   "text": "تأكد من التحقق من حرارة الـoven بمسبار معاير",
+   "good": "المسبار معاير وشهادته سارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "drying",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-156",
+   "text": "تحقق من احترام زمن التجفيف قبل إخراج الأجزاء",
+   "good": "الأجزاء جافة تماما عند الإخراج",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "drying",
+    "time"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-157",
+   "text": "تأكد من وضع الأجزاء بطريقة تسمح بتصريف الماء",
+   "good": "لا تجميع للأجزاء فوق بعضها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "drying",
+    "loading"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-158",
+   "text": "افحص الأجزاء بعد التجفيف: هل يوجد ماء متجمع داخلها",
+   "good": "لا ماء في التجاويف أو الوصلات",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "drying",
+    "water"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-159",
+   "text": "تأكد من نظافة داخل الـoven وعدم وجود صدأ أو بقايا",
+   "good": "الداخل نظيف وخالٍ من الشوائب",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "drying",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-160",
+   "text": "افحص seal باب الـoven وعدم وجود تسريب حرارة",
+   "good": "الـseal سليم والباب يغلق بإحكام",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "drying",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-161",
+   "text": "تحقق من عدم تحميل الـoven بأكثر من طاقته",
+   "good": "الحمل يسمح بدوران الهواء",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "drying",
+    "loading"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-162",
+   "text": "تأكد أن آخر شطف قبل التجفيف بمياه معتمدة فقط",
+   "good": "السجل يوضح نوع المياه",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "drying",
+    "water"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-164",
+   "text": "تأكد من عدم لمس فوهة الهواء سطح تلامس المنتج",
+   "good": "الفوهة معلقة ولا تلامس المعدة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "drying",
+    "hygiene"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-165",
+   "text": "تحقق من عدم تجفيف أسطح المنتج بقطع قماش",
+   "good": "التجفيف بالهواء أو بمادة لا تترك وبر",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "drying",
+    "wipes"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-166",
+   "text": "تأكد من تعليق الـhoses رأسيا لتصريف الماء بعد الغسيل",
+   "good": "لا ماء راكد داخل الـhose",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "hose",
+    "drying"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-167",
+   "text": "تحقق من أن منطقة التجفيف مخصصة وليست داخل الجانب الملوث",
+   "good": "المكان محدد وموسوم",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "drying",
+    "separation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-168",
+   "text": "تأكد من تغطية المعدات الجافة فورا بعد التجفيف",
+   "good": "التغطية نظيفة ومخصصة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "drying",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-169",
+   "text": "تحقق من أن الـdrying cabinet يستخدم للمعدات النظيفة فقط",
+   "good": "لا أجزاء ملوثة داخله",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "drying",
+    "separation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-170",
+   "text": "راجع سجل بدء وانتهاء التجفيف واسم المنفذ",
+   "good": "السجل مكتمل وموقع",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "drying",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-171",
+   "text": "تأكد من صلاحية معايرة الـoven وسلامة شهادتها",
+   "good": "الشهادة سارية ومعلقة أو متاحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "drying",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-172",
+   "text": "تحقق من عدم تقاطر الـcondensation على الأجزاء أثناء التجفيف",
+   "good": "لا آثار ماء على الأجزاء بعد التجفيف",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "drying",
+    "condensation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-173",
+   "text": "تأكد من تخزين المعدات النظيفة في منطقة مخصصة وموسومة",
+   "good": "المكان محدد ولا يستخدم لأغراض أخرى",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "storage",
+    "status-label"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-174",
+   "text": "تحقق من وجود بطاقة CLEAN بتاريخ الغسيل وتاريخ انتهاء الصلاحية",
+   "good": "البطاقة مكتملة وواضحة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status-label",
+    "storage"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-175",
+   "text": "تأكد من وضوح البطاقة وتوقيعها من المنفذ والمراجع",
+   "good": "التوقيعات موجودة والتاريخ صحيح",
+   "sev": "Major",
+   "ref": "21 CFR 211.182",
+   "tags": [
+    "status-label",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-176",
+   "text": "تحقق من تغطية المعدات النظيفة عند اللزوم",
+   "good": "التغطية نظيفة وسليمة ولا تلامس الأسطح المبللة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "storage",
+    "covering"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-177",
+   "text": "تأكد من عدم وضع المعدات على الأرضية واستخدام حوامل أو تروليات",
+   "good": "كل المعدات مرفوعة عن الأرض",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "storage",
+    "hygiene"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-178",
+   "text": "افحص الحوامل والتروليات: نظيفة وغير صدئة وغير مقشرة",
+   "good": "الأسطح سليمة ومطلية بالكامل",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "storage",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-179",
+   "text": "تحقق من عدم تخزين معدات نظيفة مع معدات ملوثة أو مستخدمة",
+   "good": "الفصل كامل في المكان والزمان",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "storage",
+    "separation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-180",
+   "text": "تأكد من احترام clean hold time وإعادة الغسيل بعد انتهائه",
+   "good": "لا معدة منتهية الصلاحية في الانتظار",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "hold-time",
+    "storage"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-181",
+   "text": "تحقق من عدم بقاء معدات نظيفة في الـWashbay أو الممر",
+   "good": "النقل إلى المخزن النظيف فورا",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "storage",
+    "flow"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-182",
+   "text": "راجع فحص منطقة التخزين النظيف حسب التكرار المحدد",
+   "good": "الفحص مسجل والنتائج مقبولة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "storage",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-183",
+   "text": "تأكد من تخصيص ووسم التروليات وعدم استخدامها لأغراض أخرى",
+   "good": "كل ترولي مخصص ومسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "storage",
+    "trolley"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-184",
+   "text": "تحقق من حالة تجميع المعدة عند التخزين ومطابقتها للـSOP",
+   "good": "التجميع أو التفكيك كما هو محدد",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "storage",
+    "assembly"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-185",
+   "text": "تأكد من وضع الـgaskets والأجزاء الصغيرة في أكياس موسومة",
+   "good": "كل جزء مغلف وموسم برقم المعدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "storage",
+    "small-parts"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-186",
+   "text": "تحقق من عدم وجود معدة بدون بطاقة أو تعريف في منطقة التخزين",
+   "good": "كل معدة معروفة الحالة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status-label",
+    "storage"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-187",
+   "text": "تأكد من سلامة ظروف المكان: لا تسريب ولا تكاثف ولا أتربة",
+   "good": "الأسطح جافة ونظيفة والجو مستقر",
+   "sev": "Minor",
+   "ref": "21 CFR 211.58",
+   "tags": [
+    "storage",
+    "fabric"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-188",
+   "text": "راجع سجل غسيل كل معدة ومطابقته للاستخدامات الفعلية",
+   "good": "كل استخدام مسجل ولا فجوات",
+   "sev": "Critical",
+   "ref": "21 CFR 211.182",
+   "tags": [
+    "records",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASH-189",
+   "text": "تأكد من احتواء السجل على المادة والتركيز وزمن التلامس والمنفذ والمراجع",
+   "good": "كل الحقول مكتملة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67(c)",
+   "tags": [
+    "records",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-190",
+   "text": "تحقق من تسجيل البيانات في وقت النشاط وعدم وجود إدخال متأخر",
+   "good": "التواريخ والأوقات متسقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "records",
+    "data-integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-191",
+   "text": "تأكد من عدم وجود توقيع واحد يغطي عاملين مختلفين",
+   "good": "كل منفذ يوقع لنفسه",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "records",
+    "signature"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-192",
+   "text": "راجع تقرير تنظيف أو تحقق يغطي أسوأ حالة للمنتجات",
+   "good": "التقرير معتمد ويغطي المنتجات الحالية",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning-validation",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-193",
+   "text": "تأكد من وجود دراسات hold time تدعم مدة بقاء المعدة نظيفة",
+   "good": "الدراسات معتمدة وتدعم القيمة المعلنة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "hold-time",
+    "cleaning-validation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-194",
+   "text": "تحقق من وجود deviations على أعمال الغسيل ومعالجتها",
+   "good": "كل انحراف مفتوح له إجراء تصحيحي",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1, 1.4(xiv)",
+   "tags": [
+    "deviation",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-195",
+   "text": "راجع دليل مراجعة سجلات الغسيل من المشرف أو QA",
+   "good": "المراجعة موقعة وبتكرار محدد",
+   "sev": "Major",
+   "ref": "21 CFR 211.192",
+   "tags": [
+    "records",
+    "review"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASH-199",
+   "text": "تأكد من تطابق رقم المعدة في السجل مع الرقم على المعدة نفسها",
+   "good": "الأرقام متطابقة ولا أخطاء نسخ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "records",
+    "equipment-id"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASH-200",
+   "text": "تحقق من مطابقة الحالة الفعلية للمعدات مع بطاقاتها في نهاية الجولة",
+   "good": "لا تعارض بين البطاقة والواقع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status-label",
+    "walk"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

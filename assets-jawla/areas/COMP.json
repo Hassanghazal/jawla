@@ -1,0 +1,2512 @@
+{
+ "area_code": "COMP",
+ "area_name_ar": "غرفة الضغط - الكبس - Fette 2090 و Fette 3090 و Korsch XL400 (Compression)",
+ "items": [
+  {
+   "id": "COMP-001",
+   "text": "تأكد من تركيب الـpunch العلوي والسفلي في الـturret ومطابقته لرقم الأداة المسجل في BMR",
+   "good": "الأداة مركبة في مكانها ومطابقة للسجل وثابتة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-002",
+   "text": "افحص حرف الـpunch تحت المكبّر للتأكد من عدم وجود burr أو chipping أو تآكل",
+   "good": "حواف الضغط سليمة ولامعة بدون تشققات أو نتوءات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-003",
+   "text": "راجع تجويف الـdie من الداخل للتأكد من عدم وجود خدوش تغيّر قطر القرص",
+   "good": "التجويف ناعم وقطره مطابق لمواصفة الأداة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-004",
+   "text": "تحقق من محاذاة الـpunch مع الـdie وعدم سماع احتكاك معدني أثناء الدوران",
+   "good": "الحركة انسيابية بدون احتكاك أو صوت غير طبيعي",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-005",
+   "text": "تأكد من تسجيل طقم الأدوات في tooling log book باسم المجموعة ورقمها",
+   "good": "السجل مكتمل ويطابق الأدوات المركبة فعلياً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-006",
+   "text": "افحص خزانة الأدوات للتأكد من تخزين الـpunches والـdies في حواملها ومحمية من الصدأ",
+   "good": "الأدوات في حواملها ومدهونة وبدون تلامس مباشر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-007",
+   "text": "راجع سجل تلميع الـpunches وتأكد من تنفيذه عند العدد المحدد في الإجراء",
+   "good": "التلميع منفذ في موعده ومسجل بتوقيع المنفذ والمراجع",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-008",
+   "text": "تحقق من شد مسامير تثبيت الـpunch بعزم الشد المحدد في تعليمات الماكينة",
+   "good": "كل المسامير مشدودة بالعزم الصحيح وغير مرتخية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-009",
+   "text": "افحص سطح الـdie table للتأكد من خلوه من الخدوش والأخاديد التي تحبس الغبار",
+   "good": "السطح أملس ونظيف وبدون خدوش واضحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "surfaces",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-010",
+   "text": "تأكد من نظافة فرشاة الـdie table وسلامة شعيراتها وعدم تساقطها",
+   "good": "الفرشاة نظيفة وشعيراتها كاملة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.37",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-011",
+   "text": "راجع مستوى الـgranules في الـhopper وتأكد من بقائه داخل المدى المحدد",
+   "good": "المستوى ثابت ولا يقترب من الحد الأدنى أثناء التشغيل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-012",
+   "text": "تحقق من سرعة الـforce feeder وتأكد من تدفق الـgranules بانتظام للـdie table",
+   "good": "التدفق منتظم بدون انقطاع أو تكدس في القادوس",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-013",
+   "text": "تأكد من تغطية الـhopper لمنع فقد الرطوبة أو دخول التلوث من جو الغرفة",
+   "good": "الغطاء موضوع والقادوس مغلق بشكل صحيح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "equipment",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-014",
+   "text": "افحص rollers الضغط العلوي والسفلي للتأكد من عدم وجود تسطح أو تآكل",
+   "good": "الأسطح الدوارة ملساء ومستديرة بدون تسطح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-015",
+   "text": "راجع علاقة قوة الضغط بقيمة hardness المستهدفة ومطابقتها لمواصفة المنتج",
+   "good": "قوة الضغط مضبوطة والـhardness داخل المدى المعتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-016",
+   "text": "تحقق من ejection cam وذراع take-off وعدم احتكاكهما بالقرص عند الخروج",
+   "good": "القرص يخرج بدون خدش أو كسر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-017",
+   "text": "افحص مستوى زيت النظام الهيدروليكي وتأكد من عدم وجود تسريب أسفل الماكينة",
+   "good": "المستوى داخل العلامة ولا يوجد أثر زيت",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-018",
+   "text": "تأكد من وجود ملصق معايرة ساري على مقياس ضغط الزيت وعلى كل gauge بالماكينة",
+   "good": "الملصق ساري والمقياس داخل تاريخ المعايرة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-020",
+   "text": "تأكد من عمل شفط الغبار عند الـdie table وقوة الشفط أثناء الدوران",
+   "good": "الشفط قوي ولا يتصاعد غبار من منطقة الضغط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-021",
+   "text": "افحص مجرى شفط الغبار للتأكد من عدم وجود تراكمات أو انسداد",
+   "good": "المجرى نظيف من الداخل وبدون تراكم مسحوق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-022",
+   "text": "تحقق من عمل الـdeduster وعدم تسببه في كسر أو خدش الأقراص",
+   "good": "الأقراص تخرج نظيفة وبدون تلف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-023",
+   "text": "تأكد من تمرير metal detector test pieces في بداية التشغيل ونهايته وتسجيل النتيجة",
+   "good": "الثلاثة اختبارات مرفوضة ومسجلة بالتوقيع والوقت",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "ipc",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-024",
+   "text": "تأكد من وجود test pieces الثلاثة (Fe وNon-Fe وSS) وسلامتها في مكانها المخصص",
+   "good": "القطع الثلاثة موجودة وسليمة وموثقة بوزنها",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-025",
+   "text": "تحقق من أن بوابة رفض الـmetal detector تفتح فعلياً وتوجه القرص لصندوق مقفول",
+   "good": "الاختبار العملي نجح والصندوق مقفول ومعرّف",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-026",
+   "text": "راجع معايرة ميزان الـIPC وتأكد من إجراء الفحص اليومي بالوزن القياسي",
+   "good": "المعايرة سارية والفحص اليومي مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-027",
+   "text": "تحقق من تنفيذ وزن 20 قرص وحساب الوزن المتوسط في الفترة المحددة",
+   "good": "النتيجة داخل المدى ومسجلة في ورقة الـIPC",
+   "sev": "Critical",
+   "ref": "21 CFR 211.110",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-028",
+   "text": "راجع حدود تفاوت الوزن للقرص الفردي ومطابقة كل القراءات",
+   "good": "لا يوجد قرص خارج حدود التفاوت المسموح",
+   "sev": "Critical",
+   "ref": "21 CFR 211.110",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-029",
+   "text": "تأكد من قياس الـthickness بالمقياس المعاير وتسجيله مع الوزن في نفس الفترة",
+   "good": "الـthickness داخل المدى ومسجل بجانب الوزن",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "ipc",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-030",
+   "text": "تحقق من قياس الـhardness لعدد الأقراص المحدد وتسجيل القيم الفردية والمتوسط",
+   "good": "كل القيم داخل المدى والمتوسط مطابق للمواصفة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-031",
+   "text": "راجع فحص الـfriability بالفريابيليتي تستر وتسجيل نسبة الفقد",
+   "good": "نسبة الفقد داخل الحد ومسجلة بالتاريخ والوقت",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-032",
+   "text": "تأكد من فحص الـdisintegration للعينة في الفترة المحددة وتسجيل النتيجة",
+   "good": "النتيجة داخل الحد الزمني للمواصفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-033",
+   "text": "راجع فحص المظهر العام للقرص للتأكد من عدم وجود capping أو lamination أو chipping",
+   "good": "الأقراص سليمة وبدون عيوب ظاهرية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.110",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-034",
+   "text": "تحقق من فحص الـappearance بعد الـdeduster وعدم وجود بقع أو تغير لون",
+   "good": "اللون موحد وبدون بقع أو غبار ملتصق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-035",
+   "text": "تأكد من تسجيل كل نتائج الـIPC في المكان المخصص فوراً وليس في ورقة منفصلة",
+   "good": "النتائج في نموذج الـIPC الرسمي داخل BMR",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-036",
+   "text": "راجع تكرار الـIPC الفعلي على الساعة ومطابقته للتكرار المحدد في الـBMR",
+   "good": "التوقيتات متساوية والفرق لا يتجاوز المسموح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-037",
+   "text": "تأكد من وجود إجراء مكتوب لما يحدث عند خروج نتيجة IPC عن الحد",
+   "good": "الإجراء معلق ومفهوم وتم تدريب الفريق عليه",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-038",
+   "text": "تحقق من عزل الأقراص المنتجة أثناء فترة نتيجة IPC غير المطابقة",
+   "good": "الدفعة معزولة بملصق واضح لحين القرار",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "labels",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-039",
+   "text": "راجع عينة الـIPC المحفوظة وعددها ومكان حفظها حسب الإجراء",
+   "good": "العينة محفوظة في وعاء معنون باسم الدفعة والوقت",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 6, 6.13",
+   "tags": [
+    "ipc",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-040",
+   "text": "تأكد من إجراء فحص الـweight uniformity في بداية الدفعة وبعد أي تعديل على الماكينة",
+   "good": "الفحص أعيد بعد التعديل ونتيجته مسجلة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.110",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "COMP-041",
+   "text": "راجع معايرة الـhardness tester بالـreference tablets وتأكد من سريانها",
+   "good": "المعايرة سارية والنتيجة داخل حدود القبول",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-042",
+   "text": "تأكد من معايرة الـfriabilator وعدد الدورات وسرعة الدوران حسب المواصفة",
+   "good": "الجهاز معاير والسرعة والدورات مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-043",
+   "text": "تحقق من معايرة مقياس الـthickness وعدم وجود انحراف في الصفر",
+   "good": "القراءة صفر عند الغلق والملصق ساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-044",
+   "text": "تأكد من وجود ملصق Machine Status يوضح الحالة (تشغيل أو تنظيف أو خارج الخدمة)",
+   "good": "الملصق معلق على الماكينة ومطابق للحالة الفعلية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-045",
+   "text": "راجع ملصق التنظيف بعد آخر تنظيف وتأكد من التاريخ والتوقيع وسريانه",
+   "good": "الملصق موقّع بتاريخ ساري ومطابق لسجل التنظيف",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "cleaning",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-046",
+   "text": "تحقق من معايرة حساس مستوى الـhopper وأثره على إنذار نقص الـgranules",
+   "good": "الحساس يعمل والإنذار يظهر عند الحد الأدنى",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-047",
+   "text": "تأكد من دقة عدّاد الأقراص (tablet counter) بمقارنة العدّ الفعلي بعدد معلوم",
+   "good": "الفرق داخل الحد المسموح ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-048",
+   "text": "افحص حساس بوابة الرفض وتوقيت فتحها بحيث لا يمر قرص مرفوض للتيار الرئيسي",
+   "good": "الرفض في وقته ولا يوجد قرص مرفوض في العبوة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-049",
+   "text": "قِس طول الـpunch بمقياس الطول وتأكد من عدم وصوله لحد الإهلاك",
+   "good": "الطول داخل الحد والتآكل موثق في سجل الأدوات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-050",
+   "text": "تأكد من استخدام مفتاح تثبيت الـdie الصحيح وعدم وجود أي die مرتخي",
+   "good": "كل الـdies مثبتة بالكامل وبدون حركة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-051",
+   "text": "راجع سرعة دوران الـturret وضبطها على القيمة المسجلة في الـBMR",
+   "good": "السرعة مطابقة وما زاد عنها مبرر وموثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-052",
+   "text": "تحقق من ضبط الـpre-compression roller وعدم الاعتماد على roller الضغط النهائي وحده",
+   "good": "الضبط مطابق لتعليمات المنتج ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-053",
+   "text": "افحص شفرة الـtake-off للتأكد من عدم وجود تآكل يسبب خدش سطح القرص",
+   "good": "الشفرة سليمة والحرف غير حاد على القرص",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-054",
+   "text": "افحص seal الغبار حول الـlower punch ومنع تسرب المسحوق لمنطقة الكامة",
+   "good": "المنطقة جافة وبدون تراكم مسحوق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-055",
+   "text": "اختبر interlock الخاص بحاجز الحماية وتأكد من إيقاف الماكينة عند فتحه",
+   "good": "الماكينة تتوقف فوراً عند فتح الحاجز",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "safety",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-056",
+   "text": "اختبر زر الطوارئ (emergency stop) وتأكد من عمله وتوثيق الاختبار",
+   "good": "الزر يعمل والاختبار مسجل بالتاريخ",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-057",
+   "text": "تأكد من توصيل الأرضي (earthing) للماكينة لمنع الكهرباء الساكنة عند الغبار",
+   "good": "كابل الأرضي موصول ومربوط وبدون تلف",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-059",
+   "text": "راجع فلتر مضخة الشفط وتأكد من استبداله في موعده وعدم انسداد الأكياس",
+   "good": "الفلتر مستبدل في موعده والكيس غير ممتلئ",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "utilities",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-060",
+   "text": "تأكد من وجود التشحيم المناسب لرؤوس الـpunches وعدم وصول الزيت للـdie",
+   "good": "التشحيم مطابق للمواصفة والـdie جاف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-061",
+   "text": "راجع equipment log book وتأكد من تسجيل بداية ونهاية التشغيل ورقم الدفعة",
+   "good": "السجل مكتمل وموقّع في نفس اليوم",
+   "sev": "Major",
+   "ref": "21 CFR 211.182",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-063",
+   "text": "راجع صفحات الـBMR الخاصة بالـcompression للتأكد من اكتمال كل الحقول",
+   "good": "كل الحقول مكتملة أو مكتوب فيها N/A بسبب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-068",
+   "text": "راجع مطبوعات الـmetal detector المرفقة بالـBMR وتأكد من التوقيع عليها",
+   "good": "المطبوع مرفق وموقّع ومطابق للاختبار الفعلي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-069",
+   "text": "تأكد من إرفاق مطبوع ميزان الـIPC وربطه برقم الدفعة والفترة الزمنية",
+   "good": "المطبوع مرفق ويحمل رقم الدفعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-070",
+   "text": "تحقق من أن كل مستخدم يدخل باسمه وكلمة مروره الخاصة على شاشة الماكينة",
+   "good": "لا يوجد حساب مشترك ولا دخول باسم شخص آخر",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity",
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-073",
+   "text": "تأكد من عدم استخدام كلمة مرور مشتركة بين أفراد الوردية على الـHMI",
+   "good": "لكل فرد حساب مستقل وصلاحية محددة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity",
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-074",
+   "text": "تحقق من أن مستوى صلاحية المشغل لا يسمح بتعديل بارامترات الضغط بدون تصريح",
+   "good": "تعديل البارامترات يحتاج صلاحية أعلى وسبب موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-075",
+   "text": "راجع سجل تغييرات البارامترات (recipe) وأسباب كل تغيير",
+   "good": "كل تغيير له سبب وتوقيع ومراجعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "data_integrity",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-078",
+   "text": "تأكد من عدم استخدام منفذ USB في نظام الماكينة بدون تصريح موثق",
+   "good": "المنافذ مغلقة أو الاستخدام مسجل ومصرح",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-079",
+   "text": "تحقق من أن أي بيانات مكتوبة بخط اليد موجودة فقط في النموذج الرسمي",
+   "good": "لا يوجد أي تسجيل على ورق حر داخل الغرفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-080",
+   "text": "راجع اكتمال الإدخال الإلكتروني للدفعة في نظام الـEBR قبل إغلاق الوردية",
+   "good": "كل الخطوات مكتملة وموقّعة إلكترونياً",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-081",
+   "text": "تأكد من أن كيس الـgranules المستلم من الـdispensary مغلق ومعنون باسم المنتج ورقم الدفعة",
+   "good": "الملصق كامل والكيس مغلق وسليم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.39",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-082",
+   "text": "راجع ملصق الحاوية للتأكد من اسم المادة وكودها ورقم التشغيلة والكمية والحالة",
+   "good": "كل بيانات الملصق مطابقة للـBMR",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-083",
+   "text": "تأكد من إغلاق حاوية الـgranules بين كل تعبئة وعدم تركها مفتوحة",
+   "good": "الحاوية مغلقة دائماً بعد الاستخدام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.10",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-084",
+   "text": "تأكد من تعيين كل حاوية bulk داخل العملية بملصق يحمل رقم الدفعة والمرحلة",
+   "good": "كل حاوية معنونة ولا توجد حاوية بدون هوية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-085",
+   "text": "تحقق من عدم وجود أكثر من دفعة على الماكينة أو في محيطها في نفس الوقت",
+   "good": "دفعة واحدة فقط في المنطقة ومعلنة على اللوحة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-086",
+   "text": "راجع حساب الـyield في نهاية الدفعة ومقارنته بالنسبة المعتمدة",
+   "good": "الناتج داخل النسبة والفرق مبرر وموثق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-087",
+   "text": "تأكد من تسجيل الكمية الفعلية مقابل النظرية لعدد الأقراص المنتجة",
+   "good": "الرقمان مسجلان والفرق محسوب بدقة",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-088",
+   "text": "راجع إرجاع الـgranules الزائدة للـdispensary مع توثيق الكمية والتوقيع",
+   "good": "الإرجاع موثق بالكمية والتوقيع والوقت",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-089",
+   "text": "تأكد من وجود إجراء واضح لما تبقى في الـhopper في نهاية الدفعة",
+   "good": "البقايا معزولة وموسومة ولا تخلط بالدفعة التالية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "materials",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-090",
+   "text": "تأكد من سحب عينات الـQC من الدفعة وتعيينها بملصق يحمل رقم الدفعة والمرحلة",
+   "good": "العينة معنونة ومسجلة في سجل سحب العينات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 6, 6.13",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-091",
+   "text": "تأكد من وجود صندوق الرفض مقفولاً وملصقاً برقم الدفعة وتاريخ البدء",
+   "good": "الصندوق مقفول وملصقه مطابق للدفعة الحالية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "waste"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-092",
+   "text": "راجع عزل الأقراص المرفوضة ووزنها وتسجيل الكمية في سجل الرفض",
+   "good": "الكمية مسجلة ومطابقة للعدد المرفوض فعلياً",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "waste",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-093",
+   "text": "تأكد من عدم وجود أقراص على الأرض أو أسفل الماكينة أو حول القواعد",
+   "good": "الأرضية خالية تماماً من أي قرص أو مسحوق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "cleaning",
+    "waste"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-094",
+   "text": "تحقق من أن أكياس غبار الشفط مغلقة ومعنونة وخارج غرفة الإنتاج",
+   "good": "الأكياس مغلقة وموسومة ولا توجد داخل الغرفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "waste",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-096",
+   "text": "راجع توثيق إتلاف الأقراص المرفوضة بحضور شاهد وتوقيعه",
+   "good": "سجل الإتلاف موقّع من المنفذ والشاهد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "waste",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-097",
+   "text": "تحقق من مطابقة إجمالي المرفوض مع الفرق في حساب الـyield",
+   "good": "الأرقام متطابقة والفرق مبرر",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "waste",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-098",
+   "text": "تأكد من عزل أقراص بداية التشغيل (start-up tablets) وعدم ضمها للدفعة",
+   "good": "معزولة وموسومة ولا تدخل العبوة النهائية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.21",
+   "tags": [
+    "waste",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-099",
+   "text": "تأكد من تنفيذ line clearance قبل البدء وإزالة كل مواد ووثائق الدفعة السابقة",
+   "good": "الغرفة خالية من أي أثر للدفعة السابقة ونموذج الـclearance موقّع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-100",
+   "text": "تحقق من إفراغ الـhopper وتنظيف الـdie table بعد نهاية الدفعة قبل تسليم الغرفة",
+   "good": "القادوس فارغ والسطح نظيف وبدون بقايا",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-101",
+   "text": "افحص تجاويف الماكينة والكامات ومجاري الغبار للتأكد من عدم احتجاز أقراص أو مسحوق",
+   "good": "كل التجاويف مفتوحة ونظيفة وبدون بقايا",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-102",
+   "text": "تأكد من رفع الماكينة والقواعد والبحث أسفلها عن أقراص متساقطة",
+   "good": "لا يوجد أي قرص أو تراكم أسفل الماكينة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "cleaning",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-103",
+   "text": "راجع نموذج الـline clearance الموقّع من المشغل وQA قبل بدء التشغيل",
+   "good": "التوقيعان موجودان قبل أول قرص",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-104",
+   "text": "تأكد من رفع كل وثائق الدفعة السابقة من الغرفة قبل بدء الدفعة الجديدة",
+   "good": "لا توجد أي ورقة تخص دفعة أخرى",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-108",
+   "text": "تأكد من مطابقة الزي (gowning) لمتطلب غرفة الضغط",
+   "good": "الزي مطابق للمتطلب ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-114",
+   "text": "تأكد من إغلاق الأبواب وعدم فتحها أثناء التشغيل للحفاظ على فرق الضغط",
+   "good": "الأبواب مغلقة ولا يوجد تدفق هواء معاكس",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-120",
+   "text": "افحص فتحات هواء التغذية للتأكد من نظافتها وعدم وجود غبار حول الإطار",
+   "good": "الفتحات نظيفة وبدون أي تراكم",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "utilities",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-121",
+   "text": "تأكد من عدم انسداد فتحات سحب الهواء وعدم تخزين أي شيء أمامها",
+   "good": "الفتحات مفتوحة وبدون عوائق",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "utilities",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-122",
+   "text": "راجع قراءة الحرارة والرطوبة ومطابقتها للمدى المعتمد وتسجيلها",
+   "good": "القراءة داخل المدى ومسجلة في نفس الوردية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-123",
+   "text": "تحقق من قراءة فرق الضغط بين الغرفة والمنطقة المجاورة وسريان المعايرة",
+   "good": "الفرق داخل المدى والـgauge معاير وواضح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "utilities",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-127",
+   "text": "تأكد من عدم دخول كراتين ورقية أو خشب إلى غرفة الضغط",
+   "good": "كل الحاويات بلاستيكية أو معدنية ونظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "materials",
+    "pest"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-134",
+   "text": "افحص الأسطح الاستانلس للتأكد من عدم وجود بقع صدأ أو خدوش عميقة",
+   "good": "الأسطح لامعة وبدون صدأ أو خدوش",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "surfaces",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-135",
+   "text": "تأكد من عدم ترك مفاتيح أو قطع غيار أو أدوات على أسطح الماكينة",
+   "good": "لا يوجد أي شيء غير مخصص على الماكينة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-136",
+   "text": "عُدّ الـpunches والـdies قبل التركيب وتأكد من اكتمال كل المواضع في الـturret",
+   "good": "العدد مطابق لعدد المواضع ومسجل في السجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-137",
+   "text": "تأكد من عمل حساس كشف غياب الـpunch أو كسره إن وجد على الماكينة",
+   "good": "الحساس يعمل والاختبار موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-138",
+   "text": "افحص وجه الـpunch للتأكد من عدم وجود التصاق مسحوق (sticking) أو نقش ناقص",
+   "good": "النقش واضح وبدون التصاق أو انسداد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-139",
+   "text": "تأكد من عدم ظهور بقع سوداء أو خطوط على القرص نتيجة تآكل الـpunch",
+   "good": "سطح القرص نظيف وبدون بقع معدنية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-140",
+   "text": "راجع أسباب تفاوت الوزن المحتملة (تدفق الـgranules أو طول الـpunch أو سرعة الـfeeder) عند أي انحراف",
+   "good": "السبب محدد ومصحح وموثق قبل استئناف التشغيل",
+   "sev": "Major",
+   "ref": "21 CFR 211.110",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "COMP-141",
+   "text": "تحقق من عدم وجود lamination بسبب ضغط زائد أو هواء محتجز في القرص",
+   "good": "الأقراص متماسكة وبدون طبقات منفصلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-142",
+   "text": "راجع إعداد الـpre-compression عند ظهور capping وعدم الاعتماد على رفع الضغط النهائي",
+   "good": "الـcapping عولج من سببه ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-143",
+   "text": "تحقق من أن زمن البقاء (dwell time) مناسب لسرعة الـturret الحالية",
+   "good": "السرعة لا تتجاوز الحد المصمم عليه المنتج",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-144",
+   "text": "تأكد من استخدام زيت تشحيم بدرجة غذائية (food grade) في الأجزاء الملامسة للمنتج",
+   "good": "الزيت مطابق للمواصفة ومسجل في السجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-146",
+   "text": "تأكد من وجود ملصق تأهيل أو تحقق ساري للماكينة والمنتج",
+   "good": "الملصق موجود ويشمل المنتج الحالي",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 3",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "first_batch"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-147",
+   "text": "راجع توفر قطع الغيار الحرجة (punches وdies وفرش) في المخزن",
+   "good": "القطع الحرجة متوفرة ومسجلة بحد أدنى",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-150",
+   "text": "تحقق من معايرة جهاز قياس سرعة الـturret (tachometer) إن استُخدم",
+   "good": "المعايرة سارية والقراءة مطابقة لشاشة الماكينة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-151",
+   "text": "تأكد من وجود الأوزان القياسية المعتمدة لميزان الـIPC وشهادة معايرتها",
+   "good": "الأوزان موجودة ومصحوبة بشهادة سارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-152",
+   "text": "تحقق من المراجعة الثانية (second person check) لبارامترات التشغيل الحرجة قبل البدء",
+   "good": "التوقيع الثاني موجود على القيم الحرجة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 6",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-153",
+   "text": "تأكد من تسجيل وزن الـgranules المشحونة في الـhopper ومطابقته للمطلوب",
+   "good": "الوزن مسجل ومطابق لحساب الدفعة",
+   "sev": "Major",
+   "ref": "21 CFR 211.101",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-154",
+   "text": "راجع زمن الانتظار (hold time) للـgranules قبل الضغط والتزامه بالحد المعتمد",
+   "good": "التشغيل داخل الزمن المعتمد ومسجل بالوقت",
+   "sev": "Major",
+   "ref": "21 CFR 211.111",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-155",
+   "text": "تأكد من تعيين حاوية الأقراص النصف مصنعة بملصق يحمل الدفعة والكمية والتاريخ والوقت",
+   "good": "الملصق كامل ومقروء على الحاوية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-156",
+   "text": "تحقق من سلامة الكيس الداخلي (liner) وإغلاقه بعد تعبئة الأقراص",
+   "good": "الكيس سليم ومغلق بدون ثقوب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.10",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-157",
+   "text": "راجع توثيق نقل الأقراص من غرفة الضغط إلى الـstaging بوقت الخروج",
+   "good": "وقت الخروج مسجل وموقّع من المستلم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-158",
+   "text": "تأكد من وجود Room Status Label يوضح نظافة الغرفة وحالتها الحالية",
+   "good": "الملصق مطابق للحالة الفعلية وموقّع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-159",
+   "text": "تحقق من مطابقة ملصق حالة الماكينة (in use) لاسم المنتج ورقم الدفعة",
+   "good": "الملصق يحمل بيانات الدفعة الحالية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-162",
+   "text": "راجع توثيق التغيير بين منتجين (changeover) وتأكد من إجراء تحقق تنظيف عند الحاجة",
+   "good": "التغيير موثق والتحقق منفذ حسب المصفوفة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-163",
+   "text": "تحقق من إفراج QA عن التنظيف قبل بدء المنتج التالي على نفس الماكينة",
+   "good": "الإفراج موثق قبل أول قرص",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-164",
+   "text": "راجع نموذج line clearance ليشمل تغيير الـpunches والـdies والملصقات",
+   "good": "النموذج يغطي الأدوات والملصقات والمواد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "documentation",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-165",
+   "text": "تأكد من خروج أدوات المنتج السابق من الغرفة بالكامل بعد التغيير",
+   "good": "لا يوجد أي punch أو die من منتج آخر",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-166",
+   "text": "تحقق من تعيين صينية الأدوات بعد الفك بملصق يحمل كود المنتج وتاريخ الفك",
+   "good": "الصينية معنونة ومخزنة في مكانها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-167",
+   "text": "تأكد من عدم وجود خلط بين أدوات منتجين في خزانة الأدوات",
+   "good": "كل طقم في حامله المنفصل ومعنون",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-168",
+   "text": "افحص الأدوات بعد الغسل للتأكد من عدم ظهور صدأ أو تلف من الماء",
+   "good": "الأدوات جافة ولامعة وبدون صدأ",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-169",
+   "text": "تحقق من تجفيف الأدوات بالكامل قبل التخزين أو التركيب",
+   "good": "لا يوجد أي أثر ماء على الأدوات",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-170",
+   "text": "تأكد من فصل منطقة غسل الأدوات عن غرفة الضغط وعدم نقل الماء إليها",
+   "good": "الغسل في منطقة منفصلة والغرفة جافة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-171",
+   "text": "تحقق من عدم تركيب أدوات مبللة على الماكينة في بداية الدفعة",
+   "good": "كل الأدوات جافة قبل التركيب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-172",
+   "text": "راجع عودة الرطوبة النسبية للمدى المعتمد بعد التنظيف الرطب قبل بدء الإنتاج",
+   "good": "القراءة داخل المدى ومسجلة قبل البدء",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "utilities",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-175",
+   "text": "تأكد من عدم تراكم الغبار على الأسطح العالية والكمرات وأعلى الماكينة",
+   "good": "الأسطح العالية نظيفة وبدون طبقة غبار",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-180",
+   "text": "راجع إجراء التعامل مع الأقراص المنتجة قبل قرار الـdeviation (عزل أو إفراج)",
+   "good": "الدفعة معزولة بقرار موثق من QA",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.21",
+   "tags": [
+    "documentation",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-183",
+   "text": "تحقق من عدم وجود ملصقات فارغة أو مطبوعة مسبقاً في منطقة الضغط",
+   "good": "لا يوجد أي ملصق غير مستخدم أو مطبوع سلفاً",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-185",
+   "text": "تأكد من عدم إمكانية وصول غير المخولين لصندوق الأقراص المرفوضة",
+   "good": "الصندوق مقفول ومفتاحه مع المسؤول",
+   "sev": "Major",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "waste",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-186",
+   "text": "افحص gasket غطاء الـhopper وسلامته من التشقق أو التصلب",
+   "good": "الـgasket سليم ومرن وبدون تشققات",
+   "sev": "Major",
+   "ref": "21 CFR 211.65",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-187",
+   "text": "تأكد من تركيب حاجز الـturret (turret guard) وعدم وجود فتحات وصول للأيدي",
+   "good": "الحاجز مركب ومحكم ولا يمكن الوصول للـturret",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "safety",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-188",
+   "text": "تحقق من سلامة مانع التسرب (dust seal) حول الأجزاء الدوارة ومنع تسرب المسحوق",
+   "good": "المنع سليم والمنطقة حوله نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-189",
+   "text": "تأكد من عدم وجود أقراص أو مسحوق في فتحات الصرف أو حولها",
+   "good": "الفتحات نظيفة ومغطاة وبدون أي بقايا",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "cleaning",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-191",
+   "text": "تحقق من عدم وجود اهتزاز أو صوت غير طبيعي من الماكينة أثناء التشغيل",
+   "good": "التشغيل هادئ ومنتظم بدون اهتزاز",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-192",
+   "text": "افحص حواف القرص للتأكد من عدم وجود chipped edges نتيجة الـtake-off",
+   "good": "الحواف سليمة وبدون كسر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-193",
+   "text": "تأكد من مطابقة النقش (embossing) على القرص لكود المنتج المعتمد",
+   "good": "النقش واضح ومطابق للعينة المعتمدة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-194",
+   "text": "تحقق من تجانس اللون بين الأقراص في بداية التشغيل ونهايته",
+   "good": "اللون متجانس وبدون اختلاف بين الأطراف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-195",
+   "text": "تأكد من خلو الدفعة من أي قرص غريب أو من منتج آخر",
+   "good": "لا يوجد أي قرص مختلف الشكل أو اللون",
+   "sev": "Critical",
+   "ref": "21 CFR 211.110",
+   "tags": [
+    "ipc",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-196",
+   "text": "راجع عدد العينات المفحوصة للمظهر ومطابقتها لحجم العينة المعتمد",
+   "good": "العدد مطابق ومسجل في ورقة الفحص",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-197",
+   "text": "تأكد من عدم استخدام مسدس الهواء لتنظيف الغبار من على الماكينة أثناء التشغيل",
+   "good": "التنظيف بالشفط وليس بالنفخ",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-198",
+   "text": "تحقق من تشغيل شفط الغبار طوال فترة التشغيل وعدم إيقافه لتوفير الوقت",
+   "good": "الشفط يعمل من البداية للنهاية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-199",
+   "text": "تأكد من كتابة بيانات الحاوية النصف مصنعة بخط واضح وعدم الاعتماد على الذاكرة",
+   "good": "كل البيانات مكتوبة وواضحة على الملصق",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-200",
+   "text": "راجع سجل ملاحظات المشرف على الغرفة وتأكد من إغلاق كل ملاحظة قبل نهاية الدفعة",
+   "good": "كل الملاحظات مغلقة أو لها خطة موثقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-201",
+   "text": "تأكد من مطابقة طقم الأدوات لمعيار ماكينة الضغط المستخدمة وعدم تركيب أدوات Fette في Korsch XL400 أو العكس",
+   "good": "الطقم مطابق للمعيار المسجل للماكينة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-202",
+   "text": "تأكد من عدد محطات الضغط وعدد الـpunches المركبة في Fette 2090 مطابقين لسجل الأدوات",
+   "good": "العدد مطابق والسجل موقّع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-203",
+   "text": "تأكد من أن جانبي الـturret في Fette 3090 مجهزان بنفس الـpunches والـdies وبنفس الضبط",
+   "good": "الجانبان متطابقان والضبط واحد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.38",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [
+    "rare_machine"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-204",
+   "text": "تحقق من تساوي سرعة جهازي التغذية في Fette 3090 ومطابقتهما للـBMR",
+   "good": "السرعتان متساويتان ومطابقتان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-205",
+   "text": "تحقق من ضبط عمق دخول الـpunch (penetration) وارتفاع الطرد في Fette 2090 حسب تعليمات الماكينة",
+   "good": "الضبط مطابق والتعليمات متوفرة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-206",
+   "text": "افحص ريش أو عجلة force feeder في Fette من التآكل وتغيّر الخلوص",
+   "good": "الريش سليمة والخلوص مطابق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-207",
+   "text": "تأكد من تركيب حاجز الـturret وعمل الـinterlock على جانبي Fette 3090",
+   "good": "الحاجزان مركبان والـinterlock يوقف الجانبين",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [
+    "rare_machine"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-208",
+   "text": "تأكد من دخول مسامير تثبيت الـturret في Korsch XL400 في مواضعها وتثبيتها بالعزم المعتمد",
+   "good": "المسامير في مواضعها ومشدودة بالعزم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [
+    "rare_machine"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-209",
+   "text": "تأكد من استواء قطع الـdie table في Korsch XL400 وعدم وجود فرق بين القطع",
+   "good": "القطع مستوية بلا فرق عند الوصلات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "rare_machine"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-210",
+   "text": "تحقق من سرعة force feeder في Korsch XL400 ومستوى الـgranules في نافذة التغذية",
+   "good": "السرعة مطابقة والمستوى ثابت",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-211",
+   "text": "تأكد من توثيق فك وتركيب الـturret في Korsch XL400 بالعزم واسم المنفذ",
+   "good": "التوثيق مكتمل والموقعون مصرحون",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "rare_machine"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-212",
+   "text": "تأكد من أن قيم قوة الضغط المسجلة تخص الماكينة المستخدمة فعلاً (Fette 2090 أو Fette 3090 أو Korsch XL400)",
+   "good": "اسم الماكينة على السجل مطابق للماكينة العاملة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-213",
+   "text": "تحقق من أن سرعة الـturret لا تتجاوز الحد الأقصى المعتمد في تأهيل الماكينة المستخدمة",
+   "good": "السرعة داخل الحد المؤهل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-214",
+   "text": "تحقق من ضبط ارتفاع الـdie table أو fill cam ومطابقته لوزن القرص المستهدف",
+   "good": "الضبط مطابق والوزن داخل الحد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-215",
+   "text": "افحص وصلة drive الـfeeder في ماكينات الضغط من الصوت أو تسريب الشحم",
+   "good": "الوصلة هادئة ولا يوجد تسريب",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-216",
+   "text": "تأكد من تسجيل طقم الأدوات في سجل كل ماكينة على حدة (Fette 2090 وFette 3090 وKorsch XL400)",
+   "good": "كل ماكينة لها سجل مطابق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-217",
+   "text": "تأكد من تعيين وحفظ أطقم الأدوات باسم الماكينة والمنتج بعد الفك",
+   "good": "كل طقم معنون وماكينته مكتوبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-218",
+   "text": "تأكد من ثبات الـpunch في تجويف الـturret وعدم وجود لعب أو ميل عند التركيب",
+   "good": "الـpunch ثابت بلا لعب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-219",
+   "text": "تأكد من تنظيف تجاويف الـturret وأسنان الـfeed frame في ماكينات الضغط من البودرة المتصلبة",
+   "good": "التجاويف نظيفة والـfeed frame بلا بودرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COMP-220",
+   "text": "اختبر حساس الحمل الزائد على الـpunch (punch overload) بمحاكاة حمل زائد وتأكد من إيقاف الماكينة فوراً وتسجيل الاختبار",
+   "good": "الماكينة تتوقف فوراً والاختبار مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-221",
+   "text": "تحقق من استجابة حساس قوة الضغط (compression force) بمقارنة قيمته بجهاز مرجعي وتسجيل الفرق قبل الدفعة",
+   "good": "الفرق داخل الحد ومسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-222",
+   "text": "تحقق من مطابقة قراءة حساس سرعة الـturret (turret speed) للسرعة الفعلية المقاسة بالجهاز المرجعي",
+   "good": "القراءتان متطابقتان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-223",
+   "text": "اختبر حساس مستوى الـhopper (hopper level) بمحاكاة انخفاض المستوى وتأكد من التنبيه قبل فراغ القادوس",
+   "good": "التنبيه يظهر قبل الفراغ",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-224",
+   "text": "اختبر حساس دوران drive الـfeeder (feeder drive) وتأكد من إيقاف التغذية عند التوقف أو الانحشار",
+   "good": "التغذية تتوقف مع توقف الـdrive",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-225",
+   "text": "اختبر حساس خروج القرص (tablet ejection) وتأكد من رفض الأقراص غير المطرودة أو المكسورة عند الخروج",
+   "good": "الأقراص غير المطرودة أو المكسورة تُرفض",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-226",
+   "text": "اختبر بوابة رفض الأقراص المعيبة وحساس تأكيد الرفض (reject confirmation) معاً وتأكد من وصول القرص المرفوض للصندوق المقفول",
+   "good": "كل قرص مرفوض يصل للصندوق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COMP-227",
+   "text": "افتح كل باب حماية (guard door interlock) أثناء دوران الماكينة وتأكد من إيقافها الفوري وتسجيل الاختبار لكل باب",
+   "good": "كل الأبواب توقف الماكينة والاختبار مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-228",
+   "text": "تأكد من أن حلقة التحكم في الوزن (weight control feedback) تعدّل الضغط تدريجياً ولا تخرجه عن حدود الـhardness المعتمدة",
+   "good": "التعديل تدريجي والـhardness داخل الحدود",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-229",
+   "text": "تأكد من عدم تجاوز أي حساس في ماكينة الضغط أو كتمه أو تغطيته، ومن أن وظيفة التجاوز (bypass) مقفلة بكلمة مرور",
+   "good": "لا يوجد حساس متجاوز ووظيفة التجاوز مقفلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-230",
+   "text": "تأكد من نظافة عدسات الحساسات ومحاذاتها للمسافة المحددة في تعليمات الماكينة",
+   "good": "العدسات نظيفة والمسافة مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-231",
+   "text": "تأكد من أن استجابة الماكينة عند فشل أي حساس (توقف أو رفض أو إنذار) هي السلوك المؤهل ومسجلة في تقرير التأهيل",
+   "good": "السلوك مطابق للمؤهل في التقرير",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COMP-232",
+   "text": "تحقق من تسجيل اختبار كل حساس ونتيجته في الـBMR قبل بدء الدفعة",
+   "good": "كل اختبار مسجل وموقع قبل البدء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

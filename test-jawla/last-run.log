@@ -1,0 +1,2076 @@
+1. mark one item in an area, then read the home screen
+  ok    content loaded: areas
+  ok    content loaded: items
+  ok    fresh install: nothing checked
+  ok    area count goes 0 -> 1
+  ok    another State instance sees the mark (stale-cache regression)
+  ok    strip counter goes 0 -> 1
+  ok    header content total is unchanged by marking
+  ok    strip text
+  ok    area card count
+  ok    area card total
+  ok    percent stays whole
+  ok    bar shows a sliver for the first mark
+  ok    bar remainder
+  ok    second mark moves the bar
+  ok    second mark: fill
+  ok    finding counts in the strip
+  ok    finding counts as a finding
+  ok    finding is not an OK
+  ok    finding shows on the card
+  ok    finding severity mix
+2. mark three items, kill the app, reopen
+  ok    three marks before restart
+  ok    checked after restart
+  ok    BL after restart
+  ok    WG after restart
+  ok    marks carry their time
+  ok    session survives restart
+  ok    today's log lists all three
+  ok    today's log: three OK
+3. record a finding with severity, note and photo
+  ok    photo stored on the phone
+  ok    photo name stored with the item
+  ok    findings list has the row
+  ok    row area
+  ok    row item
+  ok    row severity
+  ok    row note
+  ok    row time
+  ok    appears in today's log
+  ok    today's log counts it as a finding
+  ok    today's log time is the finding time
+  ok    counted once in the strip
+  ok    not counted as OK
+  ok    csv header
+  ok    csv has the item id
+  ok    csv has the severity
+  ok    csv escapes the note
+  ok    csv is two lines
+  ok    session csv header
+  ok    dump carries the note
+  ok    dump carries the photo name
+  ok    dump entry count
+  ok    cleared: no findings
+  ok    cleared: photo file gone
+  ok    cleared: nothing counted
+4. daily log groups by area with times, and a day rename sticks
+  ok    today: rows
+  ok    today: OK count
+  ok    today: finding count
+  ok    rows grouped by area
+  ok    newest first inside an area
+  ok    every row falls inside the day
+  ok    every row shows a 12-hour time
+  ok    BL rows in the day
+  ok    WG rows in the day
+  ok    day has a default title
+  ok    default title is the page title
+  ok    renamed title
+  ok    rename survives a restart
+  ok    renamed day shows the name
+  ok    rename does not move the records
+  ok    blank rename clears it
+  ok    cleared name falls back to the date
+  ok    yesterday has nothing
+  ok    yesterday has its own key
+5. write a backup, wipe the app, restore it
+  ok    backup file written
+  ok    backup parses
+  ok    backup entry count matches what was recorded
+  ok    backup carries the day names
+  ok    after the wipe: nothing checked
+  ok    after the wipe: no day name
+  ok    checked comes back
+  ok    OK count comes back
+  ok    findings come back
+  ok    area locks come back
+  ok    BL marks come back
+  ok    COMP mark comes back
+  ok    finding severity comes back
+  ok    finding note comes back
+  ok    finding time comes back
+  ok    day name comes back
+  ok    photo name comes back
+  ok    day log rebuilt identically
+  ok    day log findings rebuilt
+  ok    backup carries the closed sessions
+  ok    restore replaces rather than merges
+6. session strip: clock today, date and clock otherwise
+  ok    no session yet shows nothing
+  ok    started today: clock only
+  ok    started today: looks like a time
+  ok    earlier day: date and clock
+  ok    earlier day: not just a clock
+  ok    17:38 is ?:?? ?
+  ok    13:29 is ?:?? ?
+  ok    noon is ??:?? ?
+  ok    midnight is ??:?? ?
+  ok    11:59 is ??:?? ?
+  ok    zero pads the minutes
+  ok    session summary always shows the date
+7. empty states
+  ok    fresh install: no session
+  ok    fresh install: strip text is blank
+  ok    home starts a session on first open
+  ok    fresh install: nothing checked
+  ok    fresh install: no findings
+  ok    fresh install: no locks
+  ok    fresh install: content still loads
+  ok    unmarked area: count 0
+  ok    unmarked area: percent 0
+  ok    unmarked area: bar empty
+  ok    unmarked area: bar full track
+  ok    unmarked area: no findings
+  ok    day with nothing recorded: no rows
+  ok    day with nothing recorded: no OK
+  ok    day with nothing recorded: no findings
+  ok    day with nothing recorded still has a title
+  ok    empty findings list
+  ok    empty export is just the header
+  ok    empty export is not blank
+  ok    zero renders as ?
+  ok    5046 renders in Arabic digits
+  ok    counters read 0 not blank
+  ok    every area parsed from the assets
+8. close a session, open a second one, reopen the first
+  ok    closing saved the session
+  ok    closed session photo stays on the phone
+  ok    a new session started
+  ok    the new session is empty
+  ok    the new session has no locks
+  ok    closing the second saved it too
+  ok    the two sessions have different ids
+  ok    both sessions are listed
+  ok    newest first
+  ok    older session second
+  ok    listed counts match what it ended with
+  ok    listed findings match
+  ok    listed locks match
+  ok    listed areas covered
+  ok    start and end are both recorded
+  ok    unnamed session falls back to its date
+  ok    name saved
+  ok    named session shows its name
+  ok    name survives a restart
+  ok    closed session parses
+  ok    reopened: checked matches what it ended with
+  ok    reopened: findings match
+  ok    reopened: locks match
+  ok    reopened: its own mark is there
+  ok    reopened: the next session's mark is not
+  ok    reopened: the next session's area is not
+  ok    reopened: finding severity
+  ok    reopened: finding note
+  ok    reopened: finding photo
+  ok    reopened: session start
+  ok    reopened: end time recorded
+  ok    reopened: recorded rows
+  ok    reopened: no rows from the other session
+  ok    reopened: findings list
+  ok    reopened csv has its finding
+  ok    reopened csv is header plus one row
+  ok    read-only: a mark does not stick
+  ok    read-only: a finding does not stick
+  ok    read-only: a lock does not stick
+  ok    read-only: the saved copy is untouched
+  ok    second session: its own mark
+  ok    second session: not the first's
+  ok    second session: no findings
+  ok    second session: two marks
+  ok    closing an empty session saves nothing
+  ok    still two sessions
+  ok    backup written with sessions
+  ok    backup carries the sessions object
+  ok    wiped: no sessions
+  ok    restore brings both sessions back
+  ok    restored session 1 present
+  ok    restored session 1 keeps its name
+  ok    restored session 1 keeps its counts
+  ok    restored session 1 keeps its findings
+  ok    restored session 1 marks
+  ok    restored session 1 note
+  ok    restored session 2 marks
+  ok    restored live session kept its mark
+  ok    restored day log matches
+9. search across every area
+  ok    a word from an item finds results
+  ok    the word finds its own item
+  ok    an id finds its item
+  ok    id search: first hit is the item
+  ok    id search: with its area
+  ok    alef forms fold
+  ok    ta marbuta folds to ha
+  ok    short vowels drop
+  ok    a word typed with ? finds the ? spelling
+  ok    an empty query finds nothing
+  ok    a word that is nowhere finds nothing
+  ok    the limit is respected
+  ok    no limit returns more than the cap
+  ok    search reads the state of an item
+  ok    the content has an item on 211.67 to search for
+  ok    a clause finds the items that cite it
+  ok    the item on that clause is in the result
+  ok    every hit really carries the clause
+  ok    a clause hit leads the list
+  ok    a partial clause finds at least as much
+  ok    a partial clause covers the whole clause
+  ok    the same clause typed in Arabic-Indic digits
+  ok    a suggested clause comes back marked
+  ok    a clause with no items finds nothing
+10. the findings screen for the session
+  ok    the list holds every finding
+  ok    the session summary agrees
+  ok    filter: all
+  ok    filter: critical
+  ok    filter: major
+  ok    filter: minor
+  ok    filter: observation
+  ok    the filters add up to the list
+  ok    everything recorded is on the list
+  ok    the findings filter shows the findings and the N/A reason
+  ok    the sound filter shows the OK marks
+  ok    the whole tour is every row
+  ok    a severity filter inside it
+  ok    an N/A reason reads with the findings
+  ok    a sound mark is not counted as a finding
+  ok    the CSV names a sound mark as sound
+  ok    a stored severity folds into its bucket
+  ok    a severity with a stray case still folds
+  ok    a filtered row keeps its note
+  ok    a filtered row taps through to its item
+  ok    every row names its area
+11. the problem came back
+  ok    nothing to show before a closed session exists
+  ok    an earlier finding is found
+  ok    it brings its note
+  ok    it brings its severity
+  ok    it brings its date
+  ok    it names the session it came from
+  ok    a clean item shows no recurrence
+  ok    the running session is not a recurrence
+  ok    after closing it becomes one
+  ok    the latest earlier finding wins
+  ok    with its severity
+12. the follow-up flag
+  ok    nothing flagged on a fresh install
+  ok    flag set
+  ok    area count
+  ok    total count
+  ok    an unflagged item stays unflagged
+  ok    the flag survives a restart
+  ok    the flag survives closing the session
+  ok    the backup carries the flags
+  ok    wiped: no flags
+  ok    restore brings the flags
+  ok    restore brings the right item
+  ok    cleared
+  ok    the count drops
+  ok    an area with nothing flagged reads zero
+13. the session report
+  ok    the report has pages
+  ok    the report carries every finding
+  ok    finding BL-001 appears once
+  ok    finding COMP-003 appears once
+  ok    finding WG-002 appears once
+  ok    the page has a severity bar
+  ok    one distribution row per area
+  ok    bar critical equals the rows
+  ok    bar major equals the rows
+  ok    bar minor equals the rows
+  ok    bar observation equals the rows
+  ok    the bar total equals the sum of the per-area rows
+  ok    the plan opens with a cover page
+  ok    page one carries the session name
+  ok    page one carries the dates
+  ok    page one carries the counts
+  ok    page one carries the severity mix
+  ok    the finding's photo goes on the report
+  ok    a short page makes more pages
+  ok    pagination keeps every finding
+  ok    an empty session still gets a cover and a page
+  ok    an empty session has no findings on it
+  ok    an empty session says so
+  ok    a real PDF passes
+  ok    a truncated PDF fails
+  ok    an empty file fails
+  ok    a text file fails
+  ok    a PDF without its end marker fails
+14. font size and night mode
+  ok    default text scale
+  ok    default is day mode
+  ok    night mode on
+  ok    the background changes
+  ok    the ink changes
+  ok    night background is the navy-black ground
+  ok    night ink is light
+  ok    night mode survives a restart
+  ok    night colours after a restart
+  ok    density set to the denser direction
+  ok    denser card padding
+  ok    same title size in both directions
+  ok    same item size in both directions
+  ok    same header colour in both directions
+  ok    same ground colour in both directions
+  ok    denser chrome: app bar
+  ok    denser chrome: chip row
+  ok    denser chrome: jump row
+  ok    denser card gap
+  ok    density survives a restart
+  ok    denser card padding after a restart
+  ok    back to the current look
+  ok    current card padding
+  ok    current title size
+  ok    current look survives a restart
+  ok    scale set
+  ok    text size follows the scale
+  ok    scale survives a restart
+  ok    scaled text after a restart
+  ok    an absurd scale is clamped
+  ok    a tiny scale is clamped
+  ok    day mode back
+  ok    day colours back
+  ok    ink back
+  ok    day mode survives a restart
+15. the checklist content
+  ok    areas
+  ok    every area parsed
+  ok    every area has a name
+  ok    every area carries its ten summary lines
+  ok    ids are unique inside every area
+  ok    ids carry their area code
+  ok    every item has text
+  ok    total items
+  ok    total core items
+  ok    WG items
+  ok    WG items appended from 201
+  ok    FBD items
+  ok    FBD items appended from 201
+  ok    COAT items
+  ok    COAT items appended from 201
+  ok    COMP items
+  ok    COMP items appended from 201
+  ok    BLIS items
+  ok    BLIS items appended from 201
+  ok    PACK items
+  ok    PACK items appended from 201
+  ok    MILL items
+  ok    MILL items appended from 201
+  ok    WG title names its machine
+  ok    FBD title names its machine
+  ok    COAT title names its machine
+  ok    COMP title names its machines
+  ok    BLIS title names its machines
+  ok    PACK title names its machines
+  ok    MILL keeps its new sensor block
+  ok    MILL keeps its 174 originals
+  ok    the dropped id stays dropped
+  ok    the five leaflet ids are gone
+  ok    the dedupe removed PACK-261 and left a gap
+  ok    the id after the gap is still there
+  ok    the id after the gap is there
+  ok    a gap does not change the count
+  ok    marking a dropped id cannot crash or count
+  ok    the area card ignores it too
+  ok    it does not show up as a finding either
+  ok    a finding on a missing id is ignored
+  ok    a real mark still counts next to a ghost
+  ok    the day log shows only the real one
+  ok    an old id still marks
+  ok    an old id in a renumbered area still marks
+  ok    a new id can be marked
+  ok    the strip counts them
+16. not applicable with a reason
+  ok    a fresh area has everything pending
+  ok    no reason is refused
+  ok    nothing was set
+  ok    spaces are not a reason
+  ok    a reason is accepted
+  ok    the reason is kept
+  ok    N/A leaves the denominator
+  ok    N/A is counted
+  ok    one good and nothing bad is a 100% pass rate
+  ok    the bar follows coverage, not the pass rate
+  ok    pending drops by the N/A
+  ok    the finding counts
+  ok    marking N/A clears it
+  ok    the finding is gone
+  ok    and its note
+  ok    N/A survives a restart
+  ok    both N/A rows are in the record
+  ok    the day log counts them
+  ok    the day log shows them
+  ok    the export carries them
+  ok    the csv says not applicable
+  ok    the csv carries the reason
+  ok    the csv is a header and two rows
+  ok    the report carries the N/A rows
+  ok    and still no findings
+  ok    the report carries the reason
+  ok    cleared
+  ok    only the other N/A is left
+  ok    clearing both puts everything back
+17. the close guard
+  ok    every critical is open
+  ok    both core items are open
+  ok    no area was entered yet
+  ok    the guard is not clean
+  ok    it counts what is still open
+  ok    a marked core leaves the core list
+  ok    the critical is still listed
+  ok    a recorded critical leaves the list
+  ok    nothing core is open now
+  ok    the guard is clean
+  ok    N/A is counted apart
+  ok    an area entered and left is caught
+  ok    by name
+  ok    and the guard is not clean again
+  ok    closing the area clears it
+  ok    the N/A share over the threshold is the one thing left to say
+  ok    with the threshold raised the guard is clean
+  ok    a new session starts with no visits
+18. comparison with the previous tour
+  ok    one row per area
+  ok    it compares against the newest session that covered it
+  ok    that session's pass rate: one good, one finding
+  ok    today's pass rate: three good, no findings
+  ok    better
+  ok    the delta
+  ok    nothing got worse
+  ok    same score
+  ok    neither better nor worse
+  ok    N/A leaves the inspected count today
+  ok    and the score
+  ok    which is better than 50
+  ok    two findings and no mark is a zero
+  ok    that is a regression
+  ok    with a negative delta
+  ok    two rows
+  ok    the untouched area has no previous
+  ok    and is not called worse
+  ok    only the regression is surfaced
+  ok    by code
+  ok    the old session's N/A leaves its inspected count
+19. what keeps coming back
+  ok    one item repeats
+  ok    on the right item
+  ok    in two closed sessions
+  ok    with both dates
+  ok    oldest first
+  ok    and both severities
+  ok    the first severity
+  ok    the second severity
+  ok    it names its area
+  ok    the area with the most repeats
+  ok    with its count
+  ok    a single finding is not a repeat
+  ok    the closed session is in the list
+  ok    one session alone is not a repeat
+20. checked and remaining have one definition
+  ok    counted: good / finding / not applicable
+  ok    the area is checked three times
+  ok    remaining is what is left
+  ok    the four counters add up to the area
+  ok    N/A leaves the denominator
+  ok    compliance is the pass rate of what was inspected
+  ok    coverage is what was inspected of the area
+  ok    the guard closes the N/A item too
+  ok    and counts it as N/A
+  ok    totals: checked
+  ok    totals: remaining
+  ok    totals: the four counters add up
+  ok    a mark on a dropped id is not counted
+  ok    and does not eat a remaining slot
+  ok    the footer and the close dialog agree
+21. the search badge knows all four states
+  ok    open
+  ok    marked good
+  ok    a finding
+  ok    not applicable
+  ok    the search finds the N/A item
+  ok    with the same state the list shows
+22. nothing typed is lost
+  ok    the draft comes back
+  ok    a draft is not a finding
+  ok    and it does not count as checked
+  ok    N/A does not eat the draft
+  ok    taking the N/A off keeps it too
+  ok    saving the finding clears the draft
+  ok    and the finding keeps its note
+  ok    a new session clears the draft with the marks
+23. the backup says what it carries
+  ok    one photo went into the zip
+  ok    the zip carries backup.json
+  ok    and the photo under photos/
+  ok    the backup inside the zip is readable
+  ok    with the same records
+24. one lock over the stored state
+  ok    four writers while sessions close: no exception
+  ok    the state still reads
+  ok    State.LOCK is one static lock
+  ok    and it is a real object
+25. the report opens with a summary and keeps newlines
+  ok    the card leaves N/A out of the denominator
+  ok    the card carries the four counters
+  ok    page one opens with the executive summary
+  ok    the summary carries the four counters
+  ok    and names the worst critical finding
+  ok    the note's first line is on the page
+  ok    the note's second line is on the page
+  ok    no plan line carries a raw newline
+  ok    both findings are still on the plan
+26. the PDF check wants a whole document
+  ok    one page is counted
+  ok    a page and an end marker pass
+  ok    a stub under the size floor fails
+  ok    a file with no page object fails
+  ok    two pages are counted
+  ok    two pages pass
+27. the site profile
+  ok    the content carries [site practice] items
+  ok    with the switch off nothing is hidden
+  ok    hiding takes exactly those items out
+  ok    the shipped content is untouched
+  ok    and every area is still there
+  ok    turning it back on restores them
+  ok    an item with no text is refused
+  ok    an item with no good condition is refused
+  ok    a real item is accepted
+  ok    it is in the area
+  ok    with a C- code that cannot collide
+  ok    marked as his
+  ok    graded as he chose
+  ok    a mark on his own item counts
+  ok    the backup carries his items
+  ok    removing it takes it out
+  ok    and takes its mark with it
+  ok    suggested references are marked
+  ok    items on a named clause
+  ok    items left on a bare chapter or annex
+  ok    qualified Annex 11 without a clause is whole
+  ok    qualified Annex 8 without a clause is whole
+  ok    WHO with a section marker is specific
+  ok    annex with a clause number is specific
+  ok    no external reference
+  ok    no suggested reference is empty or still [site practice]
+  ok    equipment maintenance sits on 211.67
+  ok    building maintenance keeps 211.58
+  ok    a suggested reference is not a site-practice item any more
+  ok    the mark survives the site profile copy
+  ok    so the switch covers only the 318 that have nothing
+28. the content gate, over what the app loaded
+  ok    every area loaded
+  ok    no duplicate ids, no bad severity, no missing field, nothing dropped by the loader
+  ok    the item total the screens read
+  ok    the core total
+29. the recurrence badge
+  ok    the item repeated in two closed sessions
+  ok    an item seen in one closed session counts one
+  ok    and the badge only shows from two
+  ok    the comparison badges the area
+30. every number on a screen comes from one rule
+  ok    the header total is the filter's ????
+  ok    the header core is the filter's ?????
+  ok    the header remaining is the filter's ?????
+  ok    the filter's ??????? is the findings count
+  ok    the follow-up count matches
+  ok    the four counters add up to the area
+  ok    checked is the three that are not remaining
+  ok    the header remaining is total minus checked
+  ok    the severity row adds up to the findings
+  ok    ???/????? counts the content grade, not findings
+  ok    the session's four counters add up to every item
+  ok    the session's checked is the same three
+  ok    the session's remaining is the rest
+  ok    the report header and the card carry one findings count
+  ok    and one compliance denominator
+  ok    page one states that findings count in the header
+  ok    and the same count in the card
+  ok    compliance is over what was inspected, so three good and nothing bad is 100%
+  ok    coverage is how much of the area was looked at
+  ok    remaining counts the five untouched
+  ok    nothing bad was found, so there is nothing to divide by
+  ok    three good, two findings: five inspected
+  ok    three of five is 60%
+  ok    and it prints as ???
+  ok    six of nine were looked at: 66% coverage
+  ok    three of nine are left
+  ok    a tiny fraction is never printed as a bare zero
+  ok    nothing applicable reads as zero
+31. every area adds up, on every screen that lists one
+  ok    all 29 areas: the four states add up to the area's own count
+  ok    and they add up to the whole checklist
+  ok    the session's four counters are the sum of the areas
+  ok    the comparison's rates are pass rates in range
+  ok    and it is the same number the area screen computes
+32. the report has its own language
+  ok    the report starts in English
+  ok    the Arabic page labels itself in Arabic
+  ok    the English page labels itself in English
+  ok    and carries no Arabic label
+  ok    the translated item is on the English page
+  ok    an item with no translation falls back to its Arabic text
+  ok    the Arabic page keeps the Arabic item text
+  ok    severities are named in English
+  ok    the four counters are in English
+  ok    the formula line is English
+  ok    digits are Latin on the English page
+  ok    and Arabic digits on the Arabic page
+  ok    the app's own screens keep the Arabic area name
+  ok    Ui.sevAr still speaks Arabic
+  ok    Ui.ar still makes Arabic digits
+  ok    the switch turns the report back to Arabic
+  ok    and the page is Arabic again
+  ok    turning it back on gives English
+  ok    the page uses the English area name when the content has one
+  ok    and falls back to the Arabic name when it does not
+33. a restore keeps drafts and refuses a bad file; only unused photos go; N/A is stamped, counted and warned about
+  ok    the N/A decision carries the inspector's name
+  ok    marking the same item OK clears the N/A stamp
+  ok    the dump carries the open draft
+  ok    the preview accepts a real backup
+  ok    preview: marks
+  ok    preview: findings
+  ok    preview: N/A decisions
+  ok    preview: drafts
+  ok    preview: the photo on the finding is on this phone
+  ok    preview: nothing is missing
+  ok    a real backup restores with no complaint
+  ok    the draft survived the restore
+  ok    the N/A reason survived
+  ok    the N/A keeps the name of who decided
+  ok    the finding survived with its severity
+  ok    the photo reference survived
+  ok    a file that is not a jawla backup is refused
+  ok    a refused restore writes no snapshot
+  ok    a refused restore leaves the findings alone
+  ok    an empty file is refused too
+  ok    only the photo nothing points at is an orphan
+  ok    the photo on a finding is counted as kept
+  ok    cleanup deletes the orphan
+  ok    the photo on the finding is still on the phone
+  ok    the orphan is gone
+  ok    the area's N/A share is its own N/A over its own items
+  ok    the guard names the one area over the N/A threshold
+  ok    and spells the share out
+  ok    turning the threshold off silences the guard
+  ok    the plan opens with a cover page
+  ok    the cover carries the site
+  ok    the cover carries the inspector
+  ok    the cover carries the report date
+  ok    and no closing time on the cover of a session that is still open
+  ok    the cover counts the areas
+  ok    the summary starts on a fresh page
+  ok    every finding gets a line in the previous-status section
+  ok    the signature block names the inspector
+  ok    the signature block names the reviewer
+  ok    the signature block names the quality manager
+  ok    every finding is still on the plan
+  ok    the English page counts the items that came out in Arabic
+  ok    and says so on the page
+  ok    the closed session holds one finding
+  ok    it is marked as coming back
+  ok    with the severity it had last time
+  ok    and the session it came from is named
+  ok    the report prints it as recurring
+  ok    and prints what it was before
+34. ?????? ???? ????? walks the list the filter shows, and the area remembers where he stopped
+  ok    with nothing marked, next is the first item
+  ok    a marked item is skipped
+  ok    and the walk starts after the item he left off at
+  ok    it wraps to the first open item
+  ok    the area carries an open critical item
+  ok    the critical jump finds the first open critical
+  ok    with ??????? on, the jump stays inside that filter
+  ok    with ????/?????? on, the jump stays inside that filter
+  ok    the open count is the size of that filter
+  ok    with everything marked there is nothing next
+  ok    the area remembers the item he left off at
+  ok    clearing it leaves nothing to return to
+35. mode, triggers, filter and order make one list, and nothing hidden can be reached
+  ok    the area carries the conditional items the content gives it
+  ok    with every condition off they are all held back
+  ok    and the tour leaves them out
+  ok    with the conditions on nothing is held back
+  ok    and the tour is the whole area again
+  ok    a new session starts with the conditions off
+  ok    ????? is the core items
+  ok    every item in ????? is core
+  ok    the core filter inside ????? changes nothing
+  ok    mode and filter compose
+  ok    with the quick list marked, nothing is next inside it
+  ok    the full list still has open items
+  ok    the sections add up to the visible list
+  ok    section ??????? ???????? counts its own items
+  ok    section ??????? ???????? counts what is done
+  ok    section ??????? ???????? counts its own items
+  ok    section ??????? ???????? counts what is done
+  ok    section ??????? counts its own items
+  ok    section ??????? counts what is done
+  ok    section ????? ???? ??????? counts its own items
+  ok    section ????? ???? ??????? counts what is done
+  ok    section ?????? ???????? counts its own items
+  ok    section ?????? ???????? counts what is done
+  ok    section ???????? ???????? counts its own items
+  ok    section ???????? ???????? counts what is done
+  ok    section ??????? ??????? counts its own items
+  ok    section ??????? ??????? counts what is done
+  ok    section ??????? ??????? counts its own items
+  ok    section ??????? ??????? counts what is done
+  ok    section ??????? counts its own items
+  ok    section ??????? counts what is done
+  ok    section ????? ???????? counts its own items
+  ok    section ????? ???????? counts what is done
+  ok    section ???????? ???????? counts its own items
+  ok    section ???????? ???????? counts what is done
+  ok    section ???????? ???????? counts its own items
+  ok    section ???????? ???????? counts what is done
+  ok    section ?????? ??????? counts its own items
+  ok    section ?????? ??????? counts what is done
+  ok    section ???? ???????? ??????? counts its own items
+  ok    section ???? ???????? ??????? counts what is done
+  ok    ordering keeps every item
+  ok    open criticals sit in front of the rest
+  ok    ????? does not auto-advance by default
+  ok    ????? does
+  ok    the setting overrides the mode
+  ok    and -1 hands it back to the mode
+  ok    walking the list to the end stops
+  ok    and leaves nothing open in it
+  ok    the mode is remembered for the area
+  ok    and another area keeps its own
+36. a draft keeps three versions, and every open draft can be listed
+  ok    a version is stored
+  ok    and the same text is not stored twice
+  ok    the list holds one version
+  ok    the version list is capped at three
+  ok    newest first
+  ok    and the oldest of the three is the second
+  ok    an open draft is listed
+  ok    with its area
+  ok    with its item
+  ok    and a first line the row can hold
+  ok    it carries the time it was touched
+  ok    the guard sees the open draft
+  ok    and refuses to call the session clean
+  ok    the N/A reason is kept while it is being typed
+  ok    and it is not counted as an open draft
+  ok    clearing it leaves nothing behind
+  ok    clearing the draft empties the list
+  ok    and the guard has nothing left to say about drafts
+37. the shipped tag-to-section map drives the names and the order; the app table is only the fallback
+  ok    with no map the built-in table answers
+  ok    and an unknown tag falls to the catch-all
+  ok    localization does not change the grouping or collapse key
+  ok    condition label updates when language changes
+  ok    group name can be translated without changing the grouping
+  ok    the map names a tag its own way
+  ok    and a tag the built-in table never had
+  ok    a tag the map does not know falls to the catch-all
+  ok    the map's order is what the screen sorts by
+  ok    every section on the screen is either mapped or the catch-all
+  ok    resetting the content brings the built-in table back
+38. a corrupted area file and a corrupted backup are reported, and nothing else is lost
+  ok    the damaged area is reported
+  ok    and it is the one area that was truncated
+  ok    the other 28 areas still load
+  ok    nothing threw
+  ok    with the real assets back, nothing is reported
+  ok    the truncated backup is reported
+  ok    and the automatic copy is still offered as a restore point
+39. the rating comes from the numbers, and the written summary only says what the data says
+  ok    nothing inspected is no rating
+  ok    90 with 60 coverage is good
+  ok    90 with 20 coverage is not good
+  ok    70 is acceptable
+  ok    69 is poor
+  ok    no area is rated when nothing was opened
+  ok    and the overall band is none
+  ok    the summary says nothing was inspected
+  ok    and never claims a compliance figure
+  ok    N/A alone still rates nothing
+  ok    and no area enters the table
+  ok    the summary counts the N/A decisions
+  ok    two areas were opened
+  ok    the overall band is the one the numbers give
+  ok    the summary names the areas covered
+  ok    the summary counts the findings
+  ok    and names the weakest area
+  ok    the page carries the rating title
+  ok    and the band itself
+  ok    and the rating table
+  ok    and the written summary
+  ok    and the recommendations box
+  ok    his recommendations are printed
+40. the analytics read only the closed sessions, and say nothing below three of them
+  ok    nothing closed yet, so there is no analytics
+  ok    one closed session is counted
+  ok    it holds two findings
+  ok    one of them critical
+  ok    and one major
+  ok    three items were marked fine
+  ok    two areas were touched
+  ok    and two items carry a finding
+  ok    the full report still refuses one session
+  ok    two sessions is still not enough
+  ok    three sessions is enough
+  ok    the sessions are counted
+  ok    seven findings in all
+  ok    four of them had been seen before, out of the five after the first session
+  ok    three items carried findings
+  ok    and all three came back
+  ok    the effectiveness figure is the same three
+  ok    the top repeated item is there
+  ok    it is the first WG item
+  ok    in three sessions
+  ok    with three dates
+  ok    and it carries the persistent badge
+  ok    one critical repeats across sessions
+  ok    and it is the BL one
+  ok    an area that fell three sessions running is listed
+  ok    it is WG
+  ok    its three steps fall
+  ok    and the drop is the whole fall
+  ok    the trend has one point per session
+  ok    the oldest session has two findings
+  ok    alef and tashkeel do not change a word
+  ok    the same note scores full marks
+  ok    two different notes score low
+  ok    a pair across two items is proposed
+  ok    and it is two different items
+  ok    a pair he judged is not proposed again
+41. the site layer: edits over the shipped content, versions, closed-session text, orphans, the site file
+  ok    a fresh install has no site edits
+  ok    the item reads as shipped
+  ok    and it is not marked as edited
+  ok    a text edit saves
+  ok    every screen now reads the edited text
+  ok    the shipped content is untouched
+  ok    the item is marked as edited
+  ok    one version is recorded
+  ok    with the name on it
+  ok    an empty text is refused
+  ok    an unknown severity is refused
+  ok    an unknown trigger is refused
+  ok    an SOP number without a revision is refused
+  ok    a refused edit writes nothing
+  ok    a shipped trigger survives the site layer
+  ok    so the conditional item is held back while its condition is off
+  ok    a trigger edit saves
+  ok    the item carries the condition the site set on it
+  ok    so it is held back while that condition is off
+  ok    and it comes back when the condition is on
+  ok    two versions so far
+  ok    a second text edit saves
+  ok    three versions now
+  ok    the newest version is first
+  ok    the oldest version kept the first text
+  ok    putting the first text back works
+  ok    the text is the one that version wrote
+  ok    and the undo is its own version, so the record shows both
+  ok    deleting for the site saves
+  ok    the item is gone from the site view
+  ok    the shipped area still carries it
+  ok    and the record is kept
+  ok    bringing it back works
+  ok    it is back in the site view
+  ok    a site-NA without a reason is refused
+  ok    a site-NA with a reason saves
+  ok    the item is hidden from the site view
+  ok    the shipped area still carries it
+  ok    the reason is kept
+  ok    clearing it brings the item back
+  ok    it is in the site view again
+  ok    one closed session
+  ok    it carries the text of what it recorded
+  ok    an item it never touched has no text there
+  ok    a later edit saves
+  ok    the closed session still shows the text it recorded
+  ok    and today's screen shows the new text
+  ok    a session closed before the text was kept says so
+  ok    and never borrows today's text
+  ok    an edit on an item that is not in the content saves
+  ok    the orphan is listed
+  ok    and it is not counted as an edit on a real item
+  ok    the site profile saves
+  ok    and reads back
+  ok    the profile is not an orphan
+  ok    the cover line carries the number and the revision
+  ok    and adds the review date and the approver when they are set
+  ok    the file is tagged as a site file
+  ok    and carries the profile with the edits
+  ok    the preview counts every record as new
+  ok    one of them is an orphan
+  ok    and nothing in it is invalid
+  ok    the import writes every record
+  ok    the text arrives on the site
+  ok    the profile arrives too
+  ok    the orphan survives the import
+  ok    a second import adds nothing new
+  ok    every record in it is already known
+  ok    and the text did not change
+  ok    a file that is not a site file is refused
+  ok    a missing file is refused
+  ok    every area has a usable short name for the header
+  ok    and none of them ends in a Latin fragment
+  ok    a bilingual name keeps only its Arabic part
+  ok    a name with no Latin tail is left as it is
+  ok    a very long Arabic name is cut with one ellipsis
+42. the command center and the finding lifecycle
+  ok    a new finding starts open
+  ok    its log starts empty
+  ok    an item that is not a finding has no status
+  ok    every change is logged
+  ok    the first move is from open
+  ok    the first move is to in progress
+  ok    the second move starts where the first ended
+  ok    and ends closed
+  ok    a change carries its time
+  ok    setting the same status again adds nothing
+  ok    the owner is kept
+  ok    the due date is kept
+  ok    a new finding starts open again
+  ok    and carries no owner
+  ok    and no due date
+  ok    and no old log
+  ok    no closed session yet
+  ok    the command center counts every item
+  ok    with nothing closed it says so
+  ok    and claims no repeats
+  ok    and no trend
+  ok    its open count is the model's
+  ok    one finding is recorded
+  ok    it is counted as a major finding
+  ok    the lifecycle sees it as open
+  ok    nothing is closed
+  ok    no due date anywhere, so nothing can be called late
+  ok    with no due dates nothing is overdue
+  ok    the area with the finding is the focus
+  ok    the suggestion names counts, not a cause
+  ok    the area is in the ranking
+  ok    the ranking uses the printed formula
+  ok    an area with a critical finding ranks above a clean one
+  ok    a due date turns lateness on
+  ok    a past date counts as late
+  ok    a closed finding is not late
+  ok    and it counts as closed
+  ok    and no longer as open
+  ok    days between two dates
+  ok    a bad date does not crash the sum
+  ok    two closed sessions
+  ok    the closed count is read
+  ok    the trend has a point per closed session
+  ok    the same item flagged twice is a repeat
+  ok    the repeat names the item
+  ok    and counts its sessions
+  ok    the trend counts every mark in both sessions
+  ok    one sound mark across the two sessions
+  ok    two findings across the two sessions
+43. the design system, the strings and the seven destinations
+  ok    no string is missing a language
+  ok    the table carries the shell and the new screens
+  ok    Arabic is the default
+  ok    English switches the same key
+  ok    the shared severity chip is English
+  ok    the shared build label is English
+  ok    the shared UI counter uses Western digits in English
+  ok    the Arabic report number stays Arabic even with English UI
+  ok    an unknown key never shows as blank
+  ok    an unknown language code falls back to Arabic
+  ok    seven destinations
+  ok    a destination has an Arabic name
+  ok    a destination has an Arabic name
+  ok    a destination has an Arabic name
+  ok    a destination has an Arabic name
+  ok    a destination has an Arabic name
+  ok    a destination has an Arabic name
+  ok    a destination has an Arabic name
+  ok    a destination has an English name
+  ok    and it is not the Arabic one
+  ok    a destination has an English name
+  ok    and it is not the Arabic one
+  ok    a destination has an English name
+  ok    and it is not the Arabic one
+  ok    a destination has an English name
+  ok    and it is not the Arabic one
+  ok    a destination has an English name
+  ok    and it is not the Arabic one
+  ok    a destination has an English name
+  ok    and it is not the Arabic one
+  ok    a destination has an English name
+  ok    and it is not the Arabic one
+  ok    every destination is a real screen now
+  ok    the quality log is a real screen now
+  ok    CAPA is a real screen now
+  ok    and reports is a real screen now
+  ok    light: hero title
+  ok    light: hero fine print
+  ok    light: hero action text
+  ok    light: hero progress fill and track
+  ok    light: hero track and background
+  ok    light: readable module tile 0
+  ok    light: readable module tile 1
+  ok    light: readable module tile 2
+  ok    light: readable module tile 3
+  ok    light: body text on a card
+  ok    light: body text on the ground
+  ok    light: secondary text on a card
+  ok    light: the clause line on a card
+  ok    light: the header title
+  ok    light: the header kicker
+  ok    light: a teal link on a card
+  ok    light: a teal link on the ground
+  ok    light: white on the critical fill
+  ok    light: white on the major fill
+  ok    light: white on the minor fill
+  ok    light: white on the observation fill
+  ok    light: white on the sound fill
+  ok    light: white on the brand navy
+  ok    light: critical as text on a card
+  ok    light: major as text on a card
+  ok    light: minor as text on a card
+  ok    light: observation as text on a card
+  ok    light: sound as text on a card
+  ok    dark: hero title
+  ok    dark: hero fine print
+  ok    dark: hero action text
+  ok    dark: hero progress fill and track
+  ok    dark: hero track and background
+  ok    dark: readable module tile 0
+  ok    dark: readable module tile 1
+  ok    dark: readable module tile 2
+  ok    dark: readable module tile 3
+  ok    dark: body text on a card
+  ok    dark: body text on the ground
+  ok    dark: secondary text on a card
+  ok    dark: the clause line on a card
+  ok    dark: the header title
+  ok    dark: the header kicker
+  ok    dark: a teal link on a card
+  ok    dark: a teal link on the ground
+  ok    dark: white on the critical fill
+  ok    dark: white on the major fill
+  ok    dark: white on the minor fill
+  ok    dark: white on the observation fill
+  ok    dark: white on the sound fill
+  ok    dark: white on the brand navy
+  ok    dark: critical as text on a card
+  ok    dark: major as text on a card
+  ok    dark: minor as text on a card
+  ok    dark: observation as text on a card
+  ok    dark: sound as text on a card
+  ok    the tighter density changes the radius
+  ok    and the padding
+  ok    but never the ground colour
+  ok    and never the accent
+  ok    Arabic lays out right to left
+  ok    English lays out left to right
+44. the dashboard: every number with its definition, calculation, source and period
+  ok    the dashboard has its KPIs
+  ok    KPI inspections has a title
+  ok    KPI inspections has a value
+  ok    KPI inspections has a definition
+  ok    KPI inspections has a calculation
+  ok    KPI inspections has a data source
+  ok    KPI inspections has a period
+  ok    KPI coverage has a title
+  ok    KPI coverage has a value
+  ok    KPI coverage has a definition
+  ok    KPI coverage has a calculation
+  ok    KPI coverage has a data source
+  ok    KPI coverage has a period
+  ok    KPI compliance has a title
+  ok    KPI compliance has a value
+  ok    KPI compliance has a definition
+  ok    KPI compliance has a calculation
+  ok    KPI compliance has a data source
+  ok    KPI compliance has a period
+  ok    KPI openfindings has a title
+  ok    KPI openfindings has a value
+  ok    KPI openfindings has a definition
+  ok    KPI openfindings has a calculation
+  ok    KPI openfindings has a data source
+  ok    KPI openfindings has a period
+  ok    KPI overdue has a title
+  ok    KPI overdue has a value
+  ok    KPI overdue has a definition
+  ok    KPI overdue has a calculation
+  ok    KPI overdue has a data source
+  ok    KPI overdue has a period
+  ok    KPI repeats has a title
+  ok    KPI repeats has a value
+  ok    KPI repeats has a definition
+  ok    KPI repeats has a calculation
+  ok    KPI repeats has a data source
+  ok    KPI repeats has a period
+  ok    no KPI pretends CAPAs exist
+  ok    no KPI pretends CAPAs exist
+  ok    no KPI pretends CAPAs exist
+  ok    no KPI pretends CAPAs exist
+  ok    no KPI pretends CAPAs exist
+  ok    no KPI pretends CAPAs exist
+  ok    coverage is on the screen
+  ok    compliance is on the screen
+  ok    they are not the same number
+  ok    coverage counts what was inspected
+  ok    compliance excludes N/A from its denominator
+  ok    sound never exceeds inspected in BL
+  ok    compliance of BL is sound over inspected
+  ok    sound never exceeds inspected in BLIS
+  ok    compliance of BLIS is sound over inspected
+  ok    sound never exceeds inspected in CLEAN
+  ok    compliance of CLEAN is sound over inspected
+  ok    sound never exceeds inspected in COAT
+  ok    compliance of COAT is sound over inspected
+  ok    sound never exceeds inspected in COMP
+  ok    compliance of COMP is sound over inspected
+  ok    sound never exceeds inspected in DISP
+  ok    compliance of DISP is sound over inspected
+  ok    sound never exceeds inspected in DOC
+  ok    compliance of DOC is sound over inspected
+  ok    sound never exceeds inspected in FAC
+  ok    compliance of FAC is sound over inspected
+  ok    sound never exceeds inspected in FBD
+  ok    compliance of FBD is sound over inspected
+  ok    sound never exceeds inspected in FLOW
+  ok    compliance of FLOW is sound over inspected
+  ok    sound never exceeds inspected in GOWN
+  ok    compliance of GOWN is sound over inspected
+  ok    sound never exceeds inspected in IPC
+  ok    compliance of IPC is sound over inspected
+  ok    sound never exceeds inspected in MAINT
+  ok    compliance of MAINT is sound over inspected
+  ok    sound never exceeds inspected in MAL
+  ok    compliance of MAL is sound over inspected
+  ok    sound never exceeds inspected in MAT
+  ok    compliance of MAT is sound over inspected
+  ok    sound never exceeds inspected in MILL
+  ok    compliance of MILL is sound over inspected
+  ok    sound never exceeds inspected in PACK
+  ok    compliance of PACK is sound over inspected
+  ok    sound never exceeds inspected in PAL
+  ok    compliance of PAL is sound over inspected
+  ok    sound never exceeds inspected in PEST
+  ok    compliance of PEST is sound over inspected
+  ok    sound never exceeds inspected in PPL
+  ok    compliance of PPL is sound over inspected
+  ok    sound never exceeds inspected in PRESS
+  ok    compliance of PRESS is sound over inspected
+  ok    sound never exceeds inspected in SAFE
+  ok    compliance of SAFE is sound over inspected
+  ok    sound never exceeds inspected in STG
+  ok    compliance of STG is sound over inspected
+  ok    sound never exceeds inspected in SYS
+  ok    compliance of SYS is sound over inspected
+  ok    sound never exceeds inspected in UTIL
+  ok    compliance of UTIL is sound over inspected
+  ok    sound never exceeds inspected in WASH
+  ok    compliance of WASH is sound over inspected
+  ok    sound never exceeds inspected in WASTE
+  ok    compliance of WASTE is sound over inspected
+  ok    sound never exceeds inspected in WG
+  ok    compliance of WG is sound over inspected
+  ok    sound never exceeds inspected in WH
+  ok    compliance of WH is sound over inspected
+  ok    nothing is due yet
+  ok    and the overdue card shows a dash
+  ok    with the sentence that says why
+  ok    one finding is late
+  ok    and the sentence is gone
+  ok    one running inspection
+  ok    none closed yet
+  ok    total is the two together
+  ok    two open findings
+  ok    one of them critical
+  ok    one of them minor
+  ok    closing one leaves one open
+  ok    and counts the closed one
+  ok    English dashboard KPI reads in English: inspections
+  ok    English dashboard KPI reads in English: coverage
+  ok    English dashboard KPI reads in English: compliance
+  ok    English dashboard KPI reads in English: openfindings
+  ok    English dashboard KPI reads in English: overdue
+  ok    English dashboard KPI reads in English: repeats
+  ok    English dashboard KPI reads in English: opencapa
+  ok    English area heading matches the area code
+  ok    English backup photo count supports formatted values
+  ok    changing language keeps the Arabic area title intact
+45. the quality log: a stable id, a status that keeps its history, categories his to edit
+  ok    a fresh install has no issues
+  ok    his twelve categories are there to start with
+  ok    no open issues
+  ok    no closed issues
+  ok    and no due date to be late against
+  ok    the first issue takes a stable id
+  ok    it starts new
+  ok    and its own opening is the first history entry
+  ok    the opening entry has no state before it
+  ok    and lands on new
+  ok    a new issue is open
+  ok    the next id moves forward
+  ok    the issue is found by its id after a restart
+  ok    a move that skips the mandatory steps is refused
+  ok    and the refusal names the first skipped step
+  ok    the refused move wrote nothing
+  ok    new moves to the next step
+  ok    the move is kept
+  ok    from is the state it left
+  ok    to is the state it entered
+  ok    the move carries its own time
+  ok    a move to where it already is records nothing
+  ok    an unknown state is refused, not stored
+  ok    a step back is allowed
+  ok    a closed issue cannot be reopened from an open state
+  ok    closing from the start is refused
+  ok    and the refusal names the step after the start
+  ok    the refused close wrote nothing
+  ok    walking the workflow: assess
+  ok    walking the workflow: contained
+  ok    walking the workflow: investigating
+  ok    walking the workflow: action
+  ok    walking the workflow: verify
+  ok    closed is reachable from verify
+  ok    a closed issue is not open
+  ok    closing kept its history
+  ok    the record carries no verification claim of its own
+  ok    a reopened issue is open again
+  ok    both issues are in the file
+  ok    the open filter shows both: one new, one reopened
+  ok    and the closed filter shows none of them
+  ok    the closed filter now shows one
+  ok    and the open filter keeps the reopened one
+  ok    an archived issue leaves the open list
+  ok    and the closed list
+  ok    it is still in the file
+  ok    and shows in the archive
+  ok    the archive is a recorded move too
+  ok    coming from the state it was in
+  ok    ending in archived
+  ok    and the status itself says archived, so no list shows it as closed
+  ok    the counter only moves forward
+  ok    a new category is added
+  ok    renaming changes the name
+  ok    the new category got its own id
+  ok    the issue filed under it still resolves
+  ok    a default category keeps its own name
+  ok    an archived issue is neither open nor closed
+  ok    so it is not counted as closed either
+  ok    no due dates yet
+  ok    one is now late
+  ok    and one due date is recorded
+  ok    a version 1 install carries no schema number
+  ok    the backup file is in its current format
+  ok    and it reports the stored version honestly
+  ok    the wiped install is empty
+  ok    the migration runs from the version it found
+  ok    and lands on the current one
+  ok    it reports that it changed something
+  ok    it seeded the categories on the way
+  ok    the stored version is now current
+  ok    checked comes through the migration
+  ok    OK count comes through
+  ok    findings come through
+  ok    BL marks come through
+  ok    the finding note comes through
+  ok    the severity comes through
+  ok    the due date comes through
+  ok    the owner comes through
+  ok    the status comes through
+  ok    the day name comes through
+  ok    the inspector comes through
+  ok    the site name comes through
+  ok    the sessions come through
+  ok    and the categories exist after the migration
+  ok    a second run changes nothing
+  ok    and the data is still intact
+  ok    an old file with no schema key but the old format number reads as version 1
+  ok    and a file with neither reads as version 0
+  ok    and a current one reads as the current version
+  ok    the wipe clears the log
+  ok    the issue comes back by id
+  ok    with its whole history
+  ok    its line included
+  ok    the custom category comes back
+  ok    and the id counter does not reuse a number
+  ok    the per-area view choice comes back
+  ok    the sort order comes back
+  ok    the collapsed group comes back
+  ok    the auto-advance setting comes back
+  ok    where he left off comes back
+  ok    down to the item
+  ok    his repeat verdict comes back
+  ok    and the draft he was typing comes back
+  ok    English issue status follows setting
+  ok    English default category resolves without changing its saved name
+  ok    stored default remains original Arabic
+  ok    a user category is not translated
+  ok    issue screen can switch back to Arabic
+46. CAPA: correction is not a corrective action, a root cause is a hypothesis, closure needs evidence
+  ok    a fresh install has no CAPAs
+  ok    nothing open
+  ok    nothing closed
+  ok    nothing late
+  ok    severity 3 and likelihood 4 is 12
+  ok    the scale is clamped at 1
+  ok    and at 5
+  ok    4 is low
+  ok    5 is medium
+  ok    10 is high
+  ok    15 is critical
+  ok    the first CAPA takes a stable id
+  ok    it starts as a draft
+  ok    and its opening is in the history
+  ok    the issue finds its CAPA
+  ok    a renamed issue shows its new title on the CAPA
+  ok    the CAPA still points at the issue after being edited
+  ok    and the link is not duplicated on the issue side
+  ok    a finding finds its CAPA
+  ok    and it is not the issue's CAPA
+  ok    with the investigation open the root cause is not a fact
+  ok    and it is labelled a hypothesis
+  ok    once the investigation is complete it is a cause
+  ok    a completed investigation with no cause written is still not a cause
+  ok    closing is refused while evidence is missing
+  ok    close() refuses
+  ok    and the status did not move
+  ok    the correction is in its own field
+  ok    the corrective action is in its own list
+  ok    the preventive action is in a different list
+  ok    and the containment is not the correction
+  ok    with everything in place there is nothing missing
+  ok    closing now works
+  ok    the status is closed
+  ok    with its closure date
+  ok    and the move is in the history
+  ok    coming from the state it was in
+  ok    a failed check reopens the CAPA
+  ok    and clears the closure date
+  ok    the reopen is in the history
+  ok    ending in reopened
+  ok    the failed check counts as a failure
+  ok    a passing check does not close it again by itself
+  ok    it closes again on evidence
+  ok    reopen works on a closed CAPA
+  ok    reopening an open CAPA records nothing
+  ok    a past due date on an open CAPA is late
+  ok    a closed CAPA is never counted as late
+  ok    an archived CAPA leaves the open list
+  ok    it is still in the file
+  ok    and shows in the archive
+  ok    the archive is a recorded move
+  ok    and the counter does not reuse its number
+  ok    the new one is the only open CAPA
+  ok    an archived CAPA no longer answers for its finding
+  ok    the dashboard carries the open CAPA count
+  ok    and the number is the register's
+  ok    with its definition
+  ok    its calculation
+  ok    its source
+  ok    its period
+  ok    without a register read there is no CAPA card
+  ok    without a register read there is no CAPA card
+  ok    without a register read there is no CAPA card
+  ok    without a register read there is no CAPA card
+  ok    without a register read there is no CAPA card
+  ok    without a register read there is no CAPA card
+  ok    a CAPA evidence photo is referenced, so a cleanup will not delete it
+  ok    the wipe clears the register
+  ok    the CAPA comes back by id
+  ok    with its evidence photo
+  ok    the corrective action comes back
+  ok    the preventive action comes back
+  ok    the risk assessment comes back
+  ok    the source link comes back
+  ok    and still points at its issue
+  ok    an install at version 2 migrates to the current version
+  ok    from version 2
+  ok    without reseeding categories
+  ok    and the register starts empty rather than broken
+  ok    English CAPA status follows setting
+  ok    English fishbone headings follow setting
+  ok    English unassessed root cause wording
+  ok    CAPA risk scale switches back to Arabic
+47. analytics and reports: every number with its period and its denominator, and no chart without data
+  ok    the board carries his thirteen items
+  ok    severity has a title
+  ok    severity prints a value
+  ok    severity states its denominator
+  ok    severity states its period
+  ok    severity draws nothing without data
+  ok    byarea has a title
+  ok    byarea prints a value
+  ok    byarea states its denominator
+  ok    byarea states its period
+  ok    byarea draws nothing without data
+  ok    byline has a title
+  ok    byline prints a value
+  ok    byline states its denominator
+  ok    byline states its period
+  ok    byline draws nothing without data
+  ok    bycategory has a title
+  ok    bycategory prints a value
+  ok    bycategory states its denominator
+  ok    bycategory states its period
+  ok    bycategory draws nothing without data
+  ok    pareto has a title
+  ok    pareto prints a value
+  ok    pareto states its denominator
+  ok    pareto states its period
+  ok    pareto draws nothing without data
+  ok    monthly has a title
+  ok    monthly prints a value
+  ok    monthly states its denominator
+  ok    monthly states its period
+  ok    monthly draws nothing without data
+  ok    openclosed has a title
+  ok    openclosed prints a value
+  ok    openclosed states its denominator
+  ok    openclosed states its period
+  ok    openclosed draws nothing without data
+  ok    overdue has a title
+  ok    overdue prints a value
+  ok    overdue states its denominator
+  ok    overdue states its period
+  ok    overdue draws nothing without data
+  ok    closure has a title
+  ok    closure prints a value
+  ok    closure states its denominator
+  ok    closure states its period
+  ok    closure draws nothing without data
+  ok    capaeff has a title
+  ok    capaeff prints a value
+  ok    capaeff states its denominator
+  ok    capaeff states its period
+  ok    capaeff draws nothing without data
+  ok    recurring has a title
+  ok    recurring prints a value
+  ok    recurring states its denominator
+  ok    recurring states its period
+  ok    recurring draws nothing without data
+  ok    coverage has a title
+  ok    coverage prints a value
+  ok    coverage states its denominator
+  ok    coverage states its period
+  ok    coverage draws nothing without data
+  ok    compliancetrend has a title
+  ok    compliancetrend prints a value
+  ok    compliancetrend states its denominator
+  ok    compliancetrend states its period
+  ok    compliancetrend draws nothing without data
+  ok    two issues are counted
+  ok    the severity total is the count
+  ok    but the severity chart is not drawn
+  ok    and it says why
+  ok    an issue with no line is outside the line denominator
+  ok    and the note says how many were left out
+  ok    two months are not a trend
+  ok    and it says the number is a count, not a trend
+  ok    six issues are counted
+  ok    six is enough for a distribution
+  ok    evidence quantity in populated analytics: severity
+  ok    analytics bar opens exact subgroup: severity/???
+  ok    analytics bar opens exact subgroup: severity/?????
+  ok    analytics bar opens exact subgroup: severity/????
+  ok    analytics bar opens exact subgroup: severity/??????
+  ok    evidence quantity in populated analytics: byarea
+  ok    analytics bar opens exact subgroup: byarea/BL
+  ok    analytics bar opens exact subgroup: byarea/WG
+  ok    analytics bar opens exact subgroup: byarea/PACK
+  ok    evidence quantity in populated analytics: byline
+  ok    analytics bar opens exact subgroup: byline/???? ?
+  ok    analytics bar opens exact subgroup: byline/???? ?
+  ok    analytics bar opens exact subgroup: byline/???? ?
+  ok    evidence quantity in populated analytics: bycategory
+  ok    analytics bar opens exact subgroup: bycategory/?????
+  ok    analytics bar opens exact subgroup: bycategory/??????? ?????
+  ok    evidence quantity in populated analytics: pareto
+  ok    analytics bar opens exact subgroup: pareto/?????
+  ok    analytics bar opens exact subgroup: pareto/??????? ?????
+  ok    evidence quantity in populated analytics: monthly
+  ok    evidence quantity in populated analytics: openclosed
+  ok    analytics bar opens exact subgroup: openclosed/????? ??????
+  ok    analytics bar opens exact subgroup: openclosed/????? ??????
+  ok    analytics bar opens exact subgroup: openclosed/CAPA ??????
+  ok    analytics bar opens exact subgroup: openclosed/CAPA ??????
+  ok    evidence quantity in populated analytics: overdue
+  ok    evidence quantity in populated analytics: closure
+  ok    evidence quantity in populated analytics: capaeff
+  ok    evidence quantity in populated analytics: coverage
+  ok    evidence quantity in populated analytics: compliancetrend
+  ok    and the severity bars add up to the total
+  ok    critical is counted
+  ok    major is counted
+  ok    the area distribution is drawn
+  ok    with three areas
+  ok    the top category is packaging
+  ok    with four of the six
+  ok    and 66 percent of the denominator
+  ok    three months are not enough for a trend
+  ok    no bars for a three-point trend
+  ok    pareto is drawn
+  ok    and it states the cumulative share
+  ok    the category filter keeps four issues
+  ok    and the board says what the filter is
+  ok    the area filter keeps the BL issues
+  ok    and a CAPA cannot pass an area filter it has no field for
+  ok    coverage states its denominator
+  ok    one closed session is one point, not a trend
+  ok    so no trend is drawn from it
+  ok    and the reason names the minimum
+  ok    a session with nothing inspected adds no compliance point
+  ok    and the board says there is no ratio
+  ok    no due dates means no lateness figure
+  ok    and the note says why
+  ok    the closed issue gives a closure time
+  ok    from one closed record
+  ok    and it says the average is over closed records only
+  ok    one of two checked CAPAs was effective
+  ok    and the denominator is the checked ones
+  ok    the unchecked one is outside the ratio and said so
+  ok    the report has its blocks
+  ok    block has a heading: ?????? ????????
+  ok    block has an English heading
+  ok    block has a body
+  ok    a measured block carries a denominator: ?????? ????????
+  ok    and a period
+  ok    block has a heading: ?????? ??????? ?????? ???????
+  ok    block has an English heading
+  ok    block has a body
+  ok    a measured block carries a denominator: ?????? ??????? ?????? ???????
+  ok    and a period
+  ok    block has a heading: ??????? ???????? ?????????
+  ok    block has an English heading
+  ok    block has a body
+  ok    a measured block carries a denominator: ??????? ???????? ?????????
+  ok    and a period
+  ok    block has a heading: ????????? ????????
+  ok    block has an English heading
+  ok    block has a body
+  ok    a measured block carries a denominator: ????????? ????????
+  ok    and a period
+  ok    block has a heading: ??????? ????????
+  ok    block has an English heading
+  ok    block has a body
+  ok    a measured block carries a denominator: ??????? ????????
+  ok    and a period
+  ok    block has a heading: ???? CAPA
+  ok    block has an English heading
+  ok    block has a body
+  ok    a measured block carries a denominator: ???? CAPA
+  ok    and a period
+  ok    block has a heading: ?????????
+  ok    block has an English heading
+  ok    block has a body
+  ok    a measured block carries a denominator: ?????????
+  ok    and a period
+  ok    block has a heading: ?????? (?? ????? ?????)
+  ok    block has an English heading
+  ok    block has a body
+  ok    the recommendations block says it is not a measured result
+  ok    and its denominator says it has none
+  ok    each line starts with the word recommendation
+  ok    the report has a recommendations block
+  ok    the text export carries the denominators
+  ok    and it names the scope
+  ok    the report renders to pages
+  ok    with content on them
+  ok    and the recommendations are marked in the document itself
+  ok    an empty report says there is nothing rather than printing zeros
+  ok    report language does not change the interface
+  ok    English summary headings and bodies use English and Western digits
+  ok    English summary PDF plan remains English outside export context
+  ok    English recommendation marker is in the PDF plan
+  ok    English and Arabic inspection report words stay separate
+  ok    Arabic inspection title stays Arabic
+48. reliability and security: a corrupted file is refused, a restart keeps the records, and the app makes no compliance claim
+  ok    an empty file is refused
+  ok    with a message a person can read
+  ok    a file from another app is refused
+  ok    and says it is not a jawla backup
+  ok    restoring a refused file reports an error
+  ok    and leaves the records exactly as they were
+  ok    a truncated issue list reads as empty instead of throwing
+  ok    and a new issue can still be recorded
+  ok    with the counter continuing rather than restarting at one
+  ok    a corrupted CAPA register reads as empty
+  ok    and the register works again
+  ok    the issue survives a restart
+  ok    with its history
+  ok    the CAPA survives a restart
+  ok    and the relationship survives with it
+  ok    two issues never share an id
+  ok    two CAPAs never share an id
+  ok    and a restart does not hand out an id twice
+  ok    archiving keeps the record
+  ok    and records the move
+  ok    a destructive operation leaves a trace in the history
+  ok    the app does not claim compliance: Part 11
+  ok    the app does not claim compliance: part 11
+  ok    the app does not claim compliance: Annex 11
+  ok    the app does not claim compliance: Validated System
+  ok    the app does not claim compliance: validated system
+  ok    the app does not claim compliance: ????? ??
+  ok    the app does not claim compliance: ????? ?? 21
+  ok    the app does not claim compliance: Part 11
+  ok    the app does not claim compliance: part 11
+  ok    the app does not claim compliance: Annex 11
+  ok    the app does not claim compliance: Validated System
+  ok    the app does not claim compliance: validated system
+  ok    the app does not claim compliance: ????? ??
+  ok    the app does not claim compliance: ????? ?? 21
+  ok    the app does not claim compliance: Part 11
+  ok    the app does not claim compliance: part 11
+  ok    the app does not claim compliance: Annex 11
+  ok    the app does not claim compliance: Validated System
+  ok    the app does not claim compliance: validated system
+  ok    the app does not claim compliance: ????? ??
+  ok    the app does not claim compliance: ????? ?? 21
+  ok    the app does not claim compliance: Part 11
+  ok    the app does not claim compliance: part 11
+  ok    the app does not claim compliance: Annex 11
+  ok    the app does not claim compliance: Validated System
+  ok    the app does not claim compliance: validated system
+  ok    the app does not claim compliance: ????? ??
+  ok    the app does not claim compliance: ????? ?? 21
+  ok    the app does not claim compliance: Part 11
+  ok    the app does not claim compliance: part 11
+  ok    the app does not claim compliance: Annex 11
+  ok    the app does not claim compliance: Validated System
+  ok    the app does not claim compliance: validated system
+  ok    the app does not claim compliance: ????? ??
+  ok    the app does not claim compliance: ????? ?? 21
+  ok    the app does not claim compliance: Part 11
+  ok    the app does not claim compliance: part 11
+  ok    the app does not claim compliance: Annex 11
+  ok    the app does not claim compliance: Validated System
+  ok    the app does not claim compliance: validated system
+  ok    the app does not claim compliance: ????? ??
+  ok    the app does not claim compliance: ????? ?? 21
+  ok    the app does not claim compliance: Part 11
+  ok    the app does not claim compliance: part 11
+  ok    the app does not claim compliance: Annex 11
+  ok    the app does not claim compliance: Validated System
+  ok    the app does not claim compliance: validated system
+  ok    the app does not claim compliance: ????? ??
+  ok    the app does not claim compliance: ????? ?? 21
+  ok    the app does not claim compliance: Part 11
+  ok    the app does not claim compliance: part 11
+  ok    the app does not claim compliance: Annex 11
+  ok    the app does not claim compliance: Validated System
+  ok    the app does not claim compliance: validated system
+  ok    the app does not claim compliance: ????? ??
+  ok    the app does not claim compliance: ????? ?? 21
+  ok    the app does not claim compliance: Part 11
+  ok    the app does not claim compliance: part 11
+  ok    the app does not claim compliance: Annex 11
+  ok    the app does not claim compliance: Validated System
+  ok    the app does not claim compliance: validated system
+  ok    the app does not claim compliance: ????? ??
+  ok    the app does not claim compliance: ????? ?? 21
+  ok    the app does not claim compliance: Part 11
+  ok    the app does not claim compliance: part 11
+  ok    the app does not claim compliance: Annex 11
+  ok    the app does not claim compliance: Validated System
+  ok    the app does not claim compliance: validated system
+  ok    the app does not claim compliance: ????? ??
+  ok    the app does not claim compliance: ????? ?? 21
+  ok    the app does not claim compliance: Part 11
+  ok    the app does not claim compliance: part 11
+  ok    the app does not claim compliance: Annex 11
+  ok    the app does not claim compliance: Validated System
+  ok    the app does not claim compliance: validated system
+  ok    the app does not claim compliance: ????? ??
+  ok    the app does not claim compliance: ????? ?? 21
+  ok    the empty board has no issues
+  ok    and no CAPAs
+  ok    no item invents a ratio with no data: severity
+  ok    no item invents a ratio with no data: byarea
+  ok    no item invents a ratio with no data: byline
+  ok    no item invents a ratio with no data: bycategory
+  ok    no item invents a ratio with no data: pareto
+  ok    no item invents a ratio with no data: monthly
+  ok    no item invents a ratio with no data: openclosed
+  ok    no item invents a ratio with no data: overdue
+  ok    no item invents a ratio with no data: closure
+  ok    no item invents a ratio with no data: capaeff
+  ok    no item invents a ratio with no data: recurring
+  ok    no item invents a ratio with no data: coverage
+  ok    no item invents a ratio with no data: compliancetrend
+49. the printed page: a wrapped paragraph reserves its own height, one digit convention, and LTR runs isolated
+  ok    a short line is one line
+  ok    an empty line is still one line
+  ok    a long Arabic sentence wraps to more than one line
+  ok    a longer sentence wraps to more lines than a shorter one
+  ok    one very long word still takes more than one line
+  ok    a bigger type size needs more lines
+  ok    a two-line paragraph is taller than a one-line one
+  ok    and it is twice as tall
+  ok    the writer takes the measured height when it is larger
+  ok    and keeps the model height when that is larger
+  ok    so two lines can never be drawn on top of each other
+  ok    the document uses one digit convention: no western digits anywhere
+  ok    and it does use Arabic-Indic digits
+  ok    the date in the document is Arabic-Indic too
+  ok    a latin run inside an Arabic line is isolated
+  ok    and every isolate is closed
+  ok    the CAPA line is on the page
+  ok    no shadda-over-ra wording in severity
+  ok    nor in its denominator
+  ok    no shadda-over-ra wording in byarea
+  ok    nor in its denominator
+  ok    no shadda-over-ra wording in byline
+  ok    nor in its denominator
+  ok    no shadda-over-ra wording in bycategory
+  ok    nor in its denominator
+  ok    no shadda-over-ra wording in pareto
+  ok    nor in its denominator
+  ok    no shadda-over-ra wording in monthly
+  ok    nor in its denominator
+  ok    no shadda-over-ra wording in openclosed
+  ok    nor in its denominator
+  ok    no shadda-over-ra wording in overdue
+  ok    nor in its denominator
+  ok    no shadda-over-ra wording in closure
+  ok    nor in its denominator
+  ok    no shadda-over-ra wording in capaeff
+  ok    nor in its denominator
+  ok    no shadda-over-ra wording in recurring
+  ok    nor in its denominator
+  ok    no shadda-over-ra wording in coverage
+  ok    nor in its denominator
+  ok    no shadda-over-ra wording in compliancetrend
+  ok    nor in its denominator
+  ok    nor in the report block: ?????? ????????
+  ok    nor in the report block: ?????? ??????? ?????? ???????
+  ok    nor in the report block: ??????? ???????? ?????????
+  ok    nor in the report block: ????????? ????????
+  ok    nor in the report block: ??????? ????????
+  ok    nor in the report block: ???? CAPA
+  ok    nor in the report block: ?????????
+  ok    nor in the report block: ?????? (?? ????? ?????)
+  ok    the executive summary reserves the room it needs
+  ok    and its printed line carries that count
+50. three language modes, immutable original, sidecar integrity and Arabic fallback
+  ok    English pairs in every asset
+  ok    English sidecar provenance
+  ok    WG English was supplied with the checklist
+  ok    WG wording exact
+  ok    fallback English instruction absent
+  ok    fallback English criterion absent
+  ok    fallback has no English provenance
+  ok    Arabic UI and RTL
+  ok    Arabic native layout direction
+  ok    Arabic item wording
+  ok    Arabic criterion
+  ok    PDF retained independently
+  ok    legacy English preference migrates conservatively
+  ok    English shell in mixed mode
+  ok    mixed layout is LTR
+  ok    mixed checklist is still Arabic
+  ok    mixed criterion still Arabic
+  ok    English whole mode LTR
+  ok    en mode shows English instruction
+  ok    en mode shows English criterion
+  ok    held row still Arabic in all-English mode
+  ok    held criterion still Arabic in all-English mode
+  ok    new translation label visible
+  ok    WG different label visible
+  ok    fallback label visible
+  ok    Arabic PDF still uses Arabic originals
+  ok    English PDF uses English independent of UI
+  ok    PDF inherits held-row Arabic
+  ok    whole English survives settings reload
+  ok    mismatched Arabic hash is refused
+  ok    mismatch leaves data untouched
+  ok    unknown ID refuses all changes
+  ok    no partial writes on error
+  ok    both English fields required
+  ok    valid partial sidecar is accepted
+  ok    partial loader retains both fields
+  ok    partial loader preserves original
+  ok    omitted row falls back cleanly
+  ok    original English cannot be overwritten
+51. dashboard drill-downs match the exact rows and preserve inspection identity
+  ok    every shippable card retains a drill-down
+  ok    zero inspections still have zero session rows
+  ok    empty open findings
+  ok    zero CAPAs is real
+  ok    lateness not recorded
+  ok    no repeat sample
+  ok    no compliance denominator
+  ok    zero coverage still has a denominator
+  ok    zero coverage still has the unmarked denominator rows
+  ok    inspections KPI equals destination rows
+  ok    two closed inspections plus the marked draft
+  ok    draft row is explicit rather than pretending to be an archive
+  ok    open findings KPI equals destination rows
+  ok    two saved and two live open records
+  ok    overdue KPI equals destination rows
+  ok    only historical past-due rows, not closed/today/future
+  ok    past-due row opens the exact saved occurrence
+  ok    past-due record retains its archived note
+  ok    historical item wording is from its snapshot
+  ok    past-due row opens the exact saved occurrence
+  ok    past-due record retains its archived note
+  ok    historical item wording is from its snapshot
+  ok    repeats KPI equals the recurrence list
+  ok    repeats count one item across two closed inspections
+  ok    recurring detail targets an archive, not a new live finding
+  ok    open CAPA KPI equals the existing open register filter
+  ok    archived CAPA excluded
+  ok    coverage denominator equals all area evidence rows
+  ok    coverage numerator equals marked evidence rows
+  ok    N/A counts in coverage
+  ok    compliance denominator equals all eligible area evidence rows
+  ok    compliance excludes N/A and unchecked records
+  ok    compliance numerator equals pass rows
+  ok    one recorded pass
+52. dashboard evidence rows, closed inspection scope, typography and colour controls
+  ok    new closure stores scope alongside its marks
+  ok    saved denominator is the one area, not the whole catalogue
+  ok    dashboard risk row equals the displayed weighted evidence sum
+  ok    one critical three, one other two, one recurrence three
+  ok    risk excludes closed live and archived findings but includes repeats separately
+  ok    today area findings equals its filtered drawer
+  ok    unfiltered today's findings include closed too
+  ok    active condition count matches the door
+  ok    active condition items count once per eligible row
+  ok    priority critical count matches its list
+  ok    priority core count matches its list
+  ok    the repeat drill-down lists both saved occurrences
+  ok    repeat history links to both exact snapshots
+  ok    recent inspection links by saved ID
+  ok    recent checked count comes from stored scoped rows
+  ok    recent denominator matches touched areas
+  ok    a tiny but nonzero scoped share is not falsely displayed as 0 when rounding can show it
+  ok    saved scope is exact
+  ok    recent inspection links by saved ID
+  ok    recent checked count comes from stored scoped rows
+  ok    recent denominator matches touched areas
+  ok    a tiny but nonzero scoped share is not falsely displayed as 0 when rounding can show it
+  ok    saved scope is exact
+  ok    legacy estimated scoped area count
+  ok    legacy denominator clearly distinguished from saved measurements
+  ok    legacy saved checked marks unchanged
+  ok    legacy known area denominator uses today's catalogue
+  ok    legacy unknown area reports no denominator
+  ok    hero captions contrast at gradient endpoint
+  ok    hero track contrast at gradient endpoint
+  ok    translucent glyph contrast at both gradient stops
+  ok    translucent glyph contrast at both gradient stops
+  ok    translucent glyph contrast at both gradient stops
+  ok    translucent glyph contrast at both gradient stops
+  ok    translucent glyph contrast at both gradient stops
+  ok    translucent glyph contrast at both gradient stops
+  ok    translucent glyph contrast at both gradient stops
+  ok    translucent glyph contrast at both gradient stops
+  ok    hero captions contrast at gradient endpoint
+  ok    hero track contrast at gradient endpoint
+  ok    translucent glyph contrast at both gradient stops
+  ok    translucent glyph contrast at both gradient stops
+  ok    translucent glyph contrast at both gradient stops
+  ok    translucent glyph contrast at both gradient stops
+  ok    translucent glyph contrast at both gradient stops
+  ok    translucent glyph contrast at both gradient stops
+  ok    translucent glyph contrast at both gradient stops
+  ok    translucent glyph contrast at both gradient stops
+  ok    English singular active finding
+  ok    English plural active findings
+  ok    English singular ordinary finding
+  ok    Arabic singular active finding
+  ok    Arabic dual active findings
+  ok    Arabic plural active findings
+  ok    opening/resaving identical finding content keeps storage untouched
+  ok    identical finding edit leaves byte-equivalent record
+  ok    editing the finding preserves its identity
+  ok    finding edit preserves due date
+  ok    finding edit preserves owner
+  ok    finding edit preserves status
+  ok    finding edit preserves original timestamp
+  ok    finding edit keeps the status history
+  ok    new note is recorded
+  ok    analytics denominator records for severity
+  ok    analytics denominator records for byarea
+  ok    analytics denominator records for byline
+  ok    analytics denominator records for bycategory
+  ok    analytics denominator records for pareto
+  ok    analytics denominator records for monthly
+  ok    analytics denominator records for openclosed
+  ok    analytics overdue opens only contributing records
+  ok    analytics denominator records for closure
+  ok    analytics denominator records for capaeff
+  ok    analytics repeats equals distinct item groups
+  ok    each repeat group retains two exact archive occurrences
+  ok    analytics denominator records for coverage
+  ok    analytics denominator records for compliancetrend
+53. issue essentials, record movement, restore, and exact-count empty trash
+  ok    all eight visible issue fields in requested order
+  ok    all extra detail slots remain available
+  ok    essentials never inside the expander: title
+  ok    essentials never inside the expander: area
+  ok    essentials never inside the expander: category
+  ok    essentials never inside the expander: severity
+  ok    essentials never inside the expander: desc
+  ok    essentials never inside the expander: correction
+  ok    essentials never inside the expander: owner
+  ok    essentials never inside the expander: due
+  ok    extra details collapsed by default
+  ok    expanded persists after reload
+  ok    another record stays collapsed
+  ok    Latin header ID anchors at the view's RTL start
+  ok    Arabic layout uses the right side
+  ok    Latin header ID still anchors at the view's LTR start
+  ok    English layout uses the left side
+  ok    closed expander reports stored content
+  ok    move same issue, don't recreate it
+  ok    same identifier after move
+  ok    same opened date
+  ok    move preserves status
+  ok    move preserves due
+  ok    move preserves title
+  ok    move preserves corrective notes
+  ok    move preserves CAPA source link
+  ok    move has history action
+  ok    move old area retained
+  ok    move new category retained
+  ok    move old line retained
+  ok    move new equipment retained
+  ok    save unchanged location does not create move
+  ok    moved issue no longer counts at old area
+  ok    moved issue now counts at new area
+  ok    delete issue
+  ok    delete issue twice is a no-op
+  ok    open register excludes deleted issue
+  ok    all register excludes deleted issue
+  ok    deleted register has the issue
+  ok    issue dashboard no deleted overdue
+  ok    issue tombstone survives serialized backup
+  ok    restore issue in one operation
+  ok    restore issue to its prior workflow state
+  ok    restore history retains deletion
+  ok    restore history records itself
+  ok    archive issue restored to open
+  ok    archive restore uses reopened status
+  ok    archive restore history says what it came from
+  ok    deleting from archive restores back to archive
+  ok    delete CAPA
+  ok    CAPA tombstone has same ID
+  ok    deleted CAPA left no active link
+  ok    deleted CAPA absent in open count
+  ok    deleted CAPA absent in analytics
+  ok    restore CAPA
+  ok    restore CAPA previous state
+  ok    restored CAPA link unchanged
+  ok    reopen CAPA from archive
+  ok    archive restore CAPA new state
+  ok    archive restore logged
+  ok    changed trash set refuses stale permanent deletion
+  ok    stale confirmation removed nothing
+  ok    permanent delete exactly one confirmed record
+  ok    issue permanently gone
+  ok    active record outside Deleted untouched
+  ok    unrelated CAPA outside Deleted untouched
+  ok    shared photo kept while surviving CAPA links
+  ok    permanent CAPA deletion only its own trash
+  ok    CAPA permanently gone
+  ok    last purged reference removes dedicated app photo
+  ok    IDs are not recycled after permanent deletion
+54. focused tour scope, voice notes on an item, and the reminder counts
+  ok    no scope on a normal tour
+  ok    an empty pick is no scope
+  ok    the core scope is a scope
+  ok    whole catalogue totals unchanged without a scope
+  ok    core scope measures the core items only
+  ok    core scope is labelled scoped
+  ok    area coverage uses the core denominator
+  ok    the tour shows only core items under a core scope
+  ok    picked scope measures exactly the picked items
+  ok    the tour shows exactly the picked items
+  ok    picked item one is in the tour
+  ok    another area is out of scope
+  ok    the scope travels in the backup file
+  ok    scope reaches one area
+  ok    a scoped mark counts inside the scope
+  ok    a scoped session was saved
+  ok    the closed session records that it was scoped
+  ok    the closed session keeps the scope itself
+  ok    the closed session keeps the scoped denominator
+  ok    a new session starts without a scope
+  ok    the full catalogue is back
+  ok    no voice note at first
+  ok    the note is stored on the item
+  ok    its length is stored with it
+  ok    0:42 reads as 0:42
+  ok    the note survives a serialized backup
+  ok    recording a finding keeps the voice note
+  ok    the closed session keeps the voice note
+  ok    a new tour starts with no voice note on that item
+  ok    deleting the note clears it
+  ok    deleting the note clears its length
+  ok    two open findings
+  ok    one of them is overdue
+  ok    a closed finding leaves the open count
+  ok    and leaves the overdue count
+  ok    a new install has nothing to remind about
+55. P0: CAPA closure needs met effectiveness, issue lifecycle, field audit, backup hardening
+  ok    a failed effectiveness check blocks closure
+  ok    and the refusal names the effectiveness result
+  ok    the record is not closed
+  ok    an unchecked effectiveness also blocks closure
+  ok    the status cannot be set to closed behind the check
+  ok    a met check closes the record
+  ok    and it is closed
+  ok    one legacy closed record is reopened
+  ok    the legacy record is open again
+  ok    its closure date is cleared
+  ok    and the reason is in its field history
+  ok    running the normalisation again changes nothing
+  ok    new to closed names every skipped step
+  ok    the first named step is the next one
+  ok    verify to closed is allowed
+  ok    closed to reopened is allowed
+  ok    reopened cannot be reached from an open state
+  ok    a step back is allowed
+  ok    a skip forward is refused
+  ok    the next step is allowed
+  ok    a new record has no field history
+  ok    two changed fields make two entries
+  ok    the field is named
+  ok    the old value is kept
+  ok    the new value is kept
+  ok    the entry carries its time
+  ok    a no-op save adds no entry
+  ok    the field history travels in the backup
+  ok    and a restore brings it back
+  ok    with both entries
+  ok    and the values intact
+  ok    the field history is capped
+  ok    the dropped entries are counted
+  ok    the newest entry is the last edit
+  ok    a CAPA field change is recorded
+  ok    with the field name
+  ok    a real backup passes the full check
+  ok    a file from a newer build is refused
+  ok    and the refusal names the version
+  ok    a record with an unknown status is refused
+  ok    a repeated record id is refused
+  ok    a record with a broken history is refused
+  ok    a restore that cannot stage is refused
+  ok    and the issue is still there
+  ok    with its title
+
+NOTE backup carries text only, so after restoring onto a new phone the photo name points at a file that is not there. The finding screen checks exists() before drawing it, so it shows the finding without the picture rather than crashing.
+NOTE the search badge reads the same four states as the list, so an N/A item no longer says ?????.
+NOTE the backup screen says, before either button, that the JSON carries no picture bytes; the zip carries backup.json plus photos/.
+NOTE site profile: [site practice] items can be hidden, his own items live under their own c_<CODE> keys and travel in the backup, so a content drop or a restore never wipes them.
+NOTE command center: every block is a count of what was recorded, except the ranking (a printed formula, labelled ???????) and the priority line (labelled ??????). Where the app records nothing, the screen says that instead of showing a zero.
+NOTE design system: one navy/white/teal palette for light and dark, two densities that move spacing only, and every colour pair above is checked for contrast in both modes.
+NOTE dashboard: each KPI prints its definition, calculation, source and period. No CAPA panel exists because there is no CAPA module; lateness prints a dash and a sentence until a due date exists; coverage and compliance are separate cards with N/A out of the compliance denominator and no uninspected item counted as a pass.
+NOTE the quality log: ids are stable and only move forward, the status moves only through its own control so every move is in the history, a move to the same state records nothing, an issue is archived and never deleted, and the twelve categories are defaults he can rename. The schema number is read on start, the migration is additive, and it was run on a restored pre-migration backup with every count compared before and after. Line and equipment ship as free text: there is no equipment register yet, so nothing pretends there is one.
+NOTE CAPA: the root cause is a hypothesis in the record itself until the investigation is marked complete, correction and corrective and preventive are three separate fields, closing is refused with the list of what is missing, a failed effectiveness check reopens on its own, and the link to an issue or a finding is stored once on the CAPA so an edit on either side cannot break it. The dashboard open-CAPA card reads the same counts as the CAPA screen.
+NOTE analytics: thirteen items, each with its period, its denominator and its sample; a chart is only drawn when the sample supports one, and the item says why when it does not. An item with no line or no category is outside that denominator rather than in a category of its own; a session where nothing was inspected adds no compliance point; an unchecked CAPA is outside the effectiveness ratio. The summary report is built from the same board, so the screen and the PDF cannot disagree, and its recommendations carry the word recommendation inside the document.
+NOTE reliability and security: a backup that does not parse, or that comes from another app, is refused with a message and changes nothing; a truncated record list reads as empty and the app keeps working; records, history and relationships survive a restart; ids are unique across a restart; an archive keeps the record and leaves a trace; and the app's own words contain no claim of Part 11, Annex 11 or a validated system. The content's clause references (21 CFR 211.67 and the like) are citations on checklist items, not a compliance claim.
+NOTE the printed page: a line now knows how many printed lines it wraps to, and the writer advances by the measured layout height or the model's, whichever is larger, so a wrapped paragraph cannot have the next line drawn on top of it. The summary uses Arabic-Indic digits everywhere, one convention for dates, counts and periods, and isolates every Latin or numeric run so bidi cannot reorder it. The wording that read as a typo in print is gone.
+
+checks: 2005  passed: 2005  failed: 0
+HARNESS GREEN

@@ -1,0 +1,841 @@
+{
+  "area_code": "STG",
+  "area_sha256": "d89c503c42f434823a575122adcfb72cf09b495dc03bc59c8dd9bc3a61aade09",
+  "items": {
+    "STG-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the staging area is defined by a clear floor or lines, separate from the aisle.",
+      "good_en": "The area is defined and marked, and those passing through do not mix into it."
+    },
+    "STG-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the status label on every container (quarantine, released or in process).",
+      "good_en": "Every container carries a clear and valid status label."
+    },
+    "STG-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no container without identity or label is present inside the staging area.",
+      "good_en": "No unidentified container is present in the area."
+    },
+    "STG-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure every container is closed after use and not left open.",
+      "good_en": "All containers are tightly closed."
+    },
+    "STG-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the closure of the bags (seal or clip) to confirm there are no openings or leakage.",
+      "good_en": "Every bag is tightly closed and free of holes."
+    },
+    "STG-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the inner bag (liner) in drums and large containers.",
+      "good_en": "The liner is intact and folded correctly."
+    },
+    "STG-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure light-sensitive materials are covered or packed in opaque containers.",
+      "good_en": "Every light-sensitive material is fully covered."
+    },
+    "STG-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the temperature and humidity reading of the staging area, its conformity to the range and its recording.",
+      "good_en": "The reading is within the range and recorded on the same day."
+    },
+    "STG-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify compliance with the defined holding time for each material or batch in the staging area.",
+      "good_en": "No material has exceeded its permitted time."
+    },
+    "STG-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the staging record and confirm that the entry and exit time of every container is recorded.",
+      "good_en": "Every movement is recorded with time and signature."
+    },
+    "STG-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the transfer form is signed by the deliverer and the receiver together with the time.",
+      "good_en": "Both signatures are present and the time matches."
+    },
+    "STG-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that FIFO or FEFO is applied to the materials stored in the area.",
+      "good_en": "The oldest is used first and the order is clear."
+    },
+    "STG-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that more than one batch of the same product is not present in the same location without a clear separation.",
+      "good_en": "Every batch is in its separated location."
+    },
+    "STG-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the physical separation between accepted materials and rejected or under-test materials.",
+      "good_en": "Clear separation by distance or barrier and different labels."
+    },
+    "STG-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure rejected materials are assigned a clear red label and their use is prevented.",
+      "good_en": "The label is clear and the material is isolated."
+    },
+    "STG-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of materials returned from production and their labelling before they are returned to the warehouse.",
+      "good_en": "The return is documented and the label carries the reason."
+    },
+    "STG-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the shelves and metal racks to confirm they are clean and free of powder accumulation.",
+      "good_en": "The shelves are clean and dry with no accumulation."
+    },
+    "STG-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure no container is placed directly on the floor without a platform.",
+      "good_en": "All containers are on platforms or shelves."
+    },
+    "STG-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the platforms used and that they are plastic or metal.",
+      "good_en": "The platforms are clean and not wooden."
+    },
+    "STG-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure no exposed or dirty cardboard boxes are present in the staging area.",
+      "good_en": "No exposed or dirty cardboard is present."
+    },
+    "STG-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure entry to the area is restricted to authorised persons only.",
+      "good_en": "Entry is restricted and the sign at the entrance is clear."
+    },
+    "STG-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the Room Status Label of the area and match it to the actual cleaning status.",
+      "good_en": "The label matches and is signed."
+    },
+    "STG-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the granules containers received from the granulation stage with the batch number and the stage.",
+      "good_en": "Every container is labelled and no container is without identity."
+    },
+    "STG-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the labelling of the tablets received from compression before their transfer to coating.",
+      "good_en": "The label carries the product, the batch, the quantity and the date."
+    },
+    "STG-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the coated tablets received from coating are labelled before their transfer to blistering.",
+      "good_en": "The label is complete and matches the BMR."
+    },
+    "STG-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the core tablets awaiting packing are kept in closed and labelled containers.",
+      "good_en": "The containers are closed and the labels are clear."
+    },
+    "STG-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the transfer trolleys are clean and free of residue from a previous batch.",
+      "good_en": "The trolley is clean and dry with no residue."
+    },
+    "STG-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that every transfer trolley is labelled with the product name and batch number during use.",
+      "good_en": "The label on the trolley matches the load."
+    },
+    "STG-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure two different batches are not present on the same trolley or the same shelf.",
+      "good_en": "Every batch is completely separate."
+    },
+    "STG-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the trolley wheels to confirm they are clean and do not drag dirt into the area.",
+      "good_en": "The wheels are clean and intact."
+    },
+    "STG-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the staging doors are closed and are not left open for long periods.",
+      "good_en": "The doors are always closed."
+    },
+    "STG-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no container is open or facing upwards without a lid.",
+      "good_en": "All containers are covered or closed."
+    },
+    "STG-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the materials are not exposed to direct sunlight or to heat from a nearby source.",
+      "good_en": "The materials are away from sunlight and heat sources."
+    },
+    "STG-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the defined stacking height is not exceeded and that the lower containers are not crushed.",
+      "good_en": "Stacking is within the limit and the containers are not deformed."
+    },
+    "STG-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no sharp tools or wires that could cause holes are present near the bags.",
+      "good_en": "Nothing that could puncture the bags is present."
+    },
+    "STG-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the clarity of the container labels and the absence of writing over writing or of an undocumented correction.",
+      "good_en": "Every label is clear and not manually altered."
+    },
+    "STG-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure an expiry date or a re-test date is present on every label.",
+      "good_en": "The date is present and legible on every container."
+    },
+    "STG-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no expired material is present in the staging area.",
+      "good_en": "No material has exceeded its date."
+    },
+    "STG-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the labelling of materials close to expiry or re-test with an alert label.",
+      "good_en": "Near-expiry materials are labelled and reviewed before use."
+    },
+    "STG-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure a list or a system exists that shows the materials due for re-test.",
+      "good_en": "The list is up to date and reviewed periodically."
+    },
+    "STG-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the documentation of the return of materials from production to the warehouse within the defined period.",
+      "good_en": "The return is documented within the approved period."
+    },
+    "STG-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure partial containers are closed and labelled with the remaining quantity and the date of opening.",
+      "good_en": "The label shows the remaining quantity and the date of opening."
+    },
+    "STG-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the matching of the materials prepared for dispensing against the BMR before transfer.",
+      "good_en": "Every material matches the requirement in quantity and code."
+    },
+    "STG-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a second check of the batch materials exists before their transfer to production.",
+      "good_en": "The check is signed by a second person."
+    },
+    "STG-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure all the materials of the batch are gathered in one place designated for them.",
+      "good_en": "All the batch materials are together with no mixing."
+    },
+    "STG-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a cage or shelf is designated for every batch awaiting execution.",
+      "good_en": "Every batch has its labelled location."
+    },
+    "STG-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the cleaning of the area between two batches and its recording before new materials are received.",
+      "good_en": "The cleaning is documented before receipt."
+    },
+    "STG-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the containers of cleaning materials are labelled with the name, the concentration and the date.",
+      "good_en": "Every container is labelled and within validity."
+    },
+    "STG-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that mops and tools are stored outside the staging area.",
+      "good_en": "The tools are stored in a designated dry place."
+    },
+    "STG-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure a closed and labelled waste container is present in the area.",
+      "good_en": "The container is closed and its label is clear."
+    },
+    "STG-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the containers for damage (a dented drum or a torn bag).",
+      "good_en": "All containers are intact with no damage."
+    },
+    "STG-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that any damaged container is reported and the material isolated instead of being used.",
+      "good_en": "The damage is reported and the material isolated."
+    },
+    "STG-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure there are no holes or leaks in the powder bags or drums.",
+      "good_en": "There is no leak and no hole."
+    },
+    "STG-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the powder for caking, moisture or colour change inside the container.",
+      "good_en": "The powder is free-flowing and free of caking."
+    },
+    "STG-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the tops of the drums and containers are clean and free of a layer of dust.",
+      "good_en": "The surfaces of the containers are clean."
+    },
+    "STG-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no condensation on the ceiling or risk of dripping onto the materials.",
+      "good_en": "The ceiling is dry with no condensation."
+    },
+    "STG-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the location of the temperature and humidity recorder (data logger) and confirm that it is representative of the area.",
+      "good_en": "The logger is in a representative location away from the doors."
+    },
+    "STG-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the temperature and humidity recorder and the validity of its certificate.",
+      "good_en": "The calibration is valid and the certificate is available."
+    },
+    "STG-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the staging movement record and confirm its clarity and the absence of unjustified gaps.",
+      "good_en": "Every line is complete with no gap."
+    },
+    "STG-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure there are no pre-entries or entries written before the actual movement occurred.",
+      "good_en": "No entry is recorded in advance in the record."
+    },
+    "STG-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the entry and exit times are not delayed or amended after they have occurred.",
+      "good_en": "The times are recorded at their actual time."
+    },
+    "STG-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the copy of the SOP posted in the area is the current one and without manual amendment.",
+      "good_en": "The version number matches and the record is clean."
+    },
+    "STG-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that every status label used in the area carries a signature and a date.",
+      "good_en": "Every label is signed and dated."
+    },
+    "STG-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure no blank or unused labels are left in the area.",
+      "good_en": "No loose label is present."
+    },
+    "STG-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that printed packaging components are kept in a locked place inside the staging area.",
+      "good_en": "The printed components are in a locked and labelled cabinet."
+    },
+    "STG-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the issue of printed components against the BMR and their counting before delivery to the line.",
+      "good_en": "The count matches and is signed at delivery."
+    },
+    "STG-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the returned and remaining printed components are reconciled after the end of the run.",
+      "good_en": "The reconciliation matches and the difference is documented."
+    },
+    "STG-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the destruction of damaged or old printed components in the presence of a witness and its documentation.",
+      "good_en": "The destruction is documented with a signature and a witness."
+    },
+    "STG-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure no printed components are stored in an open area without supervision.",
+      "good_en": "No printed component is outside the locked cabinet."
+    },
+    "STG-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the separation of the printed components of each product from another product by a clear divider.",
+      "good_en": "Every product is on a separate and labelled shelf."
+    },
+    "STG-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the removal of cancelled (obsolete) printed components from the area and their destruction.",
+      "good_en": "No obsolete printed component is in stock."
+    },
+    "STG-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure printed components are not delivered to the line before line clearance is carried out and documented.",
+      "good_en": "Delivery only after the clearance."
+    },
+    "STG-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleaning of containers before they are refilled with new materials.",
+      "good_en": "The container is clean and dry before filling."
+    },
+    "STG-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of the cleaning of reused containers and their approval for that.",
+      "good_en": "The cleaning is documented and the container is approved."
+    },
+    "STG-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure inner bags designated for single use are not reused.",
+      "good_en": "Every bag is new and is destroyed after use."
+    },
+    "STG-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the inner bag is tied or closed in a way that prevents leakage and contaminants.",
+      "good_en": "The bag is tightly closed with no gaps."
+    },
+    "STG-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the drum lid is refitted after the sample is drawn and tightly closed.",
+      "good_en": "The lid is refitted and tightly closed."
+    },
+    "STG-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of clean and dry sampling tools in the area.",
+      "good_en": "The tools are clean and designated for sampling."
+    },
+    "STG-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure a place designated for sampling exists away from the movement of materials.",
+      "good_en": "Sampling takes place in a defined and clean area."
+    },
+    "STG-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the staging sample label and confirm the material name, the batch and the time.",
+      "good_en": "The label is complete and legible."
+    },
+    "STG-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the quantity of the sample drawn is recorded in the record.",
+      "good_en": "The quantity is recorded and matches."
+    },
+    "STG-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the container from which the sample was drawn is labelled with a sampled label.",
+      "good_en": "The label is clear on the container."
+    },
+    "STG-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the balance of the area is calibrated and the daily check is valid.",
+      "good_en": "The calibration is valid and the check is recorded."
+    },
+    "STG-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the temperature of the materials that require cold storage when they are taken out for the run.",
+      "good_en": "The temperature is within the range and recorded."
+    },
+    "STG-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure compliance with the permitted time for the materials to remain outside refrigeration (cold chain).",
+      "good_en": "The time is within the limit and recorded."
+    },
+    "STG-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the temperature record of the refrigerator or the cold room and its conformity to the range.",
+      "good_en": "The record is complete and the readings are within the range."
+    },
+    "STG-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that materials are not placed directly on the floor of the refrigerator or on its shelves without a container.",
+      "good_en": "Every material is in a closed container on a shelf."
+    },
+    "STG-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the refrigerator or freezer for accumulation of ice or standing water.",
+      "good_en": "There is no accumulation of ice or water."
+    },
+    "STG-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the door gaskets of the cold room and that they close tightly.",
+      "good_en": "The gaskets are intact and the door closes automatically."
+    },
+    "STG-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the temperature excursion alarm works and is linked to the monitoring system.",
+      "good_en": "The alarm works and has been tested."
+    },
+    "STG-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure flammable materials are kept in a designated cabinet inside the staging area.",
+      "good_en": "The materials are in a labelled flammables cabinet."
+    },
+    "STG-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the solvent containers are closed and connected to earth.",
+      "good_en": "Every container is closed and connected to earth."
+    },
+    "STG-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure no solvents or chemical materials are stored in the general staging area.",
+      "good_en": "No solvent is outside the designated cabinet."
+    },
+    "STG-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the availability of the safety data sheets (MSDS) for the chemical materials in the area.",
+      "good_en": "Every material has an MSDS available and nearby."
+    },
+    "STG-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of an absorption or containment kit specific to solvents.",
+      "good_en": "The kit is present and complete."
+    },
+    "STG-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the solvent drums are earthed during drawing from them.",
+      "good_en": "The earthing is connected before drawing."
+    },
+    "STG-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that controlled materials are kept in a separate locked cage.",
+      "good_en": "The cage is locked and the materials are isolated."
+    },
+    "STG-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the dual control record for controlled materials.",
+      "good_en": "Every movement is signed by two persons."
+    },
+    "STG-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure control of the issue of the cage keys and recording of who holds them.",
+      "good_en": "The keys are recorded and responsibility is defined."
+    },
+    "STG-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a locked quarantine cage designated for materials under test.",
+      "good_en": "The cage is locked and labelled and is not mixed with others."
+    },
+    "STG-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the control of the keys of the quarantine cage and the recording of who opens it and when.",
+      "good_en": "Every opening is recorded and its responsibility is defined."
+    },
+    "STG-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure rejected batches are isolated in a separate, locked and labelled place.",
+      "good_en": "The batch is completely isolated from the accepted material."
+    },
+    "STG-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that returned goods are labelled with a label showing the source and the reason.",
+      "good_en": "The label shows the source and the return date."
+    },
+    "STG-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no container is left in the corridors between the rooms.",
+      "good_en": "The corridors are completely clear."
+    },
+    "STG-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review compliance with any permitted time for materials to remain in the corridor before they enter.",
+      "good_en": "No material has exceeded the permitted time."
+    },
+    "STG-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the safety shower or the eyewash is not obstructed by any container.",
+      "good_en": "Access is available and the distance is sufficient."
+    },
+    "STG-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the testing of the eyewash and the safety shower and the validity of its record.",
+      "good_en": "The test is carried out on time and recorded."
+    },
+    "STG-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the floor markings to confirm they are not worn or erased.",
+      "good_en": "The lines are clear and complete."
+    },
+    "STG-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the shelves and the absence of rust or flaking paint on them.",
+      "good_en": "The shelves are intact and free of rust."
+    },
+    "STG-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the defined load on each shelf is not exceeded.",
+      "good_en": "The load is within the limit and the shelf is not deformed."
+    },
+    "STG-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the shelf edges to confirm there are no sharp edges that tear the bags.",
+      "good_en": "The edges are smooth or protected."
+    },
+    "STG-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the permitted number of drum layers is not exceeded.",
+      "good_en": "Stacking is within the limit and without deformation."
+    },
+    "STG-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure empty bags are disposed of in a closed container and not on the floor.",
+      "good_en": "The empty bags are in a closed container."
+    },
+    "STG-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that empty bags are not shaken or dusted off in the air inside the area.",
+      "good_en": "Disposal is done without moving dust."
+    },
+    "STG-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of the disposal of damaged containers and that they are not reused.",
+      "good_en": "The disposal is documented and the container was not used."
+    },
+    "STG-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the destruction of expired materials is documented before their removal from the area.",
+      "good_en": "The destruction is documented with quantity and signature."
+    },
+    "STG-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of a witness during the destruction of materials or printed components.",
+      "good_en": "The record carries a witness signature."
+    },
+    "STG-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the separation of hazardous waste from general waste in different and labelled containers.",
+      "good_en": "Every type is in its labelled container."
+    },
+    "STG-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that solvent waste is placed in an earthed and closed container.",
+      "good_en": "The container is closed and connected to earth."
+    },
+    "STG-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the brushes or seals at the bottom of the doors.",
+      "good_en": "The seals are intact and touch the floor."
+    },
+    "STG-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the temperature mapping study of the area and its validity.",
+      "good_en": "The study is valid and covers all locations."
+    },
+    "STG-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the air filter change record and the date of the last change.",
+      "good_en": "The filter was replaced on time."
+    },
+    "STG-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure sufficient air movement exists and that there are no stagnant zones in the area.",
+      "good_en": "No dust accumulates in stagnant corners."
+    },
+    "STG-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the operation of the dehumidifiers or the humidity control and that the reading matches the range.",
+      "good_en": "The humidity is within the range and the unit works."
+    },
+    "STG-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the cold surfaces for condensation or collected water beneath them.",
+      "good_en": "There is no condensation and no collected water."
+    },
+    "STG-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no ceiling panels are missing or open.",
+      "good_en": "All the panels are fitted and closed."
+    },
+    "STG-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure no exposed insulation or visible fibres are present in the area.",
+      "good_en": "All the insulation is covered and protected."
+    },
+    "STG-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the cleaning schedule of the high shelves and the tops of the cabinets and confirm that it is carried out.",
+      "good_en": "The cleaning is carried out on time and recorded."
+    },
+    "STG-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the cleaning record covers the tops of the shelves and the upper surfaces and not only the floor.",
+      "good_en": "The record covers all the surfaces."
+    },
+    "STG-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the label holders are clean and that visibility through them is clear.",
+      "good_en": "The holders are clean and the labels are legible."
+    },
+    "STG-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the surfaces of the drums are clean so that the label can be read without wiping it.",
+      "good_en": "The labels are legible and the surfaces are clean."
+    },
+    "STG-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure an up-to-date list of the persons authorised to enter the area exists.",
+      "good_en": "The list is up to date and approved."
+    },
+    "STG-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the lid of the intermediate bulk container (IBC) is tight and that the gasket is intact.",
+      "good_en": "The lid is tight and the gasket is intact."
+    },
+    "STG-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the discharge valve of the IBC is closed and the protective cap is fitted.",
+      "good_en": "The valve is closed and the cap is fitted."
+    },
+    "STG-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the connection of the IBC to earth when handling materials susceptible to static electricity.",
+      "good_en": "The earthing is connected before any transfer."
+    },
+    "STG-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the IBC label and confirm the product, the batch, the quantity and the stage.",
+      "good_en": "The label is complete and legible."
+    },
+    "STG-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of desiccant bags in bulk containers sensitive to humidity and its documentation.",
+      "good_en": "The use is recorded and the bag is intact."
+    },
+    "STG-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the desiccant bag does not remain inside the container when the material is dispensed to production.",
+      "good_en": "No desiccant is present in the product."
+    },
+    "STG-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that moisture-sensitive materials are stored in a dry area or one approved for that.",
+      "good_en": "The humidity is within the range and the material is protected."
+    },
+    "STG-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure semi-finished tablets are stored in closed drums with an intact liner.",
+      "good_en": "The drum is closed and the liner is intact."
+    },
+    "STG-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that bulk drums are not opened in the staging area except for a documented sample.",
+      "good_en": "No unjustified opening."
+    },
+    "STG-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the PVC and Alu rolls are kept upright and protected from damage in the staging area.",
+      "good_en": "The rolls are upright, covered and without deformation."
+    },
+    "STG-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the ends of the packaging material rolls to confirm they are not damaged or contaminated.",
+      "good_en": "The ends are intact and clean."
+    },
+    "STG-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the label of each roll and confirm the material type, the width and the batch number.",
+      "good_en": "The label carries the type, the width and the batch."
+    },
+    "STG-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the Alu rolls are not exposed to moisture or condensation during storage.",
+      "good_en": "The rolls are dry with no condensation."
+    },
+    "STG-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the empty container area is separated from the filled containers.",
+      "good_en": "Clear separation by distance or barrier."
+    },
+    "STG-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the empty containers and their covering before use.",
+      "good_en": "The containers are clean and covered."
+    },
+    "STG-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the location of the bulk holding area designated for packing and whether it is outside the clean area according to the design.",
+      "good_en": "The location matches the approved layout."
+    },
+    "STG-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the documentation of the transfer of bulk from staging to the packing line with signature and time.",
+      "good_en": "The transfer is documented by both parties."
+    },
+    "STG-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the time each container leaves the staging area and the time it enters the line are recorded.",
+      "good_en": "Both times are recorded with no gap."
+    },
+    "STG-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a trolley or container is assigned to each product and that no exchange occurs without cleaning.",
+      "good_en": "Every product has its trolley, or is handled after a documented cleaning."
+    },
+    "STG-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the compliance of the staging workers with wearing the garment designated for the area.",
+      "good_en": "The garment matches the requirement of the area."
+    },
+    "STG-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure gloves are used when handling open containers or bags.",
+      "good_en": "Gloves are used when needed."
+    },
+    "STG-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a hand washing or disinfection point exists at the entrance of the area.",
+      "good_en": "The point exists and is supplied with the requisites."
+    },
+    "STG-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the frequency of cleaning the staging floor and its documentation in the record.",
+      "good_en": "The cleaning is carried out according to the schedule and recorded."
+    },
+    "STG-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure any powder spilled on the floor is cleaned immediately in a way that does not spread dust.",
+      "good_en": "No powder is on the floor and the cleaning is documented."
+    },
+    "STG-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the drain openings and that a tight cover is fitted on them.",
+      "good_en": "The drain is clean and covered."
+    },
+    "STG-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure there is no standing water around the drain or in any corner.",
+      "good_en": "The floor is completely dry."
+    },
+    "STG-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the closing of the staging record at the end of the shift and that it is not left open.",
+      "good_en": "The record is closed and signed."
+    },
+    "STG-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a documented handover between shifts exists covering the materials present in the area.",
+      "good_en": "The handover is written and signed by both parties."
+    },
+    "STG-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the open observations from the previous shift and their follow-up.",
+      "good_en": "Every observation is closed or documented as in progress."
+    },
+    "STG-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure a documented supervisor round of the area exists with written observations.",
+      "good_en": "The round is recorded with date and signature."
+    },
+    "STG-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the record of the QA control rounds on the staging area.",
+      "good_en": "The rounds are documented and the observations followed up."
+    },
+    "STG-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that self inspection of the area is carried out according to the schedule.",
+      "good_en": "The inspection is carried out and its plan is documented."
+    },
+    "STG-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the corrective actions (CAPA) arising from the last inspection and the extent to which they are closed.",
+      "good_en": "Every action is closed or has a follow-up date."
+    },
+    "STG-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure no container is without an entry date to the area.",
+      "good_en": "Every container has a recorded entry date."
+    },
+    "STG-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the matching of the contents of the area with what is recorded in the system at the end of the shift.",
+      "good_en": "The physical count matches the record."
+    }
+  }
+}

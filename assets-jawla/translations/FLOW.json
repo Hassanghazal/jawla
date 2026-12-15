@@ -1,0 +1,871 @@
+{
+  "area_code": "FLOW",
+  "area_sha256": "15b851fe4216a91c6fc566260a6bfc891c37c7e291126860170eb9694c68aaaa",
+  "items": {
+    "FLOW-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the presence of an approved flow diagram for the movement of personnel and materials in the sector",
+      "good_en": "Approved, current diagram that matches actual practice"
+    },
+    "FLOW-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the actual route with the approved diagram step by step",
+      "good_en": "The actual route matches the diagram"
+    },
+    "FLOW-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the route from the lower grade to the higher grade is separated from the return route",
+      "good_en": "Separate entrance and exit"
+    },
+    "FLOW-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the presence of a single one-way route and its markings on the floor",
+      "good_en": "Clear arrows on the floor"
+    },
+    "FLOW-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the weighing room and the dispensary are entered from the correct corridor",
+      "good_en": "The entrance matches the design"
+    },
+    "FLOW-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the entrance and exit of the granulation room and confirm that they are not the same door",
+      "good_en": "Separate entry and exit where the design provides for this"
+    },
+    "FLOW-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the material route from staging to the room and confirm that it does not pass through a cleaner area",
+      "good_en": "The route maintains the gradient"
+    },
+    "FLOW-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the waste route is separate from the route of clean materials",
+      "good_en": "Two separate and clear routes"
+    },
+    "FLOW-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the route of rejected material and confirm that it leaves without passing through a production area",
+      "good_en": "Dedicated and labelled route"
+    },
+    "FLOW-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the equipment route (trolleys, drums) is defined and does not conflict with the personnel route",
+      "good_en": "Separate routes or separate times"
+    },
+    "FLOW-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the sampling route from the room to the laboratory and confirm that it is defined",
+      "good_en": "Approved route for samples"
+    },
+    "FLOW-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the route of documents (batch record) is defined and protected",
+      "good_en": "Documents move along an approved route"
+    },
+    "FLOW-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the floor markings (yellow/red lines) and their conformity with the approved routes",
+      "good_en": "Markings clear and not worn"
+    },
+    "FLOW-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that every door has a number or code matching the layout",
+      "good_en": "Doors numbered and clear"
+    },
+    "FLOW-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no shortcut is used between two rooms",
+      "good_en": "All passage is via the approved route"
+    },
+    "FLOW-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that corridors are not used for storage or as work space",
+      "good_en": "Corridor free of obstructions"
+    },
+    "FLOW-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the separation of the potent rooms and confirm that they have a dedicated entrance and exit",
+      "good_en": "Independent entrance and protected route"
+    },
+    "FLOW-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the personnel route in the penicillin or beta-lactam area is completely separate",
+      "good_en": "Complete separation without crossing"
+    },
+    "FLOW-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the entry route to the coating room and confirm that it does not pass through the compression area",
+      "good_en": "Route direct and without crossing"
+    },
+    "FLOW-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the material route from the warehouse to the dispensary and confirm that it is defined",
+      "good_en": "Approved and documented route"
+    },
+    "FLOW-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the route of printed packaging material and confirm that it is protected and locked",
+      "good_en": "Printed materials move in locked containers"
+    },
+    "FLOW-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the route of contractors and technicians is defined and escorted",
+      "good_en": "Every technician moves along an approved route"
+    },
+    "FLOW-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no return from a cleaner area to a less clean area without a defined change or measure",
+      "good_en": "Return has an approved procedure"
+    },
+    "FLOW-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the step-up procedure at every door and confirm that it is written and applied",
+      "good_en": "The steps are known to personnel"
+    },
+    "FLOW-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no person returns to a cleaner room after entering a less clean room",
+      "good_en": "No reverse return without a measure"
+    },
+    "FLOW-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the overgarment is changed when returning from a less clean area",
+      "good_en": "An actual change, not a superficial one"
+    },
+    "FLOW-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the time separation between clean passage and contaminated passage is applied where the route is shared",
+      "good_en": "Separation documented and complied with"
+    },
+    "FLOW-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the time separation schedule is approved and available to supervisors",
+      "good_en": "Schedule posted and updated"
+    },
+    "FLOW-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that there is no time conflict between the transfer of clean material and the transfer of waste in the same corridor",
+      "good_en": "The times do not conflict"
+    },
+    "FLOW-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that cleaning is carried out after the waste passage and before the clean passage",
+      "good_en": "Sequence applied and recorded"
+    },
+    "FLOW-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the movement log, if present, and confirm that it demonstrates the time separation",
+      "good_en": "The log demonstrates compliance"
+    },
+    "FLOW-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the airlock is used for the purpose it was designed for and not as a storage room",
+      "good_en": "The airlock is empty of any storage"
+    },
+    "FLOW-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the airlock is not used as a shortcut between two sectors",
+      "good_en": "Use matches the design"
+    },
+    "FLOW-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the interlock and observe that the two doors do not open at the same time",
+      "good_en": "Interlock working and effective"
+    },
+    "FLOW-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the flush time between the two airlock stages is respected before opening the second door",
+      "good_en": "Time matches the SOP"
+    },
+    "FLOW-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the airlock is clean and contains no cartons or tools",
+      "good_en": "Airlock clean and empty"
+    },
+    "FLOW-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the airlock is cleaned at a defined frequency matching the SOP",
+      "good_en": "Cleaning log complete"
+    },
+    "FLOW-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the use of the pass box for small materials and confirm that it is not used for waste",
+      "good_en": "Use matches the purpose"
+    },
+    "FLOW-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the pass box is not used to transfer contaminated items to the clean side",
+      "good_en": "One direction from clean to contaminated, or according to the design"
+    },
+    "FLOW-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the pass box interlock and confirm that the two doors do not open together",
+      "good_en": "Interlock working"
+    },
+    "FLOW-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the pass box is cleaned after each use or at the approved frequency",
+      "good_en": "Cleaning log present"
+    },
+    "FLOW-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the UV lamp in the pass box is working and its life is recorded",
+      "good_en": "Lamp working and monitored"
+    },
+    "FLOW-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the pass box size is suitable for the materials transferred and that it is not overcrowded",
+      "good_en": "Load within the limit"
+    },
+    "FLOW-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the gasket of the pass box doors and confirm that it is intact",
+      "good_en": "Seal tight"
+    },
+    "FLOW-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the method of transferring large equipment and confirm that it is carried out through a suitable airlock",
+      "good_en": "Route matches the design"
+    },
+    "FLOW-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the trolley is dedicated to the area and does not leave to contaminated routes and come back",
+      "good_en": "Each area has its own trolleys"
+    },
+    "FLOW-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the airlock is used for the passage of personnel and not materials at the same time",
+      "good_en": "Use separated by design or by schedule"
+    },
+    "FLOW-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the presence of a sign on every airlock showing the purpose and the direction",
+      "good_en": "Sign clear and matching"
+    },
+    "FLOW-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the material airlock is not used for the passage of personnel",
+      "good_en": "Every airlock for its designed purpose"
+    },
+    "FLOW-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the material entry route into the room and confirm that it is through the pass box or the dedicated door",
+      "good_en": "Route matches the SOP"
+    },
+    "FLOW-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that materials enter in closed and clean containers",
+      "good_en": "Containers closed and labelled"
+    },
+    "FLOW-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the outer packaging is removed in the designated place before entry",
+      "good_en": "Deboxing is carried out in a defined area"
+    },
+    "FLOW-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that cartons do not enter the production area",
+      "good_en": "No cartons inside the rooms"
+    },
+    "FLOW-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the presence of a separate deboxing area with suitable cleaning",
+      "good_en": "Area defined and labelled"
+    },
+    "FLOW-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that pallets are removed or covered before entry",
+      "good_en": "Pallets do not enter the room"
+    },
+    "FLOW-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the cleaning of containers on the outside before they enter",
+      "good_en": "Cleaning is carried out at the gate"
+    },
+    "FLOW-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that materials are placed in the designated staging and not in the corridor",
+      "good_en": "Storage in the designated place"
+    },
+    "FLOW-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that only released materials enter the room",
+      "good_en": "No quarantined material in production"
+    },
+    "FLOW-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that there is no material from another batch in the room during manufacturing",
+      "good_en": "One room for one product at the same time"
+    },
+    "FLOW-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the SOP for personnel movement and its conformity with the observed practice",
+      "good_en": "Practice matches the SOP"
+    },
+    "FLOW-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Record any difference between the SOP and actual practice and initiate a corrective action",
+      "good_en": "Difference documented and followed up"
+    },
+    "FLOW-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ask the operator about the entry and exit procedure and compare the answer with the SOP",
+      "good_en": "Answer matches"
+    },
+    "FLOW-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the SOP is updated after any change in the layout",
+      "good_en": "SOP matches the current situation"
+    },
+    "FLOW-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the temporary workaround (open door, alternative route) has not become permanent",
+      "good_en": "No temporary solution still in place"
+    },
+    "FLOW-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that new personnel are trained before entering the area",
+      "good_en": "Training before assignment"
+    },
+    "FLOW-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the supervisor actually monitors compliance with the routes",
+      "good_en": "Monitoring documented"
+    },
+    "FLOW-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that QA performs walks on movement and not only on records",
+      "good_en": "Walks documented with observations"
+    },
+    "FLOW-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that any deviation in the route was recorded and investigated",
+      "good_en": "Deviation documented and closed"
+    },
+    "FLOW-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the exit route from the room after the end of the operation and confirm that it is compliant",
+      "good_en": "Exit via the approved route"
+    },
+    "FLOW-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that waste is collected in closed and labelled containers before exit",
+      "good_en": "Containers closed and labelled"
+    },
+    "FLOW-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the waste route and confirm that it does not pass through a clean area",
+      "good_en": "Separate and defined route"
+    },
+    "FLOW-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that waste bags are closed before leaving the room",
+      "good_en": "Bags closed and tight"
+    },
+    "FLOW-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that waste is transferred in a dedicated and labelled trolley",
+      "good_en": "Dedicated trolley for waste"
+    },
+    "FLOW-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that waste is not stored in the corridor or the airlock",
+      "good_en": "No accumulation in the routes"
+    },
+    "FLOW-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the route of rejected tablets or rejected bulk and confirm that it is documented",
+      "good_en": "Rejected material is transferred in a closed labelled container"
+    },
+    "FLOW-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that printed packaging waste is destroyed in a documented manner",
+      "good_en": "Destruction documented and witnessed"
+    },
+    "FLOW-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that there is no crossing between the waste trolley and the material trolley in the same corridor",
+      "good_en": "Crossing prohibited or separated by time"
+    },
+    "FLOW-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that cleaning trolleys have a defined route and schedule",
+      "good_en": "Cleaning after production and in sequence"
+    },
+    "FLOW-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that dirty linen or used overgarments have a defined exit route",
+      "good_en": "Dedicated and labelled route"
+    },
+    "FLOW-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the route of returned goods and recalled materials and confirm that it is isolated",
+      "good_en": "Isolated and documented route"
+    },
+    "FLOW-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that any leak or spill in the corridor was cleaned immediately and in a documented manner",
+      "good_en": "Spill procedure applied"
+    },
+    "FLOW-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no food or drink in the production routes",
+      "good_en": "Eating and drinking prohibited"
+    },
+    "FLOW-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the movement of personnel between rooms during the shift and confirm that it is for work only",
+      "good_en": "No movement without a work reason"
+    },
+    "FLOW-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an operator does not move between two different lines at the same time",
+      "good_en": "Every operator in one area"
+    },
+    "FLOW-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the shift change procedure and confirm that it does not cause crowding in the airlock",
+      "good_en": "Handover carried out in an orderly manner"
+    },
+    "FLOW-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the number of persons in the room matches the designed limit",
+      "good_en": "The number is within the limit and recorded"
+    },
+    "FLOW-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the RDS defines the maximum number of persons for the room",
+      "good_en": "The limit is written and clear"
+    },
+    "FLOW-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the behaviour of personnel inside the room (speed of movement, contact with surfaces)",
+      "good_en": "Calm movement and no unnecessary contact"
+    },
+    "FLOW-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that breaks take place outside the production area and with an approved exit procedure",
+      "good_en": "Exit requires re-gowning"
+    },
+    "FLOW-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no person enters the room while ill or with an open wound",
+      "good_en": "Health check carried out before entry"
+    },
+    "FLOW-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the cleanliness of hands and nails and the non-use of cosmetics",
+      "good_en": "Appearance matches the hygiene policy"
+    },
+    "FLOW-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review glove change at a defined frequency and during work",
+      "good_en": "Change carried out at the approved times"
+    },
+    "FLOW-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the mask is worn correctly and is changed when it becomes wet or soiled",
+      "good_en": "Use is correct"
+    },
+    "FLOW-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the gown is fastened correctly and does not leave skin exposed",
+      "good_en": "Complete coverage"
+    },
+    "FLOW-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the gown is changed when it becomes contaminated or after a defined period",
+      "good_en": "Change documented"
+    },
+    "FLOW-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that visitors enter with an authorisation, escorted and recorded",
+      "good_en": "Every visitor recorded and escorted"
+    },
+    "FLOW-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that contractors enter with a work permit and suitable training",
+      "good_en": "Permit and training documented"
+    },
+    "FLOW-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the technician moves along an approved route and disinfects his tools",
+      "good_en": "Tools disinfected and route defined"
+    },
+    "FLOW-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that maintenance during production is carried out with approval and justification",
+      "good_en": "Approval documented"
+    },
+    "FLOW-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the movement of personnel during cleaning and confirm that it does not conflict with cleanliness",
+      "good_en": "Cleaning carried out without reverse movement"
+    },
+    "FLOW-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the room is empty or protected during deep cleaning",
+      "good_en": "Cleaning procedure defined"
+    },
+    "FLOW-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the movement procedures during fumigation or periodic disinfection",
+      "good_en": "Entry prohibited for the defined period"
+    },
+    "FLOW-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that personnel movement is recorded in the batch record where required",
+      "good_en": "Recording complete"
+    },
+    "FLOW-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the room entry and exit log is present and updated",
+      "good_en": "Log with entry and exit time"
+    },
+    "FLOW-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the entry log and that it contains the name, the time and the purpose",
+      "good_en": "Fields complete"
+    },
+    "FLOW-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the log matches the batch record in names and times",
+      "good_en": "Complete match"
+    },
+    "FLOW-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that there is no collective signature or signature after the end of the shift",
+      "good_en": "Signature at its time"
+    },
+    "FLOW-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the pass box log, if present, and its conformity with use",
+      "good_en": "Log complete"
+    },
+    "FLOW-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the airlock log and that it shows who passed and when",
+      "good_en": "Log complete"
+    },
+    "FLOW-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that door open alarms are reviewed and their cause recorded",
+      "good_en": "Review documented"
+    },
+    "FLOW-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that movement records are retained for the required period",
+      "good_en": "Retention matches the policy"
+    },
+    "FLOW-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the material entry into the room and confirm that it is recorded with the time",
+      "good_en": "Recording accurate"
+    },
+    "FLOW-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that every material container has a weight or count matching the batch record",
+      "good_en": "Match documented"
+    },
+    "FLOW-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the return of excess materials to staging and confirm that it is documented and closed",
+      "good_en": "Return recorded and closed"
+    },
+    "FLOW-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that returned materials are not placed with new materials",
+      "good_en": "Clear separation"
+    },
+    "FLOW-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that dispensed materials are transferred in closed and labelled containers",
+      "good_en": "Containers closed and labelled"
+    },
+    "FLOW-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that sampling from containers is carried out in a designated and protected place",
+      "good_en": "Sampling place compliant"
+    },
+    "FLOW-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that IPQC samples are transferred from the room in a protected manner",
+      "good_en": "Transfer protected and documented"
+    },
+    "FLOW-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that samples are not stored in the corridor or in the production room",
+      "good_en": "Storage in the designated place"
+    },
+    "FLOW-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that sampling tools are cleaned or replaced between products",
+      "good_en": "Dedicated or washed tools"
+    },
+    "FLOW-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that IPQC equipment (balances, hardness tester) is transferred in a way that does not contaminate the area",
+      "good_en": "Clean transfer"
+    },
+    "FLOW-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that bulk between stages is transferred in containers labelled with the product name and the batch",
+      "good_en": "Labelling complete"
+    },
+    "FLOW-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that bulk containers are closed during transfer",
+      "good_en": "Lids tight"
+    },
+    "FLOW-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that materials are not stored directly on the floor",
+      "good_en": "Containers on shelves or pallets"
+    },
+    "FLOW-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no contact between containers of two different batches",
+      "good_en": "Clear physical separation"
+    },
+    "FLOW-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that printed materials are issued and returned with counting and reconciliation",
+      "good_en": "Counting and reconciliation documented"
+    },
+    "FLOW-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that line clearance after the end of the batch includes the bulk, the waste and the documents",
+      "good_en": "Clearance complete and signed"
+    },
+    "FLOW-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that there are no residues from the previous batch in the room or on the equipment",
+      "good_en": "Room completely empty"
+    },
+    "FLOW-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the room status board is updated (product, batch, stage)",
+      "good_en": "Board matches actual practice"
+    },
+    "FLOW-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the room is recorded as in use and that there is no double use",
+      "good_en": "Exclusive use documented"
+    },
+    "FLOW-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no temporary storage of equipment in the corridor between batches",
+      "good_en": "Equipment in its places"
+    },
+    "FLOW-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of opening the door for convenience or ventilation",
+      "good_en": "Doors always closed"
+    },
+    "FLOW-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of using the material airlock for the passage of personnel",
+      "good_en": "Use matches the design"
+    },
+    "FLOW-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of overloading the pass box or leaving it open",
+      "good_en": "Use matches the SOP"
+    },
+    "FLOW-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of bringing cartons or wooden boxes into the area",
+      "good_en": "Cartons prohibited from entry"
+    },
+    "FLOW-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of storing waste in the corridor until the end of the shift",
+      "good_en": "Waste leaves immediately"
+    },
+    "FLOW-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of using the same trolley for all areas",
+      "good_en": "Each area has its own trolley"
+    },
+    "FLOW-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of a person without passage authorisation entering the room with the help of a colleague",
+      "good_en": "Entry with authorisation only"
+    },
+    "FLOW-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of carrying samples in the gown pocket",
+      "good_en": "Samples in approved containers"
+    },
+    "FLOW-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of extending a cable or hose from one room to another through the door",
+      "good_en": "Passing cables between rooms is prohibited"
+    },
+    "FLOW-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of opening the door between two adjacent rooms at the same time",
+      "good_en": "Simultaneous opening prohibited"
+    },
+    "FLOW-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of personnel passing from a cleaner room to a less clean area and then returning",
+      "good_en": "Return with an approved measure"
+    },
+    "FLOW-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of using the airlock as a passage between two sectors",
+      "good_en": "Airlock for its designed purpose"
+    },
+    "FLOW-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of opening the door for ventilation after a spill or dust",
+      "good_en": "Spill response approved"
+    },
+    "FLOW-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of recording entry at the end of the shift instead of at the time of entry",
+      "good_en": "Recording at its time"
+    },
+    "FLOW-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the habit of the supervisor signing on behalf of the personnel",
+      "good_en": "Every person signs for himself"
+    },
+    "FLOW-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that any observation on movement from the previous walk was closed",
+      "good_en": "Observations effectively closed"
+    },
+    "FLOW-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that training on the routes is repeated after any change",
+      "good_en": "Retraining documented"
+    },
+    "FLOW-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the SOP defines what happens when two routes conflict",
+      "good_en": "Solution written and clear"
+    },
+    "FLOW-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the SOP defines the permitted door opening duration",
+      "good_en": "Duration defined numerically"
+    },
+    "FLOW-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the SOP defines the number of persons permitted per room",
+      "good_en": "Limit written"
+    },
+    "FLOW-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the SOP defines the procedure for transferring samples and materials",
+      "good_en": "Procedure detailed"
+    },
+    "FLOW-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the SOP defines the procedure for waste disposal inside the room",
+      "good_en": "Procedure detailed"
+    },
+    "FLOW-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that personnel know what to do if the route is blocked",
+      "good_en": "Alternative procedure approved"
+    },
+    "FLOW-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that movement during changeover between two products is organised and approved",
+      "good_en": "Changeover plan documented"
+    },
+    "FLOW-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no overlap between dismantling the previous batch and starting the next",
+      "good_en": "Separation by time or place"
+    },
+    "FLOW-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that there is no movement of personnel between two different areas at the same time without a gown change",
+      "good_en": "Gown change mandatory"
+    },
+    "FLOW-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the entry log shows the purpose of entry (manufacturing, cleaning, maintenance)",
+      "good_en": "Purpose written"
+    },
+    "FLOW-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the entry log is available for review at the time of inspection",
+      "good_en": "Records available and immediate"
+    },
+    "FLOW-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the movement log matches the CCTV or access control, if present",
+      "good_en": "Match verified"
+    },
+    "FLOW-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the access control system prevents entry by unauthorised persons",
+      "good_en": "Cards programmed correctly"
+    },
+    "FLOW-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that access cards are not shared between persons",
+      "good_en": "Each card for one person"
+    },
+    "FLOW-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that access rights are reviewed periodically and withdrawn on transfer",
+      "good_en": "Review documented"
+    },
+    "FLOW-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the emergency exit is not used as a normal route and is recorded if used",
+      "good_en": "Use for emergencies only"
+    },
+    "FLOW-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that movement between the warehouse and the sector is controlled by a gate and recorded",
+      "good_en": "Gate organised and log complete"
+    },
+    "FLOW-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that materials enter the sector with QC approval and released status",
+      "good_en": "Approval documented"
+    },
+    "FLOW-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that no materials enter through the personnel route",
+      "good_en": "Every material through its own route"
+    },
+    "FLOW-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that any material opened and returned to staging has a label and an opening date",
+      "good_en": "Labelling complete"
+    },
+    "FLOW-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that the expiry of opened materials is defined and applied",
+      "good_en": "Expiry written and respected"
+    },
+    "FLOW-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the overall movement in the sector (entry and exit) is recorded daily",
+      "good_en": "Daily log complete"
+    },
+    "FLOW-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the walk report and that it contains specific movement observations and not general ones",
+      "good_en": "Observations specific and correctable"
+    },
+    "FLOW-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review that recurring non-compliant practices were analysed at root cause",
+      "good_en": "Written root cause analysis"
+    },
+    "FLOW-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Assess overall performance: are the routes respected in all walks, and are observations few and trending down",
+      "good_en": "Clear trend of improvement"
+    }
+  }
+}

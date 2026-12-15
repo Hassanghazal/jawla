@@ -1,0 +1,976 @@
+{
+  "area_code": "SYS",
+  "area_sha256": "cf92d0ca719e62c122fe8479d911aba4b79365689d427d9776c15b59dd9f9744",
+  "items": {
+    "SYS-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the list of the computerised systems used in the area and match it to reality.",
+      "good_en": "The list is approved and up to date and includes every system and control panel."
+    },
+    "SYS-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure a named system owner exists for every system.",
+      "good_en": "Every system has a responsible person documented by name and function."
+    },
+    "SYS-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the existence of an impact assessment and a GMP criticality assessment for every system.",
+      "good_en": "The assessment is documented and approved and defines the level of the controls."
+    },
+    "SYS-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the validation status: URS, IQ, OQ and PQ and the approval report.",
+      "good_en": "The package is complete, approved and valid."
+    },
+    "SYS-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the system is used only within the validated scope.",
+      "good_en": "No use of functions not covered by the validation."
+    },
+    "SYS-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the periodic review of the system status is carried out.",
+      "good_en": "The review is carried out on time and documented."
+    },
+    "SYS-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the record of incidents and failures and their handling.",
+      "good_en": "Every incident is recorded, assessed and has a corrective action."
+    },
+    "SYS-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure a supplier assessment or a quality agreement exists for critical systems.",
+      "good_en": "The assessment is documented and valid."
+    },
+    "SYS-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the availability of an SOP for using the system at the point of use.",
+      "good_en": "The version is current and available to the users."
+    },
+    "SYS-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure an SOP exists for the management of users and privileges.",
+      "good_en": "The SOP defines who requests, who approves and who executes."
+    },
+    "SYS-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the training records of every user on the system.",
+      "good_en": "Training is complete before access is granted and is current."
+    },
+    "SYS-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the setting of the system clock and its synchronisation with the approved time.",
+      "good_en": "The time and date are correct and the time zone is defined."
+    },
+    "SYS-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the installed version is the approved and validated version.",
+      "good_en": "No difference between the record and the screen."
+    },
+    "SYS-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the patches and updates: have they been assessed and approved before installation.",
+      "good_en": "Every update is documented and tested."
+    },
+    "SYS-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the validation of the data migration after any upgrade.",
+      "good_en": "The upgrade tests are documented and their results are acceptable."
+    },
+    "SYS-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure uncontrolled spreadsheets are not used in GMP calculations.",
+      "good_en": "Every file used is protected and documented or approved."
+    },
+    "SYS-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the presence of access controls on the standalone devices that store data.",
+      "good_en": "Every device has a user list and privileges."
+    },
+    "SYS-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the PLC or the HMI of the equipment: does it have protected access and an audit trail where required.",
+      "good_en": "Access is restricted and changes are recorded."
+    },
+    "SYS-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the system inventory matches what is actually present during the walkthrough.",
+      "good_en": "No unrecorded or abandoned systems."
+    },
+    "SYS-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the interfaces between systems are documented and tested.",
+      "good_en": "Every interface is documented and tested."
+    },
+    "SYS-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the definition of backup responsibility between the site and information technology.",
+      "good_en": "The responsibility is documented and announced."
+    },
+    "SYS-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the business continuity or disaster recovery plan for critical systems.",
+      "good_en": "The plan exists and is tested."
+    },
+    "SYS-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure a UPS or alternative supply exists for critical systems.",
+      "good_en": "Tested, working and recorded."
+    },
+    "SYS-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the alarm settings and the method of response to them.",
+      "good_en": "Every alarm has a documented response action."
+    },
+    "SYS-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the review of the alarm log and of repeated alarms.",
+      "good_en": "The review is documented and repeated alarms are handled."
+    },
+    "SYS-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure control of access to the printers and signing of printouts with the date.",
+      "good_en": "Printouts are signed, dated and retained."
+    },
+    "SYS-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no unapproved software or tools are present on GMP devices.",
+      "good_en": "Every program is licensed and approved."
+    },
+    "SYS-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that every user has an individual account of their own.",
+      "good_en": "No shared account for any GMP activity."
+    },
+    "SYS-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the list of users in the system and match it to the actual staff.",
+      "good_en": "No extra or missing names."
+    },
+    "SYS-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure a documented and approved request exists for the creation of every account.",
+      "good_en": "The request carries the signature of the direct manager."
+    },
+    "SYS-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the creation of accounts is recorded in the change record.",
+      "good_en": "The record is complete and dated."
+    },
+    "SYS-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the deactivation of the accounts of those who left work or transferred.",
+      "good_en": "Every inactive account is deactivated promptly, with documentation."
+    },
+    "SYS-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the update of the privileges of those whose function changed.",
+      "good_en": "The privileges reflect the current role."
+    },
+    "SYS-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the accounts of contractors are time-limited.",
+      "good_en": "Every temporary account has an expiry date."
+    },
+    "SYS-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the dormant or unused accounts.",
+      "good_en": "Dormant accounts are deactivated and documented."
+    },
+    "SYS-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no accounts remain for persons who left the company.",
+      "good_en": "No orphan accounts."
+    },
+    "SYS-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the periodic access review and its frequency.",
+      "good_en": "The review is carried out and signed by the responsible person."
+    },
+    "SYS-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the administrator accounts are limited in number and named.",
+      "good_en": "Every admin account belongs to a specific person."
+    },
+    "SYS-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the control of supplier or technical service accounts.",
+      "good_en": "Deactivated when not in use and their password is under control."
+    },
+    "SYS-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure accounts in the names of departments or equipment are not used for individual work.",
+      "good_en": "No functional accounts in place of names."
+    },
+    "SYS-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the existence of an approved naming convention for users.",
+      "good_en": "The convention is applied to all accounts."
+    },
+    "SYS-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Observe during the walkthrough whether any worker logs in with a colleague's account.",
+      "good_en": "Every worker uses their own credentials."
+    },
+    "SYS-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that login credentials are not written in a visible place near the device.",
+      "good_en": "No notes or cards left exposed."
+    },
+    "SYS-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the privileges granted match the actual role of the user.",
+      "good_en": "No excess privileges."
+    },
+    "SYS-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the access matrix and its approval.",
+      "good_en": "The matrix is current and approved."
+    },
+    "SYS-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the comparison of the access matrix with the user report from the system.",
+      "good_en": "The comparison is carried out and the differences are handled."
+    },
+    "SYS-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure a report of the users and privileges can be extracted from the system.",
+      "good_en": "The report is available and reviewed."
+    },
+    "SYS-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the training of the user before granting access.",
+      "good_en": "Training is complete and documented before activation."
+    },
+    "SYS-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure access is cancelled at the end of the contract or task.",
+      "good_en": "The cancellation is documented with its date."
+    },
+    "SYS-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the setting of account lockout after failed login attempts.",
+      "good_en": "The limit is set and applied."
+    },
+    "SYS-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the monitoring of failed login attempts and their reporting.",
+      "good_en": "The attempts are monitored and reported."
+    },
+    "SYS-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure no default accounts or passwords remain.",
+      "good_en": "All default accounts are removed or deactivated."
+    },
+    "SYS-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the admin password is known only to those authorised.",
+      "good_en": "No sharing of administrative passwords."
+    },
+    "SYS-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the logging of sensitive administrative operations.",
+      "good_en": "Administrative operations are recorded and reviewed."
+    },
+    "SYS-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the authority to approve or release is limited to those authorised.",
+      "good_en": "No approval by an ordinary user."
+    },
+    "SYS-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no accounts are shared between shifts.",
+      "good_en": "Every shift uses individual accounts."
+    },
+    "SYS-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that information technology is informed of any change in functions.",
+      "good_en": "The change is reflected in the privileges."
+    },
+    "SYS-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the report of the last modification of every account and the presence of unusual activity.",
+      "good_en": "No anomalous activity or use outside the role."
+    },
+    "SYS-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the definition of roles and privileges and their documentation.",
+      "good_en": "Every role is described and linked to defined tasks."
+    },
+    "SYS-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the least privilege principle is applied.",
+      "good_en": "Every user has the minimum privileges."
+    },
+    "SYS-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that admin privileges are not granted to operating users.",
+      "good_en": "Clear separation between operation and administration."
+    },
+    "SYS-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the admin account is not used for daily work.",
+      "good_en": "Used only for system administration and recorded."
+    },
+    "SYS-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the person who enters the data is not the one who approves it.",
+      "good_en": "Segregation of duties is applied at system level."
+    },
+    "SYS-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the user cannot approve their own record.",
+      "good_en": "Self-approval is blocked in the system."
+    },
+    "SYS-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the existence of a second-person review where the procedures require it.",
+      "good_en": "The review is enforced in the system and recorded."
+    },
+    "SYS-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the granting and cancellation of privileges are recorded.",
+      "good_en": "The record carries the date, the person who executed it and the approver."
+    },
+    "SYS-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure temporary elevated access ends automatically or is cancelled.",
+      "good_en": "No temporary privileges remain."
+    },
+    "SYS-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the list of users with elevated privileges.",
+      "good_en": "The list is limited and reviewed periodically."
+    },
+    "SYS-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the restriction of access to the system settings.",
+      "good_en": "The settings are protected by an administrative password."
+    },
+    "SYS-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure access to the audit trail settings is restricted.",
+      "good_en": "No user can switch it off."
+    },
+    "SYS-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the restriction of modification of the master data.",
+      "good_en": "Modification requires a privilege and an approval."
+    },
+    "SYS-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the method of changing the recipes or the methods.",
+      "good_en": "The change is by approval and with complete recording."
+    },
+    "SYS-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the operating parameters cannot be modified outside the limits.",
+      "good_en": "The limits are set in the system."
+    },
+    "SYS-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the locking of the process parameters that must remain fixed.",
+      "good_en": "The parameters are locked or protected by a password."
+    },
+    "SYS-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the operator has no access to the date and time settings.",
+      "good_en": "The setting is restricted to administration."
+    },
+    "SYS-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the ordinary user cannot delete records.",
+      "good_en": "Deletion is blocked or requires administration and a reason."
+    },
+    "SYS-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the mechanism for deleting or cancelling records, if any.",
+      "good_en": "Deletion is documented with a reason and an approval."
+    },
+    "SYS-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the privileges are amended immediately on a change of job role.",
+      "good_en": "No old privileges remain."
+    },
+    "SYS-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the access matrix covers contractors and suppliers.",
+      "good_en": "Every external party has an approved line."
+    },
+    "SYS-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the privileges after any upgrade or change in the system.",
+      "good_en": "The review is documented after the change."
+    },
+    "SYS-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the modification of reports or templates is restricted.",
+      "good_en": "Modification is by privilege and approval."
+    },
+    "SYS-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the separation of the entry of LIMS results from their approval.",
+      "good_en": "Separate and documented roles."
+    },
+    "SYS-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the production accounts are separated from the QC accounts.",
+      "good_en": "No single account for both roles."
+    },
+    "SYS-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the privileges of the external service provider and the definition of their duration.",
+      "good_en": "Defined by contract and time, and monitored."
+    },
+    "SYS-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the existence of a report showing the actual privileges of every user.",
+      "good_en": "The report matches the approved matrix."
+    },
+    "SYS-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no shared accounts exist for any GMP activity.",
+      "good_en": "Every activity is recorded in the name of an individual."
+    },
+    "SYS-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review any shared account that exists: does it have a risk assessment and an approval.",
+      "good_en": "The assessment exists and defines compensating controls."
+    },
+    "SYS-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the actual person can be identified when a shared account is used.",
+      "good_en": "The usage record identifies the individual."
+    },
+    "SYS-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a generic account is not used for the electronic signature.",
+      "good_en": "Signing is always with an individual account."
+    },
+    "SYS-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the accounts of departments or shifts: are they deactivated.",
+      "good_en": "No use of functional accounts."
+    },
+    "SYS-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure no shift account circulates among the workers.",
+      "good_en": "Every worker has their own account."
+    },
+    "SYS-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the justification for any shared login on an equipment screen (HMI).",
+      "good_en": "The justification is documented and the controls clear."
+    },
+    "SYS-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the change of the password of any shared account when its holders change.",
+      "good_en": "The change is documented."
+    },
+    "SYS-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure an up-to-date list of the shared accounts exists.",
+      "good_en": "The list is approved and reviewed."
+    },
+    "SYS-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the shared accounts within the periodic access review.",
+      "good_en": "The review covers them and decides their continuation or cancellation."
+    },
+    "SYS-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the use of shared accounts is prevented in approval or release.",
+      "good_en": "Approval with an individual account only."
+    },
+    "SYS-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the compensating controls for the shared accounts: supervision and records.",
+      "good_en": "The controls are applied and demonstrable."
+    },
+    "SYS-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the system enforces password complexity (length and composition).",
+      "good_en": "The policy is applied to all accounts."
+    },
+    "SYS-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure password validity and periodic change are applied.",
+      "good_en": "The date of the last change is within the approved limit."
+    },
+    "SYS-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that reuse of previous passwords is prevented.",
+      "good_en": "The history of previous passwords is enforced."
+    },
+    "SYS-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure passwords are not written in visible places.",
+      "good_en": "No notes or papers on the desk or the screen."
+    },
+    "SYS-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that changing the temporary password is mandatory at first login.",
+      "good_en": "The system requires the change immediately."
+    },
+    "SYS-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the password is not shared between two people.",
+      "good_en": "Every user keeps their own password."
+    },
+    "SYS-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the procedure for handling a lost or stolen password.",
+      "good_en": "A documented procedure to cancel the privilege and issue a replacement."
+    },
+    "SYS-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify reset by administration after verification of identity.",
+      "good_en": "The verification is documented before the reset."
+    },
+    "SYS-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the log of password reset operations.",
+      "good_en": "The record is complete and justified."
+    },
+    "SYS-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the supplier default passwords are removed.",
+      "good_en": "No standard password on any system."
+    },
+    "SYS-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that passwords are not sent by email or messages.",
+      "good_en": "No exchange of passwords on insecure channels."
+    },
+    "SYS-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure passwords are not included in the procedures or documents.",
+      "good_en": "No password written in an SOP."
+    },
+    "SYS-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the procedure for unlocking a locked account and who approves it.",
+      "good_en": "Documented and restricted to administration."
+    },
+    "SYS-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no hints exist that reveal the password.",
+      "good_en": "No hints on the screen."
+    },
+    "SYS-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure passwords are not saved in the browser on shared devices.",
+      "good_en": "The setting is disabled or the device is restricted."
+    },
+    "SYS-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of multi-factor authentication for remote access.",
+      "good_en": "Applied to all external access."
+    },
+    "SYS-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the periodic review of account validity and passwords.",
+      "good_en": "The review is carried out and documented."
+    },
+    "SYS-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the same administration password is not used in other systems.",
+      "good_en": "Every system has an independent password."
+    },
+    "SYS-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the existence of automatic locking of the session after an idle period.",
+      "good_en": "The lock is set to a defined time."
+    },
+    "SYS-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the defined idle time is appropriate to the task.",
+      "good_en": "The time is approved and does not allow the session to be left open."
+    },
+    "SYS-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the availability of manual logout and its use.",
+      "good_en": "Workers log out after finishing work."
+    },
+    "SYS-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Observe whether the device is locked when the operator leaves their place.",
+      "good_en": "The screen is locked on leaving."
+    },
+    "SYS-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure that unlocking requires the user's own password.",
+      "good_en": "No unlocking with another account."
+    },
+    "SYS-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify logout after use on shared devices.",
+      "good_en": "No session left open for another user."
+    },
+    "SYS-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure no session is left open between shifts.",
+      "good_en": "Every shift starts with a new session."
+    },
+    "SYS-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no workstation remains logged in in the production area.",
+      "good_en": "All the stations are locked."
+    },
+    "SYS-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the screens are positioned so that unauthorised persons cannot see them.",
+      "good_en": "Privacy is maintained."
+    },
+    "SYS-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the locking of the HMI screens when not in use.",
+      "good_en": "The lock is set and effective."
+    },
+    "SYS-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure an idle timeout exists on the equipment control panels.",
+      "good_en": "Set and recorded."
+    },
+    "SYS-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no station in the laboratory is left logged in.",
+      "good_en": "All the stations are locked on leaving."
+    },
+    "SYS-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the workstations that are not in use are physically secured where required.",
+      "good_en": "A physical lock or key."
+    },
+    "SYS-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the timeout settings with evidence from the screen or the settings.",
+      "good_en": "The value matches the policy."
+    },
+    "SYS-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the audit trail is enabled in the system.",
+      "good_en": "The function is active and not disabled."
+    },
+    "SYS-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the user cannot stop the audit trail.",
+      "good_en": "The setting is restricted to administration and recorded."
+    },
+    "SYS-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the identity of the user is recorded in every entry or modification.",
+      "good_en": "The name appears on every line."
+    },
+    "SYS-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the date and time are recorded for every action.",
+      "good_en": "The time stamps are present and consistent."
+    },
+    "SYS-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the old and the new value are recorded on modification.",
+      "good_en": "The change is visible with both values."
+    },
+    "SYS-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the reason for the modification is recorded where required.",
+      "good_en": "The reason is required and recorded."
+    },
+    "SYS-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure changes to the settings and the configuration are recorded.",
+      "good_en": "Every settings change is recorded."
+    },
+    "SYS-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that changes to privileges and users are recorded.",
+      "good_en": "Creation, modification and cancellation are recorded."
+    },
+    "SYS-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure acknowledgement of the alarms is recorded.",
+      "good_en": "Who decided and when is recorded."
+    },
+    "SYS-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the audit trail lines cannot be modified or deleted.",
+      "good_en": "The record cannot be changed."
+    },
+    "SYS-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the audit trail is retained for not less than the records retention period.",
+      "good_en": "The policy is applied and documented."
+    },
+    "SYS-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the existence of a written procedure for reviewing the audit trail.",
+      "good_en": "The procedure is approved and defines the responsible person and the frequency."
+    },
+    "SYS-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the frequency of the review against the risk assessment.",
+      "good_en": "The frequency is appropriate to the sensitivity of the system."
+    },
+    "SYS-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the review is actually carried out and that signed evidence exists.",
+      "good_en": "Every review period has a signed record."
+    },
+    "SYS-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the reviewer is not directly involved in the work reviewed.",
+      "good_en": "The review is independent."
+    },
+    "SYS-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the review before batch release where applicable.",
+      "good_en": "The review is documented before release."
+    },
+    "SYS-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the review covers the critical transactions.",
+      "good_en": "The critical transactions are defined and reviewed."
+    },
+    "SYS-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the signature and date of the review record.",
+      "good_en": "The signature and the date are complete."
+    },
+    "SYS-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the audit trail can be filtered or exported for searching.",
+      "good_en": "The data can be searched and sorted."
+    },
+    "SYS-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the audit trail of the standalone devices or printers.",
+      "good_en": "Available and reviewable."
+    },
+    "SYS-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the audit trail is available on the PLC or HMI where required.",
+      "good_en": "Recorded and can be extracted."
+    },
+    "SYS-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the synchronisation of time between systems so that the records agree.",
+      "good_en": "No time difference between the system and the devices."
+    },
+    "SYS-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Look for time gaps in the audit trail.",
+      "good_en": "No missing periods or interruption."
+    },
+    "SYS-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the traceability of deleted records.",
+      "good_en": "Deletion is visible with the reason and the person who executed it."
+    },
+    "SYS-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the actions taken on the findings of the audit trail review.",
+      "good_en": "Every observation has a documented action."
+    },
+    "SYS-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure QA oversight of the audit trail review.",
+      "good_en": "The review is within the quality system and monitored."
+    },
+    "SYS-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the electronic signature is unique to each individual.",
+      "good_en": "No signature shared between persons."
+    },
+    "SYS-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure two components are used for the signature (ID and password).",
+      "good_en": "Two-factor verification."
+    },
+    "SYS-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the meaning of the signature appears on the screen before it is applied.",
+      "good_en": "The meaning is clear: performed, reviewed or approved."
+    },
+    "SYS-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the signature is permanently linked to the record.",
+      "good_en": "No separation between the signature and the record."
+    },
+    "SYS-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the signature contains the date and time.",
+      "good_en": "The time stamp is visible with the signature."
+    },
+    "SYS-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the signature credentials are not shared with any person.",
+      "good_en": "No delegation of signing."
+    },
+    "SYS-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the signature cannot be copied or transferred to another record.",
+      "good_en": "The signature is linked to the transaction."
+    },
+    "SYS-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Observe whether the person always signs in their own name.",
+      "good_en": "No signing on behalf of another."
+    },
+    "SYS-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the existence of a record of the holders of electronic signatures and their privileges.",
+      "good_en": "The record is up to date and approved."
+    },
+    "SYS-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure controls exist for non-biometric signing.",
+      "good_en": "Two independent components and monitoring of use."
+    },
+    "SYS-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the signing of batch release is limited to those authorised.",
+      "good_en": "Signing by the qualified person only."
+    },
+    "SYS-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the user's acknowledgement of their responsibility for their signature and of their training.",
+      "good_en": "The acknowledgement is signed and kept."
+    },
+    "SYS-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the existence of an approved backup schedule for every system.",
+      "good_en": "The schedule defines the frequency, the scope and the responsible person."
+    },
+    "SYS-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the backup execution record and its conformity to the schedule.",
+      "good_en": "Every operation is carried out and recorded."
+    },
+    "SYS-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the integrity of the backup is verified.",
+      "good_en": "The check is carried out and its results are acceptable."
+    },
+    "SYS-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the restore test and its results.",
+      "good_en": "The test is documented and successful."
+    },
+    "SYS-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the backup is kept separately from the original system.",
+      "good_en": "A separate location or medium."
+    },
+    "SYS-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the backup media are labelled and stored securely.",
+      "good_en": "The media are labelled and protected."
+    },
+    "SYS-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the backup includes the audit trail data.",
+      "good_en": "The record is included in the copy."
+    },
+    "SYS-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the definition of the restore responsibility and the contact points.",
+      "good_en": "Documented and announced."
+    },
+    "SYS-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the alternate working plan on failure of the system.",
+      "good_en": "The plan is documented and tested."
+    },
+    "SYS-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the UPS or the alternative supply is tested.",
+      "good_en": "The test is documented and the result acceptable."
+    },
+    "SYS-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the record of the continuity or full restore exercise.",
+      "good_en": "The exercise is carried out and documented."
+    },
+    "SYS-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure entry to the area is restricted to those authorised.",
+      "good_en": "Entry by an approved list."
+    },
+    "SYS-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the operation of the badge system on the controlled doors.",
+      "good_en": "The reader works and refuses unauthorised persons."
+    },
+    "SYS-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Observe that the doors fitted with a badge are not held open.",
+      "good_en": "No doors propped or obstructed."
+    },
+    "SYS-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the key record: who holds what and with whose approval.",
+      "good_en": "The record is complete and signed."
+    },
+    "SYS-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the door codes are changed periodically and after their holders leave.",
+      "good_en": "The last change is documented."
+    },
+    "SYS-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the holders of the keys and codes are documented and approved.",
+      "good_en": "An approved and up-to-date list."
+    },
+    "SYS-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the manual entry records where they exist.",
+      "good_en": "Complete and clear with no gaps."
+    },
+    "SYS-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the review of the access privileges in the badge system.",
+      "good_en": "Carried out periodically and the differences handled."
+    },
+    "SYS-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the badges of those who left work are cancelled immediately.",
+      "good_en": "The cancellation is documented."
+    },
+    "SYS-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the coverage of the cameras and the integrity of the recording where they exist.",
+      "good_en": "The coverage is adequate and the recording is retained."
+    },
+    "SYS-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Observe the prevention of more than one person entering on one badge.",
+      "good_en": "One person per badge."
+    },
+    "SYS-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the operation of the alarms of the restricted doors.",
+      "good_en": "The alarm is active and tested."
+    },
+    "SYS-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the procedure for reporting a lost badge and deactivating it.",
+      "good_en": "The procedure is applied and documented."
+    },
+    "SYS-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the management of the access control system as a computerised system.",
+      "good_en": "Users, privileges and an audit trail."
+    },
+    "SYS-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure the emergency doors can be opened while the alarm is present.",
+      "good_en": "They open from inside and give an alarm."
+    },
+    "SYS-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Ensure entry to the server room or the network cabinet is restricted.",
+      "good_en": "Restricted with entry recorded."
+    }
+  }
+}

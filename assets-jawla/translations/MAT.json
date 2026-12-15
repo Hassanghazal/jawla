@@ -1,0 +1,891 @@
+{
+  "area_code": "MAT",
+  "area_sha256": "3640595f52bf08bac2a6d87f949986571e53266cdcec40e9edb56c59df00546f",
+  "items": {
+    "MAT-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the status label on every container: Quarantine or Approved or Rejected.",
+      "good_en": "Every container carries a clear status label."
+    },
+    "MAT-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the colour of the status label matches the approved classification.",
+      "good_en": "The colours match the approved guide."
+    },
+    "MAT-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that every material in the area is Approved before use.",
+      "good_en": "No use of a material that has not been released."
+    },
+    "MAT-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check for any Quarantine material inside the manufacturing area.",
+      "good_en": "No materials under quarantine in the production area."
+    },
+    "MAT-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that rejected materials are segregated in a locked and marked place.",
+      "good_en": "The rejected materials are isolated and locked."
+    },
+    "MAT-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that materials on Hold are not used before release.",
+      "good_en": "No dispensing of a held material."
+    },
+    "MAT-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the label data match the batch record data.",
+      "good_en": "The name, the code and the batch match."
+    },
+    "MAT-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the material name and code on the container.",
+      "good_en": "The name and code are legible and match the order."
+    },
+    "MAT-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the batch number on the container and its match with the record.",
+      "good_en": "The batch number is clear and matching."
+    },
+    "MAT-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that an expiry date or a retest date is present.",
+      "good_en": "The date is present and valid."
+    },
+    "MAT-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the quantity declared on the label matches the actual weight.",
+      "good_en": "The actual weight is within the declared tolerance."
+    },
+    "MAT-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the condition of the label: firmly attached, clear and not torn.",
+      "good_en": "The label is fully attached and legible."
+    },
+    "MAT-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no old labels are present under the new label.",
+      "good_en": "Only one label per container."
+    },
+    "MAT-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a mark is present on the opened container with the date of opening.",
+      "good_en": "The opening date is written and clear."
+    },
+    "MAT-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the validity of the material after opening and its match with the approved limit.",
+      "good_en": "The use is within the permitted period."
+    },
+    "MAT-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a sample-withdrawn label is present on the containers from which a sample was taken.",
+      "good_en": "Every container from which a sample was taken is labelled."
+    },
+    "MAT-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the samples are placed in a designated place that is not mixed with the materials.",
+      "good_en": "The samples are in an approved and separate area."
+    },
+    "MAT-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no unidentified materials are present in the area.",
+      "good_en": "No containers without a label or a tag."
+    },
+    "MAT-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that an identification tag is present for each container or tray.",
+      "good_en": "Every tray has an item and batch tag."
+    },
+    "MAT-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the materials of a given batch are isolated from other batches.",
+      "good_en": "No mixing of two batches in the same place."
+    },
+    "MAT-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no more than one container with the same name is open at one time.",
+      "good_en": "One open container per item."
+    },
+    "MAT-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the separation between materials with a similar name or colour.",
+      "good_en": "A clear divider or a separate shelf for each item."
+    },
+    "MAT-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a warning mark is present for highly potent materials.",
+      "good_en": "The warning label is present and legible."
+    },
+    "MAT-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the status label is signed and dated by the responsible person.",
+      "good_en": "The signature and the date are present."
+    },
+    "MAT-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the status change was made by an authorized person.",
+      "good_en": "The name matches the authorization list."
+    },
+    "MAT-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the material status change log.",
+      "good_en": "The log is complete without erasure or undocumented correction."
+    },
+    "MAT-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no unapproved manual labels are used.",
+      "good_en": "All labels are printed from the approved system."
+    },
+    "MAT-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the label matches the electronic system data.",
+      "good_en": "The data match the system."
+    },
+    "MAT-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the condition of the quarantine area: locked and marked.",
+      "good_en": "The area is locked and its label is clear."
+    },
+    "MAT-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no Approved materials are stored in the Quarantine area.",
+      "good_en": "Each area contains only its own status."
+    },
+    "MAT-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the floor separation markings between the material statuses.",
+      "good_en": "The lines are clear and not worn."
+    },
+    "MAT-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that materials awaiting release are not mixed with released materials.",
+      "good_en": "Clear physical separation between the two statuses."
+    },
+    "MAT-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a record exists for materials returned from production.",
+      "good_en": "Every return is recorded with the quantity and the reason."
+    },
+    "MAT-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the condition of the returned containers: closed and labelled with their status.",
+      "good_en": "The container is closed and its label is up to date."
+    },
+    "MAT-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no expired materials are present in the area.",
+      "good_en": "No material has passed its expiry date."
+    },
+    "MAT-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the list of near-expiry materials and the actions taken on it.",
+      "good_en": "The list is up to date and acted upon."
+    },
+    "MAT-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that near-expiry materials are distinguished by a clear label.",
+      "good_en": "The label distinguishes them from others immediately."
+    },
+    "MAT-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the secondary containers and their integrity around the container.",
+      "good_en": "The second bag is intact and closed."
+    },
+    "MAT-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the inner container is tightly closed after use.",
+      "good_en": "The closure is tight and prevents leakage."
+    },
+    "MAT-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the use of suitable ties or clips for closing.",
+      "good_en": "The closure is suitable for the material and does not contaminate it."
+    },
+    "MAT-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no metal ties are used inside the area.",
+      "good_en": "No exposed metal clips."
+    },
+    "MAT-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the outside of the containers before they enter the area.",
+      "good_en": "No dust or packaging residues."
+    },
+    "MAT-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check for powder residues on the outside of the container.",
+      "good_en": "The container is clean on the outside."
+    },
+    "MAT-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that there is no leakage from the container.",
+      "good_en": "No trace of powder or liquid on the surface."
+    },
+    "MAT-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the container is intact against cracks or dents.",
+      "good_en": "The container is intact in shape and size."
+    },
+    "MAT-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check for damage to the inner liners.",
+      "good_en": "The liner is intact and compatible with the material."
+    },
+    "MAT-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the container designated is the one approved in the SOP.",
+      "good_en": "No unapproved substitute containers."
+    },
+    "MAT-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the weight of the empty container on refilling.",
+      "good_en": "The empty weight is recorded and approved."
+    },
+    "MAT-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that containers not designated for pharmaceutical materials are not used.",
+      "good_en": "All containers are approved for use."
+    },
+    "MAT-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the containers of liquid materials: intact, closed and written on.",
+      "good_en": "The lid is tight and the label is clear."
+    },
+    "MAT-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that liquid materials are placed in secondary containment trays.",
+      "good_en": "Every liquid is in a tray of a suitable size."
+    },
+    "MAT-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check for chemicals not related to production in the materials area.",
+      "good_en": "No materials foreign to the process."
+    },
+    "MAT-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that materials enter the area through the material airlock.",
+      "good_en": "No entry through personnel doors or unapproved routes."
+    },
+    "MAT-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the wiping of the container with disinfectant before entry.",
+      "good_en": "The sanitization is implemented for every container."
+    },
+    "MAT-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the entry of materials is recorded in the area log.",
+      "good_en": "The name, the quantity and the batch are recorded."
+    },
+    "MAT-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the quantity entering matches the quantity recorded in the log.",
+      "good_en": "The difference is zero or justified."
+    },
+    "MAT-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the transfer method: a designated and clean trolley.",
+      "good_en": "The trolley is clean and designated for materials."
+    },
+    "MAT-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the trolley does not leave the area without cleaning.",
+      "good_en": "The cleaning is documented before or after exit."
+    },
+    "MAT-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the condition of the pallets: plastic or approved only.",
+      "good_en": "All the pallets are of the approved type."
+    },
+    "MAT-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no wooden pallets are inside the area.",
+      "good_en": "No exposed wood inside the classified area."
+    },
+    "MAT-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness of the pallet from powder and residues.",
+      "good_en": "The pallet is clean on the top and on the bottom."
+    },
+    "MAT-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the containers are placed on the pallet in a stable manner.",
+      "good_en": "No overhang or tilt that risks falling."
+    },
+    "MAT-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the containers do not touch the floor directly.",
+      "good_en": "All containers are on a pallet or a shelf."
+    },
+    "MAT-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the stacking height and that the limit is not exceeded.",
+      "good_en": "The height is within the declared limit."
+    },
+    "MAT-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the stacking does not cause the containers to dent.",
+      "good_en": "The lower containers are intact in shape."
+    },
+    "MAT-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a gap exists between the pallets for ventilation and cleaning.",
+      "good_en": "No adhesion between the units."
+    },
+    "MAT-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the arrangement of the materials according to FIFO and FEFO.",
+      "good_en": "Issue follows the oldest first."
+    },
+    "MAT-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the oldest by date is at the front.",
+      "good_en": "The older materials are at the first issue position."
+    },
+    "MAT-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the issue log and its match with the FEFO order.",
+      "good_en": "Every issue has a justification if it deviates from the order."
+    },
+    "MAT-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no materials without a date are on the shelf.",
+      "good_en": "Every container carries a valid date."
+    },
+    "MAT-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that each shelf is designated for a specific item and marked.",
+      "good_en": "The shelf label matches the contents."
+    },
+    "MAT-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the shelf label: item name and code.",
+      "good_en": "The label is legible and up to date."
+    },
+    "MAT-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no different items are on one shelf without separation.",
+      "good_en": "Every item is in its designated place."
+    },
+    "MAT-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the condition of the shelves: clean and not rusty.",
+      "good_en": "The shelves are intact and their coating is complete."
+    },
+    "MAT-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that fall protection is present on the shelves.",
+      "good_en": "A front barrier is present and intact."
+    },
+    "MAT-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that moisture-sensitive materials are tightly closed.",
+      "good_en": "The closure is tight with suitable desiccation."
+    },
+    "MAT-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that desiccants are present if required and that they are valid.",
+      "good_en": "The desiccant is present and fit for use."
+    },
+    "MAT-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the storage temperature of the materials inside the area.",
+      "good_en": "The reading is within the approved range."
+    },
+    "MAT-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the temperature log and its match with the approved range.",
+      "good_en": "The log is complete without gaps."
+    },
+    "MAT-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the materials are not exposed to direct sunlight.",
+      "good_en": "No windows exposed to the containers."
+    },
+    "MAT-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the materials that require refrigeration inside the area.",
+      "good_en": "Kept in the designated place at the required temperature."
+    },
+    "MAT-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the refrigerator or cabinet is designated and labelled.",
+      "good_en": "The label defines the contents and the owner."
+    },
+    "MAT-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the refrigerator temperature log if present.",
+      "good_en": "The readings are recorded and within the range."
+    },
+    "MAT-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no food or personal materials are stored in the same place.",
+      "good_en": "No food or drinks or personal items."
+    },
+    "MAT-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no opened materials are present without immediate use.",
+      "good_en": "No open container without a reason."
+    },
+    "MAT-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the materials designated for staging before processing.",
+      "good_en": "The prepared materials match the batch order."
+    },
+    "MAT-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the staged materials are covered and labelled.",
+      "good_en": "A clean cover and a clear label."
+    },
+    "MAT-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the time the materials remain in the area before use.",
+      "good_en": "Within the permitted time."
+    },
+    "MAT-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that an assessment exists of the exposure time of the materials.",
+      "good_en": "The assessment is approved and up to date."
+    },
+    "MAT-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that materials that exceeded the exposure time are not used.",
+      "good_en": "No exceptions without a QA assessment."
+    },
+    "MAT-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that materials returned to the warehouse are documented.",
+      "good_en": "A return record stating the quantity and the reason."
+    },
+    "MAT-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the label of the returned materials and their new status.",
+      "good_en": "The label reflects the actual status after the return."
+    },
+    "MAT-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no materials without a tag are present in the staging area.",
+      "good_en": "Every tray has an approved tag."
+    },
+    "MAT-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the weighing area and its cleanliness before starting.",
+      "good_en": "The table and the floor are clean of any powder."
+    },
+    "MAT-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the weighing is carried out inside a designated cabinet or booth.",
+      "good_en": "No weighing in the open air of the area."
+    },
+    "MAT-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the dust extraction operates during weighing.",
+      "good_en": "The extraction works and its indicator is lit."
+    },
+    "MAT-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the air flow indicator in the weighing cabinet.",
+      "good_en": "The reading is within the approved range."
+    },
+    "MAT-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the calibration of the balance and the validity of the calibration label.",
+      "good_en": "The next calibration date has not arrived."
+    },
+    "MAT-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the levelling of the balance and the levelling indicator.",
+      "good_en": "The bubble is in the centre."
+    },
+    "MAT-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the balance is clean of powder.",
+      "good_en": "The pan and the feet are clean."
+    },
+    "MAT-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the daily check log of the balance with standard weights.",
+      "good_en": "The check is recorded daily and its result is acceptable."
+    },
+    "MAT-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the standard weights are stored and calibrated.",
+      "good_en": "The box is closed and the calibration is valid."
+    },
+    "MAT-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the recorded weight matches the requirement in the batch record.",
+      "good_en": "The figures match within the tolerance."
+    },
+    "MAT-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a double check is present on the critical weighing.",
+      "good_en": "The signature of two persons is present."
+    },
+    "MAT-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the weighing is carried out by two persons when required.",
+      "good_en": "The required number is actually present."
+    },
+    "MAT-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the weighed material: in an approved and labelled container.",
+      "good_en": "The container is clean, closed and labelled."
+    },
+    "MAT-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the label of the weighed container: item, weight and batch.",
+      "good_en": "All the data are present and legible."
+    },
+    "MAT-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the weighed material does not remain exposed.",
+      "good_en": "The container is closed after weighing."
+    },
+    "MAT-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the disposal of the surplus in a documented manner.",
+      "good_en": "The surplus is recorded and is not returned without approval."
+    },
+    "MAT-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the tools are clean and designated for the item.",
+      "good_en": "The tools are clean and restricted in use."
+    },
+    "MAT-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the cleaning of the tools between one item and another.",
+      "good_en": "The cleaning is implemented and recorded."
+    },
+    "MAT-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the same tool is not used for two items without cleaning.",
+      "good_en": "No transfer of material between the items."
+    },
+    "MAT-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that designated tools are present for highly potent materials.",
+      "good_en": "The tools are labelled and restricted to the item."
+    },
+    "MAT-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no trace of powder is on the balance after completion.",
+      "good_en": "The balance is completely clean."
+    },
+    "MAT-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the cleaning of the balance after each batch and its recording.",
+      "good_en": "The cleaning is recorded in the designated log."
+    },
+    "MAT-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the balance is covered when not in use.",
+      "good_en": "The cover is clean and in place."
+    },
+    "MAT-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the balance usage log and its match with the batches.",
+      "good_en": "Every use is recorded."
+    },
+    "MAT-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no other materials are on the weighing table.",
+      "good_en": "Only the materials of the current batch."
+    },
+    "MAT-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the arrangement of the weighing table: only what belongs to the batch.",
+      "good_en": "No tools or papers that are not needed."
+    },
+    "MAT-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the batch record is present at the weighing place.",
+      "good_en": "The approved copy is present."
+    },
+    "MAT-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the weighing is recorded contemporaneously.",
+      "good_en": "The recording takes place during the work, not after it."
+    },
+    "MAT-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the use of an approved pen and a defined colour.",
+      "good_en": "The pen matches the recording policy."
+    },
+    "MAT-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the issue log and its completeness.",
+      "good_en": "Every field is complete and signed."
+    },
+    "MAT-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the quantity issued matches the required quantity.",
+      "good_en": "The difference is within the tolerance or justified."
+    },
+    "MAT-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the yield calculation of the issued quantities.",
+      "good_en": "The calculation is correct and reviewed."
+    },
+    "MAT-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the loss is recorded and justified.",
+      "good_en": "Every loss has an explanation."
+    },
+    "MAT-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that a double verification of the calculations is present.",
+      "good_en": "A second person has reviewed the calculation."
+    },
+    "MAT-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the remaining material is returned to a closed container.",
+      "good_en": "The container is closed and labelled with the remaining quantity."
+    },
+    "MAT-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the seal of the original container after issue.",
+      "good_en": "The closure is tight and there is no leakage."
+    },
+    "MAT-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the remaining quantity is recorded on the container.",
+      "good_en": "The figure is written and clear."
+    },
+    "MAT-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the cleanliness of the container after issue.",
+      "good_en": "No powder residues on the outer surface."
+    },
+    "MAT-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no materials are left on the weighing table after the shift.",
+      "good_en": "The table is empty and clean."
+    },
+    "MAT-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the sampling area and its separation from the production route.",
+      "good_en": "The area is marked and separate."
+    },
+    "MAT-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the sampling is carried out in a designated booth with air flow.",
+      "good_en": "The booth works and its indicator is intact."
+    },
+    "MAT-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of clean and single-use sampling tools.",
+      "good_en": "The tools are sterile or single-use."
+    },
+    "MAT-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the sampling log: the quantity, the date and the material sampled from.",
+      "good_en": "Every sampling is fully documented."
+    },
+    "MAT-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the sample carries a complete label before exit.",
+      "good_en": "The label includes the item, the batch and the date."
+    },
+    "MAT-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the sampled container is tightly reclosed.",
+      "good_en": "The closure is intact and there is no leakage."
+    },
+    "MAT-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the cleaning of the sampling tools after use.",
+      "good_en": "The cleaning is implemented and recorded."
+    },
+    "MAT-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the samples do not remain in the production area.",
+      "good_en": "Every sample has moved to the laboratory."
+    },
+    "MAT-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the transfer route of the samples to the laboratory.",
+      "good_en": "The route is approved and controlled."
+    },
+    "MAT-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that no sample residues are present in the waste bins in the area.",
+      "good_en": "No sample containers in the waste."
+    },
+    "MAT-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check for traces of spilled material on the floor or the shelves.",
+      "good_en": "No stains or powder lines around the containers."
+    },
+    "MAT-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the procedure followed when a material is spilled.",
+      "good_en": "The procedure is known and implemented immediately."
+    },
+    "MAT-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that contaminated cleaning materials are disposed of in the correct route.",
+      "good_en": "The materials are in the designated waste bags."
+    },
+    "MAT-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that material waste is not mixed with general waste.",
+      "good_en": "The separation is clear and applied."
+    },
+    "MAT-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that empty containers are disposed of promptly.",
+      "good_en": "No accumulation of empty containers in the area."
+    },
+    "MAT-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that empty containers are not used as secondary containers.",
+      "good_en": "No unapproved reuse."
+    },
+    "MAT-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a record exists for the waste leaving the area.",
+      "good_en": "Every waste issue is recorded with the quantity."
+    },
+    "MAT-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that no waste is left at the end of the shift.",
+      "good_en": "The area is free of waste."
+    },
+    "MAT-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the reconciliation of the quantities after the batch.",
+      "good_en": "The calculation is balanced and justified."
+    },
+    "MAT-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the reconciliation difference is opened as an investigation when the limit is exceeded.",
+      "good_en": "The investigation is documented and assessed."
+    },
+    "MAT-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the material consumption log and its match with the batch record.",
+      "good_en": "The figures match."
+    },
+    "MAT-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that any excess material is returned to the warehouse with a record.",
+      "good_en": "A completed return record."
+    },
+    "MAT-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the containers are intact against any holes or signs of gnawing.",
+      "good_en": "The containers are completely intact."
+    },
+    "MAT-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the storage does not obstruct the cleaning movement.",
+      "good_en": "The aisles are clear and their width is adequate."
+    },
+    "MAT-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the aisle markings and the storage lines on the floor.",
+      "good_en": "Clear and not worn."
+    },
+    "MAT-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the capacity of the storage area is not exceeded.",
+      "good_en": "The quantities are within the approved capacity."
+    },
+    "MAT-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the condition of the transfer trolley after use.",
+      "good_en": "Clean and left in its place."
+    },
+    "MAT-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the transfer trolleys are designated and do not go to other than the approved areas.",
+      "good_en": "The use matches the designation."
+    },
+    "MAT-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the annual maintenance record for the materials area.",
+      "good_en": "The maintenance is implemented and documented."
+    },
+    "MAT-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that any repair in the area was carried out after its shutdown.",
+      "good_en": "The shutdown and the cleaning are documented."
+    },
+    "MAT-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that no trace of maintenance (spare parts or grease) is present in the area.",
+      "good_en": "No maintenance waste left behind."
+    },
+    "MAT-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the area layout drawing is updated after any change.",
+      "good_en": "The drawing matches reality."
+    },
+    "MAT-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOP for receiving materials in the area is valid.",
+      "good_en": "The available copy is the latest version."
+    },
+    "MAT-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the operator knows the meaning of each status label.",
+      "good_en": "The operator explains the differences accurately."
+    },
+    "MAT-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the operator's knowledge of the temperature and humidity limits.",
+      "good_en": "The operator states the limits."
+    },
+    "MAT-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that a risk assessment exists for the handling of materials in the area.",
+      "good_en": "The assessment is valid and approved."
+    },
+    "MAT-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the record of previous observations on the materials area.",
+      "good_en": "The observations are closed and not repeated."
+    },
+    "MAT-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the retention sample record if they are kept in the area.",
+      "good_en": "The conditions and the documentation both match."
+    },
+    "MAT-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that the handling of highly potent materials is controlled.",
+      "good_en": "Special procedures are applied."
+    },
+    "MAT-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a warning label is present on the containers of hazardous materials.",
+      "good_en": "The label matches the hazard classification."
+    },
+    "MAT-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that an MSDS is available for every hazardous material in the area.",
+      "good_en": "The copy is available and close by."
+    },
+    "MAT-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm that hazardous materials are not stored next to other incompatible materials.",
+      "good_en": "Separation according to compatibility."
+    },
+    "MAT-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check that the area is free of any expired or damaged materials.",
+      "good_en": "No damaged materials inside the storage."
+    },
+    "MAT-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the aisles between the shelves allow full visual inspection.",
+      "good_en": "The rear containers are visible."
+    },
+    "MAT-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the condition of the floor under the shelves and that no powder has accumulated.",
+      "good_en": "The floor is clean under the shelves."
+    }
+  }
+}

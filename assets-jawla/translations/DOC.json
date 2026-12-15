@@ -1,0 +1,886 @@
+{
+  "area_code": "DOC",
+  "area_sha256": "0fe3d089f6f376a7ada103e4015db4968701aeea5b0fd91773f4edcbf5b7ebcb",
+  "items": {
+    "DOC-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the Batch Record present on the machine is the approved current version",
+      "good_en": "One current version, stamped, and matching the master"
+    },
+    "DOC-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the effective date on the cover of the Batch Record before starting the operation",
+      "good_en": "The date is current and no newer version has been issued"
+    },
+    "DOC-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Match the batch number on the Batch Record with the logbook and the labels",
+      "good_en": "The number is the same in all places"
+    },
+    "DOC-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the page sequence of the Batch Record",
+      "good_en": "All pages are present and numbered and there are no duplicated pages"
+    },
+    "DOC-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for any data written before the start of the operation",
+      "good_en": "No prior entries and no numbers written manually before execution"
+    },
+    "DOC-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the colour of the pen used in the Batch Record",
+      "good_en": "Blue or black permanent pen only"
+    },
+    "DOC-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Reject any writing with pencil in the area",
+      "good_en": "No pencil trace on any paper"
+    },
+    "DOC-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the absence of correction fluid or correction tape or a bottle of it in the area",
+      "good_en": "No correction tools present in the area"
+    },
+    "DOC-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review any correction in the Batch Record",
+      "good_en": "Single line and the original is legible and initials and date and reason"
+    },
+    "DOC-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the correction does not hide the original text",
+      "good_en": "The original text is visible under the line"
+    },
+    "DOC-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Match the recorded times with the area clock",
+      "good_en": "The same time in 24-hour format"
+    },
+    "DOC-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the time of the entries with the time of the equipment logbook",
+      "good_en": "The times are consistent between the two records"
+    },
+    "DOC-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for any back-dating in the entries",
+      "good_en": "No date earlier than the actual date of execution"
+    },
+    "DOC-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the crossing out of unused spaces",
+      "good_en": "A line or N/A on every space"
+    },
+    "DOC-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the actual yield against the theoretical",
+      "good_en": "The percentage is calculated and recorded and signed"
+    },
+    "DOC-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review any deviation recorded in the Batch Record",
+      "good_en": "The details and the reason and the approval signature are present"
+    },
+    "DOC-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the supervisor's signature on the critical in-process checks",
+      "good_en": "A second person's signature on every critical step"
+    },
+    "DOC-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Match the dispensing data with the weighing tickets",
+      "good_en": "The same weights and material batch numbers"
+    },
+    "DOC-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the material batch numbers as on the containers",
+      "good_en": "The number matches the container literally"
+    },
+    "DOC-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for separate paper notes stuck to the Batch Record",
+      "good_en": "No sticky notes and no loose paper"
+    },
+    "DOC-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the place where the Batch Record is kept during the operation",
+      "good_en": "A designated place away from water and oil and dust"
+    },
+    "DOC-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is a record of the Batch Record leaving the area",
+      "good_en": "Any exit is recorded and approved"
+    },
+    "DOC-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the Batch Record is closed and handed over on the same day",
+      "good_en": "The handover record is signed by the supervisor"
+    },
+    "DOC-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is a second review of the Batch Record before it is handed over, including a review of the calculations",
+      "good_en": "A review signed by a qualified person and including the calculations"
+    },
+    "DOC-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the IPC data are recorded inside the Batch Record",
+      "good_en": "No IPC data on separate paper"
+    },
+    "DOC-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Match the Batch Packaging Record with the current packaging instructions",
+      "good_en": "The same steps and quantities"
+    },
+    "DOC-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the line clearance before starting packaging",
+      "good_en": "A record signed before the first pack"
+    },
+    "DOC-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the reconciliation of the printed packaging materials",
+      "good_en": "The issued and used and destroyed quantities are matching"
+    },
+    "DOC-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify QA's signature on the final Batch Record",
+      "good_en": "Signature and review before release"
+    },
+    "DOC-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check any crossed-out number without explanation in the Batch Record",
+      "good_en": "Every cross-out has a clear reason"
+    },
+    "DOC-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the equipment number used at each step",
+      "good_en": "Equipment ID written for each step"
+    },
+    "DOC-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the header data as regards product and strength and batch size",
+      "good_en": "Matching the manufacturing order"
+    },
+    "DOC-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the temperature and the RH if they are required",
+      "good_en": "Readings recorded and signed with the time"
+    },
+    "DOC-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the storage of blank copies of the Batch Record",
+      "good_en": "Kept and locked and not left in the area"
+    },
+    "DOC-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the equipment logbook is present on the machine",
+      "good_en": "A current logbook numbered by document control"
+    },
+    "DOC-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Match the last entry in the logbook with the last actual run",
+      "good_en": "The record reflects the last use"
+    },
+    "DOC-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the logbook for torn or cancelled pages",
+      "good_en": "No missing or cancelled pages without a reason"
+    },
+    "DOC-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the sequence of the entry numbers in the logbook",
+      "good_en": "Sequential without gaps"
+    },
+    "DOC-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the cleaning in the logbook",
+      "good_en": "Date and time and signature of the person who performed the cleaning"
+    },
+    "DOC-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the calibration in the equipment record",
+      "good_en": "Every calibration recorded with its date and its certificate"
+    },
+    "DOC-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of breakdowns and maintenance",
+      "good_en": "Every breakdown and repair recorded and signed"
+    },
+    "DOC-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the product name and the batch in every use",
+      "good_en": "Every line carries the product and the batch"
+    },
+    "DOC-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the area record of entry and exit",
+      "good_en": "Every entry recorded with the name and the time"
+    },
+    "DOC-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the daily balance record",
+      "good_en": "A daily check recorded before use"
+    },
+    "DOC-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the hardness tester record",
+      "good_en": "A daily check and results recorded"
+    },
+    "DOC-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the weighing room record",
+      "good_en": "Every weighing recorded with the product and the batch"
+    },
+    "DOC-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the sampling record",
+      "good_en": "Every sample recorded with its time and who took it"
+    },
+    "DOC-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the printer or labelling record",
+      "good_en": "Every printing recorded with the quantity"
+    },
+    "DOC-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the logbook for pre-signatures",
+      "good_en": "No pages signed before execution"
+    },
+    "DOC-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the consistency of the handwriting in the logbook",
+      "good_en": "Every entry in the handwriting of the person who performed it"
+    },
+    "DOC-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the chronological order of the entries",
+      "good_en": "A chronological sequence without jumps"
+    },
+    "DOC-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the version number on the cover of the logbook",
+      "good_en": "A current numbered version"
+    },
+    "DOC-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the hold time in the record",
+      "good_en": "The start and the end of the hold are recorded"
+    },
+    "DOC-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the use record of the moisture analyser",
+      "good_en": "Every analysis recorded with the sample and the result"
+    },
+    "DOC-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the compression machine record",
+      "good_en": "Every run and speed and compression force recorded"
+    },
+    "DOC-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the tooling and punch set record",
+      "good_en": "The tooling change recorded and approved"
+    },
+    "DOC-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the metal detector check record",
+      "good_en": "A check at the start and at the end of the run"
+    },
+    "DOC-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the record of the filter changes",
+      "good_en": "The change date and the filter type are recorded"
+    },
+    "DOC-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is a record of the environmental readings in the room",
+      "good_en": "Daily readings signed"
+    },
+    "DOC-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the logbook specific to the weighing booth",
+      "good_en": "Air velocity and pressure recorded"
+    },
+    "DOC-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check for duplicated records for the same equipment",
+      "good_en": "One approved record for each equipment"
+    },
+    "DOC-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the transfer of the logbook data to the archive after it is filled",
+      "good_en": "An archive record and a signed handover"
+    },
+    "DOC-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the logbook is dedicated to operation only",
+      "good_en": "Operational entries only without general notes"
+    },
+    "DOC-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check the legibility of the handwriting in all the records",
+      "good_en": "Letters readable and legible to another person"
+    },
+    "DOC-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the use of a permanent pen that does not fade",
+      "good_en": "Permanent ink on all the records"
+    },
+    "DOC-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the method of correcting numbers",
+      "good_en": "A single line only on the wrong number"
+    },
+    "DOC-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the writing of the reason when correcting critical data",
+      "good_en": "The reason for the correction written next to the correction"
+    },
+    "DOC-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the corrector's initials and date",
+      "good_en": "Initials and date on every correction"
+    },
+    "DOC-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for any signature on behalf of another person",
+      "good_en": "Every signature by its owner only"
+    },
+    "DOC-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no signatures on blank records",
+      "good_en": "No signature before the work is performed"
+    },
+    "DOC-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the units are written next to every number",
+      "good_en": "The unit is clear such as mg or kg or % or °C"
+    },
+    "DOC-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the decimal point is written clearly",
+      "good_en": "A clear decimal point that is not confused"
+    },
+    "DOC-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for the use of quotation marks or ditto in the data",
+      "good_en": "Every value written in full"
+    },
+    "DOC-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no writing over printed letters",
+      "good_en": "No writing over the printed text"
+    },
+    "DOC-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no unclear marks or symbols are used",
+      "good_en": "Every symbol is defined in the SOP"
+    },
+    "DOC-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the date is written in a unified format",
+      "good_en": "Day/month/year according to the site policy"
+    },
+    "DOC-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the actual time and not the expected time",
+      "good_en": "The time matches the clock"
+    },
+    "DOC-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for any data recorded retrospectively at the end of the shift",
+      "good_en": "The data are recorded at the moment of the event"
+    },
+    "DOC-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no spaces are left that can be filled later",
+      "good_en": "The spaces are crossed out immediately"
+    },
+    "DOC-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the writing of the name of the performer and not just an unidentified number",
+      "good_en": "The name or the approved code is clear"
+    },
+    "DOC-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Check for writing on the gloves or the forearms",
+      "good_en": "No data on the hand or the glove"
+    },
+    "DOC-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is no writing on the batch record while standing at a moving machine",
+      "good_en": "Entries made at a stable and clean place"
+    },
+    "DOC-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is current GDP training for the operators",
+      "good_en": "Recent training certificates"
+    },
+    "DOC-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the operator knows the correction rules",
+      "good_en": "A correct answer when asked directly"
+    },
+    "DOC-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no erasable ink is used",
+      "good_en": "No erasable pens in the area"
+    },
+    "DOC-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no printed papers with batch numbers printed in advance",
+      "good_en": "No batch numbers printed in advance"
+    },
+    "DOC-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the written numbers match the numbers printed on the container",
+      "good_en": "A literal match"
+    },
+    "DOC-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the signature on every page of the record",
+      "good_en": "A signature on every page and not only at the end"
+    },
+    "DOC-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no adhesive strips are used to fix a correction",
+      "good_en": "The correction is written on the record itself"
+    },
+    "DOC-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that a whole page is not rewritten instead of the correction",
+      "good_en": "The correction is on the same page"
+    },
+    "DOC-096": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the GDP review by the supervisor during the shift",
+      "good_en": "A signed review over the course of the shift"
+    },
+    "DOC-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no unapproved abbreviated names or codes are used",
+      "good_en": "The names and the codes are from the approved list"
+    },
+    "DOC-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of any unusual event at the same moment",
+      "good_en": "The event is recorded before the end of the shift"
+    },
+    "DOC-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOPs are written in a clear imperative form",
+      "good_en": "Direct instructions and not a general description"
+    },
+    "DOC-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no personal notes inside the official records",
+      "good_en": "The records are clean of personal notes"
+    },
+    "DOC-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the current version of the SOP is present at the point of use",
+      "good_en": "A paper or electronic copy available immediately"
+    },
+    "DOC-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the issue date and the effective date on the SOP",
+      "good_en": "The version is current and has not been replaced"
+    },
+    "DOC-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the withdrawal of the old version from the area",
+      "good_en": "No old copies on the shelf"
+    },
+    "DOC-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the stamping of the SOP as a controlled copy",
+      "good_en": "A clear stamp and a distribution number"
+    },
+    "DOC-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for uncontrolled copies inside the area",
+      "good_en": "No photocopies without a stamp"
+    },
+    "DOC-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the ease of access to the SOP in the area",
+      "good_en": "Available without leaving the area"
+    },
+    "DOC-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cleanliness and the condition of the SOP",
+      "good_en": "Not torn and not written on"
+    },
+    "DOC-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOP steps match the Batch Record",
+      "good_en": "No conflict between the two documents"
+    },
+    "DOC-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the operation and cleaning SOPs for the machine exist and are approved",
+      "good_en": "Both SOPs exist and are approved and are current"
+    },
+    "DOC-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the calibration SOP exists",
+      "good_en": "A calibration SOP exists"
+    },
+    "DOC-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOP for the line clearance exists",
+      "good_en": "Approved and actually used"
+    },
+    "DOC-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOP for sampling in the area exists",
+      "good_en": "It defines who takes the sample and how"
+    },
+    "DOC-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOP for the IPC exists",
+      "good_en": "The limits and the number of samples are defined"
+    },
+    "DOC-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOP for handling the rejects exists",
+      "good_en": "It defines the segregation and the labelling"
+    },
+    "DOC-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOPs for the deviation and the OOS exist",
+      "good_en": "Available to the supervisor in the area"
+    },
+    "DOC-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOP for data integrity exists",
+      "good_en": "Approved and applied"
+    },
+    "DOC-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the periodic review of the SOP",
+      "good_en": "The next review date has not been exceeded"
+    },
+    "DOC-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the language of the SOP and the level of detail",
+      "good_en": "Understandable to the operator and detailed"
+    },
+    "DOC-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the acceptance criteria are present in the SOP",
+      "good_en": "Clear numbers and limits"
+    },
+    "DOC-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the document index exists in the area",
+      "good_en": "An up-to-date list of the current documents"
+    },
+    "DOC-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the record of receipt and distribution of the SOPs",
+      "good_en": "The recipient's signature and the date of receipt"
+    },
+    "DOC-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOPs are in the operator's language or in an approved translation",
+      "good_en": "An approved translation matching the original"
+    },
+    "DOC-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the method of hanging or storing the SOPs",
+      "good_en": "Protected from contamination and humidity"
+    },
+    "DOC-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the SOPs are printed and not handwritten",
+      "good_en": "Approved printed texts"
+    },
+    "DOC-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for blank papers in the area",
+      "good_en": "No uncontrolled blank paper"
+    },
+    "DOC-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for notes stuck on the machine",
+      "good_en": "No paper notes on the equipment"
+    },
+    "DOC-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no loose papers in the area: the drawers, and under the balance, and the floor and under the shelves, and under the weighing table",
+      "good_en": "No loose papers in any of these locations"
+    },
+    "DOC-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for extra copies of the Batch Record",
+      "good_en": "Only one copy in use"
+    },
+    "DOC-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for uncontrolled printed worksheets",
+      "good_en": "Every form has a version number"
+    },
+    "DOC-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for personal notebooks",
+      "good_en": "No personal notebooks in the area"
+    },
+    "DOC-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that no data are written on the gloves",
+      "good_en": "The data are in the record only"
+    },
+    "DOC-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there are no papers in the overall pockets",
+      "good_en": "No paper in the clothing"
+    },
+    "DOC-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the labelling of the samples with approved and signed papers",
+      "good_en": "An approved and signed label"
+    },
+    "DOC-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the classification of the unused printouts",
+      "good_en": "Destroyed or archived in a controlled manner"
+    },
+    "DOC-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is a paper waste bin dedicated to documents",
+      "good_en": "A closed security waste bin"
+    },
+    "DOC-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the documents are kept in clean plastic files",
+      "good_en": "Protected from contamination and water"
+    },
+    "DOC-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for photocopies without a controlled stamp",
+      "good_en": "Every copy is stamped"
+    },
+    "DOC-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the application of the clean desk policy",
+      "good_en": "No documents left behind after the shift"
+    },
+    "DOC-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for a calendar or notes inside the Batch Record",
+      "good_en": "No additions outside the form"
+    },
+    "DOC-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the destruction of the old printouts and its recording",
+      "good_en": "A signed destruction record"
+    },
+    "DOC-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the availability of the shredder or the secure destruction service",
+      "good_en": "Available and used"
+    },
+    "DOC-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the signature and the date on every printout",
+      "good_en": "Signature and date on every page"
+    },
+    "DOC-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the equipment name and the batch are on the printout",
+      "good_en": "Full identification of the data"
+    },
+    "DOC-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the date and the time are on the printout",
+      "good_en": "date/time from the system itself"
+    },
+    "DOC-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the printout is legible and not faded",
+      "good_en": "Text readable in full"
+    },
+    "DOC-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the printouts are affixed in the Batch Record",
+      "good_en": "Affixed and numbered"
+    },
+    "DOC-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for printouts stacked without a signature",
+      "good_en": "No unsigned papers"
+    },
+    "DOC-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the weighing tickets from the balance",
+      "good_en": "Printed and signed and attached to the record"
+    },
+    "DOC-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the metal detector printout",
+      "good_en": "The test results printed and signed"
+    },
+    "DOC-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the printout of the compression data",
+      "good_en": "The force and the weight are recorded"
+    },
+    "DOC-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the legibility of the thermal printouts after storage",
+      "good_en": "Not faded and readable"
+    },
+    "DOC-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that every printout has a reference number",
+      "good_en": "Numbered and traceable"
+    },
+    "DOC-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that an electronic copy of the printed data exists",
+      "good_en": "The data are saved in the system"
+    },
+    "DOC-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the reason for change or deletion",
+      "good_en": "reason for change required"
+    },
+    "DOC-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the uniqueness of the user accounts",
+      "good_en": "Every user has their own account"
+    },
+    "DOC-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for any shared login in the area",
+      "good_en": "No shared account"
+    },
+    "DOC-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Search for passwords written on paper or on labels",
+      "good_en": "No written passwords"
+    },
+    "DOC-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the locking of the session when idle",
+      "good_en": "auto lockout enabled"
+    },
+    "DOC-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the access rights match the tasks",
+      "good_en": "least privilege applied"
+    },
+    "DOC-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cancellation of the accounts of those whose service has ended",
+      "good_en": "The accounts are disabled"
+    },
+    "DOC-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the creation and change and cancellation of rights",
+      "good_en": "An access authorization record exists"
+    },
+    "DOC-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the administrator account is not used for daily work",
+      "good_en": "A separate account for maintenance only"
+    },
+    "DOC-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of the identity of whoever enters or modifies data with the date and the time",
+      "good_en": "The system records the operator's identity and the time"
+    },
+    "DOC-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that data are not deleted without a trace",
+      "good_en": "No deletion without a reason and approval"
+    },
+    "DOC-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the backup is performed periodically",
+      "good_en": "A backup schedule applied"
+    },
+    "DOC-180": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the testing of the restore",
+      "good_en": "A documented test with a successful result"
+    },
+    "DOC-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the application of the electronic signature to the critical steps",
+      "good_en": "e-sig on the approval"
+    },
+    "DOC-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that the raw data are preserved without replacement",
+      "good_en": "The original data are preserved"
+    },
+    "DOC-186": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the ALCOA principle in the area records",
+      "good_en": "attributable and legible and contemporaneous and original and accurate"
+    },
+    "DOC-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the protection of the data after approval",
+      "good_en": "Not editable"
+    },
+    "DOC-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the recording of recipe changes in the PLC or the HMI",
+      "good_en": "Every change recorded"
+    },
+    "DOC-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the protection of the parameter limits in the system",
+      "good_en": "limits protected by password"
+    },
+    "DOC-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is a password for the HMI or the PLC",
+      "good_en": "access restricted to the authorized persons"
+    },
+    "DOC-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is a risk assessment for data integrity",
+      "good_en": "A documented risk assessment"
+    },
+    "DOC-193": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the validation of the spreadsheets used in the calculations",
+      "good_en": "validated and protected from modification"
+    },
+    "DOC-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the entry of the IPC data at its time",
+      "good_en": "contemporaneous entry"
+    },
+    "DOC-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the removal of the obsolete documents from the area",
+      "good_en": "No cancelled documents in the area"
+    },
+    "DOC-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the application of the retention period to the documents",
+      "good_en": "Matching the policy"
+    },
+    "DOC-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the securing of the archive",
+      "good_en": "Locked and protected from water and fire"
+    },
+    "DOC-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that there is a borrowing record from the archive",
+      "good_en": "Every loan recorded"
+    },
+    "DOC-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the updating of the document index in the quality system",
+      "good_en": "inventory up to date"
+    }
+  }
+}

@@ -1,0 +1,2610 @@
+{
+ "area_code": "SYS",
+ "area_name_ar": "الـSystems وusers access",
+ "items": [
+  {
+   "id": "SYS-001",
+   "text": "راجع قائمة الأنظمة المحاسبية (computerised systems) المستخدمة في المنطقة ومطابقتها للواقع",
+   "good": "القائمة معتمدة ومحدثة وتشمل كل نظام ولوحة تحكم",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "inventory",
+    "system"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-002",
+   "text": "تأكد من وجود system owner مسمى لكل نظام",
+   "good": "كل نظام له مسؤول موثق بالاسم والوظيفة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "owner",
+    "system"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-003",
+   "text": "تحقق من وجود تقييم تأثير وGMP criticality لكل نظام",
+   "good": "التقييم موثق ومعتمد ويحدد مستوى الضوابط",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "risk-assessment",
+    "system"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-004",
+   "text": "راجع حالة الـvalidation: URS و IQ و OQ و PQ وتقرير الاعتماد",
+   "good": "الحزمة كاملة ومعتمدة وسارية",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 4",
+   "tags": [
+    "validation",
+    "system"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-005",
+   "text": "تأكد من أن النظام مستخدم في النطاق الذي تم التحقق منه فقط",
+   "good": "لا استخدام لوظائف غير مغطاة بالتحقق",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 4",
+   "tags": [
+    "validation",
+    "scope"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-007",
+   "text": "تحقق من تنفيذ المراجعة الدورية لحالة النظام",
+   "good": "المراجعة منفذة في موعدها وموثقة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 11",
+   "tags": [
+    "periodic-review",
+    "system"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-008",
+   "text": "راجع سجل الحوادث والأعطال (incidents) ومعالجتها",
+   "good": "كل حادث مسجل ومقيم وله إجراء تصحيحي",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 13",
+   "tags": [
+    "incident",
+    "system"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "SYS-009",
+   "text": "تأكد من وجود تقييم للمورد أو اتفاقية جودة للأنظمة الحرجة",
+   "good": "التقييم موثق وساري",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "supplier",
+    "system"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-010",
+   "text": "تحقق من توفر SOP لاستخدام النظام عند نقطة الاستخدام",
+   "good": "النسخة سارية ومتاحة للمستخدمين",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "sop",
+    "system"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-011",
+   "text": "تأكد من وجود SOP لإدارة المستخدمين والصلاحيات",
+   "good": "الـSOP يحدد من يطلب ومن يعتمد ومن ينفذ",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12",
+   "tags": [
+    "sop",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-012",
+   "text": "راجع سجلات تدريب كل مستخدم على النظام",
+   "good": "التدريب مكتمل قبل منح الوصول وسارٍ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "training",
+    "system"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-013",
+   "text": "تحقق من ضبط ساعة النظام وتزامنها مع الوقت المعتمد",
+   "good": "الوقت والتاريخ صحيحان والمنطقة الزمنية محددة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "clock",
+    "data-integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-014",
+   "text": "تأكد من أن الإصدار المثبت هو الإصدار المعتمد والمتحقق منه",
+   "good": "لا اختلاف بين السجل والشاشة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 10",
+   "tags": [
+    "version",
+    "system"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-015",
+   "text": "راجع الـpatches والتحديثات: هل تم تقييمها واعتمادها قبل التثبيت",
+   "good": "كل تحديث موثق ومختبر",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 10",
+   "tags": [
+    "patch",
+    "system"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "SYS-016",
+   "text": "تحقق من التحقق من نقل البيانات بعد أي ترقية",
+   "good": "اختبارات الترقية موثقة ونتائجها مقبولة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 10",
+   "tags": [
+    "migration",
+    "validation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "SYS-017",
+   "text": "تأكد من عدم استخدام spreadsheets غير خاضعة للرقابة في حسابات GMP",
+   "good": "كل ملف مستخدم محمي وموثق أو معتمد",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "spreadsheet",
+    "data-integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-018",
+   "text": "تحقق من وجود ضوابط وصول على الأجهزة المستقلة التي تخزن بيانات",
+   "good": "كل جهاز به قائمة مستخدمين وصلاحيات",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12",
+   "tags": [
+    "standalone",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-019",
+   "text": "راجع الـPLC أو الـHMI للمعدات: هل به وصول محمي وaudit trail عند اللزوم",
+   "good": "الوصول مقيد والتغييرات مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "plc",
+    "audit-trail"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-020",
+   "text": "تحقق من مطابقة جرد الأنظمة مع ما هو موجود فعليا في الجولة",
+   "good": "لا أنظمة غير مسجلة أو مهجورة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 4.3",
+   "tags": [
+    "inventory",
+    "walk"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-021",
+   "text": "تأكد من توثيق واختبار الواجهات بين الأنظمة",
+   "good": "كل interface موثق ومختبر",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "interface",
+    "system"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-022",
+   "text": "تحقق من تحديد مسؤولية الـbackup بين الموقع وتقنية المعلومات",
+   "good": "المسؤولية موثقة ومعلنة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 7",
+   "tags": [
+    "backup",
+    "responsibility"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-023",
+   "text": "راجع خطة استمرارية العمل أو disaster recovery للأنظمة الحرجة",
+   "good": "الخطة موجودة ومختبرة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 16",
+   "tags": [
+    "continuity",
+    "system"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-024",
+   "text": "تأكد من وجود UPS أو تغذية بديلة للأنظمة الحرجة",
+   "good": "مختبر ويعمل ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "ups",
+    "system"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-025",
+   "text": "راجع إعدادات الـalarms وطريقة الاستجابة لها",
+   "good": "كل إنذار له إجراء استجابة موثق",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "alarm",
+    "system"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-026",
+   "text": "تحقق من مراجعة سجل الإنذارات وتكرارها",
+   "good": "المراجعة موثقة والإنذارات المتكررة معالجة",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "alarm",
+    "review"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "SYS-027",
+   "text": "تأكد من ضبط الوصول إلى الطابعات وتوقيع المطبوعات بالتاريخ",
+   "good": "المطبوعات موقعة ومؤرخة ومحفوظة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 8",
+   "tags": [
+    "printout",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-028",
+   "text": "تحقق من عدم وجود برامج أو أدوات غير معتمدة على أجهزة GMP",
+   "good": "كل برنامج مرخص ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "software",
+    "system"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-029",
+   "text": "تحقق من أن لكل مستخدم حساب فردي خاص به",
+   "good": "لا حساب مشترك لأي نشاط GMP",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.100(a)",
+   "tags": [
+    "account",
+    "identity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-030",
+   "text": "راجع قائمة المستخدمين في النظام ومطابقتها بالعاملين الفعليين",
+   "good": "لا أسماء زائدة أو ناقصة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "account",
+    "review"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-031",
+   "text": "تأكد من وجود طلب موثق ومعتمد لإنشاء كل حساب",
+   "good": "الطلب يحمل توقيع المدير المباشر",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.3",
+   "tags": [
+    "account",
+    "request"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-032",
+   "text": "تحقق من تسجيل إنشاء الحسابات في سجل التغييرات",
+   "good": "السجل مكتمل ومؤرخ",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.3",
+   "tags": [
+    "account",
+    "records"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "SYS-033",
+   "text": "راجع تعطيل حسابات من تركوا العمل أو انتقلوا",
+   "good": "كل حساب غير نشط معطل بسرعة موثقة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 12.3",
+   "tags": [
+    "account",
+    "leaver"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-034",
+   "text": "تحقق من تحديث صلاحيات من تغيرت وظيفتهم",
+   "good": "الصلاحيات تعكس الدور الحالي",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "account",
+    "role-change"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-035",
+   "text": "تأكد من أن حسابات المقاولين محددة المدة",
+   "good": "كل حساب مؤقت له تاريخ انتهاء",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "account",
+    "contractor"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-036",
+   "text": "راجع الحسابات الخاملة أو غير المستخدمة",
+   "good": "الحسابات الخاملة معطلة وموثقة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "account",
+    "dormant"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-037",
+   "text": "تحقق من عدم بقاء حسابات لأشخاص غادروا الشركة",
+   "good": "لا حسابات يتيمة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "account",
+    "leaver"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-038",
+   "text": "راجع مراجعة الوصول الدورية وتكرارها",
+   "good": "المراجعة منفذة وموقعة من المسؤول",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.10(d)",
+   "tags": [
+    "account",
+    "review"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-039",
+   "text": "تأكد من أن حسابات الـadministrator محدودة العدد ومسماه",
+   "good": "كل حساب admin لشخص محدد",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "admin",
+    "account"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-040",
+   "text": "تحقق من ضبط حسابات الموردين أو الخدمة الفنية",
+   "good": "معطلة عند عدم الاستخدام وكلمة سرها تحت السيطرة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "vendor",
+    "account"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-041",
+   "text": "تأكد من عدم استخدام حسابات بأسماء أقسام أو معدات لعمل فردي",
+   "good": "لا حسابات وظيفية بدل الأسماء",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "account",
+    "identity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-042",
+   "text": "تحقق من وجود قاعدة تسمية معتمدة للمستخدمين",
+   "good": "القاعدة مطبقة على كل الحسابات",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "account",
+    "naming"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-043",
+   "text": "لاحظ أثناء الجولة هل يسجل أي عامل بحساب زميله",
+   "good": "كل عامل يستخدم بياناته الخاصة",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.10(g)",
+   "tags": [
+    "account",
+    "behaviour"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-044",
+   "text": "تحقق من عدم كتابة بيانات الدخول في مكان ظاهر قرب الجهاز",
+   "good": "لا ملاحظات أو بطاقات مكشوفة",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.300",
+   "tags": [
+    "password",
+    "workstation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-045",
+   "text": "تأكد من مطابقة الصلاحيات الممنوحة للدور الفعلي للمستخدم",
+   "good": "لا صلاحيات زائدة",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.10(g)",
+   "tags": [
+    "privilege",
+    "account"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-046",
+   "text": "راجع مصفوفة الوصول (access matrix) واعتمادها",
+   "good": "المصفوفة سارية ومعتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12",
+   "tags": [
+    "matrix",
+    "access"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-047",
+   "text": "تحقق من مقارنة مصفوفة الوصول مع تقرير المستخدمين من النظام",
+   "good": "المقارنة منفذة والفروق معالجة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "matrix",
+    "verification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-048",
+   "text": "تأكد من إمكانية استخراج تقرير المستخدمين والصلاحيات من النظام",
+   "good": "التقرير متاح ومراجع",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "report",
+    "access"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-049",
+   "text": "تحقق من تدريب المستخدم قبل منحه الوصول",
+   "good": "التدريب مكتمل وموثق قبل التفعيل",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "training",
+    "account"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-050",
+   "text": "تأكد من إلغاء الوصول عند انتهاء العقد أو المهمة",
+   "good": "الإلغاء موثق بتاريخه",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.3",
+   "tags": [
+    "account",
+    "contractor"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-051",
+   "text": "تحقق من إعداد قفل الحساب بعد محاولات دخول فاشلة",
+   "good": "الحد مضبوط ومطبق",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.300(d)",
+   "tags": [
+    "lockout",
+    "security"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-052",
+   "text": "راجع مراقبة محاولات الدخول الفاشلة والتبليغ عنها",
+   "good": "المحاولات مرصودة ويتم الإبلاغ",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.300(d)",
+   "tags": [
+    "security",
+    "monitoring"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "SYS-053",
+   "text": "تأكد من عدم بقاء حسابات أو كلمات سر افتراضية",
+   "good": "كل الحسابات الافتراضية أزيلت أو عطلت",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.300(a)",
+   "tags": [
+    "default",
+    "password"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-054",
+   "text": "تحقق من أن كلمة سر الـadmin لا يعرفها إلا المخولون",
+   "good": "لا مشاركة لكلمات السر الإدارية",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.300",
+   "tags": [
+    "admin",
+    "password"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-055",
+   "text": "راجع تسجيل العمليات الإدارية الحساسة",
+   "good": "العمليات الإدارية مسجلة ومراجعة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "admin",
+    "audit-trail"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-056",
+   "text": "تأكد من قصر صلاحية الاعتماد أو الإفراج على المخولين",
+   "good": "لا اعتماد من مستخدم عادي",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.10(g)",
+   "tags": [
+    "release",
+    "privilege"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-057",
+   "text": "تحقق من عدم وجود حسابات مشتركة بين الورديات",
+   "good": "كل وردية تستخدم حسابات فردية",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "account",
+    "shift"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-059",
+   "text": "تحقق من إبلاغ تقنية المعلومات بأي تغيير في الوظائف",
+   "good": "التغيير ينعكس على الصلاحيات",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "process",
+    "access"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-060",
+   "text": "راجع تقرير آخر تعديل لكل حساب ووجود نشاط غير معتاد",
+   "good": "لا نشاط شاذ أو استخدام خارج الدور",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "monitoring",
+    "account"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "SYS-061",
+   "text": "تحقق من تعريف الأدوار والصلاحيات وتوثيقها",
+   "good": "كل دور موصوف ومربوط بمهام محددة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12",
+   "tags": [
+    "roles",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-062",
+   "text": "تأكد من تطبيق مبدأ least privilege",
+   "good": "كل مستخدم لديه الحد الأدنى من الصلاحيات",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.10(g)",
+   "tags": [
+    "privilege",
+    "least-privilege"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-063",
+   "text": "تحقق من عدم منح صلاحيات admin لمستخدمي التشغيل",
+   "good": "فصل واضح بين التشغيل والإدارة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 12",
+   "tags": [
+    "admin",
+    "privilege"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-064",
+   "text": "تأكد من عدم استخدام حساب الـadmin في العمل اليومي",
+   "good": "الاستخدام فقط لإدارة النظام ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "admin",
+    "behaviour"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-065",
+   "text": "تحقق من أن من يدخل البيانات ليس من يعتمدها",
+   "good": "فصل المهام مطبق على مستوى النظام",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.10(g)",
+   "tags": [
+    "sod",
+    "workflow"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-066",
+   "text": "تأكد من عدم إمكانية اعتماد المستخدم لسجله بنفسه",
+   "good": "الاعتماد الذاتي محجوب في النظام",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 14",
+   "tags": [
+    "sod",
+    "approval"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-067",
+   "text": "تحقق من وجود مراجعة شخص ثانٍ حيث تشترط الإجراءات",
+   "good": "المراجعة مضبوطة في النظام ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "review",
+    "workflow"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-069",
+   "text": "تحقق من تسجيل منح الصلاحيات وإلغائها",
+   "good": "السجل يحمل التاريخ والمنفذ والمعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.3",
+   "tags": [
+    "privilege",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-070",
+   "text": "تأكد من أن الوصول المرتفع المؤقت ينتهي تلقائيا أو يلغى",
+   "good": "لا صلاحيات مؤقتة باقية",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "privilege",
+    "temporary"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-071",
+   "text": "راجع قائمة المستخدمين ذوي الصلاحيات المرتفعة",
+   "good": "القائمة محدودة ومراجعة دوريا",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "privilege",
+    "review"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-072",
+   "text": "تحقق من تقييد الوصول إلى إعدادات النظام",
+   "good": "الإعدادات محمية بكلمة سر إدارية",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "configuration",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-073",
+   "text": "تأكد من تقييد الوصول إلى إعدادات الـaudit trail",
+   "good": "لا يمكن لأي مستخدم إيقافها",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "access"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-074",
+   "text": "تحقق من تقييد تعديل البيانات الرئيسية (master data)",
+   "good": "التعديل يتطلب صلاحية واعتماد",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12",
+   "tags": [
+    "master-data",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-075",
+   "text": "راجع طريقة تغيير الـrecipes أو الـmethods",
+   "good": "التغيير بموافقة وبتسجيل كامل",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 10",
+   "tags": [
+    "recipe",
+    "change-control"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-076",
+   "text": "تأكد من عدم إمكانية تعديل معاملات التشغيل خارج الحدود",
+   "good": "الحدود مضبوطة في النظام",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "parameters",
+    "limits"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-077",
+   "text": "تحقق من قفل معاملات العملية التي يجب أن تبقى ثابتة",
+   "good": "المعاملات مقفلة أو محمية بكلمة سر",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "parameters",
+    "lock"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-078",
+   "text": "تأكد من عدم وصول المشغل إلى إعدادات التاريخ والوقت",
+   "good": "الإعداد مقصور على الإدارة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "clock",
+    "access"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-079",
+   "text": "تحقق من عدم إمكانية حذف السجلات بواسطة المستخدم العادي",
+   "good": "الحذف محجوب أو يتطلب إدارة وسببا",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "delete",
+    "access"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-080",
+   "text": "راجع آلية حذف أو إلغاء السجلات إن وجدت",
+   "good": "الحذف موثق بسبب واعتماد",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "delete",
+    "audit-trail"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-081",
+   "text": "تأكد من تعديل الصلاحيات فور تغير الدور الوظيفي",
+   "good": "لا صلاحيات قديمة باقية",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.3",
+   "tags": [
+    "privilege",
+    "role-change"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-082",
+   "text": "تحقق من شمول مصفوفة الوصول للمقاولين والموردين",
+   "good": "كل طرف خارجي له سطر معتمد",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12",
+   "tags": [
+    "matrix",
+    "contractor"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-083",
+   "text": "راجع الصلاحيات بعد أي ترقية أو تعديل في النظام",
+   "good": "المراجعة موثقة بعد التغيير",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 10",
+   "tags": [
+    "privilege",
+    "upgrade"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "SYS-084",
+   "text": "تأكد من تقييد تعديل التقارير أو القوالب",
+   "good": "التعديل بصلاحية واعتماد",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11, 12",
+   "tags": [
+    "report",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-085",
+   "text": "تحقق من فصل إدخال نتائج الـLIMS عن اعتمادها",
+   "good": "أدوار منفصلة وموثقة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 14",
+   "tags": [
+    "lims",
+    "sod"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-086",
+   "text": "تأكد من فصل حسابات الإنتاج عن حسابات الـQC",
+   "good": "لا حساب واحد للدورين",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "sod",
+    "account"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-087",
+   "text": "راجع صلاحيات مزود الخدمة الخارجي وتحديد مدتها",
+   "good": "محددة بالعقد والزمن ومراقبة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "vendor",
+    "privilege"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-088",
+   "text": "تحقق من وجود تقرير يوضح الصلاحيات الفعلية لكل مستخدم",
+   "good": "التقرير مطابق للمصفوفة المعتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "report",
+    "verification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-089",
+   "text": "تحقق من عدم وجود حسابات مشتركة لأي نشاط GMP",
+   "good": "كل نشاط مسجل باسم فرد",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.100(a)",
+   "tags": [
+    "shared-account",
+    "identity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-090",
+   "text": "راجع أي حساب مشترك موجود: هل له تقييم مخاطر واعتماد",
+   "good": "التقييم موجود ويحدد ضوابط تعويضية",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "shared-account",
+    "risk-assessment"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "SYS-091",
+   "text": "تأكد من إمكانية تحديد الشخص الفعلي عند استخدام حساب مشترك",
+   "good": "سجل الاستخدام يحدد الفرد",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.4",
+   "tags": [
+    "shared-account",
+    "traceability"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-092",
+   "text": "تحقق من عدم استخدام حساب عام للتوقيع الإلكتروني",
+   "good": "التوقيع دائما بحساب فردي",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 14",
+   "tags": [
+    "shared-account",
+    "signature"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-093",
+   "text": "راجع حسابات الأقسام أو الورديات: هل هي معطلة",
+   "good": "لا استخدام لحسابات وظيفية",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "shared-account",
+    "department"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-094",
+   "text": "تأكد من عدم وجود حساب وردية متداول بين العاملين",
+   "good": "كل عامل بحسابه",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "shared-account",
+    "shift"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-095",
+   "text": "راجع مبررات أي login مشترك على شاشة معدة (HMI)",
+   "good": "مبرر موثق وضوابط واضحة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "hmi",
+    "shared-account"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "SYS-096",
+   "text": "تحقق من تغيير كلمة سر أي حساب مشترك عند تغير حامليه",
+   "good": "التغيير موثق",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.300(c)",
+   "tags": [
+    "shared-account",
+    "password"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-097",
+   "text": "تأكد من وجود قائمة محدثة بالحسابات المشتركة",
+   "good": "القائمة معتمدة ومراجعة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "shared-account",
+    "list"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-098",
+   "text": "راجع الحسابات المشتركة ضمن مراجعة الوصول الدورية",
+   "good": "المراجعة تشملها وتقرر استمرارها أو إلغاءها",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12",
+   "tags": [
+    "shared-account",
+    "review"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-099",
+   "text": "تحقق من منع استخدام الحسابات المشتركة في الاعتماد أو الإفراج",
+   "good": "الاعتماد بحساب فردي فقط",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 14",
+   "tags": [
+    "shared-account",
+    "approval"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-100",
+   "text": "راجع الضوابط التعويضية للحسابات المشتركة: إشراف وسجلات",
+   "good": "الضوابط مطبقة وقابلة للإثبات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "shared-account",
+    "control"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-101",
+   "text": "تحقق من فرض النظام لتعقيد كلمة السر (طول وتركيب)",
+   "good": "السياسة مطبقة على كل الحسابات",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.300",
+   "tags": [
+    "password",
+    "policy"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-102",
+   "text": "تأكد من تطبيق صلاحية كلمة السر وتغييرها دوريا",
+   "good": "تاريخ آخر تغيير داخل الحد المعتمد",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.300(b)",
+   "tags": [
+    "password",
+    "expiry"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-103",
+   "text": "تحقق من منع إعادة استخدام كلمات السر السابقة",
+   "good": "سجل الكلمات السابقة مطبق",
+   "sev": "Minor",
+   "ref": "21 CFR Part 11, 11.300",
+   "tags": [
+    "password",
+    "history"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-104",
+   "text": "تأكد من عدم كتابة كلمات السر في أماكن ظاهرة",
+   "good": "لا ملاحظات أو أوراق على المكتب أو الشاشة",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.300",
+   "tags": [
+    "password",
+    "workstation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-105",
+   "text": "تحقق من إلزام تغيير كلمة السر المؤقتة عند أول دخول",
+   "good": "النظام يطلب التغيير فورا",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.300(a)",
+   "tags": [
+    "password",
+    "initial"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-106",
+   "text": "تأكد من عدم مشاركة كلمة السر بين شخصين",
+   "good": "كل مستخدم يحتفظ بكلمته",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.300(a)",
+   "tags": [
+    "password",
+    "sharing"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-107",
+   "text": "راجع إجراء التعامل مع كلمة سر مفقودة أو مسروقة",
+   "good": "إجراء موثق لإلغاء الصلاحية وإصدار بديل",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.300(c)",
+   "tags": [
+    "password",
+    "loss"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "SYS-108",
+   "text": "تحقق من إعادة التعيين بواسطة الإدارة بعد التحقق من الهوية",
+   "good": "التحقق موثق قبل إعادة التعيين",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.300(c)",
+   "tags": [
+    "password",
+    "reset"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-109",
+   "text": "راجع سجل عمليات إعادة تعيين كلمات السر",
+   "good": "السجل مكتمل ومبرر",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "password",
+    "records"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-110",
+   "text": "تأكد من إزالة كلمات السر الافتراضية للموردين",
+   "good": "لا كلمة سر قياسية على أي نظام",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.300(a)",
+   "tags": [
+    "password",
+    "default"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-111",
+   "text": "تحقق من عدم إرسال كلمات السر بالبريد أو الرسائل",
+   "good": "لا تداول لكلمات السر في قنوات غير آمنة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "password",
+    "security"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-112",
+   "text": "تأكد من عدم تضمين كلمات السر في الإجراءات أو المستندات",
+   "good": "لا كلمة سر مكتوبة في SOP",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "password",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-113",
+   "text": "راجع إجراء فتح الحساب المقفل ومن يعتمده",
+   "good": "موثق ومقصور على الإدارة",
+   "sev": "Minor",
+   "ref": "21 CFR Part 11, 11.300(d)",
+   "tags": [
+    "password",
+    "lockout"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "SYS-114",
+   "text": "تحقق من عدم وجود تلميحات (hints) تكشف كلمة السر",
+   "good": "لا تلميحات على الشاشة",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "password",
+    "security"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-115",
+   "text": "تأكد من عدم حفظ كلمات السر في المتصفح على أجهزة مشتركة",
+   "good": "الإعداد معطل أو الجهاز مقيد",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "password",
+    "workstation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-116",
+   "text": "تحقق من استخدام التحقق متعدد العوامل للوصول عن بعد",
+   "good": "مطبق على كل وصول خارجي",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "mfa",
+    "security"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-117",
+   "text": "راجع المراجعة الدورية لصلاحية الحسابات وكلمات السر",
+   "good": "المراجعة منفذة وموثقة",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.300(b)",
+   "tags": [
+    "password",
+    "review"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-118",
+   "text": "تأكد من عدم استخدام كلمة سر الإدارة نفسها في أنظمة أخرى",
+   "good": "كل نظام بكلمة سر مستقلة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "password",
+    "admin"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-119",
+   "text": "تحقق من وجود قفل تلقائي للجلسة بعد فترة خمول",
+   "good": "القفل مضبوط على زمن محدد",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.10(d)",
+   "tags": [
+    "session",
+    "lock"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-120",
+   "text": "تأكد من أن زمن الخمول المحدد مناسب للمهمة",
+   "good": "الزمن معتمد ولا يسمح بترك الجلسة مفتوحة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "session",
+    "timeout"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-121",
+   "text": "تحقق من توفر تسجيل الخروج اليدوي واستخدامه",
+   "good": "العاملون يخرجون بعد إنهاء العمل",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "session",
+    "logout"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-122",
+   "text": "لاحظ هل يُقفل الجهاز عند ترك المشغل مكانه",
+   "good": "الشاشة مقفلة عند المغادرة",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.10(d)",
+   "tags": [
+    "session",
+    "behaviour"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-123",
+   "text": "تأكد من أن فتح القفل يتطلب كلمة سر المستخدم نفسه",
+   "good": "لا فتح بحساب آخر",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.10(d)",
+   "tags": [
+    "session",
+    "unlock"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-124",
+   "text": "تحقق من تسجيل الخروج بعد الاستخدام على الأجهزة المشتركة",
+   "good": "لا جلسة مفتوحة لمستخدم آخر",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "session",
+    "shared-workstation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-125",
+   "text": "تأكد من عدم ترك جلسة مفتوحة بين الورديات",
+   "good": "كل وردية تبدأ بجلسة جديدة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "session",
+    "shift"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-126",
+   "text": "تحقق من عدم بقاء أي محطة عمل مسجلة الدخول في منطقة الإنتاج",
+   "good": "كل المحطات مقفلة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "session",
+    "workstation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-127",
+   "text": "تأكد من وضع الشاشات بحيث لا يراها غير المخولين",
+   "good": "الخصوصية محفوظة",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "workstation",
+    "privacy"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-128",
+   "text": "تحقق من قفل شاشات الـHMI عند عدم الاستخدام",
+   "good": "القفل مضبوط وفعال",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "hmi",
+    "session"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-129",
+   "text": "تأكد من وجود idle timeout على لوحات التحكم بالمعدات",
+   "good": "مضبوط ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "hmi",
+    "timeout"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-130",
+   "text": "تحقق من عدم ترك أي محطة في المعمل مسجلة الدخول",
+   "good": "كل المحطات مقفلة عند المغادرة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "lab",
+    "session"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-131",
+   "text": "تأكد من تأمين محطات العمل غير المستخدمة ماديا عند اللزوم",
+   "good": "قفل مادي أو مفتاح",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "workstation",
+    "physical"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-132",
+   "text": "راجع إعدادات الـtimeout بإثبات من الشاشة أو الإعدادات",
+   "good": "القيمة مطابقة للسياسة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "session",
+    "evidence"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-133",
+   "text": "تأكد من تشغيل الـaudit trail في النظام",
+   "good": "الخاصية فعالة وغير معطلة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "enabled"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-134",
+   "text": "تحقق من عدم إمكانية إيقاف الـaudit trail بواسطة المستخدم",
+   "good": "الإعداد مقصور على الإدارة ومسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "settings"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-135",
+   "text": "تأكد من تسجيل هوية المستخدم في كل إدخال أو تعديل",
+   "good": "الاسم يظهر في كل سطر",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.10(e)",
+   "tags": [
+    "audit-trail",
+    "identity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-136",
+   "text": "تحقق من تسجيل التاريخ والوقت لكل إجراء",
+   "good": "الطوابع الزمنية موجودة ومتسقة",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.10(e)",
+   "tags": [
+    "audit-trail",
+    "timestamp"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-137",
+   "text": "تأكد من تسجيل القيمة القديمة والجديدة عند التعديل",
+   "good": "التغيير ظاهر بالقيمتين",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "old-new"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-138",
+   "text": "تحقق من تسجيل سبب التعديل حيث يلزم",
+   "good": "السبب مطلوب ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "reason"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-139",
+   "text": "تأكد من تسجيل تغييرات الإعدادات والـconfiguration",
+   "good": "كل تغيير إعداد مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "configuration"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-140",
+   "text": "تحقق من تسجيل تغييرات الصلاحيات والمستخدمين",
+   "good": "الإنشاء والتعديل والإلغاء مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.3",
+   "tags": [
+    "audit-trail",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-141",
+   "text": "تأكد من تسجيل الإقرار بالإنذارات (alarms)",
+   "good": "من قرر ومتى مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "alarm"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-142",
+   "text": "تحقق من عدم إمكانية تعديل أو حذف سطور الـaudit trail",
+   "good": "السجل غير قابل للتغيير",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "immutable"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-143",
+   "text": "تأكد من حفظ الـaudit trail لمدة لا تقل عن مدة حفظ السجلات",
+   "good": "السياسة مطبقة وموثقة",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.10(e)",
+   "tags": [
+    "audit-trail",
+    "retention"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-144",
+   "text": "تحقق من وجود إجراء مكتوب لمراجعة الـaudit trail",
+   "good": "الإجراء معتمد ويحدد المسؤول والتكرار",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "sop"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-145",
+   "text": "راجع تكرار المراجعة مقابل تقييم المخاطر",
+   "good": "التكرار مناسب لحساسية النظام",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "frequency"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-146",
+   "text": "تحقق من تنفيذ المراجعة فعليا ووجود إثبات موقّع",
+   "good": "كل فترة مراجعة لها سجل موقّع",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "review"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-147",
+   "text": "تأكد من أن المراجع غير معني مباشرة بالعمل المراجع",
+   "good": "المراجعة مستقلة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "audit-trail",
+    "independence"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-148",
+   "text": "تحقق من المراجعة قبل إفراج الدفعة حيث ينطبق",
+   "good": "المراجعة موثقة قبل الإفراج",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "batch-release"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-149",
+   "text": "تأكد من أن المراجعة تغطي المعاملات الحرجة",
+   "good": "المعاملات الحرجة محددة ومراجعة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "audit-trail",
+    "critical-parameters"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-150",
+   "text": "راجع توقيع وتاريخ سجل المراجعة",
+   "good": "التوقيع والتاريخ مكتملان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "audit-trail",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-151",
+   "text": "تحقق من إمكانية تصفية أو تصدير الـaudit trail للبحث",
+   "good": "البيانات قابلة للبحث والفرز",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "export"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-152",
+   "text": "راجع الـaudit trail للأجهزة المستقلة أو الطابعات",
+   "good": "متاح وقابل للمراجعة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "standalone"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-153",
+   "text": "تأكد من توفر الـaudit trail على الـPLC أو الـHMI عند اللزوم",
+   "good": "مسجل ويمكن استخراجه",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "plc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-154",
+   "text": "تحقق من تزامن الوقت بين الأنظمة لتوافق السجلات",
+   "good": "لا فرق زمني بين النظام والأجهزة",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "audit-trail",
+    "clock"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-155",
+   "text": "ابحث عن فجوات زمنية في الـaudit trail",
+   "good": "لا فترات مفقودة أو انقطاع",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "gaps"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "SYS-156",
+   "text": "تحقق من إمكانية تتبع السجلات المحذوفة",
+   "good": "الحذف ظاهر بالسبب والمنفذ",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "audit-trail",
+    "deletion"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "SYS-157",
+   "text": "راجع الإجراءات المتخذة على نتائج مراجعة الـaudit trail",
+   "good": "كل ملاحظة لها إجراء موثق",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 13",
+   "tags": [
+    "audit-trail",
+    "capa"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "SYS-158",
+   "text": "تأكد من إشراف QA على مراجعة الـaudit trail",
+   "good": "المراجعة ضمن نظام الجودة ومراقبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1",
+   "tags": [
+    "audit-trail",
+    "qa-oversight"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-159",
+   "text": "تحقق من أن التوقيع الإلكتروني فريد لكل فرد",
+   "good": "لا توقيع مشترك بين أشخاص",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.100(a)",
+   "tags": [
+    "e-signature",
+    "unique"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-160",
+   "text": "تأكد من استخدام مكونين للتوقيع (ID وكلمة سر)",
+   "good": "التحقق ثنائي العناصر",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.200(a)",
+   "tags": [
+    "e-signature",
+    "components"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-161",
+   "text": "تحقق من ظهور معنى التوقيع على الشاشة قبل التطبيق",
+   "good": "المعنى واضح: نفذ أو راجع أو اعتمد",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.50",
+   "tags": [
+    "e-signature",
+    "meaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-162",
+   "text": "تأكد من ارتباط التوقيع بالسجل ارتباطا دائما",
+   "good": "لا انفصال بين التوقيع والسجل",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.70",
+   "tags": [
+    "e-signature",
+    "link"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-163",
+   "text": "تحقق من احتواء التوقيع على التاريخ والوقت",
+   "good": "الطابع الزمني ظاهر مع التوقيع",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 14",
+   "tags": [
+    "e-signature",
+    "timestamp"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-164",
+   "text": "تأكد من عدم مشاركة بيانات التوقيع مع أي شخص",
+   "good": "لا تفويض للتوقيع",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.200",
+   "tags": [
+    "e-signature",
+    "sharing"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-165",
+   "text": "تحقق من عدم إمكانية نسخ أو نقل التوقيع لسجل آخر",
+   "good": "التوقيع مرتبط بالمعاملة",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.70",
+   "tags": [
+    "e-signature",
+    "copy"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-166",
+   "text": "لاحظ هل يوقع الشخص بنفسه دائما",
+   "good": "لا توقيع بالنيابة",
+   "sev": "Critical",
+   "ref": "21 CFR Part 11, 11.200",
+   "tags": [
+    "e-signature",
+    "behaviour"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-167",
+   "text": "راجع وجود سجل بأصحاب التوقيع الإلكتروني وصلاحياتهم",
+   "good": "السجل محدث ومعتمد",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.100",
+   "tags": [
+    "e-signature",
+    "register"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-168",
+   "text": "تأكد من وجود ضوابط للتوقيع غير البيومتري",
+   "good": "عنصران مستقلان ومراقبة الاستخدام",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.200(b)",
+   "tags": [
+    "e-signature",
+    "controls"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-169",
+   "text": "تحقق من قصر توقيع إفراج الدفعة على المخولين",
+   "good": "التوقيع من الشخص المؤهل فقط",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 15",
+   "tags": [
+    "e-signature",
+    "batch-release"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-170",
+   "text": "راجع إقرار المستخدم بمسؤوليته عن توقيعه وتدريبه",
+   "good": "الإقرار موقع ومحفوظ",
+   "sev": "Major",
+   "ref": "21 CFR Part 11, 11.10(i)",
+   "tags": [
+    "e-signature",
+    "training"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-171",
+   "text": "تحقق من وجود جدول backup معتمد لكل نظام",
+   "good": "الجدول يحدد التكرار والنطاق والمسؤول",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 7.2",
+   "tags": [
+    "backup",
+    "schedule"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-172",
+   "text": "راجع سجل تنفيذ الـbackup ومطابقته للجدول",
+   "good": "كل عملية منفذة ومسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 7.2",
+   "tags": [
+    "backup",
+    "records"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-173",
+   "text": "تأكد من التحقق من سلامة الـbackup",
+   "good": "الفحص منفذ ونتائجه مقبولة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 7.2",
+   "tags": [
+    "backup",
+    "verification"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-174",
+   "text": "راجع اختبار الاستعادة (restore) ونتائجه",
+   "good": "الاختبار موثق وناجح",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 7.2",
+   "tags": [
+    "restore",
+    "testing"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-175",
+   "text": "تحقق من حفظ الـbackup منفصلا عن النظام الأصلي",
+   "good": "مكان أو وسيط منفصل",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 7.1",
+   "tags": [
+    "backup",
+    "separation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-176",
+   "text": "تأكد من وسم وسائط الـbackup وحفظها بشكل آمن",
+   "good": "الوسائط موسومة ومحمية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "backup",
+    "media"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-178",
+   "text": "تأكد من شمول الـbackup لبيانات الـaudit trail",
+   "good": "السجل مشمول في النسخ",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "backup",
+    "audit-trail"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "SYS-179",
+   "text": "تحقق من تحديد مسؤولية الاستعادة وجهات الاتصال",
+   "good": "موثقة ومعلنة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "restore",
+    "responsibility"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-180",
+   "text": "راجع خطة العمل البديل عند تعطل النظام",
+   "good": "الخطة موثقة ومختبرة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 16",
+   "tags": [
+    "continuity",
+    "fallback"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-181",
+   "text": "تأكد من اختبار الـUPS أو التغذية البديلة",
+   "good": "الاختبار موثق والنتيجة مقبولة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "ups",
+    "testing"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "SYS-182",
+   "text": "راجع سجل تمرين الاستمرارية أو الاستعادة الكاملة",
+   "good": "التمرين منفذ وموثق",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 16",
+   "tags": [
+    "continuity",
+    "exercise"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-183",
+   "text": "تأكد من تقييد الدخول إلى المنطقة على المصرح لهم",
+   "good": "الدخول بقائمة معتمدة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "physical-access",
+    "restriction"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-184",
+   "text": "تحقق من عمل نظام الـbadge على الأبواب الخاضعة",
+   "good": "القارئ يعمل ويرفض غير المصرح",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "badge",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-185",
+   "text": "لاحظ عدم تثبيت الأبواب المزودة بـbadge مفتوحة",
+   "good": "لا أبواب مثبتة أو معاقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "tailgating"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-186",
+   "text": "راجع سجل المفاتيح: من يحمل ماذا وبموافقة من",
+   "good": "السجل مكتمل وموقع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "keys",
+    "register"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-187",
+   "text": "تحقق من تغيير أكواد الأبواب دوريا وبعد مغادرة حامليها",
+   "good": "آخر تغيير موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door-code",
+    "security"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-188",
+   "text": "تأكد من توثيق من يحمل المفاتيح والأكواد واعتماده",
+   "good": "قائمة معتمدة ومحدثة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "keys",
+    "approval"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-189",
+   "text": "راجع سجلات الدخول اليدوية حيث توجد",
+   "good": "مكتملة وواضحة ولا فراغات",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "entry-log",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-190",
+   "text": "راجع مراجعة صلاحيات الدخول في نظام الـbadge",
+   "good": "منفذة دوريا والفروق معالجة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12",
+   "tags": [
+    "badge",
+    "review"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-191",
+   "text": "تأكد من إلغاء صلاحية بطاقات من تركوا العمل فورا",
+   "good": "الإلغاء موثق",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.3",
+   "tags": [
+    "badge",
+    "leaver"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-192",
+   "text": "تحقق من تغطية الكاميرات وسلامة التسجيل حيث توجد",
+   "good": "التغطية كافية والتسجيل محفوظ",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "cctv",
+    "security"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-193",
+   "text": "لاحظ منع دخول أكثر من شخص ببطاقة واحدة",
+   "good": "شخص واحد لكل بطاقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "tailgating",
+    "badge"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-195",
+   "text": "تحقق من عمل إنذارات الأبواب المحظورة",
+   "good": "الإنذار فعال ومختبر",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "alarm",
+    "door"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-196",
+   "text": "راجع إجراء الإبلاغ عن بطاقة مفقودة وتعطيلها",
+   "good": "الإجراء مطبق وموثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "badge",
+    "loss"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "SYS-197",
+   "text": "تحقق من إدارة نظام التحكم في الدخول كمـcomputerised system",
+   "good": "مستخدمون وصلاحيات وaudit trail",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12",
+   "tags": [
+    "access-system",
+    "audit-trail"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-198",
+   "text": "تأكد من إمكانية فتح أبواب الطوارئ مع وجود إنذار",
+   "good": "تفتح من الداخل وتنذر",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "emergency-exit",
+    "access"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "SYS-200",
+   "text": "تأكد من تقييد الدخول إلى غرفة السيرفرات أو خزانة الشبكة",
+   "good": "مقيدة ومسجلة الدخول",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "server-room",
+    "access"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

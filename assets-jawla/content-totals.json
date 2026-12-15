@@ -1,0 +1,130 @@
+{
+ "note": "Written by validate-content.py --write. The build refuses to package when the files disagree.",
+ "areaCount": 29,
+ "totalItems": 5046,
+ "totalCore": 1733,
+ "severity": {
+  "Major": 2765,
+  "Minor": 899,
+  "Critical": 1382,
+  "Observation": 0
+ },
+ "areas": {
+  "BL": [
+   163,
+   56
+  ],
+  "BLIS": [
+   196,
+   84
+  ],
+  "CLEAN": [
+   179,
+   52
+  ],
+  "COAT": [
+   193,
+   73
+  ],
+  "COMP": [
+   183,
+   79
+  ],
+  "DISP": [
+   174,
+   58
+  ],
+  "DOC": [
+   177,
+   56
+  ],
+  "FAC": [
+   172,
+   52
+  ],
+  "FBD": [
+   190,
+   76
+  ],
+  "FLOW": [
+   174,
+   58
+  ],
+  "GOWN": [
+   183,
+   54
+  ],
+  "IPC": [
+   192,
+   57
+  ],
+  "MAINT": [
+   188,
+   53
+  ],
+  "MAL": [
+   57,
+   54
+  ],
+  "MAT": [
+   180,
+   54
+  ],
+  "MILL": [
+   182,
+   64
+  ],
+  "PACK": [
+   192,
+   83
+  ],
+  "PAL": [
+   63,
+   53
+  ],
+  "PEST": [
+   171,
+   51
+  ],
+  "PPL": [
+   167,
+   55
+  ],
+  "PRESS": [
+   179,
+   56
+  ],
+  "SAFE": [
+   184,
+   52
+  ],
+  "STG": [
+   169,
+   58
+  ],
+  "SYS": [
+   194,
+   55
+  ],
+  "UTIL": [
+   183,
+   53
+  ],
+  "WASH": [
+   176,
+   53
+  ],
+  "WASTE": [
+   193,
+   57
+  ],
+  "WG": [
+   199,
+   74
+  ],
+  "WH": [
+   193,
+   53
+  ]
+ }
+}

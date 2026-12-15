@@ -1,0 +1,2398 @@
+{
+ "area_code": "MILL",
+ "area_name_ar": "الطحن والتحجيم (Milling / Sizing)",
+ "items": [
+  {
+   "id": "MILL-001",
+   "text": "تأكد من سلامة screen في comill وخلوه من الثقوب أو التمزق",
+   "good": "الـ screen سليم ومشدود بلا ثقوب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-002",
+   "text": "تأكد من مطابقة mesh size للـ screen للمواصفة المطلوبة",
+   "good": "المقاس مطابق لما في الـ batch record",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-003",
+   "text": "افحص impeller في comill من التآكل أو الانحناء",
+   "good": "الـ impeller سليم وشفراته كاملة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-004",
+   "text": "تأكد من تركيب impeller في الاتجاه الصحيح",
+   "good": "الاتجاه مطابق للتعليمات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-005",
+   "text": "افحص spacer بين الـ impeller والـ screen من التآكل",
+   "good": "الـ spacer سليم وسماكته مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-006",
+   "text": "تأكد من إحكام clamp ring الذي يثبت الـ screen",
+   "good": "الـ clamp محكم ولا يهتز",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-007",
+   "text": "افحص gasket بين أجزاء الـ comill من التمزق",
+   "good": "الـ gasket سليم ومرن",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-008",
+   "text": "تأكد من نظافة discharge chute وخلوه من البودرة المتصلبة",
+   "good": "الـ chute نظيف من الداخل",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-009",
+   "text": "افحص rotor في oscillator من الكسر أو فقدان الأسنان",
+   "good": "الـ rotor سليم وأسنانه كاملة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-010",
+   "text": "تأكد من سلامة sieve أو screen في oscillator",
+   "good": "الـ sieve سليم ومثبت بإحكام",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-011",
+   "text": "افحص brushes أو وسائد الاحتكاك في oscillator",
+   "good": "الفرش سليمة وغير مهترئة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-012",
+   "text": "تأكد من تركيب guard على مدخل الـ impeller في الـ comill وعدم فكه",
+   "good": "الـ guard مركب ومحكم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-013",
+   "text": "افحص coupling بين الموتور والـ rotor",
+   "good": "الـ coupling سليم بلا انزلاق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-014",
+   "text": "تأكد من عمل brake أو نظام التوقف السريع",
+   "good": "التوقف يحدث بسرعة وبأمان",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-015",
+   "text": "افحص bearings من الصوت أو التسخين",
+   "good": "الدوران سلس وبلا صوت",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-016",
+   "text": "تأكد من ثبات قاعدة المعدة وعدم الاهتزاز",
+   "good": "المعدة ثابتة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-018",
+   "text": "تأكد من سلامة butterfly valve في مسار التغذية",
+   "good": "الـ valve يغلق ويفتح بسلاسة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-019",
+   "text": "تأكد من وجود magnet في مسار المنتج إن كان معتمداً",
+   "good": "الـ magnet موجود ونظيف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-020",
+   "text": "تأكد من وجود label رقم المعدة على الـ comill والـ oscillator",
+   "good": "الملصق موجود ومطابق",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-021",
+   "text": "تأكد من مطابقة سرعة الـ impeller للـ set point",
+   "good": "السرعة مطابقة ومسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-022",
+   "text": "تأكد من أن rpm display معاير وساري",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-023",
+   "text": "تأكد من عدم تشغيل الـ comill بسرعة أعلى من المعتمد",
+   "good": "السرعة داخل الحد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-024",
+   "text": "تأكد من مطابقة حجم فتحة الـ screen للـ specification",
+   "good": "الفتحة مطابقة ومقاسة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-025",
+   "text": "تأكد من التحقق من سلامة الـ screen قبل التركيب وبعده",
+   "good": "الفحص موثق قبل وبعد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-026",
+   "text": "تأكد من فحص الـ screen بعد الانتهاء بحثاً عن تمزق",
+   "good": "الـ screen سليم بعد الاستخدام",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-027",
+   "text": "تأكد من أخذ عينة لتحديد توزيع حجم الحبيبات بعد الطحن",
+   "good": "العينة ممثلة ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-028",
+   "text": "تأكد من أن نسبة الـ fines داخل الحد المعتمد",
+   "good": "النتيجة داخل المواصفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-029",
+   "text": "تأكد من عدم ارتفاع حرارة المنتج أثناء الطحن",
+   "good": "الحرارة داخل الحد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-030",
+   "text": "تأكد من ضبط معدل التغذية لمنع انسداد الـ screen",
+   "good": "التغذية منتظمة بلا انسداد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-031",
+   "text": "تأكد من عدم وجود تكتلات صلبة تعوق الطحن",
+   "good": "المنتج يتدفق بسلاسة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-032",
+   "text": "تأكد من تسجيل كمية المنتج الداخلة والخارجة",
+   "good": "الكميات مسجلة ومتطابقة",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-033",
+   "text": "تأكد من عدم تجاوز زمن التشغيل الأقصى",
+   "good": "الزمن داخل الحد",
+   "sev": "Major",
+   "ref": "21 CFR 211.111",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-034",
+   "text": "تأكد من فحص الـ screen من الثقوب الدقيقة بضوء خلفي",
+   "good": "لا توجد ثقوب مرئية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-035",
+   "text": "تأكد من أن الـ screen غير مرقع أو ملحوم",
+   "good": "الـ screen أصلي وسليم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-036",
+   "text": "تأكد من تخزين الـ screens الاحتياطية بشكل مسطح ومحمي",
+   "good": "الـ screens محفوظة بلا انحناء",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-037",
+   "text": "تأكد من وجود label على كل screen يوضح المقاس",
+   "good": "كل screen معنون بمقاسه",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-038",
+   "text": "تأكد من عدم استخدام screen بمقاس غير موجود في القائمة المعتمدة",
+   "good": "المقاس من القائمة المعتمدة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-039",
+   "text": "تأكد من مطابقة المنتج المطحون للمواصفة من حيث المظهر",
+   "good": "المظهر مطابق للوصف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-040",
+   "text": "تأكد من عدم وجود أجسام غريبة في المنتج المطحون",
+   "good": "لا توجد شوائب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.10",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-041",
+   "text": "تأكد من مطابقة الـ recipe أو الإعدادات للنسخة المعتمدة",
+   "good": "الإعدادات مطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MILL-044",
+   "text": "تأكد من عدم إمكانية تعديل السرعة دون صلاحية",
+   "good": "الصلاحيات محددة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MILL-045",
+   "text": "افحص alarm log بحثاً عن إنذارات انسداد أو تحميل زائد",
+   "good": "الإنذارات معالجة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "MILL-048",
+   "text": "تأكد من صلاحية معايرة عداد السرعة",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-049",
+   "text": "تأكد من صلاحية معايرة عداد زمن الطحن على لوحة الـ mill",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-050",
+   "text": "تأكد من صلاحية معايرة الميزان المستخدم في وزن عينات حجم الحبيبات",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-051",
+   "text": "تأكد من صلاحية معايرة جهاز قياس حجم الحبيبات إن وجد",
+   "good": "ملصق المعايرة ساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-053",
+   "text": "تأكد من أن تقرير الطباعة يحمل رقم الـ batch",
+   "good": "التقرير مكتمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-054",
+   "text": "تأكد من صلاحيات المشغلين محدثة",
+   "good": "الصلاحيات مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-055",
+   "text": "تأكد من نظافة شاشة التحكم",
+   "good": "الشاشة نظيفة وتعمل",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-056",
+   "text": "تأكد من مطابقة رقم الـ batch المدخل على لوحة الـ comill مع السجل الورقي",
+   "good": "الرقم مطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MILL-057",
+   "text": "تأكد من عدم استخدام حساب الصيانة للتشغيل",
+   "good": "الحساب مخصص للصيانة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-058",
+   "text": "تأكد من وجود سجل تغيير الإعدادات موثق",
+   "good": "السجل موجود",
+   "sev": "Minor",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-060",
+   "text": "تأكد من أن بيانات المعايرة محفوظة في ملف المعدة",
+   "good": "البيانات موجودة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-061",
+   "text": "تأكد من كتابة خطوات الطحن في الـ batch record أثناء التنفيذ لا بعده",
+   "good": "السجل مكتوب في الوقت الفعلي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-062",
+   "text": "تأكد من تسجيل مقاس الـ screen المستخدم",
+   "good": "المقاس مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-063",
+   "text": "تأكد من تسجيل رقم الـ screen أو الـ sieve المستخدم",
+   "good": "الرقم مسجل للمتابعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-064",
+   "text": "تأكد من تسجيل وقت بداية ونهاية الطحن",
+   "good": "الأزمنة مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-065",
+   "text": "تأكد من تسجيل نتائج حجم الحبيبات",
+   "good": "النتائج مسجلة داخل الحدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-066",
+   "text": "تأكد من توقيع سجل تنظيف الـ comill والـ oscillator بعد آخر batch",
+   "good": "السجل مكتمل",
+   "sev": "Major",
+   "ref": "21 CFR 211.182",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-067",
+   "text": "تأكد من تسجيل الكمية المطحونة الناتجة",
+   "good": "الكمية مسجلة",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-068",
+   "text": "تأكد من توثيق أي انحراف في الطحن",
+   "good": "الانحراف مسجل ومعتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-069",
+   "text": "تأكد من وجود سجل تغيير الـ screens",
+   "good": "السجل مكتمل بالتواريخ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-070",
+   "text": "تأكد من تسجيل فحص الـ screen والـ impeller في قائمة الفحص اليومي",
+   "good": "القائمة موقعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-071",
+   "text": "تأكد من وجود سجل أعطال وصيانة",
+   "good": "السجل محدث",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MILL-073",
+   "text": "تأكد من تسجيل حالة الـ screen قبل وبعد الاستخدام",
+   "good": "الحالة مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-074",
+   "text": "تأكد من تسجيل أي توقف للطحن وسببه",
+   "good": "التوقف مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-076",
+   "text": "تأكد من تسجيل حرارة ورطوبة غرفة الطحن في بداية ونهاية التشغيل",
+   "good": "القراءات مسجلة داخل الحدود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-077",
+   "text": "تأكد من إزالة الـ screen والـ hopper السابقين قبل بدء الطحن",
+   "good": "القائمة موقعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-078",
+   "text": "تأكد من وجود سجل استلام الـ screens الجديدة",
+   "good": "السجل موجود",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-079",
+   "text": "تأكد من وجود سجل التخلص من الـ screens التالفة",
+   "good": "السجل موجود",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "documentation",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-080",
+   "text": "تأكد من مراجعة سجل الطحن بواسطة المشرف في نهاية الوردية",
+   "good": "المراجعة موقعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-081",
+   "text": "تأكد من نظافة الأرضية حول قاعدة الـ comill من البودرة المتراكمة عند التصريف",
+   "good": "الأرضية نظيفة حول القاعدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-083",
+   "text": "افحص الحيطان خلف نقطة التغذية من أثر بودرة ملتصقة",
+   "good": "الحيطان نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-084",
+   "text": "افحص السقف فوق منطقة الطحن من تراكم غبار ناعم",
+   "good": "السقف نظيف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-086",
+   "text": "تأكد من نظافة فتحات التكييف القريبة من منطقة الطحن",
+   "good": "الفتحات نظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-087",
+   "text": "تأكد من إغلاق باب غرفة الطحن أثناء التشغيل",
+   "good": "الباب مغلق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-089",
+   "text": "تأكد من أن رطوبة الغرفة لا تسبب التصاق البودرة بالـ screen",
+   "good": "الرطوبة داخل الحد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-090",
+   "text": "تأكد من عدم وجود مياه راكدة قرب نقطة غسل الـ screens",
+   "good": "الأرض جافة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-091",
+   "text": "تأكد من سلامة زجاج النافذة القريبة من الـ mill",
+   "good": "الزجاج سليم",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-093",
+   "text": "تأكد من نظافة الأرضية تحت الـ hopper",
+   "good": "الأرض نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-094",
+   "text": "تأكد من نظافة السطح العلوي للوحة تحكم الـ mill",
+   "good": "السطح نظيف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "dust"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-095",
+   "text": "تأكد من عدم وجود فتحات مفتوحة خلف الـ oscillator",
+   "good": "كل الفتحات مسدودة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-096",
+   "text": "تأكد من سلامة سطح الطاولة المستخدمة في تجميع أجزاء الـ comill",
+   "good": "السطح سليم ونظيف",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-097",
+   "text": "تأكد من نظافة الزوايا خلف قاعدة الـ comill",
+   "good": "الزوايا نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-098",
+   "text": "تأكد من سلامة رف حفظ الـ screens من الصدأ",
+   "good": "الرف سليم بلا صدأ",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-099",
+   "text": "تأكد من نظافة حوض غسل الـ screens من بقايا المنتج",
+   "good": "الحوض نظيف",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-101",
+   "text": "تأكد من وجود status label بحالة Cleaned على الـ comill",
+   "good": "الملصق موجود وساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-102",
+   "text": "تأكد من وجود label To Be Cleaned على الـ comill بعد نهاية الطحن",
+   "good": "الملصق مثبت على الـ hopper",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-103",
+   "text": "تأكد من تنفيذ line clearance على مسار الـ mill قبل بدء الطحن",
+   "good": "القائمة موقعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-104",
+   "text": "تأكد من عدم بقاء label الـ screen السابق على الـ clamp ring",
+   "good": "لا توجد آثار سابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-105",
+   "text": "تأكد من أن label تنظيف الـ mill يحمل اسم المنفذ ووقت الانتهاء",
+   "good": "البيانات كاملة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-106",
+   "text": "تأكد من مطابقة اسم المنتج على label الـ mill مع الـ batch",
+   "good": "الاسم مطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-107",
+   "text": "تأكد من وجود label على حاوية المنتج المطحون يحمل رقم الـ batch",
+   "good": "الملصق كامل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-109",
+   "text": "تأكد من تسجيل سبب رفض الدفعة المطحونة على label الحاوية",
+   "good": "السبب مكتوب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-110",
+   "text": "تأكد من وجود بطاقة حالة على الـ screens المحفوظة",
+   "good": "البطاقة تحدد الحالة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-111",
+   "text": "تأكد من سلامة ملصق معايرة عداد سرعة الـ impeller",
+   "good": "الملصق ساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-112",
+   "text": "تأكد من عدم وجود label مكتوب باليد على الـ screen دون توقيع",
+   "good": "كل label موقّع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-113",
+   "text": "تأكد من وجود label Out of Service عند تعطل الـ comill",
+   "good": "الملصق واضح على الغطاء",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-114",
+   "text": "تأكد من وجود لافتة توضح أن الـ screen التالف لا يعاد استخدامه",
+   "good": "اللافتة موجودة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-115",
+   "text": "تأكد من وجود label على أداة تركيب الـ screen",
+   "good": "الأداة معنونة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-116",
+   "text": "تأكد من وجود label على حاوية الـ screens التالفة",
+   "good": "الحاوية معنونة بوضوح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "labels",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-117",
+   "text": "تأكد من نظافة لافتات تحذير الأجزاء الدوارة على الـ mill",
+   "good": "اللافتات سليمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-118",
+   "text": "تأكد من وجود label على عينات حجم الحبيبات يوضح وقت السحب",
+   "good": "الوقت مكتوب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-119",
+   "text": "تأكد من أن label الحاوية يوضح صافي الوزن بعد الطحن",
+   "good": "الوزن مكتوب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-120",
+   "text": "تأكد من إزالة label التنظيف القديم قبل تركيب screen جديد",
+   "good": "لا توجد ملصقات متراكبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-121",
+   "text": "تأكد من أن حاوية التغذية أعلى الـ hopper مغلقة بإحكام",
+   "good": "الحاوية مغلقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-122",
+   "text": "تأكد من عدم وجود أكياس مفتوحة بجوار الـ comill",
+   "good": "كل الأكياس مغلقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.10",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-123",
+   "text": "تأكد من نظافة الحاوية المستقبلة أسفل نقطة التصريف",
+   "good": "الحاوية نظيفة وجافة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MILL-124",
+   "text": "تأكد من عدم وجود بقايا منتج سابق في الحاوية المستقبلة",
+   "good": "الحاوية خالية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-125",
+   "text": "تأكد من أن الـ fines أو الغبار المتجمع لا يعاد للمنتج دون قرار",
+   "good": "الفصل مطبق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-126",
+   "text": "تأكد من عدم وجود مواد زائدة عن حاجة الـ batch في الغرفة",
+   "good": "المواد بمقدار الـ batch فقط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-127",
+   "text": "تأكد من وجود حاوية معنونة لقطع الـ screen التالفة",
+   "good": "الحاوية موجودة ومغلقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-128",
+   "text": "تأكد من عدم وجود بودرة على أرضية منطقة التصريف",
+   "good": "الأرض نظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "dust",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-129",
+   "text": "تأكد من أن الـ screens الاحتياطية محفوظة بشكل مسطح في غلافها",
+   "good": "الحفظ مطابق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-130",
+   "text": "تأكد من عدم وجود حاويات منتج من batch آخر بجوار الـ mill",
+   "good": "لا يوجد خلط",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.9",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-131",
+   "text": "تأكد من مطابقة وزن المنتج الداخل والخارج من الـ mill",
+   "good": "الأوزان متطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-132",
+   "text": "تأكد من أن عينات حجم الحبيبات موضوعة في حاويات مغلقة",
+   "good": "العينات مغلقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-133",
+   "text": "تأكد من عدم ترك أداة التركيب على الـ clamp ring",
+   "good": "الأداة أزيلت",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-134",
+   "text": "تأكد من وجود مكان مخصص للأدوات النظيفة بعيداً عن نقطة التصريف",
+   "good": "المكان محدد",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.11",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-135",
+   "text": "تأكد من نظافة الحاوية من الخارج قبل دخولها الغرفة",
+   "good": "الحاوية نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-136",
+   "text": "تأكد من عدم استخدام screen مخصص لمنتج potent لمنتج عادي دون تنظيف معتمد",
+   "good": "التخصيص مطبق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-138",
+   "text": "تأكد من وجود حاوية فوارغ مخصصة قرب الـ comill",
+   "good": "الحاوية موجودة ومعنونة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-139",
+   "text": "تأكد من عدم وجود بقايا بودرة على منصة التغذية",
+   "good": "المنصة نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-140",
+   "text": "تأكد من حفظ الـ screens غير المستخدمة خارج مسار التشغيل",
+   "good": "المكان محدد",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-141",
+   "text": "تأكد من مطابقة gowning العاملين لمتطلب غرفة الطحن",
+   "good": "الزي كامل ومغلق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-144",
+   "text": "تأكد من استخدام كمامة واقية من الغبار أثناء الطحن",
+   "good": "الكمامة مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-145",
+   "text": "تأكد من سلامة القفازات أثناء تركيب الـ screen",
+   "good": "القفازات سليمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-146",
+   "text": "تأكد من توصيل earthing للـ comill قبل التشغيل",
+   "good": "الأرضي موصول",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-147",
+   "text": "تأكد من عمل emergency stop على لوحة الـ mill",
+   "good": "الزر يعمل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "MILL-148",
+   "text": "تأكد من أن الـ interlock يمنع الوصول للـ impeller أثناء الدوران",
+   "good": "الـ interlock يعمل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-149",
+   "text": "تأكد من عدم إدخال اليد في الـ hopper أثناء التشغيل",
+   "good": "يستخدم دافع مخصص",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-151",
+   "text": "تأكد من وجود لافتة تحذير من الغبار على باب الغرفة",
+   "good": "اللافتة مثبتة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-152",
+   "text": "تأكد من تدريب العامل على تركيب الـ screen بشكل صحيح",
+   "good": "التدريب موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-153",
+   "text": "تأكد من معرفة العامل بمقاس الـ screen المطلوب للـ batch الحالي",
+   "good": "الإجابة مطابقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-154",
+   "text": "تأكد من نظافة مريلة العامل بعد الطحن",
+   "good": "المريلة نظيفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-156",
+   "text": "تأكد من أن عدد العاملين على التغذية مناسب",
+   "good": "العدد مناسب",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-157",
+   "text": "تأكد من عدم وجود مجوهرات ظاهرة أثناء تركيب الـ screen",
+   "good": "لا توجد مجوهرات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-158",
+   "text": "تأكد من نظافة غطاء الأحذية من بودرة الطحن قبل الخروج",
+   "good": "الغطاء نظيف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-159",
+   "text": "تأكد من معرفة العامل بإجراء التعامل مع تمزق الـ screen أثناء التشغيل",
+   "good": "الإجابة مطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-161",
+   "text": "تأكد من فحص حافة الـ screen عند الـ clamp ring بحثاً عن تمزق",
+   "good": "الحافة سليمة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-162",
+   "text": "تأكد من فحص ما تحت الـ screen من بودرة متبقية",
+   "good": "المنطقة نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-163",
+   "text": "تأكد من فحص تجويف الـ impeller من البودرة المتصلبة",
+   "good": "التجويف نظيف",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-164",
+   "text": "تأكد من فحص قاعدة الـ comill وحول البراغي",
+   "good": "القاعدة نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-165",
+   "text": "تأكد من فحص حامل الـ screen من التآكل",
+   "good": "الحامل سليم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-166",
+   "text": "تأكد من فحص المنطقة خلف الـ rotor في oscillator",
+   "good": "المنطقة نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-167",
+   "text": "تأكد من فحص أسنان الـ rotor من بقايا متحجرة",
+   "good": "الأسنان نظيفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-168",
+   "text": "تأكد من فحص شفة الـ hopper الداخلية",
+   "good": "الشفة نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-169",
+   "text": "تأكد من فحص منطقة الـ magnet من برادة معدنية",
+   "good": "الـ magnet نظيف بلا برادة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-170",
+   "text": "تأكد من فحص الأرضية تحت نقطة التصريف",
+   "good": "الأرض نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-171",
+   "text": "تأكد من فحص الجزء الخلفي من لوحة تحكم الـ comill من الغبار",
+   "good": "نظيف بلا أتربة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-173",
+   "text": "تأكد من فحص عجلات الـ trolley من البودرة",
+   "good": "العجلات نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-174",
+   "text": "تأكد من فحص المسافة بين الـ mill والجدار حيث تتجمع البودرة",
+   "good": "المسافة نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-175",
+   "text": "تأكد من فحص الـ dust extraction قرب نقطة التغذية",
+   "good": "السحب يعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-176",
+   "text": "تأكد من فحص فلتر شفط الغبار من الانسداد",
+   "good": "الفلتر نظيف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-177",
+   "text": "تأكد من فحص صينية التسريب تحت المعدة",
+   "good": "الصينية نظيفة وجافة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-178",
+   "text": "تأكد من فحص البراغي والمثبتات من الارتخاء",
+   "good": "كل البراغي محكمة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "MILL-179",
+   "text": "تأكد من فحص الكابلات من التمزق أو التعري",
+   "good": "الكابلات سليمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-180",
+   "text": "تأكد من فحص الركن خلف حاوية الـ screens",
+   "good": "الركن نظيف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-181",
+   "text": "تأكد من وجود دراسة تحقق على عملية الطحن معتمدة",
+   "good": "الدراسة موجودة وسارية",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 5",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-182",
+   "text": "تأكد من ربط مقاس الـ screen بمواصفة حجم الحبيبات المعتمدة",
+   "good": "الربط موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-183",
+   "text": "تأكد من وجود سجل تتبع لكل screen من الاستلام للتلف",
+   "good": "السجل كامل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-184",
+   "text": "تأكد من عدم تسجيل نتائج حجم الحبيبات قبل تنفيذها",
+   "good": "التسجيل متزامن",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-186",
+   "text": "تأكد من وجود تأهيل تشغيلي موثق للـ comill بعد آخر تعديل",
+   "good": "التأهيل مكتمل",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 3",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-187",
+   "text": "تأكد من تنفيذ الصيانة الوقائية للـ comill في موعدها",
+   "good": "الزيارة غير متأخرة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "MILL-188",
+   "text": "تأكد من إبلاغ QA عند أي انحراف في مقاس أو سرعة الطحن",
+   "good": "الإبلاغ موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-190",
+   "text": "تأكد من عدم تدوين قراءات الطحن على ورق منفصل عن الـ record",
+   "good": "كل البيانات في السجل الرسمي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-191",
+   "text": "تأكد من وجود سجل مراجعة سنوية لبيانات المعدة",
+   "good": "المراجعة موجودة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-193",
+   "text": "تأكد من عدم وجود نسخة ملغاة من SOP الطحن معلقة في الغرفة",
+   "good": "لا توجد نسخة ملغاة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-194",
+   "text": "تأكد من وجود تقييم مخاطر للغبار الناتج عن الطحن",
+   "good": "التقييم موجود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.20",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-195",
+   "text": "تأكد من وجود إجراء للتعامل مع الـ screen التالف أثناء التشغيل",
+   "good": "الإجراء موجود ومعروف",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-196",
+   "text": "تأكد من توثيق أي حالة screen تالف وأثرها على الـ batch",
+   "good": "التوثيق كامل مع تقييم QA",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-198",
+   "text": "تأكد من وجود حد MACO محسوب للمنتجات potent",
+   "good": "الحد محسوب وموثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.20",
+   "tags": [
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-199",
+   "text": "تأكد من مطابقة الـ record لرقم التشغيلة على كل صفحة",
+   "good": "الرقم موجود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-200",
+   "text": "تأكد من وجود سجل عينات محفوظة من المنتج المطحون",
+   "good": "العينات محفوظة بالكمية والتاريخ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-201",
+   "text": "اختبر حساس سرعة الـrotor (rotor speed) بمحاكاة توقف الدوران أو انخفاضه وتأكد من إيقاف التغذية والتنبيه وتسجيل النتيجة",
+   "good": "التغذية تتوقف والتنبيه يظهر والنتيجة مسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-202",
+   "text": "اختبر حساس معدل التغذية (feed rate) بقطع التغذية أو خفضها وتأكد من التنبيه ومنع استمرار التشغيل دون تغذية",
+   "good": "التنبيه يظهر ولا يستمر التشغيل دون تغذية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-203",
+   "text": "تأكد من وجود كشف تمزق الـscreen (screen damage detection) أو قفل تشابكي يمنع التشغيل بدون screen سليم، واختبره بفصل الـscreen أو محاكاة تمزق",
+   "good": "التشغيل ممنوع بدون screen سليم والاختبار مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-204",
+   "text": "اختبر حساس أو بوابة مسار الـoversize والرفض (reject path) بتمرير منتج غير مطابق وتأكد من تحويله لمسار منفصل معنون وتسجيل العدّ",
+   "good": "المنتج غير المطابق يُحوّل للمسار المنفصل والعدّ مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-205",
+   "text": "تأكد من عدم تجاوز أي حساس في الماكينة أو كتمه أو تغطيته، ومن أن وظيفة التجاوز (bypass) مقفلة بكلمة مرور",
+   "good": "لا يوجد حساس متجاوز ووظيفة التجاوز مقفلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-206",
+   "text": "تأكد من نظافة عدسات الحساسات ومحاذاتها للمسافة المحددة في تعليمات الماكينة",
+   "good": "العدسات نظيفة والمسافة مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-207",
+   "text": "تأكد من أن استجابة الماكينة عند فشل أي حساس (توقف أو رفض أو إنذار) هي السلوك المؤهل ومسجلة في تقرير التأهيل",
+   "good": "السلوك مطابق للمؤهل في التقرير",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "MILL-208",
+   "text": "تحقق من تسجيل اختبار كل حساس ونتيجته في الـBMR قبل بدء الدفعة",
+   "good": "كل اختبار مسجل وموقع قبل البدء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

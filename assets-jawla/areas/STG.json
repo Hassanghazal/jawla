@@ -1,0 +1,2288 @@
+{
+ "area_code": "STG",
+ "area_name_ar": "منطقة الـStaging للمواد والـbulk بين المراحل",
+ "items": [
+  {
+   "id": "STG-001",
+   "text": "تأكد من تحديد منطقة الـstaging بأرضية أو خطوط واضحة ومنفصلة عن الممر",
+   "good": "المنطقة محددة ومعلمة ولا يخلطها المارون",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-002",
+   "text": "راجع ملصق الحالة على كل حاوية (quarantine أو released أو in process)",
+   "good": "كل حاوية تحمل ملصق حالة واضحاً وساري المفعول",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-003",
+   "text": "تحقق من عدم وجود أي حاوية بدون هوية أو ملصق داخل الـstaging",
+   "good": "لا توجد حاوية مجهولة في المنطقة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-004",
+   "text": "تأكد من إغلاق كل حاوية بعد الاستخدام وعدم تركها مفتوحة",
+   "good": "كل الحاويات مغلقة بإحكام",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.7",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-005",
+   "text": "افحص إغلاق الأكياس (seal أو clip) للتأكد من عدم وجود فتحات أو تسريب",
+   "good": "كل كيس مغلق بإحكام وبدون ثقوب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-006",
+   "text": "تحقق من سلامة الكيس الداخلي (liner) في البراميل والحاويات الكبيرة",
+   "good": "الـliner سليم ومطوي بشكل صحيح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.41",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-007",
+   "text": "تأكد من تغطية المواد الحساسة للضوء أو تعبئتها في حاويات معتمة",
+   "good": "كل مادة حساسة للضوء مغطاة بالكامل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-008",
+   "text": "راجع قراءة حرارة ورطوبة منطقة الـstaging ومطابقتها للمدى وتسجيلها",
+   "good": "القراءة داخل المدى ومسجلة في نفس اليوم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "utilities",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-009",
+   "text": "تحقق من الالتزام بزمن الانتظار المحدد لكل مادة أو دفعة في الـstaging",
+   "good": "لا توجد مادة تجاوزت زمنها المسموح",
+   "sev": "Major",
+   "ref": "21 CFR 211.111",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-010",
+   "text": "راجع سجل الـstaging وتأكد من تسجيل وقت الدخول والخروج لكل حاوية",
+   "good": "كل حركة مسجلة بالوقت والتوقيع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-011",
+   "text": "تأكد من توقيع نموذج النقل من المسلم والمستلم مع الوقت",
+   "good": "التوقيعان موجودان والوقت مطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-012",
+   "text": "تحقق من تطبيق FIFO أو FEFO على المواد المخزنة في المنطقة",
+   "good": "الأقدم يستخدم أولاً والترتيب واضح",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-013",
+   "text": "تأكد من عدم وجود أكثر من دفعة لنفس المنتج في نفس الموقع بدون فاصل واضح",
+   "good": "كل دفعة في موقعها المفصول",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.7",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-014",
+   "text": "تحقق من الفصل الفيزيائي بين المواد المقبولة والمرفوضة أو قيد الفحص",
+   "good": "فصل واضح بمسافة أو حاجز وملصقات مختلفة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-015",
+   "text": "تأكد من تعيين المواد المرفوضة بملصق أحمر واضح ومنع استخدامها",
+   "good": "الملصق واضح والمادة معزولة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-016",
+   "text": "راجع توثيق المواد المرتجعة من الإنتاج وتعيينها قبل إعادتها للمخزن",
+   "good": "الإرجاع موثق والملصق يحمل السبب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-018",
+   "text": "افحص الأرفف والرفوف المعدنية للتأكد من نظافتها وعدم وجود تراكم مسحوق",
+   "good": "الأرفف نظيفة وجافة وبدون تراكم",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-019",
+   "text": "تأكد من عدم وضع أي حاوية مباشرة على الأرض بدون منصة",
+   "good": "كل الحاويات على منصات أو أرفف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "materials",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-020",
+   "text": "تحقق من نظافة المنصات المستخدمة وكونها بلاستيكية أو معدنية",
+   "good": "المنصات نظيفة وغير خشبية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "materials",
+    "pest"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-021",
+   "text": "تأكد من عدم وجود كراتين ورقية مكشوفة أو متسخة في منطقة الـstaging",
+   "good": "لا يوجد كرتون مكشوف أو متسخ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "materials",
+    "pest"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-024",
+   "text": "تأكد من تقييد الدخول للمنطقة على الأشخاص المصرح لهم فقط",
+   "good": "الدخول مقيد واللوحة على المدخل واضحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.16",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-025",
+   "text": "راجع Room Status Label للمنطقة ومطابقته لحالة التنظيف الفعلية",
+   "good": "الملصق مطابق وموقّع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-026",
+   "text": "تحقق من تعيين حاويات الـgranules الواردة من مرحلة التحبيب برقم الدفعة والمرحلة",
+   "good": "كل حاوية معنونة ولا توجد حاوية بدون هوية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-027",
+   "text": "راجع تعيين الأقراص الواردة من الـcompression قبل نقلها للـcoating",
+   "good": "الملصق يحمل المنتج والدفعة والكمية والتاريخ",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-028",
+   "text": "تأكد من تعيين الأقراص المغطاة الواردة من الـcoating قبل نقلها للـblistering",
+   "good": "الملصق كامل ومطابق للـBMR",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-029",
+   "text": "تحقق من أن الأقراص الأساسية المنتظرة للتغليف محفوظة في حاويات مغلقة وموسومة",
+   "good": "الحاويات مغلقة والملصقات واضحة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.41",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-030",
+   "text": "تأكد من نظافة عربات النقل (trolleys) وعدم وجود بقايا من دفعة سابقة",
+   "good": "العربة نظيفة وجافة وبدون بقايا",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "STG-031",
+   "text": "تحقق من تعيين كل عربة نقل باسم المنتج ورقم الدفعة أثناء الاستخدام",
+   "good": "الملصق على العربة مطابق للحمل",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-032",
+   "text": "تأكد من عدم وجود دفعتين مختلفتين على نفس العربة أو نفس الرف",
+   "good": "كل دفعة منفصلة تماماً",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-033",
+   "text": "افحص عجلات العربات للتأكد من نظافتها وعدم سحبها للأوساخ إلى المنطقة",
+   "good": "العجلات نظيفة وسليمة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-035",
+   "text": "تأكد من إغلاق أبواب الـstaging وعدم فتحها لفترات طويلة",
+   "good": "الأبواب مغلقة دائماً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "utilities",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-036",
+   "text": "تحقق من عدم وجود حاوية مفتوحة أو موجهة للأعلى بدون غطاء",
+   "good": "كل الحاويات مغطاة أو مغلقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.7",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-037",
+   "text": "تأكد من عدم تعرض المواد لأشعة الشمس المباشرة أو حرارة مصدر قريب",
+   "good": "المواد بعيدة عن الشمس ومصادر الحرارة",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "materials",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-040",
+   "text": "تحقق من عدم تجاوز ارتفاع الترصيص المحدد وتجنب سحق الحاويات السفلية",
+   "good": "الترصيص داخل الحد والحاويات غير مشوهة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-041",
+   "text": "تأكد من عدم وضع أوزان ثقيلة على أكياس المسحوق أو ضغطها",
+   "good": "الأكياس غير مضغوطة وغير مشوهة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-042",
+   "text": "تحقق من عدم وجود أدوات حادة أو أسلاك قريبة من الأكياس تسبب ثقوباً",
+   "good": "لا يوجد ما قد يثقب الأكياس",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "materials",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-043",
+   "text": "راجع وضوح ملصقات الحاويات وعدم وجود كتابة فوق كتابة أو تصحيح غير موثق",
+   "good": "كل ملصق واضح وغير معدل يدوياً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-044",
+   "text": "تأكد من وجود تاريخ الانتهاء أو تاريخ إعادة الفحص على كل ملصق",
+   "good": "التاريخ موجود ومقروء على كل حاوية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.137",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-045",
+   "text": "تحقق من عدم وجود أي مادة منتهية الصلاحية في منطقة الـstaging",
+   "good": "لا توجد مادة تجاوزت تاريخها",
+   "sev": "Critical",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-046",
+   "text": "راجع تعيين المواد القريبة من انتهاء الصلاحية أو إعادة الفحص بملصق تنبيه",
+   "good": "المواد القريبة معنونة ومراجعة قبل الاستخدام",
+   "sev": "Major",
+   "ref": "21 CFR 211.87",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-047",
+   "text": "تأكد من وجود قائمة أو نظام يوضح المواد المستحقة لإعادة الفحص",
+   "good": "القائمة محدثة وتُراجع دورياً",
+   "sev": "Major",
+   "ref": "21 CFR 211.87",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-048",
+   "text": "تحقق من توثيق إرجاع المواد من الإنتاج للمخزن خلال المدة المحددة",
+   "good": "الإرجاع موثق داخل المدة المعتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-049",
+   "text": "تأكد من إغلاق الحاويات الجزئية وتعيينها بالكمية المتبقية وتاريخ الفتح",
+   "good": "الملصق يوضح الكمية المتبقية وتاريخ الفتح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-050",
+   "text": "راجع مطابقة المواد المجهزة للصرف (dispensing) مع الـBMR قبل النقل",
+   "good": "كل مادة مطابقة للمطلوب بالكمية والكود",
+   "sev": "Critical",
+   "ref": "21 CFR 211.101",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-051",
+   "text": "تحقق من وجود مراجعة ثانية (second check) لمواد الدفعة قبل نقلها للإنتاج",
+   "good": "المراجعة موقّعة من شخص ثانٍ",
+   "sev": "Critical",
+   "ref": "21 CFR 211.101",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-052",
+   "text": "تأكد من تجميع كل مواد الدفعة في مكان واحد مخصص لها",
+   "good": "كل مواد الدفعة معاً وبدون خلط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.39",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-053",
+   "text": "تحقق من وجود قفص أو رف مخصص لكل دفعة في انتظار التشغيل",
+   "good": "لكل دفعة موقعها المعنون",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-054",
+   "text": "راجع تنظيف المنطقة بين دفعتين وتسجيله قبل استقبال مواد جديدة",
+   "good": "التنظيف موثق قبل الاستقبال",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-057",
+   "text": "تأكد من تعيين عبوات مواد التنظيف بالاسم والتركيز والتاريخ",
+   "good": "كل عبوة معنونة وسارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "cleaning",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-058",
+   "text": "تحقق من تخزين المماسح والأدوات خارج منطقة الـstaging",
+   "good": "الأدوات مخزنة في مكان مخصص جاف",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-059",
+   "text": "تأكد من وجود حاوية مخلفات مغلقة ومعنونة في المنطقة",
+   "good": "الحاوية مغلقة وملصقها واضح",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-060",
+   "text": "افحص الحاويات بحثاً عن تلف (برميل منبعج أو كيس ممزق)",
+   "good": "كل الحاويات سليمة وبدون تلف",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-061",
+   "text": "تحقق من الإبلاغ عن أي حاوية تالفة وعزل المادة بدلاً من استخدامها",
+   "good": "التلف مبلغ عنه والمادة معزولة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.82",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "STG-062",
+   "text": "تأكد من عدم وجود ثقوب أو تسريب في أكياس أو براميل المسحوق",
+   "good": "لا يوجد أي تسريب أو ثقب",
+   "sev": "Critical",
+   "ref": "21 CFR 211.82",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-063",
+   "text": "افحص المسحوق بحثاً عن تكتل أو رطوبة أو تغير لون داخل الحاوية",
+   "good": "المسحوق حر التدفق وبدون تكتل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-066",
+   "text": "تأكد من نظافة أعلى البراميل والحاويات وعدم وجود طبقة غبار",
+   "good": "أسطح الحاويات نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-067",
+   "text": "تحقق من عدم وجود تكاثف على السقف أو خطر تقطير على المواد",
+   "good": "السقف جاف وبدون تكاثف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-068",
+   "text": "راجع موقع مسجل الحرارة والرطوبة (data logger) وتأكد من تمثيله للمنطقة",
+   "good": "المسجل في موقع ممثل وبعيد عن الأبواب",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "utilities",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-069",
+   "text": "تحقق من معايرة مسجل الحرارة والرطوبة وسريان شهادته",
+   "good": "المعايرة سارية والشهادة متاحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-071",
+   "text": "راجع سجل حركة الـstaging وتأكد من وضوحه وعدم وجود فراغات غير مبررة",
+   "good": "كل سطر مكتمل وبدون فراغ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-072",
+   "text": "تأكد من عدم وجود إدخالات مسبقة أو مكتوبة قبل حدوث الحركة الفعلية",
+   "good": "لا يوجد أي تسجيل مسبق في السجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "data_integrity",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-073",
+   "text": "تحقق من عدم تأخير أو تعديل أوقات الدخول والخروج بعد حدوثها",
+   "good": "الأوقات مسجلة في وقتها الفعلي",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-075",
+   "text": "تأكد من أن نسخة SOP المعلقة في المنطقة هي السارية وبدون تعديل يدوي",
+   "good": "رقم الإصدار مطابق والسجل نظيف",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-076",
+   "text": "تحقق من وجود توقيع وتاريخ على كل ملصق حالة مستخدم في المنطقة",
+   "good": "كل ملصق موقّع ومؤرخ",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-077",
+   "text": "تأكد من عدم وجود ملصقات فارغة أو غير مستخدمة متروكة في المنطقة",
+   "good": "لا يوجد أي ملصق حر",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-078",
+   "text": "تحقق من حفظ المطبوعات (printed packaging components) في مكان مقفول داخل الـstaging",
+   "good": "المطبوعات في خزانة مقفولة ومعنونة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-079",
+   "text": "راجع صرف المطبوعات مقابل الـBMR وعدّها قبل التسليم للخط",
+   "good": "العدد مطابق وموقّع عند التسليم",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-080",
+   "text": "تأكد من جرد المطبوعات المرتجعة والمتبقية بعد نهاية التشغيل",
+   "good": "الجرد متطابق والفرق موثق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-081",
+   "text": "تحقق من إتلاف المطبوعات التالفة أو القديمة بحضور شاهد وتوثيقه",
+   "good": "الإتلاف موثق بموقّع وشاهد",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "waste",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-082",
+   "text": "تأكد من عدم تخزين أي مطبوعات في منطقة مفتوحة بدون رقابة",
+   "good": "لا يوجد مطبوع خارج الخزانة المقفولة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-083",
+   "text": "تحقق من فصل مطبوعات كل منتج عن منتج آخر بفاصل واضح",
+   "good": "كل منتج في رف منفصل ومعنون",
+   "sev": "Critical",
+   "ref": "21 CFR 211.125",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "STG-084",
+   "text": "راجع إزالة المطبوعات الملغاة (obsolete) من المنطقة وإتلافها",
+   "good": "لا يوجد أي مطبوع ملغى في المخزون",
+   "sev": "Critical",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "labels",
+    "waste"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-085",
+   "text": "تأكد من عدم تسليم مطبوعات للخط قبل تنفيذ line clearance وتوثيقه",
+   "good": "التسليم بعد الـclearance فقط",
+   "sev": "Critical",
+   "ref": "21 CFR 211.130",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "STG-086",
+   "text": "تحقق من تنظيف الحاويات قبل إعادة تعبئتها بمواد جديدة",
+   "good": "الحاوية نظيفة وجافة قبل التعبئة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "STG-087",
+   "text": "راجع توثيق تنظيف الحاويات المعاد استخدامها واعتمادها لذلك",
+   "good": "التنظيف موثق والحاوية معتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 10",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-088",
+   "text": "تأكد من عدم إعادة استخدام الأكياس الداخلية المخصصة للاستخدام مرة واحدة",
+   "good": "كل كيس جديد ويُتلف بعد الاستخدام",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "materials",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-089",
+   "text": "تحقق من ربط أو إغلاق الكيس الداخلي بطريقة تمنع التسرب والملوثات",
+   "good": "الكيس مغلق بإحكام بدون فراغات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.41",
+   "tags": [
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-090",
+   "text": "تأكد من إعادة غطاء البرميل بعد سحب العينة وإغلاقه بإحكام",
+   "good": "الغطاء معاد ومحكم الإغلاق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-091",
+   "text": "تحقق من استخدام أدوات سحب عينات نظيفة وجافة في المنطقة",
+   "good": "الأدوات نظيفة ومخصصة للسحب",
+   "sev": "Major",
+   "ref": "EU GMP Annex 8",
+   "tags": [
+    "materials",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-092",
+   "text": "تأكد من وجود مكان مخصص لسحب العينات بعيداً عن حركة المواد",
+   "good": "السحب في منطقة محددة ونظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "materials",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-093",
+   "text": "راجع ملصق عينة الـstaging وتأكد من اسم المادة والدفعة والوقت",
+   "good": "الملصق كامل ومقروء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 6, 6.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-094",
+   "text": "تحقق من تسجيل كمية العينة المسحوبة في السجل",
+   "good": "الكمية مسجلة ومطابقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 6, 6.11",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-095",
+   "text": "تأكد من تعيين الحاوية التي سُحبت منها العينة بملصق sampled",
+   "good": "الملصق واضح على الحاوية",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-096",
+   "text": "تحقق من وزن المواد المجهزة للصرف بالوزن وليس بالحجم عند الاختلاف",
+   "good": "الوزن مسجل ومطابق للمطلوب",
+   "sev": "Major",
+   "ref": "21 CFR 211.101",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-097",
+   "text": "تأكد من معايرة ميزان المنطقة وسريان الفحص اليومي",
+   "good": "المعايرة سارية والفحص مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-098",
+   "text": "تحقق من درجة حرارة المواد التي تتطلب تخزيناً بارداً عند إخراجها للتشغيل",
+   "good": "الحرارة داخل المدى ومسجلة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "materials",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-099",
+   "text": "تأكد من الالتزام بالزمن المسموح لبقاء المواد خارج التبريد (cold chain)",
+   "good": "الزمن داخل الحد ومسجل",
+   "sev": "Critical",
+   "ref": "21 CFR 211.111",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-100",
+   "text": "راجع سجل حرارة الثلاجة أو الغرفة الباردة ومطابقته للمدى",
+   "good": "السجل كامل والقراءات داخل المدى",
+   "sev": "Critical",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "utilities",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-102",
+   "text": "تحقق من عدم وضع المواد مباشرة على أرضية الثلاجة أو رفوفها بدون حاوية",
+   "good": "كل مادة في حاوية مغلقة على رف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-103",
+   "text": "افحص الثلاجة أو المجمد بحثاً عن تراكم ثلج أو ماء راكد",
+   "good": "لا يوجد تراكم ثلج أو ماء",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-104",
+   "text": "تحقق من سلامة عوازل أبواب الغرفة الباردة وإحكام إغلاقها",
+   "good": "العوازل سليمة والباب يغلق تلقائياً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-105",
+   "text": "تأكد من عمل إنذار تجاوز الحرارة وربطه بنظام المراقبة",
+   "good": "الإنذار يعمل وتم اختباره",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "utilities",
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-107",
+   "text": "تأكد من حفظ المواد القابلة للاشتعال في خزانة مخصصة داخل الـstaging",
+   "good": "المواد في خزانة flammables معنونة",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-108",
+   "text": "تحقق من إغلاق حاويات المذيبات وتوصيلها بالأرضي",
+   "good": "كل حاوية مغلقة وموصولة بالأرضي",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-109",
+   "text": "تأكد من عدم تخزين مذيبات أو مواد كيميائية في منطقة الـstaging العامة",
+   "good": "لا يوجد أي مذيب خارج الخزانة المخصصة",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-110",
+   "text": "راجع توفر صحائف السلامة (MSDS) للمواد الكيميائية في المنطقة",
+   "good": "كل مادة لها MSDS متاح وقريب",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-111",
+   "text": "تحقق من وجود عدة امتصاص أو احتواء خاصة بالمذيبات",
+   "good": "العدة موجودة ومكتملة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-112",
+   "text": "تأكد من تأريض براميل المذيبات أثناء السحب منها",
+   "good": "التأريض موصول قبل السحب",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-113",
+   "text": "تحقق من حفظ المواد الخاضعة للرقابة في قفص مقفول منفصل",
+   "good": "القفص مقفول والمواد معزولة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "safety",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-114",
+   "text": "راجع سجل الرقابة المزدوجة (dual control) للمواد الخاضعة للرقابة",
+   "good": "كل حركة موقّعة من شخصين",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-115",
+   "text": "تأكد من ضبط تداول مفاتيح القفص وتسجيل من يحملها",
+   "good": "المفاتيح مسجلة ومسؤولية محددة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "safety",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-116",
+   "text": "تحقق من وجود قفص حجر (quarantine) مقفول ومخصص للمواد قيد الفحص",
+   "good": "القفص مقفول ومعنون ولا يخلط بغيره",
+   "sev": "Critical",
+   "ref": "21 CFR 211.82",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-117",
+   "text": "راجع ضبط مفاتيح قفص الحجر وتسجيل من يفتحه ومتى",
+   "good": "كل فتح مسجل ومسؤوليته محددة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.82",
+   "tags": [
+    "documentation",
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-118",
+   "text": "تأكد من عزل الدفعات المرفوضة في مكان منفصل ومقفول وموسوم",
+   "good": "الدفعة معزولة تماماً عن المقبولة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-119",
+   "text": "تحقق من تعيين المواد المرتجعة (returned goods) بملصق يوضح المصدر والسبب",
+   "good": "الملصق يوضح المصدر وتاريخ الإرجاع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-121",
+   "text": "تحقق من عدم ترك أي حاوية في الممرات بين الغرف",
+   "good": "الممرات خالية تماماً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "materials",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-122",
+   "text": "راجع الالتزام بأي زمن مسموح لبقاء المواد في الممر قبل دخولها",
+   "good": "لا توجد مادة تجاوزت الزمن المسموح",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-124",
+   "text": "تحقق من عدم إعاقة دش الطوارئ أو غسيل العيون بأي حاوية",
+   "good": "الوصول متاح والمسافة كافية",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-125",
+   "text": "راجع اختبار غسيل العيون ودش الطوارئ وسريان سجله",
+   "good": "الاختبار منفذ في موعده ومسجل",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-127",
+   "text": "افحص خطوط تحديد الأرضية (floor markings) للتأكد من عدم تآكلها أو انمحائها",
+   "good": "الخطوط واضحة ومكتملة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "surfaces",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-128",
+   "text": "تحقق من سلامة الأرفف وعدم وجود صدأ أو دهان متقشر عليها",
+   "good": "الأرفف سليمة وبدون صدأ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "surfaces",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-129",
+   "text": "تأكد من عدم تجاوز الحمل المحدد على كل رف",
+   "good": "الحمل داخل الحد والرف غير منبعج",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "equipment",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-130",
+   "text": "افحص حواف الأرفف للتأكد من عدم وجود أطراف حادة تمزق الأكياس",
+   "good": "الحواف ناعمة أو محمية",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "equipment",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-131",
+   "text": "تحقق من عدم تجاوز عدد طبقات البراميل المسموح بها",
+   "good": "الترصيص داخل الحد وبدون انبعاج",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "materials",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-132",
+   "text": "تأكد من التخلص من الأكياس الفارغة في حاوية مغلقة وليس على الأرض",
+   "good": "الأكياس الفارغة في حاوية مغلقة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-133",
+   "text": "تحقق من عدم نفض أو رج الأكياس الفارغة في الهواء داخل المنطقة",
+   "good": "التخلص يتم بدون تحريك الغبار",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "waste",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-134",
+   "text": "راجع توثيق التخلص من الحاويات التالفة وعدم إعادة استخدامها",
+   "good": "التخلص موثق والحاوية لم تُستخدم",
+   "sev": "Major",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "waste",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-135",
+   "text": "تأكد من توثيق إتلاف المواد منتهية الصلاحية قبل إخراجها من المنطقة",
+   "good": "الإتلاف موثق بالكمية والتوقيع",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "waste",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-136",
+   "text": "تحقق من حضور شاهد أثناء إتلاف المواد أو المطبوعات",
+   "good": "السجل يحمل توقيع شاهد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "waste",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-137",
+   "text": "راجع فصل المخلفات الخطرة عن العامة في حاويات مختلفة ومعنونة",
+   "good": "كل نوع في حاويته المعنونة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-139",
+   "text": "تحقق من وضع مخلفات المذيبات في حاوية مؤرضة ومغلقة",
+   "good": "الحاوية مغلقة وموصولة بالأرضي",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "waste",
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-144",
+   "text": "تحقق من سلامة فراشي أو عوازل أسفل الأبواب",
+   "good": "العوازل سليمة وتلامس الأرض",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "pest",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-146",
+   "text": "راجع دراسة توزيع الحرارة (temperature mapping) للمنطقة وسريانها",
+   "good": "الدراسة سارية وتغطي كل المواقع",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 3",
+   "tags": [
+    "utilities",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-148",
+   "text": "راجع سجل تغيير فلاتر الهواء وتاريخ آخر تغيير",
+   "good": "الفلتر مستبدل في موعده",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "utilities",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "STG-149",
+   "text": "تأكد من وجود حركة هواء كافية وعدم وجود مناطق راكدة في المنطقة",
+   "good": "لا يوجد تراكم غبار في زوايا راكدة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-150",
+   "text": "تحقق من عمل أجهزة إزالة الرطوبة أو التحكم فيها ومطابقة القراءة للمدى",
+   "good": "الرطوبة داخل المدى والجهاز يعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-151",
+   "text": "افحص الأسطح الباردة بحثاً عن تكاثف أو ماء متجمع تحتها",
+   "good": "لا يوجد تكاثف ولا ماء متجمع",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "surfaces",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-153",
+   "text": "تحقق من عدم وجود ألواح سقف مفقودة أو مفتوحة",
+   "good": "كل الألواح مركبة ومغلقة",
+   "sev": "Major",
+   "ref": "21 CFR 211.42",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "STG-154",
+   "text": "تأكد من عدم وجود عزل مكشوف أو ألياف ظاهرة في المنطقة",
+   "good": "كل العزل مغطى ومحمي",
+   "sev": "Major",
+   "ref": "21 CFR 211.42",
+   "tags": [
+    "surfaces",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "STG-155",
+   "text": "راجع جدول تنظيف الأرفف العالية وأعلى الخزائن وتأكد من تنفيذه",
+   "good": "التنظيف منفذ في موعده ومسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-156",
+   "text": "تحقق من أن سجل التنظيف يشمل أعلى الأرفف والأسطح العلوية وليس الأرض فقط",
+   "good": "السجل يغطي كل الأسطح",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-157",
+   "text": "تأكد من نظافة حاملات الملصقات (label holders) ووضوح الرؤية من خلالها",
+   "good": "الحاملات نظيفة والملصقات مقروءة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-158",
+   "text": "تحقق من نظافة أسطح البراميل بحيث يمكن قراءة الملصق دون مسحه",
+   "good": "الملصقات مقروءة والأسطح نظيفة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-160",
+   "text": "تأكد من وجود قائمة محدثة بالأشخاص المصرح لهم بالدخول للمنطقة",
+   "good": "القائمة محدثة ومعتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.16",
+   "tags": [
+    "people",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-161",
+   "text": "تحقق من إحكام غطاء الحاوية الوسيطة (IBC) ووجود الـgasket سليماً",
+   "good": "الغطاء محكم والـgasket سليم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.41",
+   "tags": [
+    "equipment",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-162",
+   "text": "تأكد من إغلاق صمام التفريغ في الـIBC وتركيب السدادة الواقية",
+   "good": "الصمام مغلق والسدادة مركبة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-163",
+   "text": "تحقق من توصيل الـIBC بالأرضي عند التعامل مع مواد قابلة للكهرباء الساكنة",
+   "good": "التأريض موصول قبل أي نقل",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "safety"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-164",
+   "text": "راجع ملصق الـIBC وتأكد من المنتج والدفعة والكمية والمرحلة",
+   "good": "الملصق كامل ومقروء",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "STG-165",
+   "text": "تحقق من استخدام أكياس التجفيف (desiccant) في حاويات الـbulk الحساسة للرطوبة وتوثيقها",
+   "good": "الاستخدام مسجل والكيس سليم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-166",
+   "text": "تأكد من عدم بقاء كيس التجفيف داخل الحاوية عند صرف المادة للإنتاج",
+   "good": "لا يوجد أي desiccant في المنتج",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "materials",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-167",
+   "text": "تحقق من تخزين المواد الحساسة للرطوبة في منطقة جافة أو معتمدة لذلك",
+   "good": "الرطوبة داخل المدى والمادة محمية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "materials",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-168",
+   "text": "تأكد من تخزين الأقراص النصف مصنعة في براميل مغلقة ببطانة سليمة",
+   "good": "البرميل مغلق والـliner سليم",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.41",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-169",
+   "text": "تحقق من عدم فتح براميل الـbulk في الـstaging إلا لسحب عينة موثق",
+   "good": "لا يوجد فتح غير مبرر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-170",
+   "text": "تأكد من حفظ رولات الـPVC والـAlu واقفة ومحمية من التلف في الـstaging",
+   "good": "الرولات واقفة ومغطاة وبدون انبعاج",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-171",
+   "text": "افحص أطراف رولات مواد التغليف للتأكد من عدم تلفها أو تلوثها",
+   "good": "الأطراف سليمة ونظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.52",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-172",
+   "text": "راجع ملصق كل رول وتأكد من نوع المادة والعرض ورقم التشغيلة",
+   "good": "الملصق يحمل النوع والعرض والدفعة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.122",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-173",
+   "text": "تحقق من عدم تعرض رولات الـAlu للرطوبة أو التكاثف أثناء التخزين",
+   "good": "الرولات جافة وبدون تكاثف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "materials",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-174",
+   "text": "تأكد من فصل منطقة الحاويات الفارغة عن الحاويات المملوءة",
+   "good": "فصل واضح بمسافة أو حاجز",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "materials",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-175",
+   "text": "تحقق من نظافة الحاويات الفارغة وتغطيتها قبل الاستخدام",
+   "good": "الحاويات نظيفة ومغطاة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-177",
+   "text": "راجع موقع انتظار الـbulk المخصص للتغليف وكونه خارج المنطقة النظيفة حسب التصميم",
+   "good": "الموقع مطابق للمخطط والمعتمد",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3",
+   "tags": [
+    "materials",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-178",
+   "text": "تحقق من توثيق نقل الـbulk من الـstaging إلى خط التغليف بالتوقيع والوقت",
+   "good": "النقل موثق من الطرفين",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-179",
+   "text": "تأكد من تسجيل وقت خروج كل حاوية من الـstaging ووقت دخولها للخط",
+   "good": "الوقتان مسجلان وبدون فراغ",
+   "sev": "Major",
+   "ref": "21 CFR 211.111",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-180",
+   "text": "تحقق من تخصيص عربة أو حاوية لكل منتج وعدم التبادل بدون تنظيف",
+   "good": "كل منتج بعربته أو بعد تنظيف موثق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "STG-182",
+   "text": "راجع التزام العاملين في الـstaging بارتداء الزي المخصص للمنطقة",
+   "good": "الزي مطابق لمتطلب المنطقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-184",
+   "text": "تأكد من استخدام القفازات عند التعامل مع الحاويات المفتوحة أو الأكياس",
+   "good": "القفازات مستخدمة عند الحاجة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-185",
+   "text": "تحقق من وجود نقطة غسل أو تعقيم أيدي عند مدخل المنطقة",
+   "good": "النقطة موجودة ومزودة بالمستلزمات",
+   "sev": "Major",
+   "ref": "21 CFR 211.52",
+   "tags": [
+    "people",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-186",
+   "text": "راجع تكرار تنظيف أرضية الـstaging وتوثيقه في السجل",
+   "good": "التنظيف منفذ حسب الجدول ومسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-187",
+   "text": "تأكد من تنظيف أي مسحوق منسكب على الأرض فوراً وبطريقة لا تنشر الغبار",
+   "good": "لا يوجد مسحوق على الأرض والتنظيف موثق",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-189",
+   "text": "تحقق من نظافة فتحات الصرف ووجود غطاء محكم عليها",
+   "good": "الصرف نظيف ومغطى",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "cleaning",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-190",
+   "text": "تأكد من عدم وجود ماء راكد حول الصرف أو في أي زاوية",
+   "good": "الأرضية جافة تماماً",
+   "sev": "Major",
+   "ref": "21 CFR 211.42",
+   "tags": [
+    "surfaces",
+    "pest"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-192",
+   "text": "راجع إغلاق سجل الـstaging في نهاية الوردية وعدم تركه مفتوحاً",
+   "good": "السجل مغلق وموقّع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-193",
+   "text": "تحقق من وجود تسليم موثق بين الورديات يشمل المواد الموجودة في المنطقة",
+   "good": "التسليم مكتوب وموقّع من الطرفين",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-194",
+   "text": "راجع الملاحظات المفتوحة من الوردية السابقة ومتابعتها",
+   "good": "كل ملاحظة مغلقة أو موثقة كقيد التنفيذ",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-195",
+   "text": "تأكد من وجود جولة موثقة للمشرف على المنطقة مع ملاحظات مكتوبة",
+   "good": "الجولة مسجلة بتاريخ وتوقيع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1, 1.4(xvii)",
+   "tags": [
+    "documentation",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-196",
+   "text": "راجع سجل الجولات الرقابية من QA على منطقة الـstaging",
+   "good": "الجولات موثقة والملاحظات متابعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-197",
+   "text": "تحقق من تنفيذ التفتيش الذاتي (self inspection) على المنطقة حسب الجدول",
+   "good": "التفتيش منفذ وخطته موثقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1, 1.4(xvii)",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-198",
+   "text": "راجع الإجراءات التصحيحية (CAPA) الناتجة عن آخر تفتيش ومدى إغلاقها",
+   "good": "كل إجراء مغلق أو له موعد متابعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "STG-199",
+   "text": "تأكد من عدم وجود أي حاوية بدون تاريخ دخول للمنطقة",
+   "good": "كل حاوية لها تاريخ دخول مسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.111",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "STG-200",
+   "text": "راجع مطابقة محتوى المنطقة مع ما هو مسجل في النظام في نهاية الوردية",
+   "good": "الجرد الفعلي مطابق للسجل",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  }
+ ]
+}

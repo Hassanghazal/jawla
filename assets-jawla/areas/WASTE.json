@@ -1,0 +1,2564 @@
+{
+ "area_code": "WASTE",
+ "area_name_ar": "الريجكت والمخلفات",
+ "items": [
+  {
+   "id": "WASTE-001",
+   "text": "تحقق من وجود سلة waste مخصصة لكل نوع مخلفات",
+   "good": "سلات منفصلة حسب النوع",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-002",
+   "text": "تحقق من مطابقة لون السلة لكود الألوان المعتمد",
+   "good": "اللون مطابق للدليل",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "bin",
+    "colour code"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-003",
+   "text": "تحقق من وسم كل سلة بوضوح",
+   "good": "ملصق يوضح نوع المخلف",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-004",
+   "text": "تحقق من إغلاق السلة بغطاء محكم",
+   "good": "الغطاء مغلق دائماً",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "closing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-005",
+   "text": "تحقق من استخدام liner داخلي مناسب",
+   "good": "liner سليم وغير ممزق",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "liner"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-006",
+   "text": "تحقق من عدم امتلاء السلة فوق الحد",
+   "good": "أقل من الحد المعتمد في السياسة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "capacity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-007",
+   "text": "تحقق من حالة السلة نفسها",
+   "good": "سليمة بلا شقوق أو صدأ",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "bin",
+    "condition"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-008",
+   "text": "تحقق من نظافة السلة من الخارج",
+   "good": "نظيفة بلا أثر منتج",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "bin",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-009",
+   "text": "تحقق من وضع السلة في مكانها المحدد",
+   "good": "لا تعيق الحركة أو مخارج الطوارئ",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "bin",
+    "placement"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-010",
+   "text": "تحقق من وجود سلة للـrejects منفصلة عن الـgeneral waste",
+   "good": "سلتان منفصلتان",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "segregation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-011",
+   "text": "تحقق من عدم استخدام سلة الـrejects لأغراض أخرى",
+   "good": "مخصصة للمخلفات فقط",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-012",
+   "text": "تحقق من وجود حاوية للمواد الحادة بشكل خاص",
+   "good": "حاوية صلبة مقاومة للثقب",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "bin",
+    "sharps"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-013",
+   "text": "تحقق من عدم وجود أكياس waste متروكة على الأرض",
+   "good": "لا أكياس مفتوحة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-014",
+   "text": "تحقق من تغيير الـliner عند الامتلاء وربطه",
+   "good": "مغلق ومربوط قبل النقل",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "closing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-015",
+   "text": "تحقق من وسم الكيس عند نقله بالمنتج والـarea",
+   "good": "ملصق واضح",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-016",
+   "text": "تحقق من عدم وجود مخلفات مختلطة في السلة",
+   "good": "كل سلة نوع واحد",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "segregation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-018",
+   "text": "تحقق من تخصيص سلة لمخلفات الـprinted packaging",
+   "good": "سلة منفصلة وموسومة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.21",
+   "tags": [
+    "bin",
+    "packaging"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-019",
+   "text": "تحقق من عدم إلقاء وثائق في سلة مخلفات الإنتاج",
+   "good": "سلة وثائق منفصلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "bin",
+    "documents"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-020",
+   "text": "تحقق من إمكانية تنظيف السلات",
+   "good": "سلات قابلة للتنظيف",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "bin",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-021",
+   "text": "تحقق من وجود عدد كافٍ من السلات في الـarea",
+   "good": "عدد مناسب لكمية المخلفات",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "bin",
+    "capacity"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-022",
+   "text": "تحقق من عدم استخدام سلات مرقعة أو مؤقتة",
+   "good": "سلات معتمدة فقط",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "bin",
+    "condition"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-023",
+   "text": "تحقق من وسم السلة بالـarea أو الـline التي تخدمها",
+   "good": "ملصق يوضح الـarea والـline",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "bin",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-024",
+   "text": "تحقق من تسجيل تغيير الأكياس في سجل الـarea",
+   "good": "مسجل عند الحاجة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "bin",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-025",
+   "text": "تحقق من عدم ترك السلة مفتوحة أثناء العملية",
+   "good": "تُفتح لحظياً فقط",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "closing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-026",
+   "text": "تحقق من وجود سلة مناسبة للبودرة والغبار",
+   "good": "سلة مغلقة وموسومة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "dust"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-027",
+   "text": "تحقق من وجود حاوية معدنية للمواد القابلة للاشتعال عند الحاجة",
+   "good": "حاوية معدنية بغطاء",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.44",
+   "tags": [
+    "bin",
+    "flammable"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-028",
+   "text": "تحقق من عدم تجاوز وزن الكيس المسموح",
+   "good": "ضمن حد الحمل اليدوي",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "bin",
+    "handling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-029",
+   "text": "تحقق من مسار إخراج الأكياس دون تلويث الـarea",
+   "good": "مسار محدد ومعروف",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "route"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-030",
+   "text": "تحقق من وجود سلة rejects قريبة من ماكينة الـcompression",
+   "good": "قريبة وموسومة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "bin",
+    "rejects"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-031",
+   "text": "تحقق من وزن كل حاوية rejects قبل النقل",
+   "good": "الوزن مسجل",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 16.4",
+   "tags": [
+    "reconciliation",
+    "weight"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-032",
+   "text": "تحقق من مطابقة كمية الـrejects للمتوقع",
+   "good": "ضمن الحدود المعتمدة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 16.4",
+   "tags": [
+    "reconciliation",
+    "yield"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-033",
+   "text": "تحقق من حساب الـyield الفعلي بعد خصم الـrejects",
+   "good": "محسوب ومسجل",
+   "sev": "Critical",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "yield",
+    "reconciliation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-034",
+   "text": "تحقق من وجود تفسير لأي فرق كبير في الـreconciliation",
+   "good": "مبرر موثق",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 16.34",
+   "tags": [
+    "reconciliation",
+    "discrepancy"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WASTE-035",
+   "text": "تحقق من تسجيل كميات الـrejects في الـBatch Record",
+   "good": "مسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.20",
+   "tags": [
+    "reconciliation",
+    "batch record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-036",
+   "text": "تحقق من مطابقة أرقام الـbatch على حاويات الـrejects",
+   "good": "مطابقة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "traceability"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-037",
+   "text": "تحقق من عدم خلط rejects من batches مختلفة",
+   "good": "حاوية لكل batch",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "rejects",
+    "segregation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-038",
+   "text": "تحقق من إجراء reconciliation للأقراص المرفوضة",
+   "good": "العدد والوزن متطابقان",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 16.4",
+   "tags": [
+    "reconciliation",
+    "tablets"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-039",
+   "text": "تحقق من إجراء reconciliation لمواد التعبئة",
+   "good": "الكميات متطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.21",
+   "tags": [
+    "reconciliation",
+    "packaging"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-040",
+   "text": "تحقق من معالجة الفرق في الـprinted packaging materials",
+   "good": "investigation موثقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.21",
+   "tags": [
+    "reconciliation",
+    "investigation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-041",
+   "text": "تحقق من استخدام balance معايرة لوزن الـrejects",
+   "good": "معايرة سارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "reconciliation",
+    "balance"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-042",
+   "text": "تحقق من تسجيل أوزان الـrejects في سجل منفصل عند الحاجة",
+   "good": "سجل منظم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "reconciliation",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-043",
+   "text": "تحقق من عدم إعادة الـrejects للعملية بدون موافقة",
+   "good": "ممنوع بدون اعتماد",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.29",
+   "tags": [
+    "rejects",
+    "rework"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-044",
+   "text": "تحقق من وجود موافقة مكتوبة لأي rework أو recovery",
+   "good": "معتمدة من الـQA",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.29",
+   "tags": [
+    "rework",
+    "authorization"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-045",
+   "text": "تحقق من تسجيل كميات المواد المعاد استخدامها",
+   "good": "مسجلة في الـBatch Record",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.29",
+   "tags": [
+    "rework",
+    "record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-046",
+   "text": "تحقق من مطابقة كمية الـdust المجمعة للمتوقع",
+   "good": "منطقية ومقارنة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 16.4",
+   "tags": [
+    "reconciliation",
+    "dust"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-047",
+   "text": "تحقق من مراجعة الـreconciliation من شخص ثانٍ",
+   "good": "مراجعة موقعة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 6",
+   "tags": [
+    "reconciliation",
+    "verification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-048",
+   "text": "تحقق من عدم استخدام أرقام تقديرية في الـreconciliation",
+   "good": "أرقام فعلية موزونة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.7",
+   "tags": [
+    "reconciliation",
+    "data integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-049",
+   "text": "تحقق من تسجيل وقت بدء وانتهاء جمع الـrejects",
+   "good": "مسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "reconciliation",
+    "time"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-050",
+   "text": "تحقق من وجود حد أقصى للـrejects المسموح قبل الإيقاف",
+   "good": "حد معتمد ومعلن",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.26",
+   "tags": [
+    "rejects",
+    "limit"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-051",
+   "text": "تحقق من الإجراء عند تجاوز حد الـrejects",
+   "good": "إيقاف وتحقيق موثق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "rejects",
+    "deviation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WASTE-052",
+   "text": "تحقق من مطابقة وزن الأقراص المرفوضة لعددها",
+   "good": "الوزن والعدد متسقان",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 16.4",
+   "tags": [
+    "reconciliation",
+    "tablets"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-053",
+   "text": "تحقق من تسجيل سبب رفض كل كمية",
+   "good": "سبب واضح لكل كمية",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "reason"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-054",
+   "text": "تحقق من عدم وجود rejects بدون وسم في الـarea",
+   "good": "كل كمية موسومة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "labelling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-055",
+   "text": "تحقق من تحديث سجل الـrejects يومياً",
+   "good": "محدث",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "rejects",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-056",
+   "text": "تحقق من مقارنة كميات الـrejects بين الورديات",
+   "good": "مقارنة موثقة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 16.4",
+   "tags": [
+    "reconciliation",
+    "trend"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-057",
+   "text": "تحقق من إبلاغ الـQA بأي زيادة غير معتادة",
+   "good": "إبلاغ موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "rejects",
+    "escalation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WASTE-058",
+   "text": "تحقق من إجراء reconciliation للسوائل المتبقية",
+   "good": "مسجل",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 16.4",
+   "tags": [
+    "reconciliation",
+    "liquid"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-059",
+   "text": "تحقق من عدم إلقاء rejects في سلة عامة بدون تسجيل",
+   "good": "مسجل وموسوم",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-060",
+   "text": "تحقق من مطابقة سجل الـrejects مع سجل الإتلاف",
+   "good": "متطابقان",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "reconciliation",
+    "destruction"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-061",
+   "text": "تحقق من وسم حاويات الـrejects بكلمة REJECTED",
+   "good": "ملصق واضح باللون المعتمد",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "labelling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-062",
+   "text": "تحقق من وسم حاويات الـquarantine بشكل صحيح",
+   "good": "كلمة QUARANTINE واضحة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 12.18",
+   "tags": [
+    "quarantine",
+    "labelling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-063",
+   "text": "تحقق من فصل الـrejects عن المواد المعتمدة",
+   "good": "مساحة منفصلة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 12.19",
+   "tags": [
+    "segregation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-064",
+   "text": "تحقق من عدم بقاء rejects في منطقة الإنتاج بعد الوردية",
+   "good": "تُنقل لمساحة مخصصة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "rejects",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-065",
+   "text": "تحقق من استخدام حاويات مخصصة للـrejects",
+   "good": "حاويات معتمدة وموسومة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "container"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-066",
+   "text": "تحقق من إغلاق حاويات الـrejects",
+   "good": "مغلقة ومحكمة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "closing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-067",
+   "text": "تحقق من عدم إعادة تعبئة حاويات الـrejects في حاويات منتج",
+   "good": "ممنوع تماماً",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "segregation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-068",
+   "text": "تحقق من الفصل بين rejects الأقراص والبودرة",
+   "good": "حاويات منفصلة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-069",
+   "text": "تحقق من وسم rejects مواد التعبئة بالمنتج والدفعة",
+   "good": "ملصق كامل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.21",
+   "tags": [
+    "packaging",
+    "rejects"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-070",
+   "text": "تحقق من حفظ الـrejects في مكان لا يعترض مسار المواد",
+   "good": "مكان مخصص",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.19",
+   "tags": [
+    "segregation",
+    "layout"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-071",
+   "text": "تحقق من عدم وجود rejects داخل الـweighing area",
+   "good": "ممنوعة داخل الـarea",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.19",
+   "tags": [
+    "segregation",
+    "weighing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-072",
+   "text": "تحقق من فصل الـrejects عن عينات الـretention",
+   "good": "منفصلة تماماً",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 12.19",
+   "tags": [
+    "segregation",
+    "retention"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-073",
+   "text": "تحقق من وجود مساحة محددة وموسومة للـrejects في المخزن",
+   "good": "مساحة معتمدة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.19",
+   "tags": [
+    "rejects",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-074",
+   "text": "تحقق من عدم تراكم rejects لأكثر من الحد الزمني",
+   "good": "تُنقل في الوقت المحدد",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "rejects",
+    "accumulation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-075",
+   "text": "تحقق من تسجيل rejects في سجل المخزن عند الاستلام",
+   "good": "مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "rejects",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-076",
+   "text": "تحقق من مطابقة الملصق على الحاوية مع محتواها",
+   "good": "مطابق",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "labelling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-077",
+   "text": "تحقق من عدم استخدام حاويات rejects لتخزين مواد سليمة",
+   "good": "ممنوع",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "segregation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-078",
+   "text": "تحقق من وجود غطاء محكم على حاويات rejects البودرة",
+   "good": "مغلقة لمنع الانتشار",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "rejects",
+    "dust"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-079",
+   "text": "تحقق من عدم وجود تسريب من حاويات rejects",
+   "good": "سليمة ومغلقة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-080",
+   "text": "تحقق من فصل rejects التي تحتاج تحقيقاً عن تلك المعتمدة للإتلاف",
+   "good": "فصل واضح",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "status"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WASTE-081",
+   "text": "تحقق من وضع ملصق HOLD على rejects تحت التحقيق",
+   "good": "ملصق HOLD واضح",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 12.19",
+   "tags": [
+    "rejects",
+    "hold"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WASTE-082",
+   "text": "تحقق من عدم نقل rejects من area إلى أخرى بدون توثيق",
+   "good": "نقل موثق",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "transfer"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-083",
+   "text": "تحقق من نظافة مساحة تخزين الـrejects",
+   "good": "نظيفة وجافة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "rejects",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-085",
+   "text": "تحقق من تهوية مساحة الـrejects",
+   "good": "تهوية كافية",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 12.30",
+   "tags": [
+    "ventilation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-086",
+   "text": "تحقق من إضاءة مساحة الـrejects",
+   "good": "إضاءة كافية للفحص",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 12.32",
+   "tags": [
+    "lighting"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-087",
+   "text": "تحقق من عدم وجود مواد كيميائية مع الـrejects",
+   "good": "فصل تام",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.44",
+   "tags": [
+    "segregation",
+    "chemical"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-088",
+   "text": "تحقق من فصل الـrejects الخاصة بكل منتج",
+   "good": "منفصلة حسب المنتج",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "WASTE-089",
+   "text": "تحقق من وجود بطاقة تعريف على كل حاوية rejects",
+   "good": "بطاقة كاملة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-090",
+   "text": "تحقق من عدم فتح حاويات rejects بدون تصريح",
+   "good": "مقفلة أو محمية",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "control"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-091",
+   "text": "تحقق من تسجيل أي فتح لحاوية rejects",
+   "good": "مسجل",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "rejects",
+    "record"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WASTE-092",
+   "text": "تحقق من فصل الـrejects الصلبة عن السائلة",
+   "good": "حاويات منفصلة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.44",
+   "tags": [
+    "segregation",
+    "liquid"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-093",
+   "text": "تحقق من عدم استخدام مساحة الـrejects لعبور الأشخاص",
+   "good": "مسار منفصل",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 12.10",
+   "tags": [
+    "layout"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-094",
+   "text": "تحقق من التخلص من rejects في نفس اليوم عند الإمكان",
+   "good": "لا تخزين طويل",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "rejects",
+    "accumulation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-095",
+   "text": "تحقق من وجود مساحة كافية لحاويات الـrejects",
+   "good": "لا تكدس",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 12.26",
+   "tags": [
+    "rejects",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-096",
+   "text": "تحقق من وجود حاوية sharps مخصصة في الـarea",
+   "good": "حاوية صلبة بفتحة صغيرة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "sharps",
+    "container"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-097",
+   "text": "تحقق من عدم امتلاء حاوية الـsharp فوق الحد",
+   "good": "أقل من ثلاثة أرباع",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "sharps",
+    "capacity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-098",
+   "text": "تحقق من إغلاق حاوية الـsharp بعد الاستخدام",
+   "good": "مغلقة دائماً",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "sharps",
+    "closing"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-099",
+   "text": "تحقق من وسم حاوية الـsharp بشكل صحيح",
+   "good": "ملصق واضح",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "sharps",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-100",
+   "text": "تحقق من عدم وجود شفرات أو زجاج مكسور في سلة عادية",
+   "good": "في الحاوية المخصصة فقط",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "sharps",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-101",
+   "text": "تحقق من التخلص من الشفرات المستعملة فوراً",
+   "good": "لا شفرات متروكة على الأسطح",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "sharps"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-102",
+   "text": "تحقق من وجود أداة آمنة لالتقاط الزجاج المكسور",
+   "good": "فرشاة ومجرفة مخصصة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "sharps",
+    "spill"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-103",
+   "text": "تحقق من وجود إجراء موثق عند كسر زجاج في الـarea",
+   "good": "إجراء معروف ومطبق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "glass",
+    "spill"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-104",
+   "text": "تحقق من التخلص من الأمبولات الزجاجية في حاوية صلبة",
+   "good": "حاوية مخصصة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "glass",
+    "sharps"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-105",
+   "text": "تحقق من عدم إعادة استخدام حاويات الـsharp",
+   "good": "تُستخدم مرة واحدة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "sharps"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-106",
+   "text": "تحقق من إغلاق حاوية الـsharp نهائياً قبل النقل",
+   "good": "مقفلة وموسومة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "sharps",
+    "closing"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-107",
+   "text": "تحقق من تسليم حاوية الـsharp لجهة مرخصة",
+   "good": "سجل تسليم",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "sharps",
+    "disposal"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-108",
+   "text": "تحقق من وجود حاوية sharp قريبة من نقطة الاستخدام",
+   "good": "قريبة وسهلة الوصول",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "sharps",
+    "placement"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-109",
+   "text": "تحقق من عدم وضع السوائل في حاوية الـsharp",
+   "good": "ممنوع",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "sharps"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-111",
+   "text": "تحقق من تواريخ انتهاء المواد الخام في الـarea",
+   "good": "لا مواد منتهية",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.15",
+   "tags": [
+    "expiry"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-112",
+   "text": "تحقق من تواريخ انتهاء مواد التعبئة",
+   "good": "لا مواد منتهية",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.22",
+   "tags": [
+    "expiry",
+    "packaging"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-113",
+   "text": "تحقق من فصل المواد المنتهية ووسمها",
+   "good": "معزولة وموسومة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "expiry",
+    "segregation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-115",
+   "text": "تحقق من تواريخ انتهاء الكواشف في المحطة",
+   "good": "سارية",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.34",
+   "tags": [
+    "expiry",
+    "reagent"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-116",
+   "text": "تحقق من تواريخ انتهاء وسائط التنظيف",
+   "good": "سارية",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 14.34",
+   "tags": [
+    "expiry",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-117",
+   "text": "تحقق من وجود نظام إنذار لتواريخ الانتهاء",
+   "good": "نظام متابعة فعال",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.15",
+   "tags": [
+    "expiry",
+    "system"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-118",
+   "text": "تحقق من مراجعة تواريخ الانتهاء دورياً",
+   "good": "مراجعة موثقة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.15",
+   "tags": [
+    "expiry",
+    "review"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-119",
+   "text": "تحقق من عدم إعادة تعبئة مادة منتهية في حاوية جديدة",
+   "good": "ممنوع",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "expiry",
+    "data integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-120",
+   "text": "تحقق من إتلاف المواد المنتهية بمسار معتمد",
+   "good": "إتلاف موثق",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "expiry",
+    "destruction"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-121",
+   "text": "تحقق من تسجيل إتلاف المواد المنتهية",
+   "good": "سجل كامل",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "expiry",
+    "record"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-122",
+   "text": "تحقق من عدم تخزين مواد منتهية مع مواد سليمة",
+   "good": "فصل تام",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 12.19",
+   "tags": [
+    "expiry",
+    "segregation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-123",
+   "text": "تحقق من وسم المواد المنتهية بكلمة EXPIRED",
+   "good": "ملصق واضح",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "expiry",
+    "labelling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-124",
+   "text": "تحقق من عدم استخدام مواد قاربت الانتهاء بدون تقييم",
+   "good": "تقييم موثق",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.15",
+   "tags": [
+    "expiry",
+    "assessment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-125",
+   "text": "تحقق من وجود قائمة بالمواد قاربت الانتهاء",
+   "good": "قائمة محدثة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 14.15",
+   "tags": [
+    "expiry",
+    "list"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-126",
+   "text": "تحقق من عدم وجود مواد مجهولة التاريخ في الـarea",
+   "good": "كل مادة بتاريخ واضح",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.13",
+   "tags": [
+    "expiry",
+    "labelling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-127",
+   "text": "تحقق من التخلص من الـrejects المنتهية",
+   "good": "إتلاف موثق",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "expiry",
+    "destruction"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-128",
+   "text": "تحقق من عدم إعادة تدوير مواد منتهية في منتج جديد",
+   "good": "ممنوع تماماً",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.29",
+   "tags": [
+    "expiry",
+    "rework"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-129",
+   "text": "تحقق من تسجيل المواد المنتهية في سجل المخزن",
+   "good": "مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "expiry",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-131",
+   "text": "تحقق من وجود مسار محدد لنقل المخلفات",
+   "good": "مسار معتمد وموثق",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "route",
+    "flow"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-132",
+   "text": "تحقق من عدم مرور المخلفات عبر مناطق الإنتاج النظيفة",
+   "good": "مسار منفصل",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 12.10",
+   "tags": [
+    "route",
+    "cross contamination"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-133",
+   "text": "تحقق من توقيت نقل المخلفات",
+   "good": "خارج أوقات الإنتاج الحساسة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "route",
+    "timing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-134",
+   "text": "تحقق من استخدام عربة مخصصة للمخلفات",
+   "good": "عربة مخصصة وموسومة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "route",
+    "trolley"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-135",
+   "text": "تحقق من عدم استخدام عربة المخلفات للمواد السليمة",
+   "good": "ممنوعة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 16.12",
+   "tags": [
+    "route",
+    "cross contamination"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-136",
+   "text": "تحقق من نظافة عربة المخلفات بعد كل استخدام",
+   "good": "تنظيف موثق",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "route",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-137",
+   "text": "تحقق من عدم مرور المخلفات في مسار المواد الخام",
+   "good": "مسارات منفصلة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 12.10",
+   "tags": [
+    "route",
+    "flow"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-138",
+   "text": "تحقق من إغلاق الأكياس أثناء النقل",
+   "good": "مغلقة تماماً",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "route",
+    "closing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-139",
+   "text": "تحقق من عدم تساقط مخلفات أثناء النقل",
+   "good": "مسار نظيف",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "route",
+    "spill"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-140",
+   "text": "تحقق من وجود إجراء للتعامل مع تساقط مخلفات",
+   "good": "إجراء معروف ومطبق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "route",
+    "spill"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WASTE-141",
+   "text": "تحقق من تسجيل وقت خروج المخلفات من الـarea",
+   "good": "مسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "route",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-142",
+   "text": "تحقق من الفصل الزمني عند استخدام نفس المصعد للمواد والمخلفات",
+   "good": "فصل زمني موثق",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "route",
+    "flow"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-143",
+   "text": "تحقق من عدم تخزين مخلفات في الممرات",
+   "good": "الممرات خالية",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "route",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-144",
+   "text": "تحقق من مطابقة مسار المخلفات لخطة تدفق المواد",
+   "good": "مطابق",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.10",
+   "tags": [
+    "route",
+    "layout"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-145",
+   "text": "تحقق من وجود نقاط تجميع وسيطة موسومة",
+   "good": "نقاط محددة وموسومة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "route",
+    "collection"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-146",
+   "text": "تحقق من عدم فتح أكياس المخلفات في نقاط التجميع",
+   "good": "مغلقة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "route",
+    "closing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-147",
+   "text": "تحقق من نظافة نقاط التجميع الوسيطة",
+   "good": "نظيفة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "route",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-148",
+   "text": "تحقق من وجود لوحات إرشادية لمسار المخلفات",
+   "good": "لوحات واضحة",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "route",
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-149",
+   "text": "تحقق من فصل مسار مخلفات التعبئة عن مسار المنتج",
+   "good": "فصل واضح",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.10",
+   "tags": [
+    "route",
+    "packaging"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-150",
+   "text": "تحقق من عدم نقل المخلفات عبر غرفة الـweighing",
+   "good": "ممنوع",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 12.10",
+   "tags": [
+    "route",
+    "weighing"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-151",
+   "text": "تحقق من التخلص من مخلفات الـchangeover قبل بدء منتج جديد",
+   "good": "موثق",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 16.12",
+   "tags": [
+    "route",
+    "changeover"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ]
+  },
+  {
+   "id": "WASTE-152",
+   "text": "تحقق من عدم وجود مخلفات متروكة بعد الوردية في الـarea",
+   "good": "الـarea خالية",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "route",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-153",
+   "text": "تحقق من استخدام سلال مغلقة عند النقل اليدوي",
+   "good": "مغلقة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "route",
+    "handling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-154",
+   "text": "تحقق من عدم تلوث الـcorridor بأثر المخلفات",
+   "good": "أرضية نظيفة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "route",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-155",
+   "text": "تحقق من تسجيل أي حادث تساقط أو تلوث",
+   "good": "مسجل ومحقق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "route",
+    "deviation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WASTE-156",
+   "text": "تحقق من وجود مساحة مخصصة لتخزين الـrejects قبل الإتلاف",
+   "good": "مساحة معتمدة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.44",
+   "tags": [
+    "storage",
+    "rejects"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-157",
+   "text": "تحقق من قفل مساحة تخزين الـrejects",
+   "good": "مقفلة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.44",
+   "tags": [
+    "storage",
+    "security"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-158",
+   "text": "تحقق من وسم مساحة التخزين بوضوح",
+   "good": "لوحة واضحة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 14.44",
+   "tags": [
+    "storage",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-159",
+   "text": "تحقق من عدم تجاوز مدة التخزين المسموحة",
+   "good": "ضمن الحد",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "storage",
+    "time limit"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-160",
+   "text": "تحقق من وجود سجل للمخلفات الداخلة والخارجة",
+   "good": "سجل محدث",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "storage",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-161",
+   "text": "تحقق من ظروف التخزين من حرارة ورطوبة",
+   "good": "مناسبة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 14.44",
+   "tags": [
+    "storage",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-162",
+   "text": "تحقق من عدم وجود مواد غذائية أو نفايات منزلية",
+   "good": "ممنوعة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "storage",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-163",
+   "text": "تحقق من فصل المواد القابلة للاشتعال",
+   "good": "خزائن منفصلة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.44",
+   "tags": [
+    "storage",
+    "flammable"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-164",
+   "text": "تحقق من فصل المواد السامة",
+   "good": "خزائن مقفلة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.44",
+   "tags": [
+    "storage",
+    "toxic"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-165",
+   "text": "تحقق من سلامة الحاويات في مساحة التخزين",
+   "good": "سليمة ومغلقة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.44",
+   "tags": [
+    "storage",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-166",
+   "text": "تحقق من عدم تراكم المياه أو السوائل",
+   "good": "مساحة جافة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 15.48",
+   "tags": [
+    "storage",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-168",
+   "text": "تحقق من وجود تهوية كافية في مساحة التخزين",
+   "good": "تهوية مناسبة",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 12.30",
+   "tags": [
+    "ventilation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-169",
+   "text": "تحقق من عدم تخزين مخلفات مباشرة على الأرض",
+   "good": "على منصات",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 14.44",
+   "tags": [
+    "storage",
+    "handling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-170",
+   "text": "تحقق من وسم كل حاوية باسم المنتج والكمية والتاريخ",
+   "good": "ملصق كامل",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.28",
+   "tags": [
+    "storage",
+    "labelling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-171",
+   "text": "تحقق من عدم خلط مخلفات من منتجات مختلفة",
+   "good": "فصل واضح",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "storage",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-172",
+   "text": "تحقق من إمكانية الوصول للحاويات بأمان",
+   "good": "مساحة كافية",
+   "sev": "Minor",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "storage",
+    "access"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WASTE-173",
+   "text": "تحقق من وجود إنارة كافية في مساحة التخزين",
+   "good": "إنارة كافية",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 12.32",
+   "tags": [
+    "lighting"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-174",
+   "text": "تحقق من عدم وجود مخلفات في مساحة تخزين المواد السليمة",
+   "good": "فصل تام",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 12.19",
+   "tags": [
+    "storage",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-175",
+   "text": "تحقق من تسجيل أي فرق بين الكمية المخزنة والكمية المسلمة للإتلاف",
+   "good": "مطابقة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 16.4",
+   "tags": [
+    "storage",
+    "reconciliation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WASTE-176",
+   "text": "تحقق من وجود سجل إتلاف لكل كمية مخلفات",
+   "good": "سجل برقم مرجعي",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "records",
+    "destruction"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-177",
+   "text": "تحقق من توقيع من نفذ الإتلاف",
+   "good": "توقيع واضح",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "records",
+    "signature"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-178",
+   "text": "تحقق من توقيع شاهد على الإتلاف",
+   "good": "witness signature",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "records",
+    "witness"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-179",
+   "text": "تحقق من مطابقة الكمية في سجل الإتلاف للكمية المسلمة",
+   "good": "مطابقة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 16.4",
+   "tags": [
+    "records",
+    "reconciliation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-180",
+   "text": "تحقق من وجود ترخيص ساري لجهة التخلص من المخلفات",
+   "good": "ترخيص ساري",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "vendor",
+    "license"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-181",
+   "text": "تحقق من وجود عقد ساري مع جهة التخلص",
+   "good": "عقد ساري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "vendor",
+    "contract"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-182",
+   "text": "تحقق من تسجيل بيانات ناقل المخلفات",
+   "good": "اسم ورقم السيارة",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "records",
+    "transport"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-183",
+   "text": "تحقق من وجود manifest أو إذن نقل للمخلفات الخطرة",
+   "good": "مستند مكتمل",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.44",
+   "tags": [
+    "records",
+    "manifest"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-184",
+   "text": "تحقق من أرشفة سجلات المخلفات",
+   "good": "مؤرشفة ومتاحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.11",
+   "tags": [
+    "records",
+    "archive"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-185",
+   "text": "تحقق من تسجيل كميات المخلفات شهرياً",
+   "good": "تقرير شهري",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "records",
+    "trend"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-186",
+   "text": "تحقق من مراجعة تقارير المخلفات من الإدارة",
+   "good": "مراجعة موثقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "records",
+    "review"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-187",
+   "text": "تحقق من تسجيل نوع المخلفات بدقة في السجل",
+   "good": "تصنيف صحيح",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "records",
+    "classification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-188",
+   "text": "تحقق من عدم وجود سجلات إتلاف مسبقة التوقيع",
+   "good": "لا توقيع قبل التنفيذ",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "records",
+    "data integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-190",
+   "text": "تحقق من مطابقة سجل الإتلاف مع سجل المخزن",
+   "good": "متطابقان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "records",
+    "reconciliation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-191",
+   "text": "تحقق من الاحتفاظ بشهادات الإتلاف من الجهة الخارجية",
+   "good": "محفوظة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "records",
+    "certificate"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-192",
+   "text": "تحقق من تسجيل مخلفات الـprinted packaging بشكل خاص",
+   "good": "سجل منفصل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.21",
+   "tags": [
+    "records",
+    "packaging"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-193",
+   "text": "تحقق من إتلاف الـprinted packaging المشوه بطريقة تمنع الاستخدام",
+   "good": "إتلاف فعلي موثق",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 14.22",
+   "tags": [
+    "records",
+    "packaging"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-194",
+   "text": "تحقق من تسجيل التخلص من العينات القديمة",
+   "good": "مسجل",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "records",
+    "samples"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-195",
+   "text": "تحقق من وجود سجل للمخلفات المرتجعة من الإنتاج",
+   "good": "مسجل",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 14.45",
+   "tags": [
+    "records",
+    "returns"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-196",
+   "text": "تحقق من إدراج بيانات المخلفات في الـProduct Quality Review",
+   "good": "مذكورة في الـPQR",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "records",
+    "pqr"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-197",
+   "text": "تحقق من تسجيل المخلفات في النظام الإلكتروني عند وجوده",
+   "good": "مسجل ومراجع",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 9",
+   "tags": [
+    "records",
+    "electronic"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-198",
+   "text": "تحقق من عدم وجود تعديلات غير موثقة في سجلات المخلفات",
+   "good": "تصحيحات موثقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.9",
+   "tags": [
+    "records",
+    "gdp"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WASTE-199",
+   "text": "تحقق من وجود إجراء لتقييم أثر المخلفات على البيئة",
+   "good": "إجراء معتمد",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "records",
+    "environment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WASTE-200",
+   "text": "تحقق من إبلاغ الـEHS بأي مخلفات غير معتادة",
+   "good": "إبلاغ موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.29",
+   "tags": [
+    "records",
+    "ehs"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  }
+ ]
+}

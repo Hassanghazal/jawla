@@ -1,0 +1,2629 @@
+{
+ "area_code": "COAT",
+ "area_name_ar": "التغليف بالفيلم - Glatt coater (Coating)",
+ "items": [
+  {
+   "id": "COAT-001",
+   "text": "افحص ثقوب الـpan (perforations) للتأكد من عدم انسدادها ببقايا الفيلم",
+   "good": "كل الثقوب مفتوحة ويمكن رؤية الضوء من خلالها",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-002",
+   "text": "تأكد من تركيب الـbaffles داخل الـpan بالعدد والوضع الصحيح وخلوها من الفيلم المتراكم",
+   "good": "الـbaffles مركبة ونظيفة وبدون طبقات قديمة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-003",
+   "text": "افحص gasket باب الـcoater للتأكد من عدم وجود تشقق أو تسريب هواء",
+   "good": "الـgasket مرن وسليم والباب محكم",
+   "sev": "Critical",
+   "ref": "21 CFR 211.65",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-004",
+   "text": "تحقق من نعومة السطح الداخلي للـpan وعدم وجود خدوش تحبس بقايا الفيلم",
+   "good": "السطح أملس ولامع وبدون خدوش",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "surfaces"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-005",
+   "text": "تأكد من نظافة زجاج المراقبة (sight glass) ووضوح الرؤية داخله",
+   "good": "الرؤية واضحة وبدون رشاش ملتصق",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-006",
+   "text": "افحص فوهات مسدسات الرش (nozzles) للتأكد من عدم انسدادها وتركيب المقاس الصحيح",
+   "good": "الفوهات نظيفة ومقاسها مطابق للـBMR",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-007",
+   "text": "اختبر شكل الرش (spray pattern) على كرت أبيض قبل بدء الرش وتأكد من انتظامه",
+   "good": "الرش دائري منتظم وبدون تقطيع أو تنقيط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-008",
+   "text": "تحقق من المسافة بين المسدس وسطح الأقراص (gun to bed distance) حسب الـBMR",
+   "good": "المسافة مضبوطة ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-009",
+   "text": "تأكد من عدد مسدسات الرش العاملة ومطابقته لعدد المسدسات في الـrecipe",
+   "good": "كل المسدسات المحددة تعمل بنفس المعدل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-010",
+   "text": "تحقق من ضغط هواء الرش (atomizing air) وضبطه على القيمة المعتمدة",
+   "good": "الضغط مطابق للـBMR وثابت أثناء الرش",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-011",
+   "text": "تأكد من ضبط معدل الرش (spray rate) وتسجيله في الفترات المحددة",
+   "good": "المعدل مطابق للمعتمد ومسجل بانتظام",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-012",
+   "text": "افحص أنبوب مضخة الرش (peristaltic tubing) للتأكد من عدم تفلطحه أو تآكله",
+   "good": "الأنبوب سليم ومقاسه صحيح وبدون تفلطح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-013",
+   "text": "تحقق من معايرة مضخة الرش أو التحقق من معدل التدفق قبل بدء الدفعة",
+   "good": "التدفق الفعلي مطابق للمطلوب وموثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-014",
+   "text": "راجع سجل استبدال أنابيب المضخة وتأكد من الالتزام بفترة الاستبدال",
+   "good": "الاستبدال في موعده ومسجل بالتاريخ",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-015",
+   "text": "تأكد من نظافة خزان تحضير الـsuspension وتعيينه بملصق يحمل اسم المنتج والدفعة",
+   "good": "الخزان نظيف وملصقه كامل ومطابق",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "equipment",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-016",
+   "text": "تحقق من عمل الـstirrer داخل الخزان بالسرعة المحددة ومنع ترسيب المادة الصلبة",
+   "good": "الـstirrer يعمل والـsuspension متجانس بدون ترسيب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-017",
+   "text": "تأكد من تصفية الـsuspension بالمنخل المحدد قبل وضعها في الخزان",
+   "good": "التصفية منفذة ومسجلة والمنخل سليم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "materials",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-018",
+   "text": "قارن لون وقوام الـsuspension بالعينة القياسية قبل الاستخدام",
+   "good": "اللون والقوام مطابقان للمرجع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-019",
+   "text": "راجع زمن صلاحية الـsuspension بعد التحضير (pot life) والتزام التشغيل به",
+   "good": "الاستخدام داخل الزمن المعتمد ومسجل بالوقت",
+   "sev": "Critical",
+   "ref": "21 CFR 211.111",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-020",
+   "text": "تحقق من درجة حرارة الـsuspension أثناء الرش ومطابقتها للمعتمد",
+   "good": "الحرارة داخل المدى ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-021",
+   "text": "تأكد من أن مياه التحضير مطابقة للمواصفة (purified water) ونتيجتها سارية",
+   "good": "نتيجة المياه سارية ومطابقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "utilities",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-022",
+   "text": "راجع ضبط حرارة هواء الدخول (inlet temperature) وتسجيلها في الفترات المحددة",
+   "good": "القيمة مطابقة ومسجلة بانتظام",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-023",
+   "text": "تحقق من تسجيل حرارة هواء الخروج (outlet temperature) ومطابقتها للمدى",
+   "good": "القيمة داخل المدى ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-024",
+   "text": "تأكد من ضبط معدل تدفق الهواء (air flow) حسب الـrecipe وعدم تغييره بدون توثيق",
+   "good": "التدفق مطابق وأي تغيير مبرر وموثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-025",
+   "text": "تحقق من قراءة نقطة الندى (dew point) لهواء الدخول ومطابقتها للمدى",
+   "good": "القراءة داخل المدى ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-027",
+   "text": "تأكد من سريان اختبار سلامة فلتر الـHEPA ونتيجته المقبولة",
+   "good": "الاختبار ساري والنتيجة مقبولة وموثقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-028",
+   "text": "افحص مجرى هواء العادم (exhaust duct) للتأكد من عدم وجود تراكم فيلم أو مسحوق",
+   "good": "المجرى نظيف وبدون تراكم",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "utilities"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-029",
+   "text": "تأكد من نظافة فلتر أو كيس تجميع الغبار وعدم انسداده",
+   "good": "الفلتر نظيف والتدفق طبيعي",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "utilities",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-030",
+   "text": "تحقق من ضبط سرعة دوران الـpan (rpm) ومطابقتها للـBMR",
+   "good": "السرعة مطابقة وثابتة أثناء الرش",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-031",
+   "text": "تأكد من أن كمية الأقراص المحملة (pan load) داخل المدى المعتمد ومسجلة بالوزن",
+   "good": "الوزن مسجل وداخل المدى",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-032",
+   "text": "تحقق من عدد أو وزن الأقراص الأساسية قبل التحميل ومطابقته للـBMR",
+   "good": "العدد مطابق ومسجل قبل البدء",
+   "sev": "Critical",
+   "ref": "21 CFR 211.101",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-033",
+   "text": "تأكد من وضع حساس حرارة طبقة الأقراص (bed probe) في مكانه الصحيح ومعايرته سارية",
+   "good": "الحساس في موضعه والملصق ساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-034",
+   "text": "تحقق من حرارة المنتج أثناء الرش ومطابقتها للمدى المعتمد للمنتج",
+   "good": "الحرارة داخل المدى ومسجلة في كل فترة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-035",
+   "text": "تأكد من توصيل الأرضي للـpan وخزان الـsuspension لمنع الكهرباء الساكنة",
+   "good": "التوصيل موجود ومربوط وبدون تلف",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "safety",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-037",
+   "text": "اختبر interlock باب الـcoater وتأكد من إيقاف الرش عند فتحه",
+   "good": "الرش يتوقف فوراً عند فتح الباب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "safety",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-039",
+   "text": "تأكد من وجود فاصل ماء وزيت على خط الهواء قبل المسدسات",
+   "good": "الفاصل موجود ويعمل ولا يوجد ماء في الخط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "utilities",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-043",
+   "text": "تأكد من تسجيل بداية ونهاية الدفعة في equipment log book بالاسم والتوقيع",
+   "good": "السجل مكتمل وموقّع في نفس الوردية",
+   "sev": "Major",
+   "ref": "21 CFR 211.182",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-044",
+   "text": "راجع ملصق التنظيف على الـcoater وتأكد من تاريخه وسريانه وتوقيعه",
+   "good": "الملصق ساري ومطابق لسجل التنظيف",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "cleaning",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-045",
+   "text": "تحقق من أن ملصق حالة الماكينة يوضح التشغيل باسم المنتج ورقم الدفعة",
+   "good": "الملصق كامل ومطابق للدفعة الحالية",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-046",
+   "text": "تحقق من سحب عينة وزن الفيلم (weight gain) في كل مرحلة ومطابقتها للنسبة المطلوبة",
+   "good": "كل نسبة مسجلة والعينة مسحوبة في وقتها",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-047",
+   "text": "راجع تسجيل نتائج الـweight gain في ورقة الـIPC باسم الدفعة والوقت",
+   "good": "كل نتيجة مسجلة فوراً في النموذج الرسمي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-048",
+   "text": "قارن وزن الفيلم النظري بكمية الـsuspension المستهلكة وفسّر أي فرق",
+   "good": "الحسابان متقاربان والفرق مبرر",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "COAT-049",
+   "text": "راجع جرد الـsuspension (كمية محضرة ومستهلكة ومتبقية) وتوثيقه",
+   "good": "الجرد متطابق والفرق مبرر",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-050",
+   "text": "تأكد من مقارنة تجانس اللون بالعينة القياسية في كل مرحلة من مراحل الرش",
+   "good": "اللون مطابق للمرجع وموثق بالوقت",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-051",
+   "text": "افحص الحروف أو النقش البارز للتأكد من عدم حدوث bridging بعد الفيلم",
+   "good": "النقش واضح وغير مغطى بالفيلم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-052",
+   "text": "تحقق من عدم وجود أقراص ملتصقة ببعضها (twinning) بعد الرش",
+   "good": "لا يوجد أي التصاق بين الأقراص",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-053",
+   "text": "افحص سطح القرص بحثاً عن حفر أو تقشر موضعي (picking)",
+   "good": "السطح متجانس وبدون حفر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-054",
+   "text": "تحقق من عدم وجود سطح خشن أو متعرج (orange peel) يشير لمشكلة في الرش",
+   "good": "السطح ناعم ولامع وبدون تعرج",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-055",
+   "text": "افحص الأقراص بحثاً عن تشقق أو انفصال الفيلم (cracking وpeeling)",
+   "good": "الفيلم متماسك وبدون أي انفصال",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-056",
+   "text": "تحقق من عدم وجود تآكل الحواف (edge wear) نتيجة حركة الـpan الزائدة",
+   "good": "الحواف مغطاة بالكامل وبدون تآكل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-057",
+   "text": "قارن اللون بين بداية الدفعة ونهايتها وبين الدفعات السابقة",
+   "good": "لا يوجد اختلاف لوني ملحوظ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-058",
+   "text": "تأكد من فحص اللمعان (gloss) ومطابقته للمواصفة إن كان مطلوباً",
+   "good": "اللمعان مطابق للمواصفة ومسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-059",
+   "text": "راجع حدود العيوب المسموحة (defect limits) وتطبيقها على العينة المفحوصة",
+   "good": "كل عيب داخل الحد ومسجل عدده",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-060",
+   "text": "تحقق من حجم العينة المفحوصة في كل فحص ومطابقته للإجراء",
+   "good": "العدد مطابق ومسجل في السجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-061",
+   "text": "راجع تكرار فحوصات الـIPC أثناء الرش ومطابقته للتكرار المعتمد",
+   "good": "الفترات متساوية والفرق لا يتجاوز المسموح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-062",
+   "text": "تأكد من فحص الـdisintegration للأقراص المغطاة وتسجيل النتيجة",
+   "good": "النتيجة داخل الحد الزمني للمواصفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-063",
+   "text": "تحقق من إجراء اختبار التعريف (identification) للأقراص المغطاة حسب الخطة",
+   "good": "الاختبار منفذ ونتيجته مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-064",
+   "text": "راجع نسبة الرطوبة (LOD) للأقراص الأساسية قبل التحميل ومطابقتها للمدى",
+   "good": "النتيجة داخل المدى ومسجلة قبل البدء",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "ipc",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-065",
+   "text": "تحقق من قياس hardness للأقراص الأساسية قبل التحميل",
+   "good": "القيم داخل المدى ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-066",
+   "text": "راجع فحص الـfriability للأقراص الأساسية قبل بدء التغليف بالفيلم",
+   "good": "النتيجة داخل الحد ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-067",
+   "text": "تأكد من خلو الأقراص الأساسية من أي عيب أو كسر قبل تحميلها في الـpan",
+   "good": "لا يوجد قرص مكسور أو مشقوق في الحمولة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-068",
+   "text": "تحقق من تسجيل حرارة الأقراص قبل بدء الرش (preheating) والوصول للمدى",
+   "good": "الحرارة بلغت المدى قبل أول رشة ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-069",
+   "text": "راجع زمن مرحلة التسخين المبدئي ومطابقته للمعتمد في الـBMR",
+   "good": "الزمن مسجل ومطابق للمعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-070",
+   "text": "تأكد من تسجيل زمن مرحلة الرش الكامل من البداية للنهاية",
+   "good": "وقت البدء والانتهاء مسجلان بوضوح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-071",
+   "text": "راجع مرحلة التجفيف أو الـcuring وزمنها وحرارتها ومطابقتها للـBMR",
+   "good": "الزمن والحرارة مطابقان ومسجلان",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-072",
+   "text": "تحقق من تنفيذ مرحلة التبريد قبل التفريغ وتسجيل حرارة التفريغ",
+   "good": "الحرارة عند التفريغ داخل المدى ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-073",
+   "text": "راجع نتيجة الرطوبة النهائية (LOD) للأقراص المغطاة قبل التفريغ",
+   "good": "النتيجة داخل المدى ومسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-074",
+   "text": "تأكد من وزن الدفعة بعد التغليف ومقارنته بالوزن المتوقع",
+   "good": "الوزن داخل المدى والفرق محسوب",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "ipc",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-075",
+   "text": "راجع حساب الـyield للـcoating وتوثيق الفاقد والمرفوض",
+   "good": "الناتج داخل النسبة وكل فاقد موثق",
+   "sev": "Critical",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "ipc",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-076",
+   "text": "تأكد من تدوين نتائج الـIPC في الـBMR في نفس وقت الفحص وليس لاحقاً",
+   "good": "الوقت المسجل يطابق وقت السحب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-077",
+   "text": "تحقق من وجود إجراء واضح للتعامل مع نتيجة weight gain أقل أو أعلى من الحد",
+   "good": "الإجراء معلق ومطبق عند الحاجة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-078",
+   "text": "راجع حفظ عينات الـIPC ومعنونتها برقم الدفعة والمرحلة",
+   "good": "العينات محفوظة ومعنونة بشكل صحيح",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 6, 6.13",
+   "tags": [
+    "ipc",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-079",
+   "text": "تأكد من استخدام ميزان حساس لوزن الفيلم ومعايرته سارية",
+   "good": "الميزان معاير وملصقه ساري",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-080",
+   "text": "راجع ملصق معايرة حساس حرارة هواء الدخول",
+   "good": "الملصق ساري والقراءة مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-081",
+   "text": "راجع ملصق معايرة حساس حرارة هواء الخروج",
+   "good": "الملصق ساري والقراءة مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-082",
+   "text": "تحقق من معايرة عداد سرعة الـpan ومطابقة قراءته للشاشة",
+   "good": "القراءتان متطابقتان والملصق ساري",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-083",
+   "text": "راجع معايرة مقياس تدفق الهواء وسريانها",
+   "good": "المعايرة سارية والقراءة منطقية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-084",
+   "text": "تأكد من معايرة مقياس ضغط هواء الرش وسريانه",
+   "good": "الملصق ساري والقراءة مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-085",
+   "text": "تحقق من توفر الأوزان القياسية للفحص اليومي للميزان",
+   "good": "الأوزان موجودة وسليمة وبشهادة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-086",
+   "text": "تأكد من تعليق ملصق يوضح أن الـcoating قيد التنفيذ باسم المنتج",
+   "good": "الملصق معلق وواضح ومطابق",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-087",
+   "text": "راجع ملصق التنظيف بعد نهاية الدفعة وتوقيعه بتاريخ صحيح",
+   "good": "الملصق موقّع ومطابق للسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "cleaning",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-088",
+   "text": "تأكد من تنفيذ line clearance وإفراغ الـpan من أي أقراص قبل التحميل",
+   "good": "الـpan فارغ ونظيف قبل التحميل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-089",
+   "text": "افحص الـpan بعد التفريغ للتأكد من عدم بقاء أقراص في الزوايا أو خلف الـbaffles",
+   "good": "لا يوجد أي قرص متبقٍ في الـpan",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-090",
+   "text": "تأكد من تنظيف المسدسات وتخزينها محمية بعد نهاية الدفعة",
+   "good": "المسدسات منظفة ومحفوظة في مكانها",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-091",
+   "text": "راجع صفحات الـBMR الخاصة بالـcoating للتأكد من اكتمال كل الحقول والتوقيعات",
+   "good": "لا يوجد حقل فارغ بدون تفسير",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-092",
+   "text": "تأكد من أن نسخة SOP المعلقة هي السارية وبدون أي تعديل يدوي",
+   "good": "رقم الإصدار مطابق والسجل نظيف",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-095",
+   "text": "راجع مطبوعات درجات الحرارة ومعدل الرش المرفقة بالـBMR وتأكد من التوقيع عليها",
+   "good": "كل مطبوع مرفق وموقّع ومربوط بالدفعة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-097",
+   "text": "تأكد من دخول كل مشغل بحسابه الخاص على نظام الـcoater",
+   "good": "لا يوجد حساب مشترك",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity",
+    "people"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-098",
+   "text": "تحقق من عدم معرفة المشغلين لكلمات مرور بعضهم أو كتابتها عند الشاشة",
+   "good": "لا توجد كلمات مرور مكتوبة أو متداولة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-099",
+   "text": "راجع سجل إنذارات الـcoater وتأكد من تعليق على كل إنذار",
+   "good": "كل إنذار له تفسير وتوقيع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "data_integrity",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-100",
+   "text": "تأكد من عدم توصيل فلاش ميموري بنظام الـcoater بدون تصريح",
+   "good": "المنفذ مغلق أو الاستخدام موثق",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-101",
+   "text": "تحقق من مطابقة وقت مسجل البيانات (chart recorder) للوقت الفعلي",
+   "good": "الوقت مطابق ولا يوجد انحراف",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-102",
+   "text": "تأكد من تعيين ورق المسجل أو الملف الإلكتروني باسم المنتج ورقم الدفعة والتاريخ",
+   "good": "التعيين مكتوب وواضح على المسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-103",
+   "text": "راجع ملصق حاوية الأقراص الأساسية وتأكد من اسم المنتج والدفعة والمرحلة",
+   "good": "الملصق كامل ومطابق للـBMR",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-104",
+   "text": "تأكد من إغلاق حاوية الأقراص الأساسية بعد كل استخدام",
+   "good": "الحاوية مغلقة والكيس الداخلي سليم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.10",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-105",
+   "text": "تحقق من عدم وجود أقراص أساسية من دفعة أخرى داخل الغرفة",
+   "good": "لا يوجد أي وعاء لدفعة مختلفة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.9",
+   "tags": [
+    "materials",
+    "labels"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-106",
+   "text": "راجع توثيق إرجاع الأقراص الأساسية غير المستخدمة للـstaging",
+   "good": "الإرجاع موثق بالكمية والتوقيع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-107",
+   "text": "تأكد من تعيين مخلفات الـsuspension قبل التخلص منها وتوثيق الكمية",
+   "good": "العبوة معنونة والكمية مسجلة",
+   "sev": "Major",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "waste",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-108",
+   "text": "تحقق من عزل الأقراص المرفوضة ووزنها وتسجيلها في سجل الرفض",
+   "good": "الوزن مسجل ومطابق للمرفوض الفعلي",
+   "sev": "Critical",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "waste",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "COAT-109",
+   "text": "تأكد من إغلاق أكياس غبار الفيلم وتعيينها وخروجها من الغرفة",
+   "good": "الأكياس مغلقة وموسومة وخارج الغرفة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "waste",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-110",
+   "text": "تحقق من عدم وجود أقراص على الأرض أو حول قاعدة الـcoater",
+   "good": "الأرضية خالية تماماً من الأقراص",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "cleaning",
+    "waste"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-111",
+   "text": "افحص أسفل الـpan ومنطقة الصرف للتأكد من عدم وجود أقراص أو رشاش متراكم",
+   "good": "المنطقة نظيفة وبدون بقايا",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "waste"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-112",
+   "text": "راجع نموذج الـline clearance بعد نهاية الدفعة وتوقيعه من المشغل وQA",
+   "good": "النموذج مكتمل وموقّع قبل بدء الدفعة التالية",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-113",
+   "text": "تأكد من رفع وثائق الدفعة السابقة من الغرفة قبل بدء دفعة جديدة",
+   "good": "لا توجد أي ورقة تخص دفعة أخرى",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "documentation",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-115",
+   "text": "تأكد من مطابقة الزي (gowning) لمتطلب غرفة التغليف بالفيلم",
+   "good": "الزي مطابق للمتطلب ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-116",
+   "text": "تحقق من تغطية اللحية بالكامل بغطاء مخصص",
+   "good": "الغطاء يغطي كل شعر الوجه",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.18",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-117",
+   "text": "تأكد من تغيير القفازات بعد التعامل مع المخلفات أو الأرضية وقبل لمس الأقراص",
+   "good": "القفازات تُغيَّر في الحالات المحددة",
+   "sev": "Critical",
+   "ref": "21 CFR 211.50",
+   "tags": [
+    "gowning",
+    "people"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-123",
+   "text": "تأكد من جفاف الأرضية وعدم وجود ماء من التنظيف أثناء التشغيل",
+   "good": "الأرضية جافة وبدون برك",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "surfaces",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-126",
+   "text": "افحص فتحات هواء التغذية بحثاً عن تراكم غبار الفيلم حول الإطار",
+   "good": "الفتحات نظيفة وبدون تراكم",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "utilities",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-127",
+   "text": "تأكد من تنظيف أي انسكاب للـsuspension فوراً وتوثيق التنظيف",
+   "good": "لا يوجد أثر انسكاب والتنظيف موثق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "COAT-128",
+   "text": "تحقق من عدم وجود بقايا لزجة على الأرضية أو السطح حول خزان الـsuspension",
+   "good": "السطح نظيف وبدون بقايا لزجة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-133",
+   "text": "تحقق من عدم وجود ماء راكد أو تسريب من السقف أو الأنابيب",
+   "good": "لا يوجد أي تسريب أو ماء راكد",
+   "sev": "Critical",
+   "ref": "21 CFR 211.42",
+   "tags": [
+    "surfaces",
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "COAT-134",
+   "text": "تأكد من عدم وجود إصلاحات بشريط لاصق على جسم الـcoater",
+   "good": "لا يوجد شريط لاصق على الماكينة",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "COAT-135",
+   "text": "افحص الأسطح الاستانلس بحثاً عن صدأ أو بقع تآكل",
+   "good": "الأسطح لامعة وبدون صدأ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-136",
+   "text": "راجع نتائج تحقق التنظيف (residue) للـcoater بعد آخر منتج مختلف",
+   "good": "النتيجة متاحة ومقبولة قبل المنتج الجديد",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 10",
+   "tags": [
+    "cleaning",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-137",
+   "text": "تأكد من الالتزام بزمن الانتظار (hold time) للأقراص المغطاة قبل المرحلة التالية",
+   "good": "التشغيل داخل الزمن المعتمد ومسجل بالوقت",
+   "sev": "Major",
+   "ref": "21 CFR 211.111",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-138",
+   "text": "تحقق من تعيين حاوية الأقراص المغطاة بملصق كامل قبل نقلها للـstaging",
+   "good": "الملصق يحمل المنتج والدفعة والكمية والتاريخ",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-139",
+   "text": "راجع توثيق نقل الأقراص المغطاة مع وقت الخروج وتوقيع المستلم",
+   "good": "الوقت والتوقيع موجودان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-140",
+   "text": "تأكد من سحب عينات QC من الأقراص المغطاة وتعيينها بشكل صحيح",
+   "good": "العينة معنونة ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 6, 6.11",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-142",
+   "text": "تحقق من سلامة كيس فلتر الـcoater وعدم وجود ثقب يسمح بمرور الغبار",
+   "good": "الكيس سليم ومركب بشكل صحيح",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "utilities",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-143",
+   "text": "تأكد من ضبط توازن الهواء (air balance) بين الدخول والخروج حسب الـrecipe",
+   "good": "التوازن مطابق ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "utilities",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-144",
+   "text": "راجع إجراء تنظيف المسدسات وتأكد من تفكيكها وتنظيف الفوهة من الداخل",
+   "good": "الفوهة نظيفة من الداخل وبدون أثر فيلم جاف",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-145",
+   "text": "تحقق من تخزين المسدسات في مكان محمي من الغبار وبعيداً عن الأرض",
+   "good": "المسدسات معلقة أو في صندوق مغلق",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-146",
+   "text": "تأكد من توفر قطع غيار حرجة للمسدسات (فوهات وإبر) في المخزن",
+   "good": "القطع متوفرة ومسجلة بحد أدنى",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-147",
+   "text": "افحص رؤوس مضخة الرش (rollers) وعدم وجود تآكل يؤثر على معدل التدفق",
+   "good": "الرؤوس سليمة والتدفق ثابت",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-148",
+   "text": "تحقق من سلامة مفصلات باب الـpan وإحكام الغلق بعد كل فتح",
+   "good": "الباب يغلق بإحكام وبدون ميل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-149",
+   "text": "تأكد من استخدام قناة التحميل والتفريغ النظيفة وعدم ملامستها للأرض",
+   "good": "القناة نظيفة ومرتفعة عن الأرض",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-150",
+   "text": "تحقق من وزن الأقراص عند التفريغ ومطابقته للمتوقع بعد الفيلم",
+   "good": "الوزن داخل المدى والفرق مبرر",
+   "sev": "Major",
+   "ref": "21 CFR 211.103",
+   "tags": [
+    "ipc",
+    "materials"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-151",
+   "text": "راجع فحص الرطوبة (LOD) للأقراص أثناء المرحلة الوسطى وليس في النهاية فقط",
+   "good": "القياسات موزعة على المراحل ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-152",
+   "text": "تأكد من تنفيذ اختبار التصاق الفيلم (adhesion) إن كان مطلوباً وتوثيقه",
+   "good": "الاختبار منفذ والنتيجة مقبولة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-153",
+   "text": "تحقق من معايرة جهاز قياس اللون (spectrophotometer) إن استُخدم في الفحص",
+   "good": "المعايرة سارية والقراءة مطابقة للمرجع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-154",
+   "text": "راجع معايرة جهاز قياس اللمعان (gloss meter) وسريانها",
+   "good": "المعايرة سارية والنتيجة موثقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-155",
+   "text": "تأكد من معايرة جهاز الـdisintegration وضبط الحرارة والحركة حسب المواصفة",
+   "good": "الجهاز معاير والحرارة والحركة مطابقتان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-156",
+   "text": "تحقق من معايرة جهاز قياس الرطوبة (moisture analyzer) ونتيجة الفحص اليومي",
+   "good": "المعايرة سارية والفحص مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-157",
+   "text": "افحص منخل تصفية الـsuspension للتأكد من سلامة الشبكة وعدم وجود ثقوب",
+   "good": "الشبكة سليمة وبدون تمزق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-158",
+   "text": "راجع زمن الخلط المحدد للـsuspension والتزام المشغل به",
+   "good": "الزمن مطابق للمعتمد ومسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-159",
+   "text": "تحقق من تجانس الـsuspension بعد الخلط وعدم وجود تكتلات أو رغوة زائدة",
+   "good": "المزيج متجانس وبدون تكتلات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "materials",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-160",
+   "text": "تأكد من استخدام قضيب التقليب (magnetic bar) النظيف والسليم",
+   "good": "القضيب نظيف ومغلق ويخلط بفعالية",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-161",
+   "text": "راجع وزن البوليمر والمواد المضافة ومطابقته للـBMR والمراجعة الثانية",
+   "good": "الوزن مطابق وموقّع من شخصين",
+   "sev": "Critical",
+   "ref": "21 CFR 211.101",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-162",
+   "text": "تأكد من تعيين أكياس المواد الموزونة باسم المنتج والكود ورقم التشغيلة",
+   "good": "كل كيس معنون ومطابق للـBMR",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "materials"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-163",
+   "text": "تحقق من كمية مياه التحضير المستخدمة ومطابقتها للمطلوب بالوزن أو الحجم",
+   "good": "الكمية مطابقة ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.43",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-164",
+   "text": "راجع سجل تحضير الـsuspension وتأكد من توقيت البدء والانتهاء والتوقيعات",
+   "good": "السجل مكتمل وموقّع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-165",
+   "text": "تأكد من عدم إعادة استخدام بقايا suspension من دفعة سابقة",
+   "good": "البقايا تُتلف ولا تُستخدم في دفعة أخرى",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "materials",
+    "waste"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-166",
+   "text": "تحقق من تنظيف خزان التحضير والـstirrer بعد الاستخدام وتعيين الحالة",
+   "good": "الخزان نظيف وملصق الحالة مطابق",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning",
+    "labels"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-167",
+   "text": "راجع قياس pH الـsuspension إن كان مطلوباً ومطابقته للمدى",
+   "good": "القراءة داخل المدى ومسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-168",
+   "text": "تأكد من فحص لزوجة الـsuspension إن كان في المواصفة وتسجيل النتيجة",
+   "good": "اللزوجة داخل المدى ومسجلة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-169",
+   "text": "تحقق من درجة حرارة الماء المستخدم في التحضير ومطابقتها للمعتمد",
+   "good": "الحرارة داخل المدى ومسجلة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-170",
+   "text": "راجع ترتيب إضافة المواد (order of addition) كما في تعليمات التحضير",
+   "good": "الترتيب مطابق ولم يحدث عكس الإضافة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.18",
+   "tags": [
+    "materials",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-171",
+   "text": "تأكد من ترشيح البوليمر أو إذابته بالكامل قبل الاستخدام",
+   "good": "المحلول صافٍ وبدون جزيئات غير مذابة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-172",
+   "text": "تحقق من عدم تكوّن رغوة في الـsuspension تعيق الرش أو تغيّر الوزن",
+   "good": "لا توجد رغوة ظاهرة على السطح",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-173",
+   "text": "راجع مقاس شبكة المنخل المستخدم في التصفية ومطابقته للمعتمد",
+   "good": "المقاس مطابق ومسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "materials"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-174",
+   "text": "تحقق من مقاس أنبوب المضخة ومطابقته للـBMR",
+   "good": "المقاس مطابق ومسجل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-175",
+   "text": "تأكد من سريان معايرة ميزان المواد المستخدم في التحضير",
+   "good": "الملصق ساري والفحص اليومي مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-177",
+   "text": "تأكد من أن المشرف موجود أثناء بدء الرش وأول فحص وزن الفيلم",
+   "good": "الإشراف موثق في سجل الوردية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "people",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-178",
+   "text": "تحقق من فتح deviation عند أي انحراف في اللون أو الوزن وإبلاغ QA",
+   "good": "الـdeviation مفتوح ومرقّم ومبلغ عنه",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-179",
+   "text": "راجع عزل الدفعة عند نتيجة غير مطابقة قبل قرار QA",
+   "good": "الدفعة معزولة بملصق واضح",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.21",
+   "tags": [
+    "labels",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-181",
+   "text": "تأكد من وجود Room Status Label يوضح حالة الغرفة ونظافتها",
+   "good": "الملصق مطابق للحالة الفعلية وموقّع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "labels",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-188",
+   "text": "تأكد من عدم بقاء أدوات صيانة أو قطع مستبدلة في الغرفة",
+   "good": "لا يوجد أي أداة أو قطعة غيار",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "equipment",
+    "cleaning"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-189",
+   "text": "راجع ملصق الصيانة الوقائية للـcoater وتاريخ الاستحقاق",
+   "good": "الصيانة منفذة والملصق ساري",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment",
+    "labels"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "COAT-190",
+   "text": "تأكد من وجود ملصق تأهيل أو تحقق ساري للماكينة والمنتج",
+   "good": "الملصق موجود ويشمل المنتج",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 3",
+   "tags": [
+    "labels",
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [
+    "first_batch"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-191",
+   "text": "تحقق من نظافة أيدي العاملين أو تعقيمها قبل لمس الأقراص مباشرة",
+   "good": "التعقيم منفذ عند نقطة الدخول",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "people",
+    "gowning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-192",
+   "text": "تأكد من عدم دخول أي شخص غير مصرح به إلى غرفة الـcoating",
+   "good": "الدخول مقيد واللوحة على الباب واضحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "people"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-194",
+   "text": "افحص الأسطح العلوية والأرفف بحثاً عن غبار فيلم متراكم",
+   "good": "لا يوجد تراكم غبار في أي سطح مرتفع",
+   "sev": "Major",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "cleaning",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-197",
+   "text": "راجع سجل اختبار استمرارية الأرضي (earth continuity) للـcoater",
+   "good": "الاختبار منفذ في موعده ونتيجته مقبولة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "safety",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-198",
+   "text": "تأكد من عدم استخدام غرفة الـcoating لتخزين مواد أو حاويات لا تخص التشغيل",
+   "good": "الغرفة مخصصة للتشغيل فقط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.40",
+   "tags": [
+    "materials",
+    "surfaces"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-200",
+   "text": "راجع ملاحظات المشرف على الغرفة وتأكد من إغلاقها قبل نهاية الدفعة",
+   "good": "كل الملاحظات مغلقة أو لها خطة موثقة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "documentation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-201",
+   "text": "تحقق من معدل تدفق peristaltic pump في Glatt coater بالوزن قبل الدفعة ومطابقته للـspray rate المعتمد",
+   "good": "الوزن المجمع في الدقيقة مطابق والنتيجة مسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.13",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-202",
+   "text": "تأكد من ضبط ضغط تثبيت tube في peristaltic pump بدرجة لا تفلطح الأنبوب",
+   "good": "الأنبوب مستدير وغير مفلطح والتدفق ثابت",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-203",
+   "text": "تحقق من زاوية وثبات مسدسات الرش على حامل Glatt حسب تعليمات الماكينة",
+   "good": "المسدسات مثبتة بالزاوية الصحيحة ولا تتحرك",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-204",
+   "text": "تأكد من إحكام إبرة المسدس وcap الهواء في Glatt وعدم تنقيط المحلول بعد الإيقاف",
+   "good": "لا يوجد تنقيط عند الإيقاف والـcap محكم",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-205",
+   "text": "تحقق من اتجاه دوران الـpan في Glatt وعدم دفعه للأقراص بعيداً عن منطقة الرش",
+   "good": "الاتجاه صحيح والطبقة تمر تحت المسدسات",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-206",
+   "text": "تأكد من تثبيت الـbaffles في مجاريها في Glatt وعدم تحركها أثناء الدوران",
+   "good": "الـbaffles مثبتة ولا تتحرك",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.39",
+   "tags": [
+    "equipment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-207",
+   "text": "تحقق من ضغط هواء التشكيل (pattern air) في Glatt ومطابقته للقيمة المعتمدة",
+   "good": "الضغط مطابق ونمط الرش منتظم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-208",
+   "text": "تأكد من أن damper هواء الدخول في Glatt على الوضع المسجل وليس مفتوحاً يدوياً بالكامل",
+   "good": "الوضع مطابق للسجل والـdamper يعمل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-209",
+   "text": "تحقق من استجابة صمام تسخين هواء الدخول في Glatt وعدم تجاوز الحرارة للحد عند البدء",
+   "good": "الاستجابة سريعة دون تجاوز",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "utilities"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-210",
+   "text": "تأكد من أن bed probe في Glatt مغمور في طبقة الأقراص ويستجيب لبدء الرش",
+   "good": "الـprobe داخل الطبقة والقراءة تتغير مع الرش",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-211",
+   "text": "افحص شد سير drive الـpan في Glatt وعدم وجود انزلاق",
+   "good": "السير مشدود ولا يوجد انزلاق",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-212",
+   "text": "تحقق من أن set points الـpan speed والـspray rate وحرارة الدخول على Glatt مقفلة ولا تُعدّل دون صلاحية",
+   "good": "الـset points مطابقة للـBMR والتعديل يحتاج صلاحية",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-213",
+   "text": "تحقق من تساوي معدل الرش بين مسدسات Glatt عند بدء الدفعة",
+   "good": "المعدلات متساوية والفرق داخل الحد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "ipc"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-214",
+   "text": "تأكد من نظافة التجويف خلف ثقوب الـpan في Glatt من رشاش الفيلم المتراكم",
+   "good": "التجويف نظيف ولا يوجد تراكم خلف الثقوب",
+   "sev": "Major",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-215",
+   "text": "تأكد من طرد الهواء من خط الـsuspension قبل الرش وعدم وجود فقاعات في الأنبوب",
+   "good": "الخط خالٍ من الهواء والتدفق متصل",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "COAT-216",
+   "text": "اختبر حساس حرارة هواء الدخول (inlet air temperature) بمقارنته بجهاز مرجعي وتسجيل الفرق قبل الدفعة",
+   "good": "الفرق داخل الحد ومسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-217",
+   "text": "تحقق من استجابة حساس حرارة هواء الخروج (outlet air temperature) مع بدء الرش وتسجيل القراءة",
+   "good": "الاستجابة منطقية والقراءة مسجلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-218",
+   "text": "اختبر حساس سرعة الـpan (pan speed) بمقارنة قراءته بالسرعة المقاسة وتسجيل الفرق",
+   "good": "القراءتان متطابقتان والفرق مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-219",
+   "text": "تحقق من مطابقة قراءة معدل الرش (spray rate) للوزن المجمع في الدقيقة وتسجيل الفرق",
+   "good": "القراءة مطابقة والفرق مسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.43",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-220",
+   "text": "اختبر حساس ضغط مضخة الرش (pump pressure) بمحاكاة ارتفاع الضغط وتأكد من الإنذار أو إيقاف الرش",
+   "good": "الإنذار يظهر أو الرش يتوقف",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-221",
+   "text": "اختبر حساس ضغط هواء التفتيت (atomising air) بانخفاض الضغط وتأكد من الإنذار أو إيقاف الرش",
+   "good": "الإنذار يظهر أو الرش يتوقف",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "COAT-222",
+   "text": "اختبر حساس فرق الضغط على الـplenum (differential pressure) بمحاكاة انسداد وتأكد من الإنذار قبل تجاوز الحد",
+   "good": "الإنذار يظهر قبل الحد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "utilities"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-223",
+   "text": "تحقق من استجابة حساس ضغط الـpan أو حرارة طبقة الأقراص (core bed) بمقارنته بجهاز مرجعي وتسجيل الفرق",
+   "good": "الفرق داخل الحد ومسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "calibration",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-224",
+   "text": "تأكد من عدم تجاوز أي حساس في الماكينة أو كتمه أو تغطيته، ومن أن وظيفة التجاوز (bypass) مقفلة بكلمة مرور",
+   "good": "لا يوجد حساس متجاوز ووظيفة التجاوز مقفلة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "data_integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-225",
+   "text": "تأكد من نظافة عدسات الحساسات ومحاذاتها للمسافة المحددة في تعليمات الماكينة",
+   "good": "العدسات نظيفة والمسافة مطابقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-226",
+   "text": "تأكد من أن استجابة الماكينة عند فشل أي حساس (توقف أو رفض أو إنذار) هي السلوك المؤهل ومسجلة في تقرير التأهيل",
+   "good": "السلوك مطابق للمؤهل في التقرير",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "equipment",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "COAT-227",
+   "text": "تحقق من تسجيل اختبار كل حساس ونتيجته في الـBMR قبل بدء الدفعة",
+   "good": "كل اختبار مسجل وموقع قبل البدء",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "documentation",
+    "ipc"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

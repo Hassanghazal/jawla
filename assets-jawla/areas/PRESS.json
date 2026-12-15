@@ -1,0 +1,2450 @@
+{
+ "area_code": "PRESS",
+ "area_name_ar": "الضغوط التفاضلية وحركة الهواء (HVAC cascade)",
+ "items": [
+  {
+   "id": "PRESS-001",
+   "text": "راجع وجود tag number على كل DP gauge ومطابقته للـroom data sheet وP&ID",
+   "good": "كل gauge له tag فريد ومطابق للـRDS والـlayout",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "gauge",
+    "tag"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-002",
+   "text": "تأكد إن كل gauge مركّب عند الباب على ارتفاع مقروء من مستوى العين",
+   "good": "القراءة واضحة من الوقوف بدون انحناء أو نظارة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "gauge"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-003",
+   "text": "راجع وجود gauge لكل غرفة حرجة في الـcascade (weighing, granulation, FBD, compression, coating, corridor)",
+   "good": "مفيش غرفة حرجة بدون gauge أو نقطة قياس",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "gauge",
+    "cascade"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-004",
+   "text": "تأكد من وجود gauge لكل مرحلة airlock على الباب المناسب",
+   "good": "كل مرحلة airlock ليها قراءة معتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "airlock",
+    "gauge"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-006",
+   "text": "تحقق إن range الـgauge مناسب للموقع (مثلاً 0-250 Pa للغرفة و0-60 Pa للـairlock)",
+   "good": "المؤشر بيقرأ في نص الـscale تقريباً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "gauge",
+    "range"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-007",
+   "text": "افحص وضوح scale الـgauge، مش باهت ولا مغطى بشريط أو ملصق",
+   "good": "الأرقام والوحدات مقروءة بوضوح",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "gauge"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-008",
+   "text": "اعمل zero check للـgauge والباب مفتوح وتأكد إن المؤشر بيرجع للصفر",
+   "good": "المؤشر بيرجع للصفر خلال زمن محدد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "gauge",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-010",
+   "text": "تأكد إن المعايرة تمت على مرجع traceable وبشهادة معتمدة",
+   "good": "شهادة معايرة traceable ومقبولة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "calibration"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-012",
+   "text": "تأكد إن طول الـtubing مناسب ومفيش loop بيتجمع فيه تكاثف",
+   "good": "مسار قصير ومستقيم بدون تجمع تكاثف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "tubing"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-013",
+   "text": "راجع إحكام الوصلات على الـgauge وعلى الـport في الحيطة",
+   "good": "مفيش تسريب هواء من الوصلات",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "tubing",
+    "seal"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-014",
+   "text": "تأكد إن لون tubing الجهة الموجبة والسالبة مميز وموثق",
+   "good": "كود لوني معتمد ومكتوب في الـRDS",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "tubing",
+    "tag"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-015",
+   "text": "راجع وجود علامة high وlow أو سهم على الـgauge",
+   "good": "علامات الاتجاه واضحة على الجهاز",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "gauge"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-016",
+   "text": "افحص مسار الـtubing بالكامل وتأكد مفيش tee أو bypass أو محبس مقفول",
+   "good": "مسار واحد متصل بدون فروع",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "tubing"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-017",
+   "text": "تأكد إن الـport في الحيطة نضيف ومش مسدود بتراب أو دهان",
+   "good": "الـport مفتوح ونضيف",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.9",
+   "tags": [
+    "port"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-018",
+   "text": "تحقق إن الـgauge مش معرض لتيار هواء مباشر من الـdiffuser",
+   "good": "القراءة مستقرة مش متذبذبة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "gauge",
+    "diffuser"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-019",
+   "text": "راجع إن الـgauge مركّب في المكان الصح، بره الـairlock لو التصميم كده",
+   "good": "موقع التركيب مطابق للـRDS",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "gauge",
+    "airlock"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-020",
+   "text": "تأكد إن الـgauge محمي بكفر أو صندوق مقفول لو الموقع عرضة للحركة",
+   "good": "الحماية موجودة ومفتاحها مع المسؤول",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "gauge"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-021",
+   "text": "ابحث عن gauges مكسورة أو مؤشرها واقف على رقم ثابت بدون تغير",
+   "good": "كل gauge شغال وبيتغير مع فتح الباب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "gauge"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-023",
+   "text": "تأكد إن كل gauge موجود في الـRDS، وأي gauge مش في الـRDS اتشال أو اتضاف",
+   "good": "مفيش gauge عشوائي في الغرفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "rds",
+    "gauge"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-024",
+   "text": "راجع خريطة الغرف والـcascade وتأكد إنها محدثة ومطابقة للواقع",
+   "good": "خريطة معتمدة بنسخة سارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.7",
+   "tags": [
+    "layout",
+    "cascade"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "PRESS-025",
+   "text": "تأكد إن السهم أو اللافتة على الباب توضح اتجاه فرق الضغط",
+   "good": "الاتجاه واضح ومطابق للقراءة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-027",
+   "text": "اقرأ كل gauge بالترتيب من الـgrade الأعلى للـأقل وقارن بالـcascade المحدد",
+   "good": "كل قراءة داخل حدها المكتوب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "cascade",
+    "dp"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-028",
+   "text": "تحقق إن اتجاه الـcascade موجب من الأنضف للأقل نظافة بدون انعكاس",
+   "good": "مفيش غرفة بفرق ضغط معاكس للتصميم",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 7",
+   "tags": [
+    "cascade",
+    "dp"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-029",
+   "text": "قارن قراءة كل غرفة بالحد الأدنى والأقصى في الـRDS",
+   "good": "القراءات داخل الحدود ومكتوبة في الـlog",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dp",
+    "rds"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-030",
+   "text": "تأكد إن غرف توليد التراب (weighing, dispensing, granulation) سالبة بالنسبة للـcorridor",
+   "good": "الفرق سالب ومحدد رقمياً في الـRDS",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 5.1",
+   "tags": [
+    "dp",
+    "containment"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-031",
+   "text": "راجع غرف المواد الـhighly active وتأكد إن السلبية أعلى ومحددة",
+   "good": "الفرق مطابق للحد المحسوب في الـRDS",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.6",
+   "tags": [
+    "dp",
+    "potent"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-032",
+   "text": "تحقق إن وضع غرفة الـcompression (سالب أو موجب) مطابق للتصميم المعتمد",
+   "good": "الوضع مطابق للـRDS بدون اجتهاد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dp",
+    "room"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-033",
+   "text": "قارن فرق الضغط بين الـcorridor والمرحلة الأولى من الـairlock",
+   "good": "الفرق مطابق للـcascade ومكتوب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "airlock",
+    "dp"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-034",
+   "text": "قارن فرق الضغط بين مرحلتي الـairlock وتأكد إنه مطابق للتصميم",
+   "good": "كل مرحلة ليها حدها المستقل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "airlock",
+    "dp"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-036",
+   "text": "خد قراءة الـairlock والغرفة في نفس اللحظة عشان الفرق يتحسب صح",
+   "good": "قراءات متزامنة مسجلة بنفس الوقت",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "dp",
+    "airlock"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-037",
+   "text": "تأكد إن القراءات بتتاخد والباب مقفول ومسجل إنه كان مقفول",
+   "good": "الـlog فيه عمود لحالة الباب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "dp",
+    "door"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-039",
+   "text": "تحقق من زمن الـrecovery بعد قفل الباب ومطابقته لنتيجة الـqualification",
+   "good": "الزمن داخل الحد الموثق",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 3",
+   "tags": [
+    "recovery",
+    "qualification"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-040",
+   "text": "اقرأ الـDP أثناء التشغيل (equipment شغال وأشخاص جوه) مش بس at rest",
+   "good": "قراءة in operation مسجلة ومقبولة",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2, 12.30",
+   "tags": [
+    "dp",
+    "operation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-041",
+   "text": "تأكد إن القراءة بتتاخد في بداية الشيفت وقبل بدء التصنيع",
+   "good": "قراءة ما قبل التشغيل مسجلة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dp",
+    "shift"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-042",
+   "text": "قارن القراءة عند أقصى إشغال للغرفة بالحد المسموح",
+   "good": "الإشغال داخل الحد والقراءة مقبولة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dp",
+    "occupancy"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-043",
+   "text": "راجع تأثير تشغيل الـdust extraction على فرق الضغط",
+   "good": "الفرق محافظ على قيمته مع التشغيل",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 9",
+   "tags": [
+    "dp",
+    "extraction"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-044",
+   "text": "تأكد إن قراءة ما بعد تغيير filter أو صيانة AHU مسجلة ومقارنة بالقبل",
+   "good": "مقارنة قبل وبعد موثقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dp",
+    "filter"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-045",
+   "text": "راجع قراءات الويك إند والإجازة (non-production) وتأكد إنها ضمن الحد",
+   "good": "المراقبة مستمرة حتى بدون تصنيع",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.30",
+   "tags": [
+    "dp",
+    "monitoring"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-046",
+   "text": "قارن قراءات الشيفت المسائي والليلي بقراءات النهار",
+   "good": "التباين محدود ومبرر",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 5.3",
+   "tags": [
+    "dp",
+    "trend"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-047",
+   "text": "راجع تقييم التباين الموسمي (صيف وشتاء) في القراءات",
+   "good": "تقييم موثق ونتائج مقبولة",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 7",
+   "tags": [
+    "dp",
+    "seasonal"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-048",
+   "text": "تأكد إن فرق الضغط مش عالي لدرجة يسبب turbulence أو صعوبة فتح الباب",
+   "good": "الفرق معقول ومطابق للتصميم",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 7",
+   "tags": [
+    "dp",
+    "design"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-049",
+   "text": "تحقق إن مجموع الـcascade منطقي من الـcorridor للغرفة للـairlock",
+   "good": "تدرج منطقي بدون قفزات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.7",
+   "tags": [
+    "cascade"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-050",
+   "text": "راجع أي غرفة بفرق ضغط صفر (neutral) وتأكد إن ده مبرر وموثق",
+   "good": "المبرر مكتوب في الـRDS",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dp",
+    "rds"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-051",
+   "text": "تحقق إن الغرف المتصلة ببعض بتحمي بعض بالاتجاه الصح",
+   "good": "مفيش غرفة بتدفع هواء لغرفة أنضف",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 5.2",
+   "tags": [
+    "dp",
+    "cascade"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-052",
+   "text": "قارن قراءة الـgauge بقراءة الـBMS في نفس اللحظة",
+   "good": "الفرق داخل الحد المسموح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "bms",
+    "dp"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-053",
+   "text": "راجع توثيق أي فرق بين قراءة الـgauge والـBMS",
+   "good": "الفرق موثق ومبرر ومصحح",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "bms",
+    "deviation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-054",
+   "text": "تحقق من قراءة الـgauge بجهاز محمول معاير عند التحقق الدوري",
+   "good": "القراءتان متطابقتان داخل السماحية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "dp",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-055",
+   "text": "راجع قياس ACH لكل غرفة ومقارنته بالـRDS",
+   "good": "ACH داخل الحد المحدد للغرفة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "ach"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-056",
+   "text": "تأكد إن حساب الـACH من حجم الهواء المندفع وحجم الغرفة موثق",
+   "good": "الحساب مكتوب وقابل للتتبع",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 8",
+   "tags": [
+    "ach",
+    "calculation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-057",
+   "text": "راجع توزيع الهواء على الـdiffusers وتأكد إنه متوازن",
+   "good": "مفيش diffuser مسدود أو مسدود جزئياً",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "diffuser",
+    "ach"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-058",
+   "text": "تحقق من face velocity للـweighing booth أو الـLF hood ومطابقتها للحد",
+   "good": "السرعة داخل الحد المسموح",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "booth",
+    "airflow"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-059",
+   "text": "راجع آخر smoke test أو airflow visualization للغرفة الحرجة",
+   "good": "الاختبار ساري ونتيجته مقبولة",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 7",
+   "tags": [
+    "airflow",
+    "visualization"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-061",
+   "text": "تأكد إن الـDP اتقاس بعد تركيب أي equipment جديد في الغرفة",
+   "good": "إعادة القياس موثقة قبل التشغيل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.34",
+   "tags": [
+    "dp",
+    "change-control"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-062",
+   "text": "راجع فرق الضغط في غرفة الـcoating أثناء التشغيل مع الـexhaust العالي",
+   "good": "الفرق محافظ على القيمة والـexhaust مضبوط",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 9",
+   "tags": [
+    "dp",
+    "coating"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-063",
+   "text": "راجع فرق الضغط في غرفة الـFBD أثناء التشغيل",
+   "good": "الفرق داخل الحد مع الـexhaust شغال",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dp",
+    "fbd"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-064",
+   "text": "راجع فرق الضغط في غرفة الـblender أثناء التشغيل",
+   "good": "الفرق داخل الحد بدون تقلب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dp",
+    "blender"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-065",
+   "text": "راجع فرق الضغط في غرفة الوزن أثناء الوزن الفعلي",
+   "good": "الفرق سالب ومحافظ على قيمته",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 5.1",
+   "tags": [
+    "dp",
+    "weighing"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-066",
+   "text": "راجع فرق الضغط في منطقة الـstaging المكشوفة",
+   "good": "الفرق مطابق للـRDS ومحمي من التلوث",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dp",
+    "staging"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-067",
+   "text": "راجع فرق الضغط في غرفة الـsampling",
+   "good": "الفرق سالب أو مطابق للتصميم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dp",
+    "sampling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-068",
+   "text": "تأكد إن كل الغرف الحرجة اتقرأت في الجولة ومفيش غرفة متجاهلة",
+   "good": "قائمة الغرف في الفورم مكتملة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "dp",
+    "tour"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-069",
+   "text": "راجع وجود الـlogbook في المكان نفسه ومحدث",
+   "good": "الـlog موجود عند نقطة القياس",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "log"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-070",
+   "text": "تحقق من تردد التسجيل ومطابقته للـSOP",
+   "good": "التردد مطابق بدون فجوات",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "log",
+    "frequency"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-071",
+   "text": "راجع دقة الوقت والتاريخ في التسجيل",
+   "good": "الوقت الفعلي مش تقديري",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "log"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-072",
+   "text": "تأكد إن التوقيع باسم واضح ووظيفة أو رقم موظف",
+   "good": "كل إدخال قابل للتعرف على صاحبه",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "signature"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-073",
+   "text": "راجع تدريب الشخص اللي بيسجل القراءات وتفويضه",
+   "good": "تدريب ساري ومصرح له بالتسجيل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 2, 2.10",
+   "tags": [
+    "training",
+    "authorization"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-074",
+   "text": "تحقق من مراجعة الـsupervisor اليومية بتوقيع",
+   "good": "المراجعة موقعة وبتاريخ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "review"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-075",
+   "text": "راجع مراجعة QA للـlog بتردد محدد",
+   "good": "المراجعة موثقة ومكتملة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "review",
+    "qa"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-079",
+   "text": "راجع إن مفيش صفحات مسبقة التسجيل أو أرقام مقفولة",
+   "good": "الصفحات متسلسلة وبتتكتب في وقتها",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "data-integrity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-080",
+   "text": "تأكد إن مفيش توقيع بالنيابة بدون تفويض موثق",
+   "good": "أي نيابة ليها تفويض مكتوب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "signature",
+    "delegation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-081",
+   "text": "افحص وضوح الأرقام المكتوبة وإنها مش قابلة لأكتر من قراءة",
+   "good": "الأرقام مقروءة بدون لبس",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.7",
+   "tags": [
+    "legibility"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-082",
+   "text": "طابق الـgauge ID في الـlog مع الـtag على الجهاز",
+   "good": "نفس المعرف في الاتنين",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "log",
+    "tag"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-083",
+   "text": "تأكد إن الـlog بيغطي كل الشيفتات بدون فراغات",
+   "good": "كل شيفت له تسجيل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "log",
+    "shift"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-084",
+   "text": "راجع أي فجوة في التسجيل وتأكد إنها مبررة ومكتوب سببها",
+   "good": "مفيش فجوة بدون تفسير",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "log",
+    "gap"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-085",
+   "text": "تأكد إن القراءات الشاذة مسجلة مع الإجراء المتخذ",
+   "good": "كل قراءة شاذة ليها إجراء مكتوب",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "deviation",
+    "log"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-087",
+   "text": "تأكد إن الـlog محفوظ مع الـbatch record لو الغرفة كانت شغالة على الـbatch",
+   "good": "الـlog متاح للمراجعة مع الدفعة",
+   "sev": "Major",
+   "ref": "21 CFR 211.188",
+   "tags": [
+    "log",
+    "batch-record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-089",
+   "text": "تأكد إن الـBMS trend متاح للمراجعة الشهرية",
+   "good": "trend متاح بفترة كافية",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 5.3",
+   "tags": [
+    "trend",
+    "bms"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-090",
+   "text": "راجع الـtrend للتأكد إنه بيوضح الاتجاه مش بس القيم اللحظية",
+   "good": "انحراف تدريجي ظاهر في الـtrend",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "trend"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-091",
+   "text": "راجع التقرير الشهري للـDP واعتماده",
+   "good": "تقرير معتمد ومرفوع للإدارة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "report",
+    "trend"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-093",
+   "text": "تأكد إن الـalarm acknowledgement مسجل في الـlog",
+   "good": "الاعتراف بالـalarm موثق بوقته",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 5.3",
+   "tags": [
+    "alarm",
+    "log"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-094",
+   "text": "تأكد إن النسخة المستخدمة من الفورم هي النسخة المعتمدة السارية",
+   "good": "رقم الـrevision مطابق للمعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11, 12.1",
+   "tags": [
+    "document-control"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-095",
+   "text": "تحقق إن مفيش تعديل مباشر على تاريخ الـBMS أو إعادة تسمية النقاط",
+   "good": "تاريخ القياسات محفوظ كما هو",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "data-integrity",
+    "bms"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-096",
+   "text": "تأكد إن مفيش فورمات مسودة أو نسخ مكررة متداولة في الغرفة",
+   "good": "الموجود في الغرفة نسخة واحدة سارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.5",
+   "tags": [
+    "document-control"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-097",
+   "text": "راجع وجود alarm set point محدد وموثق لكل غرفة في الـRDS والـBMS",
+   "good": "الـset point مكتوب ومعتمد",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 5.3",
+   "tags": [
+    "alarm",
+    "setpoint"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-098",
+   "text": "طابق الـset point مع الـcascade المعتمد للغرفة",
+   "good": "الرقم مش عشوائي ومطابق للتصميم",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 7",
+   "tags": [
+    "alarm",
+    "cascade"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-099",
+   "text": "تأكد إن alarm الـlow DP موجود ومضبوط لكل غرفة حرجة",
+   "good": "الـlow alarm شغال ومختبر",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "alarm"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-100",
+   "text": "راجع الـhigh alarm للفرق الزائد وتأكد إنه مضبوط كمان",
+   "good": "الحد الأعلى محدد ومضبوط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "alarm"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-101",
+   "text": "راجع time delay للـalarm وتأكد إنه محدد ومبرر",
+   "good": "التأخير موثق ومقبول",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "alarm",
+    "delay"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-103",
+   "text": "تأكد إن الـalarm بيوصل لغرفة التحكم 24 ساعة",
+   "good": "الإشارة مستلمة على مدار اليوم",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 5.3",
+   "tags": [
+    "alarm",
+    "bms"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-104",
+   "text": "راجع قائمة الـescalation وأرقام الشيفتات المختلفة",
+   "good": "القائمة محدثة بأسماء وأرقام فعلية",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "alarm",
+    "escalation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-105",
+   "text": "تأكد من وجود SOP للاستجابة للـDP alarm",
+   "good": "الـSOP متاح في المكان ومحدث",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "alarm",
+    "sop"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-106",
+   "text": "راجع إن الاستجابة بتشمل إيقاف التصنيع عند انعكاس الفرق",
+   "good": "التعليمات واضحة وملزمة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5",
+   "tags": [
+    "alarm",
+    "sop"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-107",
+   "text": "تأكد إن الاستجابة بتشمل إغلاق الباب ومنع الدخول للغرفة",
+   "good": "الإجراء مكتوب ومفهوم للعاملين",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "alarm",
+    "door"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-108",
+   "text": "راجع توثيق قرار الـbatch بعد كل alarm (hold أو استكمال)",
+   "good": "القرار موثق ومبرر",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "alarm",
+    "batch"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-109",
+   "text": "تأكد إن تأثير الـexcursion على الدفعة اتقيّم كتابة",
+   "good": "تقييم مكتوب ومعتمد من QA",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.15",
+   "tags": [
+    "excursion",
+    "qa"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-110",
+   "text": "راجع سجل الـalarm history لفترة كافية ومين راجعه",
+   "good": "المراجعة موقعة ومؤرخة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "alarm",
+    "review"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-111",
+   "text": "احسب عدد الـalarms المتكررة في الشهر وراجع أسبابها",
+   "good": "الأسباب معروفة ومتابعة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "alarm",
+    "trend"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-112",
+   "text": "تأكد إن الـalarm المتكرر له إجراء تصحيحي مش مجرد acknowledge",
+   "good": "CAPA مفتوح ومتابع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "alarm",
+    "capa"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-114",
+   "text": "طابق الـset point في الـBMS مع المكتوب في الـRDS",
+   "good": "الرقمان متطابقان",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "setpoint",
+    "rds"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-115",
+   "text": "راجع أي alarm معطّل أو override وتأكد من التصريح والمدة",
+   "good": "التعطيل مصرح ومحدد بمدة ومُسجل",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "alarm",
+    "override"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "PRESS-116",
+   "text": "تأكد إن مفيش alarm silenced بشكل دائم (bypass ثابت)",
+   "good": "كل الـalarms نشطة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "alarm",
+    "bypass"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "PRESS-117",
+   "text": "راجع تردد اختبار الـalarms وتأكد إنه مطابق للـSOP",
+   "good": "اختبار دوري مسجل",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "alarm",
+    "testing"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-118",
+   "text": "تحقق إن اختبار الـalarm بيتم بإدخال قيمة اختبار وبيرجع للوضع الطبيعي",
+   "good": "نتيجة الاختبار موثقة بالتاريخ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "alarm",
+    "testing"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-119",
+   "text": "راجع فورم اختبار الـalarm وفيه التاريخ والنتيجة والمنفذ",
+   "good": "الفورم مكتمل وموقع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "alarm",
+    "record"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-120",
+   "text": "تأكد إن وقت الـalarm في الـBMS هو الوقت الحقيقي",
+   "good": "التوقيت مطابق لساعة النظام المعتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 11",
+   "tags": [
+    "alarm",
+    "data-integrity"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-121",
+   "text": "راجع وجود alarm لفشل الـAHU وتأكد من اختباره",
+   "good": "الـalarm موجود ومختبر",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 2.1",
+   "tags": [
+    "alarm",
+    "ahu"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-122",
+   "text": "راجع وجود alarm لانسداد الـfilter (pressure drop) وضبطه",
+   "good": "الـalarm مضبوط على الحد المناسب",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 7",
+   "tags": [
+    "alarm",
+    "filter"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-123",
+   "text": "راجع وجود alarm لفشل الـsupply fan أو انقطاع الكهرباء",
+   "good": "الـalarm مختبر ومربوط بالاستجابة",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 2.1",
+   "tags": [
+    "alarm",
+    "utility"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-124",
+   "text": "راجع سيناريو انقطاع الكهرباء ووضع الـdampers الآمن",
+   "good": "fail safe موثق ومتحقق منه",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 2.1",
+   "tags": [
+    "alarm",
+    "failure"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-125",
+   "text": "تأكد إن مفيش غرفة سالبة بدون alarm خالص",
+   "good": "كل غرفة حرجة ليها تنبيه",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "alarm",
+    "containment"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-126",
+   "text": "تحقق إن الـsystem بيفرق بين door open alarm وDP alarm",
+   "good": "التنبيهان منفصلان ومفهومان",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "alarm",
+    "door"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-127",
+   "text": "راجع مؤقت الـdoor open alarm وتأكد إنه محدد بالثواني",
+   "good": "المؤقت مضبوط ومبرر",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "alarm",
+    "door"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-128",
+   "text": "اسأل عامل عشوائي عن معنى الـalarm والإجراء المطلوب منه",
+   "good": "الإجابة مطابقة للـSOP",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.1",
+   "tags": [
+    "alarm",
+    "training"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-129",
+   "text": "راجع آخر alarm حصل فعلاً وقارن الاستجابة بالـSOP",
+   "good": "الاستجابة مطابقة وموثقة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "alarm",
+    "response"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-130",
+   "text": "تأكد إن سجل الـalarms محفوظ للمدة المطلوبة",
+   "good": "الحفظ مطابق لسياسة الاحتفاظ",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "alarm",
+    "retention"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-132",
+   "text": "تأكد إن الأبواب مقفولة دايماً ومفيش حاجة ساندها",
+   "good": "كل الأبواب مقفولة أثناء المرور",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "door"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-133",
+   "text": "افحص الـself-closing mechanism وتأكد إنه بيغلق لآخره",
+   "good": "الباب بيقفل كامل بدون مساعدة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "door"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-134",
+   "text": "راجع ضبط الـdoor closer، مش بيرزع ولا بيسيب فتحة",
+   "good": "الإغلاق هادي وكامل",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-136",
+   "text": "تأكد إن الـdrop seal أو الـsweep seal بيلمس الأرض",
+   "good": "مفيش فتحة هواء تحت الباب",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "door",
+    "seal"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-137",
+   "text": "اختبر الـinterlock في الـairlock وتأكد إن البابين مش بيتفتحوا مع بعض",
+   "good": "الـinterlock شغال ومسجل الاختبار",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "interlock",
+    "airlock"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-138",
+   "text": "راجع سجل اختبار الـinterlock وتأكد من دوريته",
+   "good": "اختبار دوري موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "interlock",
+    "testing"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-139",
+   "text": "راقب عملية نقل خامة وتأكد إن الباب مش بيتقف وراه مفتوح",
+   "good": "الباب بيقفل بعد كل عبور",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "transfer"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-140",
+   "text": "تأكد إن مفيش سلك أو خرطوم أو كابل بيخلي الباب مفتوح",
+   "good": "مفيش معوقات في فتحة الباب",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "door"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-141",
+   "text": "راجع حالة الأبواب على الـBMS ومطابقتها للواقع",
+   "good": "الحالة المعروضة مطابقة",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 5.3",
+   "tags": [
+    "door",
+    "bms"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-143",
+   "text": "تأكد إن لافتة keep closed واضحة على كل باب حرج",
+   "good": "اللافتة موجودة ومقروءة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-144",
+   "text": "راجع أي فتحة في الباب للـtubing أو الكابلات وتأكد إنها محكمة",
+   "good": "الـport محكم ومغلق",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "door",
+    "seal"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-145",
+   "text": "راجع إن الأبواب بتتقفل قبل بدء التشغيل وبعد نهايته",
+   "good": "إجراء الفتح والإغلاق موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "door",
+    "sop"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-146",
+   "text": "راقب الـairlock وتأكد إن الباب التاني مش بيتفتح قبل قفل الأول",
+   "good": "تسلسل العبور صحيح",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "airlock",
+    "door"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-147",
+   "text": "تأكد إن مفيش عبور مباشر بين غرفتين بفرق ضغط كبير بدون airlock",
+   "good": "كل عبور من خلال airlock معتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.7",
+   "tags": [
+    "airlock",
+    "route"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-148",
+   "text": "راجع استخدام أبواب الطوارئ وتأكد إنها مش مسار يومي",
+   "good": "أبواب الطوارئ للطوارئ فقط",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.5",
+   "tags": [
+    "door",
+    "route"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-149",
+   "text": "راجع سجل تغيير الـfilters وتأكد إنه فيه التاريخ ورقم الـfilter",
+   "good": "السجل مكتمل ومطابق للمركب",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "filter",
+    "record"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-150",
+   "text": "تأكد إن كل HEPA terminal filters محددة بعددها وموقعها على خريطة",
+   "good": "الخريطة مطابقة للموجود",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "filter",
+    "hepa"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-151",
+   "text": "راجع معيار تغيير الـpre-filters: بالـpressure drop مش بالوقت فقط",
+   "good": "المعيار مكتوب ومطبق",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 7",
+   "tags": [
+    "filter",
+    "prefilter"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-152",
+   "text": "راجع قراءة pressure drop للـfilter ومدى متابعتها",
+   "good": "القراءات مسجلة وضمن الحد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "filter",
+    "dp"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-154",
+   "text": "راجع شهادة كفاءة الـHEPA filter وتأكد من مطابقتها للمواصفة",
+   "good": "شهادة متاحة ومعتمدة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "filter",
+    "hepa"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-155",
+   "text": "تأكد إن الـfilter مركب صح: gasket سليم واتجاه الهواء صحيح",
+   "good": "التركيب مطابق لتعليمات الصانع",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "filter",
+    "installation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-156",
+   "text": "راجع آخر اختبار سلامة للـHEPA (integrity test) ونتيجته",
+   "good": "الاختبار ساري والنتيجة مقبولة",
+   "sev": "Critical",
+   "ref": "WHO TRS 1019 Annex 2, 12",
+   "tags": [
+    "filter",
+    "integrity"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-157",
+   "text": "تأكد إن تردد اختبار الـHEPA مطابق للـSOP",
+   "good": "التردد محقق بدون تأخير",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 12",
+   "tags": [
+    "filter",
+    "testing"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-158",
+   "text": "راجع إن اختبار الـHEPA اتعمل بعد أي تغيير أو صيانة",
+   "good": "إعادة الاختبار موثقة",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 8",
+   "tags": [
+    "filter",
+    "requalification"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-159",
+   "text": "راجع تقرير اختبار الـfilter وفيه الموقع والنتيجة والحد المقبول",
+   "good": "التقرير مكتمل ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "filter",
+    "report"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-160",
+   "text": "تأكد إن تغيير الـfilter بيتم في وضع محكوم وبعد إيقاف التصنيع",
+   "good": "مفيش تغيير أثناء batch",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "filter",
+    "shutdown"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-161",
+   "text": "راجع إعادة قياس الـDP وparticle count بعد تغيير الـfilter",
+   "good": "القياسات بعد التغيير موثقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "filter",
+    "requalification"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-162",
+   "text": "تأكد إن الـdiffuser نضيف ومش مسدود أو متسخ من بره",
+   "good": "الفتحات مفتوحة ونظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "diffuser",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-163",
+   "text": "افحص إحكام الـdiffuser في السقف وتأكد إن مفيش فتحات حواليه",
+   "good": "الـdiffuser محكم في مكانه",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "diffuser",
+    "seal"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-164",
+   "text": "راجع نظافة الـreturn air grilles وتأكد إنها مش مسدودة بكارتون",
+   "good": "المرتجعات مفتوحة ونظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "return-air"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-165",
+   "text": "راجع متابعة filters الـdust extraction وتغييرها",
+   "good": "المتابعة موثقة",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 9",
+   "tags": [
+    "filter",
+    "extraction"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-166",
+   "text": "تأكد إن مفيش تراكم تراب على شبكة الـreturn أو السقف",
+   "good": "الأسطح نظيفة",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "cleaning",
+    "dust"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-167",
+   "text": "راجع غرفة الـAHU وتأكد إنها مقفولة ونظيفة ومفيش تخزين فيها",
+   "good": "الغرفة مخصصة للـAHU فقط",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "ahu"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-168",
+   "text": "راجع وجود الـRDS بنسخة سارية معتمدة ومتاحة في الغرفة",
+   "good": "النسخة المعتمدة متاحة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "rds",
+    "document-control"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-169",
+   "text": "تأكد إن الـRDS بيحدد الـDP والـACH والـT/RH والـclassification",
+   "good": "كل البارامترات مذكورة",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "rds"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-170",
+   "text": "قارن الغرفة الفعلية بالـRDS (layout, equipment, openings)",
+   "good": "مطابقة كاملة أو فرق موثق",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "rds",
+    "layout"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-171",
+   "text": "راجع حالة التأهيل DQ/IQ/OQ/PQ لكل غرفة",
+   "good": "التأهيل ساري ومكتمل",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 3",
+   "tags": [
+    "qualification"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-172",
+   "text": "تأكد إن إعادة التأهيل الدورية مش متأخرة",
+   "good": "التاريخ داخل الدورة المحددة",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 4",
+   "tags": [
+    "qualification",
+    "requalification"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-173",
+   "text": "راجع إعادة التأهيل بعد أي تغيير في الـHVAC أو الـlayout",
+   "good": "إعادة التأهيل اتنفذت",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 15, 11",
+   "tags": [
+    "qualification",
+    "change-control"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-174",
+   "text": "راجع تقرير تأهيل الـHVAC وفيه النتائج مقابل الحدود",
+   "good": "التقرير مكتمل ومعتمد",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 3",
+   "tags": [
+    "qualification",
+    "report"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-175",
+   "text": "تأكد إن زمن الـrecovery من التأهيل مستخدم كمرجع للتشغيل",
+   "good": "المرجع متاح ومطبق",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 12",
+   "tags": [
+    "recovery",
+    "qualification"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-176",
+   "text": "راجع تصنيف الغرفة (Grade D) وتأكد إنه متحقق بعد particle count ساري",
+   "good": "التصنيف متحقق وموثق",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 1, 4",
+   "tags": [
+    "classification",
+    "particle"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-177",
+   "text": "راجع نتائج الـparticle count at rest وin operation",
+   "good": "النتائج داخل الحد للتصنيف",
+   "sev": "Critical",
+   "ref": "EU GMP Annex 1, 9",
+   "tags": [
+    "particle",
+    "monitoring"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-178",
+   "text": "تأكد إن الـT/RH داخل حدود الـRDS ومطابقة لثبات المنتج",
+   "good": "القراءات داخل الحد",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.3",
+   "tags": [
+    "temp-rh"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-179",
+   "text": "راجع موقع sensor الـT/RH وتأكد إنه ممثل للغرفة ومعاير",
+   "good": "الموقع صحيح والمعايرة سارية",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "temp-rh",
+    "calibration"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-180",
+   "text": "تأكد إن الـT/RH مسجلة ومتابعة مع alarm",
+   "good": "التسجيل مستمر والتنبيه شغال",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2, 12.16",
+   "tags": [
+    "temp-rh",
+    "alarm"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-181",
+   "text": "راجع أي excursion في الـT/RH وتأكد من تقييمه وتأثيره على الدفعة",
+   "good": "التقييم موثق ومعتمد",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 5, 5.15",
+   "tags": [
+    "excursion",
+    "temp-rh"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-182",
+   "text": "راجع إن حدود الـRDS محدثة حسب المنتج المعروض في الغرفة",
+   "good": "الحدود product-specific",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "rds",
+    "product"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-183",
+   "text": "راجع تقرير الـair balance لكل غرفة وقارن الـsupply بالـreturn والـexhaust",
+   "good": "الميزان مطابق للتصميم وموثق",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 7",
+   "tags": [
+    "airflow",
+    "balance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-184",
+   "text": "راجع حدود الـRH في غرفة الـgranulation ومناسبتها للمنتج",
+   "good": "الحدود مبررة ومحققة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "temp-rh",
+    "granulation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-185",
+   "text": "راجع حدود الـRH في غرفة الـcoating ومناسبتها لنوع الفيلم",
+   "good": "الحدود مبررة ومحققة",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "temp-rh",
+    "coating"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-186",
+   "text": "راجع حدود الـRH والـT في غرفة الـblister والتعبئة",
+   "good": "الحدود مطابقة لثبات المنتج",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "temp-rh",
+    "blister"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-187",
+   "text": "راجع تقرير الـtemperature mapping للغرفة وتغطيته للنقاط الحرجة",
+   "good": "الخريطة تغطي الغرفة بالكامل",
+   "sev": "Major",
+   "ref": "EU GMP Annex 15, 3",
+   "tags": [
+    "temp-rh",
+    "mapping"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-188",
+   "text": "راجع إثبات قدرة الـdehumidification في أقصى ظروف الصيف",
+   "good": "اختبار موثق في أسوأ حالة",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 7",
+   "tags": [
+    "temp-rh",
+    "worst-case"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-189",
+   "text": "راجع خط الأساس للـfilter pressure drop بعد التركيب كمرجع للتغيير",
+   "good": "الخط الأساسي مسجل ومستخدم",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "filter",
+    "baseline"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-190",
+   "text": "راجع اعتماد أي تخفيض في الـACH في غير أوقات الإنتاج",
+   "good": "التخفيض معتمد ومبرر ومحدد",
+   "sev": "Major",
+   "ref": "WHO TRS 1019 Annex 2, 7",
+   "tags": [
+    "ach",
+    "setback"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-191",
+   "text": "راجع تقرير الجولة الفيزيائي للـgauge والـtubing ومسجل فيه الملاحظات",
+   "good": "التقرير مكتمل وموقع",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "tour",
+    "record"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-192",
+   "text": "تأكد إن أي gauge معطوب اتوسم out of service واتفصل عن الخط",
+   "good": "الوسم واضح والفصل فعلي",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.44",
+   "tags": [
+    "gauge",
+    "oos"
+   ],
+   "core": true,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "PRESS-193",
+   "text": "افحص seals دخول الـtubing في الحيطة وتأكد إنها سليمة",
+   "good": "الـseals محكمة ونظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "seal",
+    "tubing"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-194",
+   "text": "راجع silicone أو sealant في الحيطة وتأكد إنه مش متشقق ولا زايل",
+   "good": "الأسطح محكمة ونظيفة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.9",
+   "tags": [
+    "seal",
+    "surface"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-196",
+   "text": "راجع اختراقات الكابلات والمواسير وتأكد إنها محكمة بـsealant",
+   "good": "كل الاختراقات مغلقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.10",
+   "tags": [
+    "penetration",
+    "seal"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "PRESS-197",
+   "text": "راجع الـexceptions المسجلة في آخر ستة شهور ونسبة إغلاقها",
+   "good": "الملاحظات مغلقة في وقتها",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1, 1.4(ix)",
+   "tags": [
+    "exception",
+    "capa"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-198",
+   "text": "تأكد إن الـCAPA للـexceptions المتكررة فعال ومتحقق من نتيجته",
+   "good": "الفعالية متحققة وموثقة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1, 1.4(xiv)",
+   "tags": [
+    "capa"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-199",
+   "text": "راجع أي exception قديم مفتوح وتأكد إن له مبرر ومدة محددة",
+   "good": "مفيش ملاحظة مفتوحة بدون خطة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 1, 1.4(xiv)",
+   "tags": [
+    "exception"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "PRESS-200",
+   "text": "قيّم الأداء العام: هل الـcascade محافظ عليه في كل الجولات المسجلة",
+   "good": "اتجاه مستقر بدون انحرافات متكررة",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.12",
+   "tags": [
+    "trend",
+    "overall"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  }
+ ]
+}

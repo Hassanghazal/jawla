@@ -1,0 +1,966 @@
+{
+  "area_code": "COAT",
+  "area_sha256": "647e8e4dc8e10134c8aa7f5079c3003429fb2be89dac145072ae29f27238d747",
+  "items": {
+    "COAT-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the pan perforations to confirm they are not blocked with film residue",
+      "good_en": "All perforations are open and light can be seen through them"
+    },
+    "COAT-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the baffles are fitted inside the pan in the correct number and position and are free of accumulated film",
+      "good_en": "The baffles are fitted, clean and without old layers"
+    },
+    "COAT-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the coater door gasket to confirm there is no cracking or air leakage",
+      "good_en": "The gasket is flexible and intact and the door is tight"
+    },
+    "COAT-004": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the smoothness of the inner surface of the pan and that there are no scratches that trap film residue",
+      "good_en": "The surface is smooth and shiny and without scratches"
+    },
+    "COAT-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the sight glass is clean and the view inside it is clear",
+      "good_en": "The view is clear and without adhered spray"
+    },
+    "COAT-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the spray gun nozzles to confirm they are not blocked and that the correct size is fitted",
+      "good_en": "The nozzles are clean and their size matches the BMR"
+    },
+    "COAT-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the spray pattern on a white card before starting spraying and confirm it is uniform",
+      "good_en": "The spray is circular and uniform and without spitting or dripping"
+    },
+    "COAT-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the gun to bed distance according to the BMR",
+      "good_en": "The distance is set and recorded"
+    },
+    "COAT-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the number of working spray guns and that it matches the number of guns in the recipe",
+      "good_en": "All the specified guns are working at the same rate"
+    },
+    "COAT-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the atomizing air pressure and that it is set to the approved value",
+      "good_en": "The pressure matches the BMR and is constant during spraying"
+    },
+    "COAT-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the spray rate is set and recorded at the specified intervals",
+      "good_en": "The rate matches the approved value and is recorded regularly"
+    },
+    "COAT-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the peristaltic tubing of the spray pump to confirm it is not flattened or worn",
+      "good_en": "The tubing is intact, of the correct size and not flattened"
+    },
+    "COAT-013": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the spray pump or verify the flow rate before starting the batch",
+      "good_en": "The actual flow matches the required value and is documented"
+    },
+    "COAT-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the pump tubing replacement log and confirm compliance with the replacement interval",
+      "good_en": "The replacement is on time and recorded with the date"
+    },
+    "COAT-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the suspension preparation tank is clean and labelled with the product name and batch",
+      "good_en": "The tank is clean and its label is complete and matching"
+    },
+    "COAT-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the stirrer in the tank works at the specified speed and prevents settling of the solid",
+      "good_en": "The stirrer is working and the suspension is homogeneous without settling"
+    },
+    "COAT-017": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the suspension is screened through the specified sieve before being placed in the tank",
+      "good_en": "Screening is performed and recorded and the sieve is intact"
+    },
+    "COAT-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the colour and consistency of the suspension with the standard sample before use",
+      "good_en": "The colour and consistency match the reference"
+    },
+    "COAT-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the suspension pot life after preparation and confirm the operation complies with it",
+      "good_en": "Use is within the approved time and recorded with the time"
+    },
+    "COAT-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the suspension temperature during spraying and its match to the approved value",
+      "good_en": "The temperature is within range and recorded"
+    },
+    "COAT-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the preparation water conforms to the specification (purified water) and its result is valid",
+      "good_en": "The water result is valid and conforming"
+    },
+    "COAT-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the inlet temperature setting and its recording at the specified intervals",
+      "good_en": "The value matches and is recorded regularly"
+    },
+    "COAT-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the outlet temperature is recorded and matches the range",
+      "good_en": "The value is within range and recorded"
+    },
+    "COAT-024": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the air flow is set according to the recipe and is not changed without documentation",
+      "good_en": "The flow matches and any change is justified and documented"
+    },
+    "COAT-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the dew point reading of the inlet air and its match to the range",
+      "good_en": "The reading is within range and recorded"
+    },
+    "COAT-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the HEPA filter integrity test is valid and its result is acceptable",
+      "good_en": "The test is valid and the result acceptable and documented"
+    },
+    "COAT-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the exhaust duct to confirm there is no accumulation of film or powder",
+      "good_en": "The duct is clean and without accumulation"
+    },
+    "COAT-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the dust collection filter or bag is clean and not blocked",
+      "good_en": "The filter is clean and the flow is normal"
+    },
+    "COAT-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the pan speed (rpm) setting and its match to the BMR",
+      "good_en": "The speed matches and is constant during spraying"
+    },
+    "COAT-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the pan load is within the approved range and recorded by weight",
+      "good_en": "The weight is recorded and within range"
+    },
+    "COAT-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the number or weight of the core tablets before loading and its match to the BMR",
+      "good_en": "The number matches and is recorded before starting"
+    },
+    "COAT-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the bed probe is in its correct position and its calibration is valid",
+      "good_en": "The probe is in its position and the label is valid"
+    },
+    "COAT-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the product temperature during spraying and its match to the approved range for the product",
+      "good_en": "The temperature is within range and recorded at every interval"
+    },
+    "COAT-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm earthing of the pan and the suspension tank to prevent static electricity",
+      "good_en": "The connection exists, is connected and is undamaged"
+    },
+    "COAT-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the coater door interlock and confirm spraying stops when the door is opened",
+      "good_en": "Spraying stops immediately when the door is opened"
+    },
+    "COAT-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a water and oil separator is present on the air line before the guns",
+      "good_en": "The separator is present and working and there is no water in the line"
+    },
+    "COAT-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the start and end of the batch are recorded in the equipment log book with name and signature",
+      "good_en": "The log is complete and signed in the same shift"
+    },
+    "COAT-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the cleaning label on the coater and confirm its date, validity and signature",
+      "good_en": "The label is valid and matches the cleaning log"
+    },
+    "COAT-045": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the machine status label shows in use with the product name and batch number",
+      "good_en": "The label is complete and matches the current batch"
+    },
+    "COAT-046": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify a weight gain sample is taken at every stage and matches the required percentage",
+      "good_en": "Every percentage is recorded and the sample was taken at its time"
+    },
+    "COAT-047": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the recording of weight gain results on the IPC sheet with the batch name and time",
+      "good_en": "Every result is recorded immediately on the official form"
+    },
+    "COAT-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the theoretical film weight with the quantity of suspension consumed and explain any difference",
+      "good_en": "The two calculations agree and the difference is justified"
+    },
+    "COAT-049": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the suspension reconciliation (quantity prepared, consumed and remaining) and its documentation",
+      "good_en": "The reconciliation matches and the difference is justified"
+    },
+    "COAT-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm colour homogeneity is compared with the standard sample at every stage of the spraying stages",
+      "good_en": "The colour matches the reference and is documented with the time"
+    },
+    "COAT-051": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the letters or embossing to confirm no bridging has occurred after coating",
+      "good_en": "The embossing is clear and not covered by film"
+    },
+    "COAT-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify there are no tablets stuck to each other (twinning) after spraying",
+      "good_en": "There is no sticking between any tablets"
+    },
+    "COAT-053": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the tablet surface for pits or local peeling (picking)",
+      "good_en": "The surface is homogeneous and without pits"
+    },
+    "COAT-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify there is no rough or wavy surface (orange peel) indicating a problem in spraying",
+      "good_en": "The surface is smooth and shiny and without waviness"
+    },
+    "COAT-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the tablets for film cracking and peeling",
+      "good_en": "The film is cohesive and without any separation"
+    },
+    "COAT-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify there is no edge wear due to excessive pan movement",
+      "good_en": "The edges are fully covered and without wear"
+    },
+    "COAT-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Compare the colour between the start and the end of the batch and with previous batches",
+      "good_en": "There is no noticeable colour difference"
+    },
+    "COAT-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm gloss is checked and matches the specification if required",
+      "good_en": "The gloss matches the specification and is recorded"
+    },
+    "COAT-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the allowed defect limits and their application to the sample inspected",
+      "good_en": "Every defect is within the limit and its count is recorded"
+    },
+    "COAT-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the sample size inspected in every check and its match to the procedure",
+      "good_en": "The number matches and is recorded in the log"
+    },
+    "COAT-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the frequency of IPC checks during spraying and its match to the approved frequency",
+      "good_en": "The intervals are equal and the difference does not exceed the allowed"
+    },
+    "COAT-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the disintegration test of the coated tablets is performed and the result recorded",
+      "good_en": "The result is within the time limit of the specification"
+    },
+    "COAT-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the identification test on the coated tablets is performed according to the plan",
+      "good_en": "The test is performed and its result conforms"
+    },
+    "COAT-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the LOD of the core tablets before loading and its match to the range",
+      "good_en": "The result is within range and recorded before starting"
+    },
+    "COAT-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the hardness measurement of the core tablets before loading",
+      "good_en": "The values are within range and recorded"
+    },
+    "COAT-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the friability test of the core tablets before starting film coating",
+      "good_en": "The result is within the limit and recorded"
+    },
+    "COAT-067": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the core tablets are free of any defect or breakage before loading them into the pan",
+      "good_en": "There is no broken or cracked tablet in the load"
+    },
+    "COAT-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the tablet temperature before spraying starts (preheating) is recorded and reaches the range",
+      "good_en": "The temperature reached the range before the first spray and is recorded"
+    },
+    "COAT-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the duration of the initial heating stage and its match to the approved value in the BMR",
+      "good_en": "The time is recorded and matches the approved"
+    },
+    "COAT-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the time of the complete spraying stage is recorded from beginning to end",
+      "good_en": "The start and end times are clearly recorded"
+    },
+    "COAT-071": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the drying or curing stage, its time and its temperature, and their match to the BMR",
+      "good_en": "The time and temperature match and are recorded"
+    },
+    "COAT-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the cooling stage is performed before unloading and the unloading temperature is recorded",
+      "good_en": "The temperature at unloading is within range and recorded"
+    },
+    "COAT-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the final LOD result of the coated tablets before unloading",
+      "good_en": "The result is within range and recorded"
+    },
+    "COAT-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the batch is weighed after coating and compared with the expected weight",
+      "good_en": "The weight is within range and the difference is calculated"
+    },
+    "COAT-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the coating yield calculation and the documentation of the loss and the rejects",
+      "good_en": "The yield is within the percentage and every loss is documented"
+    },
+    "COAT-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the IPC results are entered in the BMR at the same time as the check and not later",
+      "good_en": "The recorded time matches the sampling time"
+    },
+    "COAT-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify there is a clear procedure for handling a weight gain result below or above the limit",
+      "good_en": "The procedure is posted and applied when needed"
+    },
+    "COAT-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the retention of IPC samples and their labelling with the batch number and stage",
+      "good_en": "The samples are retained and correctly labelled"
+    },
+    "COAT-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a sensitive balance is used for film weight and its calibration is valid",
+      "good_en": "The balance is calibrated and its label is valid"
+    },
+    "COAT-080": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the calibration label of the inlet air temperature sensor",
+      "good_en": "The label is valid and the reading matches"
+    },
+    "COAT-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the calibration label of the outlet air temperature sensor",
+      "good_en": "The label is valid and the reading matches"
+    },
+    "COAT-082": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the pan speed counter and that its reading matches the screen",
+      "good_en": "The two readings match and the label is valid"
+    },
+    "COAT-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the calibration of the air flow meter and its validity",
+      "good_en": "The calibration is valid and the reading is logical"
+    },
+    "COAT-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the calibration of the spray air pressure gauge and its validity",
+      "good_en": "The label is valid and the reading matches"
+    },
+    "COAT-085": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the availability of standard weights for the daily balance check",
+      "good_en": "The weights are present, intact and certified"
+    },
+    "COAT-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a label is posted showing that the coater is in operation with the product name",
+      "good_en": "The label is posted, clear and matching"
+    },
+    "COAT-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the cleaning label after the end of the batch and its signature with a correct date",
+      "good_en": "The label is signed and matches the log"
+    },
+    "COAT-088": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm line clearance is performed and the pan is emptied of any tablets before loading",
+      "good_en": "The pan is empty and clean before loading"
+    },
+    "COAT-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the pan after unloading to confirm no tablets remain in the corners or behind the baffles",
+      "good_en": "No tablet remains in the pan"
+    },
+    "COAT-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the guns are cleaned and stored protected after the end of the batch",
+      "good_en": "The guns are cleaned and stored in their place"
+    },
+    "COAT-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the BMR pages for coating to confirm all fields and signatures are complete",
+      "good_en": "There is no empty field without an explanation"
+    },
+    "COAT-092": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the posted SOP copy is the effective one and without any manual amendment",
+      "good_en": "The version number matches and the record is clean"
+    },
+    "COAT-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the temperature and spray rate printouts attached to the BMR and confirm they are signed",
+      "good_en": "Every printout is attached, signed and linked to the batch"
+    },
+    "COAT-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm every operator logs in to the coater system with their own account",
+      "good_en": "There is no shared account"
+    },
+    "COAT-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify that operators do not know each other's passwords or write them at the screen",
+      "good_en": "There are no written or shared passwords"
+    },
+    "COAT-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the coater alarm log and confirm a comment is recorded on every alarm",
+      "good_en": "Every alarm has an explanation and a signature"
+    },
+    "COAT-100": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm no flash memory drive is connected to the coater system without authorization",
+      "good_en": "The port is locked or the use is documented"
+    },
+    "COAT-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the time of the chart recorder matches the actual time",
+      "good_en": "The time matches and there is no deviation"
+    },
+    "COAT-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the recorder paper or electronic file is identified with the product name, batch number and date",
+      "good_en": "The identification is written and clear on the recorder"
+    },
+    "COAT-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the label of the core tablet container and confirm the product name, batch and stage",
+      "good_en": "The label is complete and matches the BMR"
+    },
+    "COAT-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the core tablet container is closed after every use",
+      "good_en": "The container is closed and the inner bag is intact"
+    },
+    "COAT-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify there are no core tablets from another batch inside the room",
+      "good_en": "There is no container of a different batch"
+    },
+    "COAT-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of the return of unused core tablets to staging",
+      "good_en": "The return is documented with the quantity and signature"
+    },
+    "COAT-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the suspension waste is identified before disposal and the quantity is documented",
+      "good_en": "The container is labelled and the quantity is recorded"
+    },
+    "COAT-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify rejected tablets are segregated, weighed and recorded in the rejection log",
+      "good_en": "The weight is recorded and matches the actual rejects"
+    },
+    "COAT-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the film dust bags are closed, labelled and removed from the room",
+      "good_en": "The bags are closed, labelled and outside the room"
+    },
+    "COAT-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify there are no tablets on the floor or around the base of the coater",
+      "good_en": "The floor is completely free of tablets"
+    },
+    "COAT-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect under the pan and the discharge area to confirm there are no tablets or accumulated spray",
+      "good_en": "The area is clean and without residue"
+    },
+    "COAT-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the line clearance form after the end of the batch and its signature by the operator and QA",
+      "good_en": "The form is complete and signed before the next batch starts"
+    },
+    "COAT-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the previous batch documents are removed from the room before a new batch starts",
+      "good_en": "There is no document belonging to another batch"
+    },
+    "COAT-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm gowning matches the requirement of the film coating room",
+      "good_en": "The gowning matches the requirement and is approved"
+    },
+    "COAT-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the beard is fully covered with a dedicated cover",
+      "good_en": "The cover covers all facial hair"
+    },
+    "COAT-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the gloves are changed after handling waste or the floor and before touching the tablets",
+      "good_en": "The gloves are changed in the specified situations"
+    },
+    "COAT-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the floor is dry and there is no water from cleaning during operation",
+      "good_en": "The floor is dry and without puddles"
+    },
+    "COAT-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the supply air vents for accumulation of film dust around the frame",
+      "good_en": "The vents are clean and without accumulation"
+    },
+    "COAT-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm any suspension spill is cleaned immediately and the cleaning is documented",
+      "good_en": "There is no trace of a spill and the cleaning is documented"
+    },
+    "COAT-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify there is no sticky residue on the floor or the surface around the suspension tank",
+      "good_en": "The surface is clean and without sticky residue"
+    },
+    "COAT-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify there is no stagnant water or leakage from the ceiling or the pipes",
+      "good_en": "There is no leakage or stagnant water"
+    },
+    "COAT-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there are no repairs with adhesive tape on the body of the coater",
+      "good_en": "There is no adhesive tape on the machine"
+    },
+    "COAT-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the stainless steel surfaces for rust or corrosion spots",
+      "good_en": "The surfaces are shiny and without rust"
+    },
+    "COAT-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the cleaning verification (residue) results for the coater after the last different product",
+      "good_en": "The result is available and acceptable before the new product"
+    },
+    "COAT-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm compliance with the hold time of the coated tablets before the next stage",
+      "good_en": "The operation is within the approved time and recorded with the time"
+    },
+    "COAT-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the coated tablet container is identified with a complete label before transfer to staging",
+      "good_en": "The label carries the product, batch, quantity and date"
+    },
+    "COAT-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the documentation of the transfer of the coated tablets with the exit time and the recipient's signature",
+      "good_en": "The time and the signature are present"
+    },
+    "COAT-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm QC samples are taken from the coated tablets and correctly identified",
+      "good_en": "The sample is labelled and recorded"
+    },
+    "COAT-142": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the coater filter bag and that there is no hole allowing dust to pass",
+      "good_en": "The bag is intact and correctly fitted"
+    },
+    "COAT-143": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the air balance between inlet and outlet is set according to the recipe",
+      "good_en": "The balance matches and is recorded"
+    },
+    "COAT-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the gun cleaning procedure and confirm they are dismantled and the nozzle cleaned from the inside",
+      "good_en": "The nozzle is clean from the inside and without dried film"
+    },
+    "COAT-145": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the guns are stored in a place protected from dust and away from the floor",
+      "good_en": "The guns are hung or in a closed box"
+    },
+    "COAT-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm critical spare parts for the guns (nozzles and needles) are available in the store",
+      "good_en": "The parts are available and recorded with a minimum stock"
+    },
+    "COAT-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the spray pump heads (rollers) and confirm there is no wear affecting the flow rate",
+      "good_en": "The heads are intact and the flow is constant"
+    },
+    "COAT-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the integrity of the pan door hinges and the tightness of closure after every opening",
+      "good_en": "The door closes tightly and without tilting"
+    },
+    "COAT-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the clean loading and unloading chute is used and does not touch the floor",
+      "good_en": "The chute is clean and raised above the floor"
+    },
+    "COAT-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the tablet weight at unloading and its match to the expected after coating",
+      "good_en": "The weight is within range and the difference is justified"
+    },
+    "COAT-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the LOD check of the tablets during the intermediate stage and not only at the end",
+      "good_en": "The measurements are distributed over the stages and recorded"
+    },
+    "COAT-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the film adhesion test is performed if required and documented",
+      "good_en": "The test is performed and the result is acceptable"
+    },
+    "COAT-153": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the spectrophotometer if it is used in the check",
+      "good_en": "The calibration is valid and the reading matches the reference"
+    },
+    "COAT-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the calibration of the gloss meter and its validity",
+      "good_en": "The calibration is valid and the result is documented"
+    },
+    "COAT-155": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the calibration of the disintegration apparatus and that the temperature and movement are set according to the specification",
+      "good_en": "The apparatus is calibrated and the temperature and movement match"
+    },
+    "COAT-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the calibration of the moisture analyzer and the result of the daily check",
+      "good_en": "The calibration is valid and the check is recorded"
+    },
+    "COAT-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the suspension screening sieve to confirm the mesh is intact and without holes",
+      "good_en": "The mesh is intact and without tears"
+    },
+    "COAT-158": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the specified mixing time of the suspension and the operator's compliance with it",
+      "good_en": "The time matches the approved and is recorded"
+    },
+    "COAT-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the suspension is homogeneous after mixing and free of lumps or excess foam",
+      "good_en": "The mixture is homogeneous and without lumps"
+    },
+    "COAT-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the weight of the polymer and additives and its match to the BMR and to the second-person check",
+      "good_en": "The weight matches and is signed by two persons"
+    },
+    "COAT-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the weighed material bags are labelled with the product name, code and batch number",
+      "good_en": "Every bag is labelled and matches the BMR"
+    },
+    "COAT-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the quantity of preparation water used and its match to the required by weight or volume",
+      "good_en": "The quantity matches and is recorded"
+    },
+    "COAT-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the suspension preparation record and confirm the start and end times and the signatures",
+      "good_en": "The record is complete and signed"
+    },
+    "COAT-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm suspension residue from a previous batch is not reused",
+      "good_en": "The residue is destroyed and not used in another batch"
+    },
+    "COAT-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the preparation tank and stirrer are cleaned after use and the status is identified",
+      "good_en": "The tank is clean and the status label matches"
+    },
+    "COAT-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the pH measurement of the suspension if required and its match to the range",
+      "good_en": "The reading is within range and recorded"
+    },
+    "COAT-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the viscosity of the suspension is checked if it is in the specification and the result is recorded",
+      "good_en": "The viscosity is within range and recorded"
+    },
+    "COAT-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the temperature of the water used in preparation and its match to the approved value",
+      "good_en": "The temperature is within range and recorded"
+    },
+    "COAT-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the order of addition of the materials as in the preparation instructions",
+      "good_en": "The order matches and no addition was reversed"
+    },
+    "COAT-171": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the polymer is screened or fully dissolved before use",
+      "good_en": "The solution is clear and without undissolved particles"
+    },
+    "COAT-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify no foam has formed in the suspension that obstructs spraying or changes the weight",
+      "good_en": "There is no visible foam on the surface"
+    },
+    "COAT-173": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the mesh size of the sieve used in screening and its match to the approved",
+      "good_en": "The size matches and is recorded"
+    },
+    "COAT-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the pump tubing size and its match to the BMR",
+      "good_en": "The size matches and is recorded"
+    },
+    "COAT-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the calibration of the balance used for the materials in preparation is valid",
+      "good_en": "The label is valid and the daily check is recorded"
+    },
+    "COAT-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the supervisor is present when spraying starts and at the first weight gain check",
+      "good_en": "Supervision is documented in the shift log"
+    },
+    "COAT-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify a deviation is opened for any deviation in colour or weight and QA is notified",
+      "good_en": "The deviation is opened, numbered and reported"
+    },
+    "COAT-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the segregation of the batch on a non-conforming result before the QA decision",
+      "good_en": "The batch is segregated with a clear label"
+    },
+    "COAT-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a Room Status Label is present showing the room status and cleanliness",
+      "good_en": "The label matches the actual status and is signed"
+    },
+    "COAT-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm no maintenance tools or replaced parts remain in the room",
+      "good_en": "There is no tool or spare part"
+    },
+    "COAT-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the preventive maintenance label of the coater and the due date",
+      "good_en": "The maintenance is performed and the label is valid"
+    },
+    "COAT-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a valid qualification or validation label is present for the machine and the product",
+      "good_en": "The label is present and covers the product"
+    },
+    "COAT-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the operators' hands are clean or sanitized before touching the tablets directly",
+      "good_en": "Sanitization is performed at the entry point"
+    },
+    "COAT-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm no unauthorized person enters the coating room",
+      "good_en": "Entry is restricted and the sign on the door is clear"
+    },
+    "COAT-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the upper surfaces and shelves for accumulated film dust",
+      "good_en": "There is no dust accumulation on any high surface"
+    },
+    "COAT-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the earth continuity test record of the coater",
+      "good_en": "The test is performed on time and its result is acceptable"
+    },
+    "COAT-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the coating room is not used to store materials or containers that do not belong to the operation",
+      "good_en": "The room is dedicated to the operation only"
+    },
+    "COAT-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Review the supervisor's observations on the room and confirm they are closed before the end of the batch",
+      "good_en": "All observations are closed or have a documented plan"
+    },
+    "COAT-201": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the peristaltic pump flow rate in the Glatt coater by weight before the batch and its match to the approved spray rate",
+      "good_en": "The weight collected per minute matches and the result is recorded"
+    },
+    "COAT-202": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the tube retaining pressure in the peristaltic pump is set so that it does not flatten the tube",
+      "good_en": "The tube is round and not flattened and the flow is constant"
+    },
+    "COAT-203": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the angle and stability of the spray guns on the Glatt holder according to the machine instructions",
+      "good_en": "The guns are fixed at the correct angle and do not move"
+    },
+    "COAT-204": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the gun needle and air cap in the Glatt are tight and the solution does not drip after stopping",
+      "good_en": "There is no dripping at stop and the cap is tight"
+    },
+    "COAT-205": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the direction of pan rotation in the Glatt and that it does not push the tablets away from the spray zone",
+      "good_en": "The direction is correct and the bed passes under the guns"
+    },
+    "COAT-206": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the baffles are fixed in their tracks in the Glatt and do not move during rotation",
+      "good_en": "The baffles are fixed and do not move"
+    },
+    "COAT-207": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the pattern air pressure in the Glatt and its match to the approved value",
+      "good_en": "The pressure matches and the spray pattern is uniform"
+    },
+    "COAT-208": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the Glatt inlet air damper is in the recorded position and not fully open manually",
+      "good_en": "The position matches the record and the damper works"
+    },
+    "COAT-209": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the response of the Glatt inlet air heating valve and that the temperature does not exceed the limit at start-up",
+      "good_en": "The response is fast without exceeding"
+    },
+    "COAT-210": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the bed probe in the Glatt is immersed in the tablet bed and responds to the start of spraying",
+      "good_en": "The probe is inside the bed and the reading changes with spraying"
+    },
+    "COAT-211": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the tension of the pan drive belt in the Glatt and confirm there is no slipping",
+      "good_en": "The belt is tensioned and there is no slipping"
+    },
+    "COAT-212": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the pan speed, spray rate and inlet temperature set points on the Glatt are locked and not adjusted without authority",
+      "good_en": "The set points match the BMR and adjustment requires authority"
+    },
+    "COAT-213": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the spray rate is equal between the Glatt guns at the start of the batch",
+      "good_en": "The rates are equal and the difference is within the limit"
+    },
+    "COAT-214": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the cavity behind the pan perforations in the Glatt is clean of accumulated film spray",
+      "good_en": "The cavity is clean and there is no accumulation behind the perforations"
+    },
+    "COAT-215": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the air is expelled from the suspension line before spraying and there are no bubbles in the tubing",
+      "good_en": "The line is free of air and the flow is continuous"
+    },
+    "COAT-216": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the inlet air temperature sensor by comparing it with a reference device and record the difference before the batch",
+      "good_en": "The difference is within the limit and recorded"
+    },
+    "COAT-217": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the response of the outlet air temperature sensor when spraying starts and record the reading",
+      "good_en": "The response is logical and the reading is recorded"
+    },
+    "COAT-218": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the pan speed sensor by comparing its reading with the measured speed and record the difference",
+      "good_en": "The two readings match and the difference is recorded"
+    },
+    "COAT-219": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the spray rate reading matches the weight collected per minute and record the difference",
+      "good_en": "The reading matches and the difference is recorded"
+    },
+    "COAT-220": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the spray pump pressure sensor by simulating a pressure rise and confirm the alarm or the stop of spraying",
+      "good_en": "The alarm appears or spraying stops"
+    },
+    "COAT-221": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the atomising air pressure sensor by lowering the pressure and confirm the alarm or the stop of spraying",
+      "good_en": "The alarm appears or spraying stops"
+    },
+    "COAT-222": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Test the plenum differential pressure sensor by simulating a blockage and confirm the alarm before the limit is exceeded",
+      "good_en": "The alarm appears before the limit"
+    },
+    "COAT-223": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify the response of the pan pressure or core bed temperature sensor by comparing it with a reference device and record the difference",
+      "good_en": "The difference is within the limit and recorded"
+    },
+    "COAT-224": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm no sensor in the machine is bypassed, muted or covered, and that the bypass function is locked with a password",
+      "good_en": "There is no bypassed sensor and the bypass function is locked"
+    },
+    "COAT-225": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the sensor lenses are clean and aligned at the distance specified in the machine instructions",
+      "good_en": "The lenses are clean and the distance matches"
+    },
+    "COAT-226": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the machine response on failure of any sensor (stop, reject or alarm) is the qualified behaviour and is recorded in the qualification report",
+      "good_en": "The behaviour matches the qualified one in the report"
+    },
+    "COAT-227": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Verify every sensor test and its result are recorded in the BMR before the batch starts",
+      "good_en": "Every test is recorded and signed before starting"
+    }
+  }
+}

@@ -1,0 +1,856 @@
+{
+  "area_code": "DISP",
+  "area_sha256": "cea1c77682b9b6a9c568f351e912c7e2e3e21b02f894cd9fc900d5eccaaa8d18",
+  "items": {
+    "DISP-001": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the weighing balance is in a horizontal position according to the level bubble",
+      "good_en": "The bubble is exactly in the centre"
+    },
+    "DISP-002": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the weighing table is level and does not vibrate",
+      "good_en": "The table is stable and does not vibrate"
+    },
+    "DISP-003": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the weighing pan for cleanliness and damage",
+      "good_en": "The pan is clean and intact"
+    },
+    "DISP-005": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the inner edges of the draft shield are clean",
+      "good_en": "The edges are clean without powder"
+    },
+    "DISP-006": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the calibration weights for damage and confirm a tight box is present",
+      "good_en": "The weights are intact and kept in their box"
+    },
+    "DISP-007": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the calibration certificate of the standard weights is valid",
+      "good_en": "The certificate is valid and matching"
+    },
+    "DISP-008": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the weights are not touched with the bare hand",
+      "good_en": "Handling is with tweezers or gloves"
+    },
+    "DISP-009": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the downflow booth for the operation of the air flow",
+      "good_en": "The air flows regularly"
+    },
+    "DISP-010": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the air velocity reading in the booth is within the limit",
+      "good_en": "The reading is within the recorded range"
+    },
+    "DISP-011": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the HEPA filter in the booth is clean of dust",
+      "good_en": "The filter is clean and its replacement date is within the schedule"
+    },
+    "DISP-012": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the pre-filter in the booth",
+      "good_en": "The filter is intact and not blocked"
+    },
+    "DISP-014": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a valid HEPA integrity test report for the downflow booth is present",
+      "good_en": "The report is valid"
+    },
+    "DISP-015": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the lower extraction grille in the booth is clean",
+      "good_en": "The grille is clean without powder"
+    },
+    "DISP-016": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the static eliminator or the earth strip works",
+      "good_en": "The device works"
+    },
+    "DISP-018": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the weighing label printer works",
+      "good_en": "The printer works and the printing is clear"
+    },
+    "DISP-019": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the barcode reader used in the verification works",
+      "good_en": "The device reads accurately"
+    },
+    "DISP-020": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the balance number label is present on the device",
+      "good_en": "The label is present and matches the record"
+    },
+    "DISP-021": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the daily check of the balance is performed before use",
+      "good_en": "The check is recorded and the result is acceptable"
+    },
+    "DISP-022": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the daily check includes a point close to the weight in use",
+      "good_en": "The result is within the acceptance limit"
+    },
+    "DISP-023": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the balance is tared before every weighing",
+      "good_en": "The reading is at zero"
+    },
+    "DISP-025": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the maximum capacity of the balance is not exceeded",
+      "good_en": "The weight is less than the capacity"
+    },
+    "DISP-026": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the recorded weight matches the required weight within the tolerance limit",
+      "good_en": "The weight is within the tolerance limit"
+    },
+    "DISP-027": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a second check of the weight of critical materials is present",
+      "good_en": "The check is signed by a second person"
+    },
+    "DISP-028": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the actual weight and the required weight are recorded in the record",
+      "good_en": "Both weights are recorded clearly"
+    },
+    "DISP-029": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a balance different from the one designated for the product is not used",
+      "good_en": "The balance matches the instructions"
+    },
+    "DISP-030": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm reweighing is performed when the tolerance limit is exceeded and the figure is not adjusted manually",
+      "good_en": "The reweighing is documented"
+    },
+    "DISP-031": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm every material is weighed in a separate labelled container",
+      "good_en": "Every material is in its container"
+    },
+    "DISP-032": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the sum of the component weights matches the theoretical weight",
+      "good_en": "The sum matches"
+    },
+    "DISP-033": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm no manually calculated weights are used without verification",
+      "good_en": "The calculations are reviewed and signed"
+    },
+    "DISP-034": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the weighing is done inside the booth and not outside it",
+      "good_en": "Weighing is inside the controlled area"
+    },
+    "DISP-035": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the booth doors are not opened during weighing",
+      "good_en": "The doors are closed"
+    },
+    "DISP-036": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there is no external air current affecting the reading",
+      "good_en": "The reading is stable"
+    },
+    "DISP-037": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the balance reading is stable before recording",
+      "good_en": "The reading is stable for several seconds"
+    },
+    "DISP-038": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm hot or cold materials are not weighed directly",
+      "good_en": "The materials are at room temperature"
+    },
+    "DISP-039": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm volatile materials are weighed quickly and without delay",
+      "good_en": "The weight is accurate and recorded immediately"
+    },
+    "DISP-040": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the weighing time is recorded in the record",
+      "good_en": "The time is recorded"
+    },
+    "DISP-041": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the calibration of the main balance is valid",
+      "good_en": "The calibration label is valid"
+    },
+    "DISP-042": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the calibration of every balance in the room is valid",
+      "good_en": "All the labels are valid"
+    },
+    "DISP-043": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a recent calibration certificate is present in the balance file",
+      "good_en": "The certificate is valid and matching"
+    },
+    "DISP-044": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the balance software does not allow modification of the recorded weight",
+      "good_en": "The data are protected"
+    },
+    "DISP-048": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a weighing record cannot be deleted",
+      "good_en": "The records are retained and not deleted"
+    },
+    "DISP-050": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the calibration of the air velocity meter in the booth is valid",
+      "good_en": "The calibration label is valid"
+    },
+    "DISP-052": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the calibration of the moisture balance or the moisture analyzer is valid if present",
+      "good_en": "The calibration label is valid"
+    },
+    "DISP-054": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there are no ignored error messages on the balance screen",
+      "good_en": "There are no unaddressed messages"
+    },
+    "DISP-055": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the printout data carry the balance number and the batch number",
+      "good_en": "The data are complete"
+    },
+    "DISP-056": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the maintenance account is not used in routine weighing",
+      "good_en": "The account is dedicated to maintenance"
+    },
+    "DISP-057": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a record of settings changes exists in the weighing system",
+      "good_en": "The record is present"
+    },
+    "DISP-058": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the balance screen is clean",
+      "good_en": "The screen is clean"
+    },
+    "DISP-059": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the balance does not show a negative reading when empty",
+      "good_en": "The reading is zero or positive"
+    },
+    "DISP-060": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm an audit trail exists on the daily check results",
+      "good_en": "The record is complete"
+    },
+    "DISP-061": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a dispensing record is present in the room and is written concurrently",
+      "good_en": "The record is written in real time"
+    },
+    "DISP-062": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the batch number and the product name are recorded on every page",
+      "good_en": "The data are complete"
+    },
+    "DISP-063": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the batch number of every material dispensed is recorded",
+      "good_en": "The number is recorded for every material"
+    },
+    "DISP-064": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the expiry date of every material is recorded",
+      "good_en": "The date is recorded and acceptable"
+    },
+    "DISP-065": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the material name is recorded by the approved name in the specification",
+      "good_en": "The name matches"
+    },
+    "DISP-066": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the weight is recorded in the correct unit",
+      "good_en": "The unit is correct and clear"
+    },
+    "DISP-068": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a fully signed list of the dispensed materials is present",
+      "good_en": "The list is complete"
+    },
+    "DISP-069": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the start and end time of dispensing are recorded",
+      "good_en": "The times are recorded"
+    },
+    "DISP-070": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a record of the cleaning of the room and the booth exists",
+      "good_en": "The record is complete"
+    },
+    "DISP-072": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the number of containers dispensed is recorded",
+      "good_en": "The number is recorded"
+    },
+    "DISP-073": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the remaining weight in the original container is recorded",
+      "good_en": "The weight is recorded"
+    },
+    "DISP-074": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a second review of the record exists before it is handed over",
+      "good_en": "The review is signed"
+    },
+    "DISP-075": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm any deviation in weight is documented",
+      "good_en": "The deviation is recorded and approved"
+    },
+    "DISP-076": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the temperature and humidity of the weighing room are recorded every shift",
+      "good_en": "The readings are within the limits"
+    },
+    "DISP-077": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the number of the dispensing kit or of the assembled container is recorded",
+      "good_en": "The number is recorded"
+    },
+    "DISP-078": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a record of receipt of the materials from the warehouse exists",
+      "good_en": "The record is complete"
+    },
+    "DISP-079": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a record of the return of the remainder to the warehouse exists",
+      "good_en": "The record is complete"
+    },
+    "DISP-081": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the floor under the downflow booth is clean of fallen powder",
+      "good_en": "The floor is clean"
+    },
+    "DISP-083": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the walls around the booth for adhered powder",
+      "good_en": "The walls are clean"
+    },
+    "DISP-084": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Inspect the ceiling above the booth for fine dust accumulation",
+      "good_en": "The ceiling is clean"
+    },
+    "DISP-086": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the air conditioning grille above the booth is clean",
+      "good_en": "The grille is clean"
+    },
+    "DISP-087": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the room door is closed during weighing",
+      "good_en": "The door is closed"
+    },
+    "DISP-089": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the humidity in the room does not affect the stability of the balance reading",
+      "good_en": "The humidity is within the limit"
+    },
+    "DISP-090": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there is no water on the floor near the weighing table",
+      "good_en": "The floor is dry"
+    },
+    "DISP-091": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the window glass adjacent to the booth",
+      "good_en": "The glass is intact"
+    },
+    "DISP-093": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the shelves used to hold the dispensed containers are clean",
+      "good_en": "The shelves are clean"
+    },
+    "DISP-094": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the top surface of the label printer is clean",
+      "good_en": "The surface is clean"
+    },
+    "DISP-095": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there are no open openings behind the booth",
+      "good_en": "All the openings are sealed"
+    },
+    "DISP-097": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the corners behind the booth are clean",
+      "good_en": "The corners are clean"
+    },
+    "DISP-098": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the integrity of the shelf holding the standard weights",
+      "good_en": "The shelf is intact and clean"
+    },
+    "DISP-099": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the washing sink used for the dispensing tools is clean",
+      "good_en": "The sink is clean"
+    },
+    "DISP-101": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a status label with the status Cleaned is present on the booth",
+      "good_en": "The label is present and valid"
+    },
+    "DISP-102": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a To Be Cleaned label is present on the booth after dispensing potent materials",
+      "good_en": "The label is affixed and clear"
+    },
+    "DISP-103": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm line clearance is performed on the weighing table and the booth before starting",
+      "good_en": "The list is signed"
+    },
+    "DISP-104": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm no label from a previous batch remains on the containers",
+      "good_en": "There are no traces of a previous batch"
+    },
+    "DISP-105": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the booth cleaning label carries the name of the performer and the date",
+      "good_en": "The data are complete"
+    },
+    "DISP-106": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the product name on the label of the dispensed container matches the batch",
+      "good_en": "The name matches"
+    },
+    "DISP-107": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a label is present on every dispensed container carrying the material batch number",
+      "good_en": "The number is written"
+    },
+    "DISP-108": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a label is present on the container showing the required weight and the actual weight",
+      "good_en": "Both weights are written"
+    },
+    "DISP-109": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the label of the potent materials carries a clear warning mark",
+      "good_en": "The mark is present"
+    },
+    "DISP-110": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a status card is present on the balances not in use",
+      "good_en": "The card states the status"
+    },
+    "DISP-111": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the balance calibration label is intact and legible",
+      "good_en": "The label is valid and not torn"
+    },
+    "DISP-112": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there is no handwritten label on a container without a signature",
+      "good_en": "Every label is signed"
+    },
+    "DISP-113": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm an Out of Service label is present on the out-of-order balance",
+      "good_en": "The label is clear on the screen"
+    },
+    "DISP-114": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a sign prohibiting entry to unauthorized persons is present",
+      "good_en": "The sign is affixed at the door"
+    },
+    "DISP-115": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a label is present on every spoon and scoop showing the material it is dedicated to",
+      "good_en": "The tools are labelled"
+    },
+    "DISP-116": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a label is present on the standard weights container showing their set",
+      "good_en": "The label is present"
+    },
+    "DISP-117": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the warning signs for potent materials are clean",
+      "good_en": "The signs are intact"
+    },
+    "DISP-118": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a label is present on the dispensing kit showing the product and the batch number",
+      "good_en": "The label is complete"
+    },
+    "DISP-119": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the container label shows that the material is weighed and ready for use",
+      "good_en": "The status is written"
+    },
+    "DISP-120": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the material label is removed after emptying the container",
+      "good_en": "There are no labels on the empties"
+    },
+    "DISP-121": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm every dispensed container is tightly closed before transfer",
+      "good_en": "The containers are closed"
+    },
+    "DISP-122": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there are no open bags on the weighing table",
+      "good_en": "All the bags are closed"
+    },
+    "DISP-123": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the empty containers designated for dispensing are clean before use",
+      "good_en": "The containers are clean and dry"
+    },
+    "DISP-124": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there is no residue of a previous material in the container",
+      "good_en": "The container is empty"
+    },
+    "DISP-125": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm potent materials are double-wrapped before leaving the room",
+      "good_en": "Double wrapping is applied"
+    },
+    "DISP-126": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there are no materials in excess of the batch requirement on the table",
+      "good_en": "The materials are the batch quantity only"
+    },
+    "DISP-127": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a labelled container is present for the empties and used bags",
+      "good_en": "The container is present and closed"
+    },
+    "DISP-128": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there is no powder on the weighing table after finishing",
+      "good_en": "The table is clean"
+    },
+    "DISP-129": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the remaining material has been returned to its original container and closed",
+      "good_en": "The container is closed and labelled"
+    },
+    "DISP-130": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there are no materials from another batch on the same table",
+      "good_en": "There is no mixing"
+    },
+    "DISP-131": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the total dispensed weights match the materials list",
+      "good_en": "The total matches"
+    },
+    "DISP-132": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm highly sensitive materials are kept in a locked container",
+      "good_en": "The container is locked"
+    },
+    "DISP-133": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm no scoop is left inside a material container",
+      "good_en": "The tools are removed"
+    },
+    "DISP-134": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there is a designated place for clean tools away from the weighing materials",
+      "good_en": "The place is defined and labelled"
+    },
+    "DISP-135": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the containers are clean on the outside before placing them on the table",
+      "good_en": "The containers are clean on the outside"
+    },
+    "DISP-136": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm tools dedicated to a potent material are not used for a normal material without approved cleaning",
+      "good_en": "Dedication is applied"
+    },
+    "DISP-137": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm every material on the dispensing shelf is within its validity before use",
+      "good_en": "There is nothing expired"
+    },
+    "DISP-138": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a container dedicated to rejected materials during weighing is present",
+      "good_en": "The container is labelled"
+    },
+    "DISP-139": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there is no powder residue on or around the balance platform",
+      "good_en": "The area is clean"
+    },
+    "DISP-140": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the prepared dispensing kits are kept in a designated closed place",
+      "good_en": "The place is defined"
+    },
+    "DISP-141": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm gowning matches the requirement of the weighing room",
+      "good_en": "The gowning matches the requirement and is approved"
+    },
+    "DISP-144": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a suitable respirator is used during weighing of potent materials",
+      "good_en": "The respirator matches"
+    },
+    "DISP-146": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm earthing of the metal containers is connected before weighing",
+      "good_en": "The earth is connected"
+    },
+    "DISP-147": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the air flow stop button in the booth works",
+      "good_en": "The button works"
+    },
+    "DISP-148": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the room door is not opened during weighing of a potent material",
+      "good_en": "The door is closed"
+    },
+    "DISP-149": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the face or the respirator is not touched during weighing",
+      "good_en": "There is no unnecessary touching"
+    },
+    "DISP-150": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm no maintenance work is performed on the booth during dispensing",
+      "good_en": "There is no simultaneous work"
+    },
+    "DISP-151": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a potent material warning sign is present on the room door",
+      "good_en": "The sign is affixed"
+    },
+    "DISP-152": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the worker is trained in handling highly potent materials",
+      "good_en": "The training is documented"
+    },
+    "DISP-154": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the worker's gown is clean before leaving the room",
+      "good_en": "The gown is clean"
+    },
+    "DISP-156": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the number of workers inside the booth does not exceed the limit",
+      "good_en": "The number matches"
+    },
+    "DISP-157": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm no visible jewellery is worn during weighing",
+      "good_en": "There is no jewellery"
+    },
+    "DISP-159": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a clear procedure for handling a spill of potent material exists",
+      "good_en": "The procedure is available"
+    },
+    "DISP-160": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a health check or vaccination record for the workers exists if required",
+      "good_en": "The record is present"
+    },
+    "DISP-161": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the underside of the weighing pan is checked",
+      "good_en": "The surface is clean without powder"
+    },
+    "DISP-162": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the balance feet and the mounting base are checked",
+      "good_en": "The base is clean and stable"
+    },
+    "DISP-163": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the weights box is checked from the inside",
+      "good_en": "The box is clean and the weights are arranged"
+    },
+    "DISP-164": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the dead corners inside the booth are checked",
+      "good_en": "The corners are clean"
+    },
+    "DISP-165": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the area under the table is checked",
+      "good_en": "The area is clean"
+    },
+    "DISP-166": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the area behind the balance and around the cables is checked",
+      "good_en": "Clean without dust"
+    },
+    "DISP-167": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the front surface of the HEPA is checked for powder",
+      "good_en": "The surface is clean"
+    },
+    "DISP-168": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the neck of the bags after weighing is checked for adhering powder",
+      "good_en": "The neck is clean and closed"
+    },
+    "DISP-169": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the handles of the scoop and the spoon are checked",
+      "good_en": "The handles are clean"
+    },
+    "DISP-170": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the bag or container holder is checked",
+      "good_en": "The holder is clean"
+    },
+    "DISP-172": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the back of the label printer is checked",
+      "good_en": "Clean without dust"
+    },
+    "DISP-174": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the corner of the room behind the door is checked",
+      "good_en": "The corner is clean"
+    },
+    "DISP-175": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the lower edge of the draft shield is checked",
+      "good_en": "The edge is clean"
+    },
+    "DISP-176": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the lower air extraction opening is checked for blockage",
+      "good_en": "The opening is open and clean"
+    },
+    "DISP-177": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the spill tray or the lower barrier is checked",
+      "good_en": "The tray is clean and dry"
+    },
+    "DISP-178": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the cables under the table are checked for dust",
+      "good_en": "The cables are clean"
+    },
+    "DISP-179": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the calibration weights container is checked for dust",
+      "good_en": "The container is clean"
+    },
+    "DISP-181": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a risk assessment for cross-contamination in the dispensing room exists",
+      "good_en": "The assessment is present"
+    },
+    "DISP-182": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a calculated MACO limit exists for every product",
+      "good_en": "The limit is calculated and documented"
+    },
+    "DISP-183": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a verification of the cleaning effectiveness for the booth exists",
+      "good_en": "The verification is complete"
+    },
+    "DISP-184": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a dedicated segregation for highly sensitive products exists",
+      "good_en": "The segregation is applied and documented"
+    },
+    "DISP-185": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm an environmental monitoring programme for the room exists if required",
+      "good_en": "The programme is applied and the results are acceptable"
+    },
+    "DISP-187": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a valid qualification report for the balance and the booth exists",
+      "good_en": "The qualification is complete"
+    },
+    "DISP-188": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a preventive maintenance record for the balance and the booth exists",
+      "good_en": "The visit is not overdue"
+    },
+    "DISP-189": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm QA is notified of any weight difference exceeding the tolerance limit",
+      "good_en": "The notification is documented"
+    },
+    "DISP-190": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm weights are not recorded before they are performed",
+      "good_en": "Recording is concurrent"
+    },
+    "DISP-191": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the printed weights issued by the balance match the manual record",
+      "good_en": "The data match"
+    },
+    "DISP-192": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the dispensing record is reviewed by the supervisor before the kit is handed over",
+      "good_en": "The review is signed"
+    },
+    "DISP-194": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm there are no superseded copies in circulation",
+      "good_en": "There is no superseded copy"
+    },
+    "DISP-195": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a record of retained samples of the dispensed materials exists",
+      "good_en": "The samples are retained with the quantity and date"
+    },
+    "DISP-196": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a procedure for handling a weight difference discovered after dispensing exists",
+      "good_en": "The procedure is present and applied"
+    },
+    "DISP-197": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm an annual review record of the room data exists",
+      "good_en": "The review is present"
+    },
+    "DISP-198": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a verification of the balance accuracy at the operating limits exists",
+      "good_en": "The verification is documented"
+    },
+    "DISP-199": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm a record of repeated weight deviations exists",
+      "good_en": "The record is present and the trend analysis is documented"
+    },
+    "DISP-200": {
+      "provenance": "ours, not the guideline's wording",
+      "text_en": "Confirm the dispensing kit is closed and labelled at handover",
+      "good_en": "The kit is closed and labelled"
+    }
+  }
+}

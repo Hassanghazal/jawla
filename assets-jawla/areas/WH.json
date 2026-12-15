@@ -1,0 +1,2645 @@
+{
+ "area_code": "WH",
+ "area_name_ar": "المخزن وحالة المواد",
+ "items": [
+  {
+   "id": "WH-001",
+   "text": "تأكد من وجود ملصق حالة واضح على كل حاوية مواد.",
+   "good": "كل حاوية موسومة بحالتها الحالية.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-002",
+   "text": "طابق لون الملصق مع نظام الحالات المعتمد في الموقع.",
+   "good": "اللون مطابق للنظام.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-003",
+   "text": "افحص احتواء الملصق على اسم المادة ورقم التشغيلة.",
+   "good": "البيانات كاملة ومقروءة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-004",
+   "text": "تأكد من وضع ملصق Quarantine على المواد غير المفحوصة.",
+   "good": "كل مادة غير مفحوصة موسومة.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.82",
+   "tags": [
+    "status",
+    "quarantine"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-005",
+   "text": "تحقق من عدم وجود مادة مفرج عنها بدون ملصق إفراج.",
+   "good": "كل مادة مفرج عنها موسومة.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.84",
+   "tags": [
+    "status",
+    "released"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-006",
+   "text": "افحص وجود ملصق Rejected على المواد المرفوضة.",
+   "good": "الملصق واضح على كل حاوية.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "status",
+    "rejected"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-007",
+   "text": "تأكد من وضع المواد المرفوضة في مكان منفصل ومقفل.",
+   "good": "منفصلة ومقفلة.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "status",
+    "segregation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-008",
+   "text": "تحقق من توقيع وتاريخ ملصق الحالة من الجودة.",
+   "good": "موقّع ومؤرخ.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "records"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-009",
+   "text": "افحص عدم وجود ملصقات قديمة متراكبة على الحاوية.",
+   "good": "ملصق واحد فقط ظاهر.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-010",
+   "text": "تأكد من إزالة الملصق القديم قبل وضع ملصق جديد.",
+   "good": "لا تراكب ولا تعديل.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-011",
+   "text": "تحقق من التصاق الملصق بإحكام على الحاوية.",
+   "good": "الملصق ملتصق ولا يسقط.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-012",
+   "text": "افحص وضوح الكتابة على الملصق وعدم تلاشيها.",
+   "good": "الكتابة مقروءة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-013",
+   "text": "تأكد من عدم وجود تعديل يدوي غير معتمد على الملصق.",
+   "good": "لا تعديل يدوي.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-014",
+   "text": "تحقق من وجود ملصق على البالتة نفسها.",
+   "good": "البالتة موسومة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-015",
+   "text": "افحص وجود بطاقة حالة على الرف أو الموقع.",
+   "good": "البطاقة موجودة ومحدثة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-016",
+   "text": "طابق حالة الموقع في النظام الإلكتروني مع الملصق الفعلي.",
+   "good": "التطابق كامل.",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "status",
+    "system"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-017",
+   "text": "تحقق من عدم وجود مواد بدون أي تعريف في المنطقة.",
+   "good": "لا مواد مجهولة.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-018",
+   "text": "افحص وجود ملصق على العبوات الداخلية أيضاً.",
+   "good": "العبوات الداخلية موسومة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-019",
+   "text": "تأكد من تطابق رقم التشغيلة على الملصق مع الشهادة.",
+   "good": "التطابق كامل.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-020",
+   "text": "تحقق من وجود تاريخ الاستلام على الملصق.",
+   "good": "التاريخ موجود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-021",
+   "text": "افحص وجود تاريخ الانتهاء أو إعادة الاختبار على الملصق.",
+   "good": "التاريخ موجود وواضح.",
+   "sev": "Major",
+   "ref": "21 CFR 211.137",
+   "tags": [
+    "status",
+    "expiry"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-022",
+   "text": "تأكد من أن الملصق لا يغطي بيانات المصنع الأصلية.",
+   "good": "البيانات الأصلية ظاهرة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-023",
+   "text": "تحقق من وجود المواد تحت الفحص في منطقة محددة.",
+   "good": "المواد في منطقة quarantine.",
+   "sev": "Major",
+   "ref": "21 CFR 211.82",
+   "tags": [
+    "status",
+    "quarantine"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-024",
+   "text": "افحص وجود حدود واضحة لمنطقة الـquarantine.",
+   "good": "الحدود محددة بالأرضية واللافتات.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.21",
+   "tags": [
+    "status",
+    "segregation"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-025",
+   "text": "تأكد من وجود لافتة على منطقة الـquarantine.",
+   "good": "اللافتة موجودة وواضحة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.21",
+   "tags": [
+    "status",
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-026",
+   "text": "تحقق من عدم دخول مواد مفرج عنها إلى منطقة quarantine.",
+   "good": "لا خلط بين المنطقتين.",
+   "sev": "Major",
+   "ref": "21 CFR 211.82",
+   "tags": [
+    "status",
+    "segregation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-027",
+   "text": "افحص وجود سجل لتغيير حالة المواد.",
+   "good": "السجل مكتمل ومؤرخ.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "status",
+    "records"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-028",
+   "text": "تأكد من أن تغيير الحالة تم بموافقة الجودة.",
+   "good": "الموافقة موثقة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.27",
+   "tags": [
+    "status",
+    "records"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-029",
+   "text": "تحقق من وجود ملصق Sampled على المواد التي أخذت منها عينات.",
+   "good": "الملصق موجود.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "sampling"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-030",
+   "text": "افحص وجود ملصق على المواد المرتجعة أو المعاد تعبئتها.",
+   "good": "موسومة بحالتها الجديدة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "status",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-031",
+   "text": "تأكد من الفصل المادي بين المواد المرفوضة والمفرج عنها.",
+   "good": "فصل مادي كامل.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "segregation",
+    "storage"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-032",
+   "text": "تحقق من وجود حاجز أو مسافة بين حالات المواد المختلفة.",
+   "good": "حاجز واضح بين المناطق.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "segregation",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-033",
+   "text": "افحص عدم تخزين مواد ذات روائح قوية قرب مواد أخرى.",
+   "good": "المواد منفصلة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "segregation",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-034",
+   "text": "تأكد من فصل المواد السامة أو الخطرة في مكان مخصص.",
+   "good": "منفصلة تماماً.",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "segregation",
+    "hazard"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-035",
+   "text": "تحقق من فصل المواد الحساسة أو عالية الفعالية إن وجدت.",
+   "good": "منفصلة بمنطقة مخصصة.",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "segregation",
+    "hazard"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-036",
+   "text": "افحص فصل المواد القابلة للاشتعال في مخزن مخصص.",
+   "good": "منفصلة وموسومة.",
+   "sev": "Critical",
+   "ref": "[site practice]",
+   "tags": [
+    "segregation",
+    "flammable"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-037",
+   "text": "تأكد من فصل المواد الخام عن مواد التعبئة.",
+   "good": "منفصلتان.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "segregation",
+    "storage"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-038",
+   "text": "تحقق من فصل المنتجات النهائية عن المواد الخام.",
+   "good": "منفصلة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "segregation",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-039",
+   "text": "افحص وجود فصل واضح بين مواد المنتجات المختلفة.",
+   "good": "فصل كامل.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.23",
+   "tags": [
+    "segregation",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-040",
+   "text": "تأكد من عدم وجود مواد مخزنة في الممرات.",
+   "good": "الممرات خالية.",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "segregation",
+    "housekeeping"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-042",
+   "text": "افحص وجود مسافة أسفل الرفوف للتنظيف والتفتيش.",
+   "good": "المسافة متاحة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.56",
+   "tags": [
+    "segregation",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-043",
+   "text": "تأكد من وجود مسافة بين البالتات وبعضها.",
+   "good": "المسافة كافية للحركة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "segregation",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-044",
+   "text": "تحقق من عدم تلامس المواد مع الأسقف أو الأنابيب.",
+   "good": "لا تلامس.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "segregation",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-045",
+   "text": "افحص وجود مساحة مخصصة للمواد قيد الفحص.",
+   "good": "المساحة محددة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.82",
+   "tags": [
+    "segregation",
+    "quarantine"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-046",
+   "text": "تأكد من فصل مواد الـretest عن مواد الاستخدام الفوري.",
+   "good": "منفصلة وواضحة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.87",
+   "tags": [
+    "segregation",
+    "retest"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-047",
+   "text": "تحقق من وجود حدود أرضية توضح مناطق التخزين.",
+   "good": "الحدود مرسومة وواضحة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "segregation",
+    "marking"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-048",
+   "text": "افحص وجود لافتات على كل منطقة تخزين.",
+   "good": "اللافتات موجودة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "segregation",
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-049",
+   "text": "تأكد من عدم خلط تشغيلات مختلفة على بالتة واحدة.",
+   "good": "كل تشغيلة منفصلة.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "segregation",
+    "batches"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-050",
+   "text": "تحقق من وجود سجل يوضح مواقع التخزين الحالية.",
+   "good": "السجل محدث.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "segregation",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-051",
+   "text": "تأكد من وجود تاريخ انتهاء واضح على كل مادة.",
+   "good": "التاريخ موجود على كل حاوية.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.137",
+   "tags": [
+    "expiry",
+    "labeling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-052",
+   "text": "تحقق من عدم وجود مواد منتهية الصلاحية في منطقة الإنتاج.",
+   "good": "لا مواد منتهية.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.137",
+   "tags": [
+    "expiry",
+    "compliance"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-053",
+   "text": "افحص وجود قائمة بالمواد القريبة من الانتهاء.",
+   "good": "القائمة موجودة ومحدثة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "expiry",
+    "monitoring"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-054",
+   "text": "تأكد من وجود إجراء للتعامل مع المواد القريبة من الانتهاء.",
+   "good": "الإجراء معتمد.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "expiry",
+    "sop"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-055",
+   "text": "تحقق من وجود تاريخ إعادة اختبار للمواد التي تحتاجه.",
+   "good": "التاريخ موجود.",
+   "sev": "Major",
+   "ref": "21 CFR 211.87",
+   "tags": [
+    "retest",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-056",
+   "text": "افحص تنفيذ إعادة الاختبار قبل انتهاء التاريخ.",
+   "good": "منفذ داخل الموعد.",
+   "sev": "Major",
+   "ref": "21 CFR 211.87",
+   "tags": [
+    "retest",
+    "compliance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-057",
+   "text": "تأكد من تحديث الملصق بعد إعادة الاختبار.",
+   "good": "الملصق محدث بتاريخ جديد.",
+   "sev": "Major",
+   "ref": "21 CFR 211.87",
+   "tags": [
+    "retest",
+    "labeling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-058",
+   "text": "تحقق من عدم استخدام مواد انتهت صلاحيتها بدون قرار جودة.",
+   "good": "لا استخدام بدون قرار.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.137",
+   "tags": [
+    "expiry",
+    "compliance"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-059",
+   "text": "افحص وجود ملصق واضح على المواد المنتهية.",
+   "good": "الملصق موجود وواضح.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "expiry",
+    "labeling"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-060",
+   "text": "تأكد من فصل المواد المنتهية في منطقة الرفض.",
+   "good": "منفصلة تماماً.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.89",
+   "tags": [
+    "expiry",
+    "segregation"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-061",
+   "text": "تحقق من وجود سجل للتخلص من المواد المنتهية.",
+   "good": "السجل مكتمل.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "expiry",
+    "waste"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-062",
+   "text": "افحص مطابقة التاريخ في النظام مع الملصق الفعلي.",
+   "good": "التطابق كامل.",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "expiry",
+    "system"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-063",
+   "text": "تأكد من صحة حساب التواريخ من تاريخ التصنيع.",
+   "good": "الحساب صحيح.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "expiry",
+    "records"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-064",
+   "text": "تحقق من وجود تنبيه إلكتروني قبل الانتهاء.",
+   "good": "التنبيه مفعل.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "expiry",
+    "system"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-065",
+   "text": "افحص وجود مراجعة أسبوعية للتواريخ.",
+   "good": "المراجعة مسجلة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "expiry",
+    "monitoring"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-066",
+   "text": "تأكد من عدم وجود أي مادة بدون تاريخ في المنطقة.",
+   "good": "لا توجد مادة بدون تاريخ.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.137",
+   "tags": [
+    "expiry",
+    "labeling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-068",
+   "text": "افحص تحديد مدة التخزين المسموحة بعد فتح العبوة.",
+   "good": "المدة محددة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "expiry",
+    "sop"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-069",
+   "text": "تأكد من كتابة تاريخ الفتح على العبوة المفتوحة.",
+   "good": "التاريخ مكتوب.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "expiry",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-070",
+   "text": "تحقق من الالتزام بمدة الاستخدام بعد الفتح.",
+   "good": "المدة مطبقة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "expiry",
+    "compliance"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-071",
+   "text": "تأكد من تسجيل درجة حرارة المخزن يومياً.",
+   "good": "التسجيل يومي ومكتمل.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "storage",
+    "temp"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-072",
+   "text": "طابق درجة الحرارة مع الحد المعتمد لكل مادة.",
+   "good": "مطابقة للحدود.",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "storage",
+    "temp"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-073",
+   "text": "تحقق من تسجيل الرطوبة النسبية.",
+   "good": "التسجيل مكتمل.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "storage",
+    "humidity"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-074",
+   "text": "افحص وجود data logger في كل منطقة تخزين.",
+   "good": "الجهاز موجود ومرقّم.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "storage",
+    "temp"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-075",
+   "text": "تأكد من سريان معايرة أجهزة القياس.",
+   "good": "المعايرة سارية.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "storage",
+    "calibration"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-076",
+   "text": "تحقق من وجود إنذار لدرجة الحرارة.",
+   "good": "الإنذار مفعل.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "storage",
+    "alarm"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-077",
+   "text": "افحص وجود سجل لاختبار الإنذار الدوري.",
+   "good": "السجل مكتمل.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "storage",
+    "alarm"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-078",
+   "text": "تأكد من وجود خريطة توزيع حرارة للمخزن.",
+   "good": "الخريطة موجودة ومحدثة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "storage",
+    "mapping"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-079",
+   "text": "تحقق من أن نقاط القياس تشمل أسوأ الحالات.",
+   "good": "النقاط شاملة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "storage",
+    "mapping"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-080",
+   "text": "افحص وجود سجل للانحرافات الحرارية.",
+   "good": "السجل مكتمل.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "storage",
+    "deviation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-081",
+   "text": "تأكد من فتح تحقيق عند أي انحراف حراري.",
+   "good": "التحقيق مفتوح ومغلق بإجراء.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.15",
+   "tags": [
+    "storage",
+    "deviation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-082",
+   "text": "تحقق من تخزين المواد الحساسة للحرارة في غرفة مبردة.",
+   "good": "مطبقة حسب المتطلب.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "storage",
+    "cold"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-083",
+   "text": "افحص عدم فتح باب الغرفة المبردة لفترات طويلة.",
+   "good": "الفتح محدود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.2",
+   "tags": [
+    "storage",
+    "cold"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-084",
+   "text": "تأكد من وجود ستارة هواء على مدخل الغرفة المبردة.",
+   "good": "موجودة وتعمل.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.19",
+   "tags": [
+    "storage",
+    "cold"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-085",
+   "text": "تحقق من عدم تخزين مواد حساسة قرب مصدر حرارة.",
+   "good": "لا يوجد مصدر قريب.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.41",
+   "tags": [
+    "storage",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-086",
+   "text": "افحص حماية المواد من أشعة الشمس المباشرة.",
+   "good": "المواد محمية.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "storage",
+    "storage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-087",
+   "text": "تأكد من وجود تهوية كافية في المخزن.",
+   "good": "التهوية كافية.",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "storage",
+    "ventilation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-090",
+   "text": "تأكد من عدم وجود مواد مبللة أو متضررة من الرطوبة.",
+   "good": "المواد سليمة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "storage",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-091",
+   "text": "تحقق من وجود جدول تنظيف مطبق للمخزن.",
+   "good": "الجدول مطبق ومسجل.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "storage",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-092",
+   "text": "افحص نظافة الأرضيات والرفوف.",
+   "good": "نظيفة وبدون غبار.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "storage",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-093",
+   "text": "تأكد من عدم استخدام المخزن لتخزين معدات أو مهملات.",
+   "good": "مخصص للمواد فقط.",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "storage",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-094",
+   "text": "تحقق من وجود سجل زوار للمخزن.",
+   "good": "السجل مكتمل.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "storage",
+    "access"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-096",
+   "text": "تأكد من وجود بطاقة تعريف على كل منطقة تخزين.",
+   "good": "البطاقات موجودة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "storage",
+    "signage"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-097",
+   "text": "تحقق من توفر تعليمات التخزين الصادرة من المصنع.",
+   "good": "التعليمات متاحة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "storage",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-098",
+   "text": "افحص مطابقة ظروف التخزين لتعليمات المصنع.",
+   "good": "مطابقة تماماً.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "storage",
+    "compliance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-099",
+   "text": "تأكد من عدم تخزين مواد تحتاج تجميداً في تبريد عادي.",
+   "good": "التخزين مطابق للمتطلب.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "storage",
+    "cold"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-100",
+   "text": "تحقق من وجود سجل صيانة لأنظمة التبريد.",
+   "good": "السجل مكتمل.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "storage",
+    "maintenance"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "WH-101",
+   "text": "تأكد من سلامة البالتات الخشبية من الكسر.",
+   "good": "كل البالتات سليمة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "pallet",
+    "condition"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-102",
+   "text": "تحقق من عدم وجود مسامير بارزة في البالتة.",
+   "good": "لا مسامير بارزة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "pallet",
+    "condition"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-104",
+   "text": "تأكد من عدم وجود بالتات مبللة أو متعفنة.",
+   "good": "البالتات جافة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pallet",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-105",
+   "text": "تحقق من وجود علامة المعالجة الحرارية على البالتات الخشبية.",
+   "good": "العلامة موجودة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "pallet",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-106",
+   "text": "افحص نظافة البالتات من الغبار والأتربة.",
+   "good": "البالتات نظيفة.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "pallet",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-107",
+   "text": "تأكد من عدم استخدام بالتات مكسورة لحمل مواد.",
+   "good": "لا استخدام لبالتات تالفة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "pallet",
+    "condition"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-108",
+   "text": "تحقق من وضع البالتات على رفوف أو أرضية نظيفة.",
+   "good": "مرفوعة عن الأرض.",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "pallet",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-109",
+   "text": "افحص عدم تكدس البالتات الفارغة في الممرات.",
+   "good": "موضوعة في مكان مخصص.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "pallet",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-110",
+   "text": "تأكد من وجود مكان محدد لتخزين البالتات الفارغة.",
+   "good": "المكان محدد ومعلّم.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "pallet",
+    "layout"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-111",
+   "text": "تحقق من سلامة غلاف التغليف حول البالتة.",
+   "good": "الغلاف سليم ومشدود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "pallet",
+    "packaging"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-112",
+   "text": "افحص عدم تجاوز ارتفاع التكديس المسموح على البالتة.",
+   "good": "الارتفاع داخل الحد.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "pallet",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-113",
+   "text": "تأكد من عدم وجود مواد معلقة خارج حدود البالتة.",
+   "good": "المواد داخل الحدود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "pallet",
+    "safety"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-114",
+   "text": "تحقق من وجود بطاقة على البالتة توضح محتواها.",
+   "good": "البطاقة موجودة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "pallet",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-115",
+   "text": "افحص استخدام بالتات مناسبة للمناطق الرطبة.",
+   "good": "النوع مناسب.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "pallet",
+    "suitability"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-116",
+   "text": "تأكد من عدم وجود أي مواد موضوعة مباشرة على الأرض.",
+   "good": "لا مواد على الأرض.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "floor",
+    "storage"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-117",
+   "text": "تحقق من وجود حوامل أو رفوف لكل المواد.",
+   "good": "كل المواد على حوامل.",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "floor",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-118",
+   "text": "افحص وجود أكياس أو عبوات على الأرض في الزوايا.",
+   "good": "لا شيء على الأرض.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "floor",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-119",
+   "text": "تأكد من رفع المواد عن الأرض بمسافة كافية.",
+   "good": "المسافة مطابقة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "floor",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-120",
+   "text": "تحقق من عدم وضع براميل مباشرة على الأرض.",
+   "good": "البراميل على منصات.",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "floor",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-121",
+   "text": "افحص عدم وجود مواد في الممرات أو أمام المخارج.",
+   "good": "الممرات والمخارج خالية.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "floor",
+    "access"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-122",
+   "text": "تأكد من وجود علامات تحدد الأماكن المسموحة للتخزين.",
+   "good": "العلامات موجودة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "floor",
+    "marking"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-123",
+   "text": "تحقق من عدم استخدام الأرض كمساحة تخزين مؤقت.",
+   "good": "لا استخدام مؤقت.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "floor",
+    "compliance"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-124",
+   "text": "افحص وجود بالتات فارغة على الأرض في منطقة المواد.",
+   "good": "لا بالتات في منطقة المواد.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "floor",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-125",
+   "text": "تأكد من أن الأرضية خالية بما يسمح بالتنظيف الكامل.",
+   "good": "الأرضية خالية.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "floor",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-126",
+   "text": "تأكد من إغلاق كل حاوية بإحكام بعد الاستخدام.",
+   "good": "كل الحاويات مغلقة.",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "container",
+    "closure"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-127",
+   "text": "تحقق من وجود غطاء مناسب لكل حاوية.",
+   "good": "الغطاء موجود ومطابق.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "container",
+    "closure"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-128",
+   "text": "افحص ربط أكياس المواد داخل البراميل.",
+   "good": "الأكياس مربوطة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "container",
+    "closure"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-129",
+   "text": "تأكد من إعادة ربط العبوة الداخلية بعد كل استخدام.",
+   "good": "مربوطة دائماً.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.19",
+   "tags": [
+    "container",
+    "closure"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-130",
+   "text": "تحقق من وجود ملصق على كل عبوة داخلية.",
+   "good": "كل عبوة موسومة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "container",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-131",
+   "text": "افحص عدم وجود عبوات بدون غطاء أو بسداد مفقود.",
+   "good": "كلها مغلقة.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "container",
+    "closure"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-132",
+   "text": "تأكد من وضع الحاويات المفتوحة في مكان مخصص.",
+   "good": "المكان مخصص ومعلّم.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "container",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-133",
+   "text": "تحقق من عدم وجود تسريب من أي حاوية.",
+   "good": "لا تسريب.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "container",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-134",
+   "text": "افحص سلامة جسم البرميل من الصدأ أو التلف.",
+   "good": "الجسم سليم.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.2",
+   "tags": [
+    "container",
+    "condition"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-135",
+   "text": "تأكد من عدم استخدام حاويات تالفة لتخزين المواد.",
+   "good": "لا استخدام.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "container",
+    "condition"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-136",
+   "text": "تحقق من وجود بطاقة على الحاوية المفتوحة بتاريخ الفتح.",
+   "good": "البطاقة موجودة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "container",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-137",
+   "text": "افحص مطابقة الملصق لنوع المادة داخل الحاوية.",
+   "good": "المطابقة كاملة.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "container",
+    "labeling"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-138",
+   "text": "تأكد من عدم استخدام حاوية مادة لأخرى بدون تنظيف وتغيير ملصق.",
+   "good": "لا استخدام بدون إجراء.",
+   "sev": "Critical",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "container",
+    "labeling"
+   ],
+   "core": true,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-139",
+   "text": "تحقق من وجود سدادة مناسبة للعبوات الصغيرة.",
+   "good": "السدادة موجودة.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "container",
+    "closure"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-140",
+   "text": "افحص نظافة عنق الحاوية من بقايا المادة.",
+   "good": "العنق نظيف.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "container",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-141",
+   "text": "تأكد من تخزين العبوات المفتوحة بما يمنع دخول الرطوبة.",
+   "good": "العبوات محمية.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "container",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-142",
+   "text": "تحقق من عدم وضع أدوات داخل الحاويات.",
+   "good": "لا أدوات داخلها.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "container",
+    "hygiene"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-143",
+   "text": "افحص وجود مغرفة أو أداة مخصصة لكل حاوية.",
+   "good": "الأداة مخصصة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.37",
+   "tags": [
+    "container",
+    "hygiene"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-144",
+   "text": "تأكد من تنظيف الأداة بعد كل استخدام.",
+   "good": "الأداة نظيفة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.67",
+   "tags": [
+    "container",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-145",
+   "text": "تحقق من عدم استخدام أداة واحدة لمواد مختلفة.",
+   "good": "كل مادة لها أداتها.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.37",
+   "tags": [
+    "container",
+    "crosscontamination"
+   ],
+   "core": false,
+   "triggers": [
+    "changeover"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-146",
+   "text": "افحص وجود علامة على الحاوية توضح المادة ورقم التشغيلة.",
+   "good": "العلامة موجودة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "container",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-147",
+   "text": "تأكد من وضوح الملصق من مسافة قراءة معقولة.",
+   "good": "الملصق واضح.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "container",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-148",
+   "text": "تحقق من عدم وجود ملصقات ممسوحة أو غير مقروءة.",
+   "good": "كل الملصقات مقروءة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "container",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-149",
+   "text": "افحص وجود عبوات صغيرة بدون ملصق على الرف.",
+   "good": "لا يوجد.",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "container",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-150",
+   "text": "تأكد من وجود سجل للعبوات المفتوحة والمستخدمة.",
+   "good": "السجل مكتمل.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "container",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-151",
+   "text": "تأكد من وجود منطقة سحب عينات مخصصة ومعزولة.",
+   "good": "المنطقة مخصصة ومعزولة عن التخزين.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "sampling",
+    "layout"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-152",
+   "text": "تحقق من وجود حاجز أو ستارة هواء بين منطقة السحب والمخزن.",
+   "good": "الحاجز موجود وفعال.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "sampling",
+    "layout"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-153",
+   "text": "افحص عمل وحدة الهواء الصفحي أو كابينة السحب.",
+   "good": "الوحدة تعمل بكفاءة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "sampling",
+    "laf"
+   ],
+   "core": false,
+   "triggers": [
+    "maintenance"
+   ]
+  },
+  {
+   "id": "WH-154",
+   "text": "تأكد من تنظيف منطقة السحب قبل كل استخدام.",
+   "good": "المنطقة نظيفة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "sampling",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-156",
+   "text": "افحص وجود PPE مخصص للسحب في المنطقة.",
+   "good": "PPE متوفر.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §11",
+   "tags": [
+    "sampling",
+    "ppe"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-157",
+   "text": "تأكد من ارتداء العامل PPE أثناء السحب.",
+   "good": "PPE كامل ومستخدم.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §11",
+   "tags": [
+    "sampling",
+    "ppe"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-158",
+   "text": "تحقق من وجود أدوات سحب نظيفة وجاهزة.",
+   "good": "الأدوات نظيفة ومخصصة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.36",
+   "tags": [
+    "sampling",
+    "tools"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-159",
+   "text": "افحص وجود حاوية للمخلفات في منطقة السحب.",
+   "good": "الحاوية موجودة وموسومة.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "sampling",
+    "waste"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-160",
+   "text": "تأكد من إغلاق العينة بعد السحب مباشرة.",
+   "good": "العينة مغلقة فوراً.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "sampling",
+    "closure"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-161",
+   "text": "تحقق من وجود ملصق على العينة باسم المادة ورقم التشغيلة.",
+   "good": "الملصق مكتمل.",
+   "sev": "Major",
+   "ref": "21 CFR 211.105",
+   "tags": [
+    "sampling",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-162",
+   "text": "افحص وجود سجل سحب يوضح الكمية والتاريخ والمسؤول.",
+   "good": "السجل مكتمل.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "sampling",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-163",
+   "text": "تأكد من إعادة إغلاق العبوة الأصلية بعد السحب.",
+   "good": "العبوة مغلقة بإحكام.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "sampling",
+    "closure"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-164",
+   "text": "تحقق من وضع ملصق Sampled على العبوة بعد السحب.",
+   "good": "الملصق موجود.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "sampling",
+    "labeling"
+   ],
+   "core": true,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-165",
+   "text": "افحص توازن الكمية المسحوبة مع الكمية المتبقية.",
+   "good": "التوازن مطابق.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "sampling",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-166",
+   "text": "تأكد من نقل العينات في حاويات مناسبة.",
+   "good": "الحاويات مناسبة ومغلقة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "sampling",
+    "transport"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-167",
+   "text": "تحقق من عدم ترك عينات مفتوحة في المنطقة.",
+   "good": "لا عينات مفتوحة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "sampling",
+    "closure"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-168",
+   "text": "افحص وجود مكان انتظار للعينات قبل النقل.",
+   "good": "المكان مخصص ومعلّم.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 3, 3.22",
+   "tags": [
+    "sampling",
+    "layout"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-169",
+   "text": "تأكد من تنظيف الأرضية والأسطح بعد انتهاء السحب.",
+   "good": "المنطقة نظيفة.",
+   "sev": "Minor",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "sampling",
+    "cleaning"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-170",
+   "text": "تحقق من وجود تهوية كافية في منطقة السحب.",
+   "good": "التهوية كافية.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.46",
+   "tags": [
+    "sampling",
+    "ventilation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-171",
+   "text": "تأكد من تطبيق مبدأ الصرف الأقدم أولاً عند الصرف.",
+   "good": "المبدأ مطبق فعلياً.",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "rotation",
+    "fefo"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-172",
+   "text": "تحقق من وجود تواريخ واضحة على كل بالتة للصرف.",
+   "good": "التواريخ موجودة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 3, 3.18",
+   "tags": [
+    "rotation",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-173",
+   "text": "افحص عدم صرف تشغيلة جديدة قبل تشغيلة أقدم.",
+   "good": "لا صرف عشوائي.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "rotation",
+    "compliance"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-174",
+   "text": "تأكد من وجود نظام يمنع الصرف خارج الترتيب.",
+   "good": "النظام موجود.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "rotation",
+    "system"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-175",
+   "text": "تحقق من وجود مراجعة أسبوعية لتواريخ الصرف.",
+   "good": "المراجعة مسجلة.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4",
+   "tags": [
+    "rotation",
+    "monitoring"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-176",
+   "text": "افحص وجود سجل يوضح ترتيب الصرف المتبع.",
+   "good": "السجل موجود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "rotation",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-177",
+   "text": "تأكد من وضع المواد الأقدم في مقدمة الرف.",
+   "good": "الترتيب مطبق.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "rotation",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-178",
+   "text": "تحقق من وجود ملصق يوضح ترتيب الصرف على الرف.",
+   "good": "الملصق موجود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "rotation",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-179",
+   "text": "افحص عدم وجود مواد قديمة محجوبة خلف مواد جديدة.",
+   "good": "لا حجب.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "rotation",
+    "storage"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-180",
+   "text": "تأكد من مراجعة أرصدة المخزون دورياً.",
+   "good": "المراجعة منفذة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "rotation",
+    "records"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-181",
+   "text": "تأكد من وجود سجل استلام لكل شحنة.",
+   "good": "كل شحنة مسجلة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "records",
+    "receipt"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-182",
+   "text": "تحقق من وجود سجل صرف لكل حركة مواد.",
+   "good": "كل حركة مسجلة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "records",
+    "issue"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-183",
+   "text": "افحص مطابقة الأرصدة الفعلية مع السجلات.",
+   "good": "المطابقة كاملة.",
+   "sev": "Major",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "records",
+    "reconciliation"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-184",
+   "text": "تأكد من وجود توقيع المستلم على كل حركة.",
+   "good": "التوقيع موجود.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "records",
+    "records"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-185",
+   "text": "تحقق من وجود سجل نقل بين المناطق.",
+   "good": "السجل مكتمل.",
+   "sev": "Minor",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "records",
+    "transfer"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-186",
+   "text": "افحص عدم وجود أي حركة مواد غير مسجلة.",
+   "good": "لا حركة بدون سجل.",
+   "sev": "Critical",
+   "ref": "EU GMP Part I Ch. 4, 4.8",
+   "tags": [
+    "records",
+    "compliance"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-187",
+   "text": "تأكد من تسجيل أي فرق في الجرد.",
+   "good": "الفرق مسجل.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "records",
+    "reconciliation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-188",
+   "text": "تحقق من وجود تحقيق لأي فرق في الجرد.",
+   "good": "التحقيق مفتوح ومغلق.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.61",
+   "tags": [
+    "records",
+    "deviation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-189",
+   "text": "افحص وجود بطاقة صنف لكل موقع تخزين.",
+   "good": "البطاقة موجودة.",
+   "sev": "Minor",
+   "ref": "21 CFR 211.142",
+   "tags": [
+    "records",
+    "bin"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-190",
+   "text": "تأكد من تحديث بطاقة الصنف بعد كل حركة.",
+   "good": "البطاقة محدثة.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "records",
+    "bin"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-191",
+   "text": "تحقق من وجود سجل لصرف المواد للإنتاج.",
+   "good": "السجل مكتمل.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "records",
+    "issue"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-192",
+   "text": "افحص وجود سجل للمواد المرتجعة من الإنتاج.",
+   "good": "السجل مكتمل.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "records",
+    "returns"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-193",
+   "text": "تأكد من فصل العبوات التالفة فور اكتشافها.",
+   "good": "مفصولة فوراً.",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "damage",
+    "segregation"
+   ],
+   "core": true,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WH-194",
+   "text": "تحقق من وجود ملصق واضح على العبوات التالفة.",
+   "good": "الملصق موجود.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 5, 5.13",
+   "tags": [
+    "damage",
+    "labeling"
+   ],
+   "core": false,
+   "triggers": [],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-195",
+   "text": "افحص عدم استخدام مواد من عبوات تالفة.",
+   "good": "لا استخدام.",
+   "sev": "Critical",
+   "ref": "WHO TRS 986 Annex 2 §14",
+   "tags": [
+    "damage",
+    "compliance"
+   ],
+   "core": true,
+   "triggers": []
+  },
+  {
+   "id": "WH-196",
+   "text": "تأكد من وجود تقييم من الجودة للعبوة التالفة.",
+   "good": "التقييم موثق.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 6",
+   "tags": [
+    "damage",
+    "quality"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WH-197",
+   "text": "تحقق من تسجيل التلف في سجل الانحرافات.",
+   "good": "مسجل ومحقق.",
+   "sev": "Major",
+   "ref": "EU GMP Part I Ch. 4, 4.31",
+   "tags": [
+    "damage",
+    "deviation"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ],
+   "ref_suggested": true
+  },
+  {
+   "id": "WH-198",
+   "text": "افحص وجود مكان مخصص للعبوات التالفة.",
+   "good": "المكان مخصص.",
+   "sev": "Minor",
+   "ref": "[site practice]",
+   "tags": [
+    "damage",
+    "layout"
+   ],
+   "core": false,
+   "triggers": []
+  },
+  {
+   "id": "WH-199",
+   "text": "تأكد من عدم وجود مواد مكشوفة أو مسكوبة في المنطقة.",
+   "good": "لا مواد مكشوفة.",
+   "sev": "Major",
+   "ref": "WHO TRS 986 Annex 2 §3",
+   "tags": [
+    "damage",
+    "housekeeping"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  },
+  {
+   "id": "WH-200",
+   "text": "تحقق من إغلاق أي عبوة تالفة بشكل مؤقت قبل التقييم.",
+   "good": "مغلقة ومحمية.",
+   "sev": "Major",
+   "ref": "[site practice]",
+   "tags": [
+    "damage",
+    "closure"
+   ],
+   "core": false,
+   "triggers": [
+    "deviation"
+   ]
+  }
+ ]
+}
